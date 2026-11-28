@@ -1,52 +1,16 @@
 {
-  "generated_at": "2026-11-28T12:01:08.626609+00:00",
+  "generated_at": "2026-11-28T22:00:55.402449+00:00",
   "items": [
     {
-      "id": "pce-inflation-octubre-2026",
-      "type": "economia",
-      "title": "La inflación en EE.UU. se aceleró al 3,8% en octubre",
-      "summary": "El índice de gasto en consumo personal (PCE), que es el termómetro de inflación preferido de la Fed, llegó al 3,8% anual en octubre, en línea con lo que esperaban los analistas.",
-      "detail": "El PCE es el indicador que la Reserva Federal sigue de cerca para decidir si sube, baja o mantiene las tasas de interés. Que la inflación se haya acelerado complica el margen de la Fed para recortar tasas en 2027, lo que afecta directamente el costo del crédito y el atractivo de los bonos y acciones a nivel global. Para Argentina, una Fed con tasas altas por más tiempo encarece el financiamiento externo y fortalece al dólar, lo que presiona a las monedas emergentes.",
-      "tags": [
-        "inflación",
-        "Fed",
-        "tasas"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-      "published_at": "2026-11-25T14:18:45Z",
-      "fecha_evento": "2026-11-25",
-      "tickers": []
-    },
-    {
-      "id": "sp500-correccion-mercado",
-      "type": "mercado",
-      "title": "El S&P 500 entró en territorio de corrección",
-      "summary": "El índice S&P 500 cayó lo suficiente como para entrar en corrección, impulsado por preocupaciones sobre las tasas de interés altas y el gasto en inteligencia artificial.",
-      "detail": "Una corrección bursátil se define como una caída de al menos 10% desde el máximo reciente. Es un concepto clave en finanzas porque marca la diferencia entre una baja normal del mercado y una tendencia más preocupante. Para quienes aprenden a invertir, entender que las correcciones son históricamente frecuentes y no siempre derivan en crisis ayuda a tomar decisiones más racionales y no vender por pánico.",
-      "tags": [
-        "bolsa",
-        "corrección",
-        "S&P 500"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/stock-market-just-dropped-correction-history-crystal-clear-about-what-happens-next",
-      "published_at": "2026-11-28T11:32:02Z",
-      "fecha_evento": "2026-11-28",
-      "tickers": [
-        "SPY"
-      ]
-    },
-    {
-      "id": "nuevo-presidente-bce-de-cos",
-      "type": "economia",
-      "title": "España aporta al nuevo presidente del Banco Central Europeo",
-      "summary": "Pablo Hernández de Cos fue elegido para suceder a Christine Lagarde al frente del Banco Central Europeo (BCE), asumiendo en un contexto de incertidumbre política y crecimiento débil en Europa.",
-      "detail": "El BCE es el banco central de la zona euro y sus decisiones sobre tasas de interés impactan en toda la economía global, incluyendo el valor del euro frente al dólar y otras monedas. Un cambio de liderazgo en una institución tan influyente puede modificar el tono de la política monetaria europea, con efectos sobre los mercados de bonos y acciones del continente. Para quien aprende finanzas, este tipo de nombramientos muestra cómo las personas al frente de los bancos centrales tienen un peso enorme en la economía mundial.",
+      "id": "ecb-de-cos-presidente",
+      "type": "discurso",
+      "title": "Pablo Hernández de Cos será el próximo presidente del BCE",
+      "summary": "El español Pablo Hernández de Cos consiguió el respaldo necesario para suceder a Christine Lagarde al frente del Banco Central Europeo el año que viene, en un momento de incertidumbre política y crecimiento débil en Europa.",
+      "detail": "El BCE es el banco central de la zona euro y su presidente define la política de tasas de interés que afecta a toda la región. Un cambio de liderazgo importa porque cada presidente tiene su propio estilo: algunos son más agresivos bajando tasas para estimular la economía, otros priorizan controlar la inflación. Seguir quién conduce el BCE ayuda a entender hacia dónde pueden ir las tasas en Europa, lo que a su vez impacta en el dólar, el euro y los mercados globales.",
       "tags": [
         "BCE",
-        "Europa",
-        "banco central"
+        "tasas",
+        "Europa"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
@@ -55,11 +19,11 @@
       "tickers": []
     },
     {
-      "id": "aranceles-eeuu-socios-comerciales",
+      "id": "eeuu-aranceles-socios-comerciales",
       "type": "economia",
-      "title": "EE.UU. amenaza con nuevos aranceles a 14 socios comerciales",
-      "summary": "Estados Unidos anunció una nueva ronda de aranceles contra 14 socios comerciales, aunque ofrece tasas más bajas a quienes firmen acuerdos comerciales con Washington.",
-      "detail": "Los aranceles son impuestos que un país le cobra a los productos que importa, y cuando EE.UU. los sube, encarece las importaciones y presiona a sus socios a renegociar. Esta táctica genera incertidumbre en el comercio global, puede subir los precios de bienes importados en EE.UU. (alimentando la inflación) y afecta las cadenas de suministro mundiales. Para Argentina, que exporta materias primas a varios de estos mercados, el reacomodamiento del comercio global siempre tiene consecuencias indirectas.",
+      "title": "EE.UU. amenaza con más aranceles y presiona a socios a firmar acuerdos comerciales",
+      "summary": "Estados Unidos anunció una nueva ronda de aranceles contra 14 socios comerciales, pero ofrece tasas más bajas a los países que cierren acuerdos comerciales con Washington.",
+      "detail": "Los aranceles son impuestos que un país le cobra a los productos que importa. Cuando EE.UU. los sube, encarece las importaciones y presiona a otros países a negociar en sus términos. Esta dinámica afecta el comercio global, los precios de los productos y el valor de las monedas de los países involucrados. Para Argentina, que exporta materias primas y depende de un dólar estable, este tipo de tensiones comerciales puede impactar tanto en los mercados financieros como en los precios internacionales de las commodities.",
       "tags": [
         "aranceles",
         "comercio",
@@ -75,12 +39,12 @@
       "id": "china-ganancias-fabricas-ia",
       "type": "economia",
       "title": "Las fábricas chinas vuelven a ganar, pero la IA elige a los ganadores",
-      "summary": "La economía china muestra dos velocidades: el sector manufacturero vinculado a la inteligencia artificial y las exportaciones crecen, mientras el consumo interno y el mercado inmobiliario siguen rezagados.",
-      "detail": "China es el principal socio comercial de muchos países emergentes, incluida Argentina, por lo que su dinamismo económico impacta en la demanda de materias primas como la soja. Que el crecimiento esté concentrado en IA y exportaciones, y no en consumo interno, implica que la recuperación china puede ser menos beneficiosa para los exportadores de commodities de lo que parece a primera vista. Este fenómeno de \"dos velocidades\" es un concepto útil para entender cómo una economía puede crecer en promedio pero de forma muy desigual.",
+      "summary": "La economía china muestra dos velocidades: el sector manufacturero y exportador vinculado a la inteligencia artificial crece con fuerza, mientras que el consumo interno y el mercado inmobiliario siguen rezagados.",
+      "detail": "China es uno de los principales motores de la economía global y su desempeño impacta en los precios de las materias primas que Argentina exporta, como la soja. Que el crecimiento esté concentrado en IA y exportaciones —y no en consumo interno— sugiere que la demanda china de bienes básicos puede seguir siendo moderada. Además, esta bifurcación muestra cómo la tecnología está redistribuyendo quién gana y quién pierde dentro de una misma economía.",
       "tags": [
         "China",
-        "industria",
-        "inteligencia artificial"
+        "inteligencia artificial",
+        "manufactura"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
@@ -89,57 +53,57 @@
       "tickers": []
     },
     {
-      "id": "warsh-fed-tasas-ia-productividad",
-      "type": "discurso",
-      "title": "¿Por qué el jefe de la Fed no puede apostar a la productividad de la IA como Greenspan hizo con internet?",
-      "summary": "Un análisis del periodista Steve Liesman de CNBC compara la situación actual de Kevin Warsh al frente de la Fed con la de Alan Greenspan en los 90: Greenspan apostó a que el boom de internet bajaría la inflación; hoy la pregunta es si la IA puede hacer lo mismo.",
-      "detail": "En los 90, Greenspan no subió tasas pese a la bonanza económica porque creyó que internet elevaría la productividad y contendría la inflación. Warsh enfrenta un dilema similar con la IA, pero con inflación ya alta (3,8% en octubre), lo que le deja menos margen para apostar. Este debate ilustra cómo los bancos centrales toman decisiones bajo incertidumbre y por qué las expectativas sobre tecnología y productividad influyen en la política monetaria global.",
+      "id": "arabia-saudita-vision-2030-gasto",
+      "type": "economia",
+      "title": "Arabia Saudita ajusta el gasto de su plan Vision 2030",
+      "summary": "El ministro de Economía saudí anunció que el reino está pasando de \"gastar y entregar a cualquier costo\" a \"gastar y entregar al costo correcto\", recalibrando su ambicioso plan de modernización económica.",
+      "detail": "Vision 2030 es el plan de Arabia Saudita para diversificar su economía más allá del petróleo, con megaproyectos de infraestructura y turismo. Que ahora prioricen la eficiencia del gasto sobre la velocidad de ejecución sugiere presiones fiscales o de seguridad que obligan a ser más selectivos. Para un inversor que aprende finanzas, esto ilustra cómo incluso los países con grandes reservas de recursos naturales deben gestionar sus presupuestos y ajustar planes cuando cambian las condiciones.",
       "tags": [
-        "Fed",
-        "tasas",
-        "inteligencia artificial"
+        "Arabia Saudita",
+        "gasto público",
+        "economía"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-      "published_at": "2026-11-25T21:56:43Z",
-      "fecha_evento": "2026-11-25",
+      "source_url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+      "published_at": "2026-11-28T06:00:01Z",
+      "fecha_evento": "2026-11-28",
       "tickers": []
     },
     {
-      "id": "nvidia-semana-volatil-mercado",
-      "type": "mercado",
-      "title": "Nvidia lideró los rebotes en una semana volátil en Wall Street",
-      "summary": "Las acciones de Nvidia subieron fuerte durante la semana, aunque el papel aún acumula una caída de casi 28% en noviembre y 21% en lo que va de 2026.",
-      "detail": "Nvidia es hoy una de las empresas más grandes del mundo y un termómetro del entusiasmo del mercado por la inteligencia artificial. Que su acción rebote en una semana pero acumule caídas tan grandes en el mes muestra la alta volatilidad de las acciones tecnológicas, algo relevante para entender el riesgo de concentrar inversiones en un solo sector o empresa. Para quienes aprenden finanzas, este caso es un buen ejemplo de la diferencia entre el rendimiento semanal y el rendimiento acumulado.",
-      "tags": [
-        "Nvidia",
-        "tecnología",
-        "volatilidad"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "published_at": "2026-11-27T20:16:00Z",
-      "fecha_evento": "2026-11-27",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "inflacion-consumo-black-friday",
+      "id": "inflacion-eeuu-black-friday-consumo",
       "type": "economia",
-      "title": "La inflación cambia los hábitos de compra en las fiestas de EE.UU.",
-      "summary": "Los consumidores estadounidenses enfrentan precios más altos en alimentos, viajes y regalos para las fiestas de 2026, aunque los minoristas igual esperan un Black Friday activo gracias a la búsqueda de ofertas.",
-      "detail": "El comportamiento del consumidor en EE.UU. durante las fiestas es un indicador clave del estado de la economía más grande del mundo: si el gasto se frena, las empresas de retail sufren y eso se refleja en sus acciones. La inflación persistente erosiona el poder de compra y obliga a los consumidores a buscar valor, lo que beneficia a algunas cadenas sobre otras. Este fenómeno es un ejemplo práctico de cómo la macroeconomía impacta directamente en las decisiones cotidianas de las personas.",
+      "title": "La inflación presiona los bolsillos y condiciona el Black Friday en EE.UU.",
+      "summary": "Los consumidores estadounidenses enfrentan precios más altos en alimentos, viajes y regalos en 2026, aunque los minoristas igual esperan ventas sólidas durante el Black Friday y las fiestas.",
+      "detail": "El consumo en EE.UU. es uno de los principales motores de la economía global: cuando los americanos gastan menos, se siente en las ganancias de empresas de todo el mundo. Que la inflación siga apretando los presupuestos familiares es una señal de alerta para la Reserva Federal, que debe decidir si baja las tasas para aliviar la economía o las mantiene altas para controlar los precios. Este tipo de datos de consumo son los que los inversores miran de cerca antes de cada reunión del banco central.",
       "tags": [
         "inflación",
         "consumo",
-        "retail"
+        "Black Friday"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
       "published_at": "2026-11-27T22:00:57Z",
       "fecha_evento": "2026-11-27",
       "tickers": []
+    },
+    {
+      "id": "pinterest-rumores-adquisicion",
+      "type": "empresa",
+      "title": "Se calientan los rumores de compra de Pinterest con 7 posibles compradores",
+      "summary": "La especulación sobre una adquisición de Pinterest creció después de que la compañía modificara un acuerdo que aumenta lo que cobrarían sus ejecutivos si la empresa es vendida.",
+      "detail": "Cuando una empresa cambia los contratos de sus ejecutivos para garantizarles grandes pagos en caso de venta, el mercado lo interpreta como una señal de que una adquisición puede estar cerca. Este tipo de movimientos se llaman \"golden parachutes\" y son una señal clásica que los inversores siguen para anticipar fusiones y adquisiciones. Las operaciones de M&A (mergers and acquisitions) suelen generar saltos bruscos en el precio de las acciones involucradas.",
+      "tags": [
+        "adquisición",
+        "empresas",
+        "bolsa"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/pinterest-buyout-rumors-heat-there-are-7-realistic-suitors",
+      "published_at": "2026-11-28T20:46:22Z",
+      "fecha_evento": "2026-11-28",
+      "tickers": [
+        "PINS"
+      ]
     }
   ],
   "ticker": [
@@ -169,9 +133,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 59.190",
-      "valor_num": 59190.0,
-      "delta_pct": -3.91
+      "valor": "US$ 59.248",
+      "valor_num": 59248.0,
+      "delta_pct": -0.85
     },
     {
       "label": "S&P 500",
