@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T22:00:55.402449+00:00",
+  "generated_at": "2026-11-29T12:00:58.084139+00:00",
   "items": [
     {
       "id": "ecb-de-cos-presidente",
       "type": "discurso",
-      "title": "Pablo Hernández de Cos será el próximo presidente del BCE",
-      "summary": "El español Pablo Hernández de Cos consiguió el respaldo necesario para suceder a Christine Lagarde al frente del Banco Central Europeo el año que viene, en un momento de incertidumbre política y crecimiento débil en Europa.",
-      "detail": "El BCE es el banco central de la zona euro y su presidente define la política de tasas de interés que afecta a toda la región. Un cambio de liderazgo importa porque cada presidente tiene su propio estilo: algunos son más agresivos bajando tasas para estimular la economía, otros priorizan controlar la inflación. Seguir quién conduce el BCE ayuda a entender hacia dónde pueden ir las tasas en Europa, lo que a su vez impacta en el dólar, el euro y los mercados globales.",
+      "title": "Nuevo presidente del BCE: España pone a De Cos al frente del banco central de Europa",
+      "summary": "Pablo Hernández de Cos, ex gobernador del Banco de España, fue elegido para liderar el Banco Central Europeo y suceder a Christine Lagarde el año que viene.",
+      "detail": "El BCE es el banco central que fija las tasas de interés para toda la eurozona. Un cambio de conducción implica posibles cambios en la política monetaria europea, lo que afecta al euro, al crédito y a los mercados globales. Para alguien que aprende finanzas, es clave entender que los bancos centrales tienen un peso enorme sobre las economías y los activos financieros de todo el mundo, incluyendo Argentina.",
       "tags": [
         "BCE",
-        "tasas",
+        "tasas de interés",
         "Europa"
       ],
       "source_name": "CNBC",
@@ -21,9 +21,9 @@
     {
       "id": "eeuu-aranceles-socios-comerciales",
       "type": "economia",
-      "title": "EE.UU. amenaza con más aranceles y presiona a socios a firmar acuerdos comerciales",
-      "summary": "Estados Unidos anunció una nueva ronda de aranceles contra 14 socios comerciales, pero ofrece tasas más bajas a los países que cierren acuerdos comerciales con Washington.",
-      "detail": "Los aranceles son impuestos que un país le cobra a los productos que importa. Cuando EE.UU. los sube, encarece las importaciones y presiona a otros países a negociar en sus términos. Esta dinámica afecta el comercio global, los precios de los productos y el valor de las monedas de los países involucrados. Para Argentina, que exporta materias primas y depende de un dólar estable, este tipo de tensiones comerciales puede impactar tanto en los mercados financieros como en los precios internacionales de las commodities.",
+      "title": "EE.UU. amenaza con más aranceles y presiona a sus socios para firmar acuerdos comerciales",
+      "summary": "Estados Unidos anunció una nueva ronda de aranceles contra 14 socios comerciales, aunque ofrece tasas más bajas a los países que cierren acuerdos de libre comercio con Washington.",
+      "detail": "Los aranceles son impuestos que un país cobra sobre productos importados. Cuando EE.UU. los sube, encarece los bienes extranjeros y presiona a otros países a negociar en sus términos. Esto puede generar tensiones comerciales globales, afectar cadenas de suministro y mover los mercados financieros. Para Argentina, que exporta materias primas, el contexto del comercio mundial siempre impacta en los precios de sus exportaciones.",
       "tags": [
         "aranceles",
         "comercio",
@@ -36,11 +36,11 @@
       "tickers": []
     },
     {
-      "id": "china-ganancias-fabricas-ia",
+      "id": "china-fabricas-ganancias-ia",
       "type": "economia",
-      "title": "Las fábricas chinas vuelven a ganar, pero la IA elige a los ganadores",
-      "summary": "La economía china muestra dos velocidades: el sector manufacturero y exportador vinculado a la inteligencia artificial crece con fuerza, mientras que el consumo interno y el mercado inmobiliario siguen rezagados.",
-      "detail": "China es uno de los principales motores de la economía global y su desempeño impacta en los precios de las materias primas que Argentina exporta, como la soja. Que el crecimiento esté concentrado en IA y exportaciones —y no en consumo interno— sugiere que la demanda china de bienes básicos puede seguir siendo moderada. Además, esta bifurcación muestra cómo la tecnología está redistribuyendo quién gana y quién pierde dentro de una misma economía.",
+      "title": "Las fábricas chinas vuelven a ganar, pero la IA está eligiendo a los ganadores",
+      "summary": "La economía china muestra dos velocidades: el sector manufacturero vinculado a la inteligencia artificial y las exportaciones crecen, mientras el consumo interno y el mercado inmobiliario siguen rezagados.",
+      "detail": "China es uno de los principales motores de la economía global y el mayor comprador de materias primas como la soja y el petróleo. Que su recuperación sea despareja —con fuerza en tecnología pero debilidad en consumo y real estate— es relevante para entender hacia dónde va la demanda mundial. Para quien aprende finanzas, esto muestra cómo dentro de una misma economía pueden coexistir sectores en auge y sectores en crisis.",
       "tags": [
         "China",
         "inteligencia artificial",
@@ -55,13 +55,13 @@
     {
       "id": "arabia-saudita-vision-2030-gasto",
       "type": "economia",
-      "title": "Arabia Saudita ajusta el gasto de su plan Vision 2030",
-      "summary": "El ministro de Economía saudí anunció que el reino está pasando de \"gastar y entregar a cualquier costo\" a \"gastar y entregar al costo correcto\", recalibrando su ambicioso plan de modernización económica.",
-      "detail": "Vision 2030 es el plan de Arabia Saudita para diversificar su economía más allá del petróleo, con megaproyectos de infraestructura y turismo. Que ahora prioricen la eficiencia del gasto sobre la velocidad de ejecución sugiere presiones fiscales o de seguridad que obligan a ser más selectivos. Para un inversor que aprende finanzas, esto ilustra cómo incluso los países con grandes reservas de recursos naturales deben gestionar sus presupuestos y ajustar planes cuando cambian las condiciones.",
+      "title": "Arabia Saudita ajusta el gasto de su ambicioso plan económico ante presiones internas",
+      "summary": "El ministro de Economía saudí anunció que el país pasa de \"gastar y entregar a cualquier costo\" a priorizar el \"costo adecuado\" en su plan de transformación económica Vision 2030.",
+      "detail": "Vision 2030 es el megaplan de Arabia Saudita para diversificar su economía más allá del petróleo, con proyectos de infraestructura, turismo y tecnología. Ajustar el ritmo de gasto ante presiones económicas y de seguridad muestra cómo hasta los planes más ambiciosos deben adaptarse a la realidad fiscal. Este tipo de decisiones impacta en empresas constructoras, proveedoras y en los mercados de commodities vinculados a la región.",
       "tags": [
         "Arabia Saudita",
         "gasto público",
-        "economía"
+        "commodities"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
@@ -70,40 +70,57 @@
       "tickers": []
     },
     {
-      "id": "inflacion-eeuu-black-friday-consumo",
+      "id": "inflacion-eeuu-fiestas-2026",
       "type": "economia",
-      "title": "La inflación presiona los bolsillos y condiciona el Black Friday en EE.UU.",
-      "summary": "Los consumidores estadounidenses enfrentan precios más altos en alimentos, viajes y regalos en 2026, aunque los minoristas igual esperan ventas sólidas durante el Black Friday y las fiestas.",
-      "detail": "El consumo en EE.UU. es uno de los principales motores de la economía global: cuando los americanos gastan menos, se siente en las ganancias de empresas de todo el mundo. Que la inflación siga apretando los presupuestos familiares es una señal de alerta para la Reserva Federal, que debe decidir si baja las tasas para aliviar la economía o las mantiene altas para controlar los precios. Este tipo de datos de consumo son los que los inversores miran de cerca antes de cada reunión del banco central.",
+      "title": "La inflación se mete en las fiestas: los estadounidenses recortan gastos en viajes, comida y regalos",
+      "summary": "Los consumidores en EE.UU. enfrentan precios más altos en alimentos, viajes y regalos para las fiestas de 2026, producto de la inflación y el shock energético generado por el conflicto con Irán.",
+      "detail": "El consumo en EE.UU. es uno de los principales motores de la economía global. Cuando los hogares americanos recortan el gasto, las empresas de retail y las cadenas de suministro lo sienten. Para quienes aprenden finanzas, este dato muestra cómo eventos geopolíticos —como una guerra— pueden traducirse en inflación concreta en el bolsillo de las personas.",
       "tags": [
         "inflación",
         "consumo",
-        "Black Friday"
+        "EE.UU."
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "published_at": "2026-11-27T22:00:57Z",
+      "source_url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+      "published_at": "2026-11-27T21:45:41Z",
       "fecha_evento": "2026-11-27",
       "tickers": []
     },
     {
-      "id": "pinterest-rumores-adquisicion",
+      "id": "shopify-black-friday-ventas-online",
       "type": "empresa",
-      "title": "Se calientan los rumores de compra de Pinterest con 7 posibles compradores",
-      "summary": "La especulación sobre una adquisición de Pinterest creció después de que la compañía modificara un acuerdo que aumenta lo que cobrarían sus ejecutivos si la empresa es vendida.",
-      "detail": "Cuando una empresa cambia los contratos de sus ejecutivos para garantizarles grandes pagos en caso de venta, el mercado lo interpreta como una señal de que una adquisición puede estar cerca. Este tipo de movimientos se llaman \"golden parachutes\" y son una señal clásica que los inversores siguen para anticipar fusiones y adquisiciones. Las operaciones de M&A (mergers and acquisitions) suelen generar saltos bruscos en el precio de las acciones involucradas.",
+      "title": "Las ventas online del Black Friday subieron 11% y Shopify se lleva las miradas",
+      "summary": "Adobe registró USD 13.100 millones en compras online en EE.UU. durante el Black Friday, un 11% más que el año anterior, lo que impulsa el interés en acciones como Shopify.",
+      "detail": "El Black Friday es uno de los indicadores más seguidos para medir la salud del consumo en EE.UU. Un crecimiento del 11% en ventas online es una señal fuerte para empresas de e-commerce y plataformas de pagos digitales. Para quien está aprendiendo a invertir, este tipo de datos ayuda a entender cómo los resultados de ventas sectoriales pueden mover el precio de las acciones de empresas relacionadas.",
       "tags": [
-        "adquisición",
-        "empresas",
-        "bolsa"
+        "e-commerce",
+        "consumo",
+        "acciones"
       ],
       "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/pinterest-buyout-rumors-heat-there-are-7-realistic-suitors",
-      "published_at": "2026-11-28T20:46:22Z",
+      "source_url": "https://www.nasdaq.com/articles/shopify-stock-buy-after-black-friday-online-sales-jumped-11",
+      "published_at": "2026-11-29T06:13:02Z",
       "fecha_evento": "2026-11-28",
       "tickers": [
-        "PINS"
+        "SHOP"
       ]
+    },
+    {
+      "id": "emiratos-arabes-crecimiento-fmi",
+      "type": "economia",
+      "title": "Los Emiratos Árabes apuestan a crecer entre 7% y 8% el año que viene con el respaldo del FMI",
+      "summary": "Un ministro de los Emiratos dijo estar optimista sobre lograr un crecimiento económico de entre 7% y 8% en 2027, respaldado por una revisión al alza del FMI, pese al contexto de guerra con Irán.",
+      "detail": "Los Emiratos tienen un modelo económico diversificado que les permite mantener estabilidad incluso en contextos de conflicto regional. El FMI es un organismo internacional clave que evalúa y pronostica el desempeño de las economías mundiales; cuando sube sus proyecciones, es señal de confianza. Para quien aprende finanzas, es útil entender cómo los países buscan diferenciarse económicamente y qué rol juegan los organismos internacionales en validar esas proyecciones.",
+      "tags": [
+        "FMI",
+        "crecimiento",
+        "Medio Oriente"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
+      "published_at": "2026-11-27T08:47:36Z",
+      "fecha_evento": "2026-11-27",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -117,25 +134,25 @@
       "label": "DÓLAR BLUE",
       "valor": "$1.695",
       "valor_num": 1695.0,
-      "delta_pct": -0.88
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.662",
       "valor_num": 1661.9,
-      "delta_pct": -0.27
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.751",
       "valor_num": 1751.3,
-      "delta_pct": -0.94
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 59.248",
-      "valor_num": 59248.0,
-      "delta_pct": -0.85
+      "valor": "US$ 59.042",
+      "valor_num": 59042.0,
+      "delta_pct": -0.26
     },
     {
       "label": "S&P 500",
