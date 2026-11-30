@@ -1,33 +1,16 @@
 {
-  "generated_at": "2026-11-30T12:00:57.729084+00:00",
+  "generated_at": "2026-11-30T22:00:50.444285+00:00",
   "items": [
     {
-      "id": "boj-inflation-rate-hike",
-      "type": "discurso",
-      "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027",
-      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que la inflación mayorista se mantiene alta cerca del 7%, impulsada por la demanda de IA, los precios del petróleo y la depreciación del yen, lo que eleva las expectativas de una suba de tasas.",
-      "detail": "Cuando un banco central advierte que la inflación puede superar su objetivo, el mercado empieza a descontar que las tasas van a subir. Tasas más altas en Japón fortalecen el yen y pueden generar movimientos en activos globales, ya que muchos inversores financian posiciones en dólares y otras monedas con yenes baratos (el llamado 'carry trade'). Para alguien que aprende finanzas, este es un ejemplo claro de cómo las decisiones de política monetaria de un banco central afectan mercados de todo el mundo.",
-      "tags": [
-        "política monetaria",
-        "Japón",
-        "inflación"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "published_at": "2026-11-30T06:43:14Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": []
-    },
-    {
-      "id": "india-gdp-rate-hike",
+      "id": "india-gdp-q2-2026",
       "type": "economia",
-      "title": "India creció 7,9%: la economía le da margen al banco central para subir tasas",
-      "summary": "La economía india se expandió un 7,9%, lo que le daría al banco central más espacio para endurecer la política monetaria y frenar la inflación en alza.",
-      "detail": "Un crecimiento económico fuerte es una señal de que la economía puede tolerar tasas de interés más altas sin caer en recesión. Los bancos centrales suelen usar las tasas como herramienta para controlar la inflación: si la economía crece rápido y los precios suben, pueden encarecer el crédito para moderar el gasto. Este caso de India ilustra cómo el dato del PBI influye directamente en las decisiones de política monetaria.",
+      "title": "India creció 7,9% y abre la puerta a una suba de tasas",
+      "summary": "La economía de India se expandió un 7,9%, lo que le da más margen al banco central del país para subir las tasas de interés y frenar la inflación.",
+      "detail": "Cuando una economía crece fuerte, los bancos centrales tienen más margen para subir tasas sin ahogar la actividad. Una suba de tasas encarece el crédito y enfría el consumo, pero también atrae capitales extranjeros en busca de mejor rendimiento. Este mecanismo es clave para entender cómo las decisiones de política monetaria afectan los mercados globales y, en cadena, a economías emergentes como la Argentina.",
       "tags": [
-        "India",
-        "PBI",
-        "tasas de interés"
+        "tasas",
+        "crecimiento",
+        "banco central"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
@@ -36,119 +19,140 @@
       "tickers": []
     },
     {
-      "id": "crowdstrike-zscaler-adquisicion",
-      "type": "empresa",
-      "title": "CrowdStrike compra Zscaler por 44.000 millones de dólares",
-      "summary": "CrowdStrike acordó adquirir la empresa de ciberseguridad Zscaler por 44.000 millones de dólares, en una de las mayores operaciones del sector tecnológico reciente.",
-      "detail": "Las fusiones y adquisiciones de este tamaño suelen mover los precios de las acciones de ambas empresas: la adquirida generalmente sube (porque se paga una prima sobre su valor de mercado) y la adquirente puede bajar o subir según cómo el mercado vea la operación. Este deal también refleja que el gasto en ciberseguridad sigue creciendo a medida que la adopción de IA abre nuevas vulnerabilidades. Es un buen ejemplo de cómo las grandes empresas usan adquisiciones para escalar rápidamente.",
+      "id": "boj-inflation-ueda-2026",
+      "type": "discurso",
+      "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027",
+      "summary": "El presidente del Banco de Japón, Kazuo Ueda, señaló que el índice de precios al productor se mantiene alto cerca del 7%, impulsado por la demanda de IA, el precio del petróleo y la depreciación del yen, lo que eleva las expectativas de una suba de tasas.",
+      "detail": "Japón mantuvo tasas ultrabajas por décadas, pero una inflación persistente lo fuerza a reconsiderar esa política. Cuando el Banco de Japón sube tasas, el yen se fortalece y los inversores globales que tomaban deuda en yenes baratos para invertir en otros activos (carry trade) deshacen esas posiciones, generando movimientos bruscos en mercados de todo el mundo. Entender este mecanismo ayuda a ver por qué las decisiones de Japón importan más allá de sus fronteras.",
       "tags": [
-        "ciberseguridad",
-        "fusiones",
-        "tecnología"
+        "inflación",
+        "Japón",
+        "tasas"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/crowdstrike-just-agreed-buy-zscaler-44-billion-stock-buy",
-      "published_at": "2026-11-30T11:32:02Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "published_at": "2026-11-30T06:43:14Z",
+      "fecha_evento": "2026-11-30",
+      "tickers": []
+    },
+    {
+      "id": "netflix-film-label-2026",
+      "type": "empresa",
+      "title": "Netflix suma ejecutivos de peso y lanza un nuevo sello de cine",
+      "summary": "Netflix contrató a Pam Abdy y Mike De Luca, dos veteranos del mundo del cine que venían de Warner Bros. Discovery, para encabezar un nuevo sello cinematográfico.",
+      "detail": "Cuando una empresa grande como Netflix incorpora ejecutivos experimentados de la competencia, está apostando por expandir una línea de negocio con gente que ya sabe cómo funciona esa industria. Para un inversor, este tipo de movimiento puede ser señal de que la compañía quiere crecer en un segmento específico, en este caso el cine de alto perfil, lo que puede impactar en las expectativas de ingresos futuros y en el precio de la acción.",
+      "tags": [
+        "Netflix",
+        "entretenimiento",
+        "estrategia"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "published_at": "2026-11-30T20:58:36Z",
       "fecha_evento": "2026-11-30",
       "tickers": [
-        "CRWD",
-        "ZS"
+        "NFLX"
       ]
     },
     {
-      "id": "asian-markets-surge",
-      "type": "mercado",
-      "title": "Los mercados asiáticos arrancaron la semana con fuertes subas",
-      "summary": "Las bolsas asiáticas tuvieron un rally importante el lunes, siguiendo las ganancias del viernes en Wall Street y por el renovado optimismo en torno a la inteligencia artificial. El índice KOSPI de Corea del Sur subió un 6,2%.",
-      "detail": "Los mercados asiáticos suelen reaccionar a lo que pasó en Wall Street el día anterior, ya que abren cuando EE.UU. está cerrado. Una suba del 6,2% en el KOSPI es un movimiento muy grande para un solo día, lo que indica que hubo un catalizador fuerte —en este caso, el entusiasmo por la IA. Para alguien que aprende finanzas, esto muestra cómo los mercados globales están interconectados y cómo un mismo tema (la IA) puede mover bolsas en distintos continentes.",
+      "id": "spacex-tesla-merger-musk-2026",
+      "type": "empresa",
+      "title": "Un posible merger entre SpaceX y Tesla le daría a Musk el control que busca",
+      "summary": "Analistas señalan que una fusión entre SpaceX y Tesla le permitiría a Elon Musk obtener el control mayoritario de votos que hoy no tiene en Tesla por separado.",
+      "detail": "En el mundo corporativo, el control de los votos es poder real: quien tiene mayoría decide la dirección estratégica de la empresa. Hoy Musk no tiene esa mayoría en Tesla, pero una fusión con SpaceX —empresa que él sí controla— cambiaría eso. Para un inversor en Tesla, esta posibilidad es relevante porque alteraría la gobernanza corporativa y podría redefinir el perfil de riesgo de la acción.",
       "tags": [
-        "mercados asiáticos",
-        "IA",
-        "Wall Street"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/asian-markets-surge-ahead",
-      "published_at": "2026-11-30T10:31:59Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": []
-    },
-    {
-      "id": "morgan-stanley-bull-market",
-      "type": "mercado",
-      "title": "Morgan Stanley dice que la próxima fase del mercado alcista está por comenzar",
-      "summary": "Analistas de Morgan Stanley recomiendan aumentar la exposición a acciones cíclicas de calidad y a empresas que se benefician del gasto en infraestructura de inteligencia artificial.",
-      "detail": "Cuando un banco de inversión de la talla de Morgan Stanley publica una recomendación de este tipo, muchos inversores institucionales la toman como referencia para ajustar sus carteras. Las acciones 'cíclicas' son aquellas cuyo desempeño está ligado al ciclo económico: suben cuando la economía crece y bajan cuando se contrae. Esta nota es útil para entender cómo los analistas de Wall Street usan el contexto macro para sugerir qué sectores pueden rendir mejor en cada etapa del ciclo.",
-      "tags": [
-        "Wall Street",
-        "mercado alcista",
-        "IA"
+        "Tesla",
+        "fusión",
+        "Musk"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
-      "published_at": "2026-11-30T11:51:00Z",
+      "source_url": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T21:19:00Z",
+      "fecha_evento": "2026-11-30",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "cybersecurity-ai-encryption-2026",
+      "type": "mercado",
+      "title": "Rumores de que la IA rompió el cifrado digital dispararon las acciones de ciberseguridad",
+      "summary": "Las acciones del sector de ciberseguridad subieron fuerte en el día después de rumores sobre un supuesto avance de la inteligencia artificial que podría vulnerar los sistemas de cifrado actuales, aunque analistas aclaran que la situación no es tan clara.",
+      "detail": "El cifrado digital es la base de la seguridad de bancos, transacciones y comunicaciones en internet. Si la IA pudiera romperlo, crearía una demanda enorme de nuevas soluciones de ciberseguridad, lo que explica el rally del sector. Este tipo de movimiento muestra cómo los rumores tecnológicos pueden mover mercados antes de que los hechos estén confirmados, un riesgo importante a considerar al invertir en sectores de alta innovación.",
+      "tags": [
+        "ciberseguridad",
+        "inteligencia artificial",
+        "mercado"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T21:50:00Z",
       "fecha_evento": "2026-11-30",
       "tickers": []
     },
     {
-      "id": "inflacion-eeuu-fiestas",
-      "type": "economia",
-      "title": "La inflación en EE.UU. encarece las fiestas: comida, viajes y regalos cuestan más",
-      "summary": "Los consumidores estadounidenses enfrentan precios más altos en alimentos, viajes y regalos para las fiestas de 2026, afectados por la inflación y el impacto energético del conflicto con Irán.",
-      "detail": "La inflación en EE.UU. es un dato clave para la Reserva Federal (la Fed) a la hora de decidir si sube o baja las tasas de interés. Cuando los precios suben de forma generalizada —incluyendo energía por conflictos geopolíticos—, la Fed tiene menos margen para recortar tasas, lo que afecta el crédito y la inversión a nivel global. Para Argentina, esto importa porque tasas altas en EE.UU. suelen fortalecer el dólar y presionar a las monedas emergentes.",
+      "id": "summit-therapeutics-keytruda-2026",
+      "type": "empresa",
+      "title": "Una biotech subió 92% tras superar al fármaco estrella de Merck en cáncer de pulmón",
+      "summary": "Las acciones de Summit Therapeutics se dispararon un 92% después de que su medicamento experimental contra el cáncer de pulmón mostró mejores resultados que Keytruda, el tratamiento líder de Merck.",
+      "detail": "En el sector farmacéutico, los resultados de ensayos clínicos pueden mover las acciones de forma brutal en un solo día. Si un fármaco demuestra ser más eficaz que el estándar del mercado, abre la puerta a aprobaciones regulatorias, contratos millonarios y cuota de mercado arrebatada a la competencia. Este caso ilustra por qué el sector biotech es de alto riesgo y alta recompensa: una sola noticia puede duplicar o hundir el valor de una empresa.",
       "tags": [
-        "inflación",
-        "EE.UU",
-        "consumo"
+        "biotech",
+        "farmacéutica",
+        "acciones"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-      "published_at": "2026-11-27T21:45:41Z",
-      "fecha_evento": "2026-11-25",
-      "tickers": []
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T21:10:00Z",
+      "fecha_evento": "2026-11-30",
+      "tickers": [
+        "SMMT",
+        "MRK"
+      ]
     }
   ],
   "ticker": [
     {
       "label": "DÓLAR OFICIAL",
-      "valor": "$1.625",
-      "valor_num": 1625.0,
-      "delta_pct": 0.0
+      "valor": "$1.630",
+      "valor_num": 1630.0,
+      "delta_pct": 0.31
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.695",
-      "valor_num": 1695.0,
-      "delta_pct": 0.0
+      "valor": "$1.680",
+      "valor_num": 1680.0,
+      "delta_pct": -0.88
     },
     {
       "label": "MEP",
-      "valor": "$1.662",
-      "valor_num": 1661.9,
-      "delta_pct": 0.0
+      "valor": "$1.668",
+      "valor_num": 1668.4,
+      "delta_pct": 0.39
     },
     {
       "label": "CCL",
-      "valor": "$1.751",
-      "valor_num": 1751.3,
-      "delta_pct": 0.0
+      "valor": "$1.753",
+      "valor_num": 1752.6,
+      "delta_pct": 0.07
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 59.350",
-      "valor_num": 59350.0,
-      "delta_pct": 0.52
+      "valor": "US$ 58.886",
+      "valor_num": 58886.0,
+      "delta_pct": -0.93
     },
     {
       "label": "S&P 500",
-      "valor": "7.297",
-      "valor_num": 7297.49,
-      "delta_pct": 1.7
+      "valor": "7.345",
+      "valor_num": 7344.73,
+      "delta_pct": 6.29
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.683",
-      "valor_num": 3682.7,
-      "delta_pct": 3.39
+      "valor": "US$ 3.653",
+      "valor_num": 3652.6,
+      "delta_pct": 2.55
     }
   ]
 }
