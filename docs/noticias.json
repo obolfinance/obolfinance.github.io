@@ -1,125 +1,109 @@
 {
-  "generated_at": "2026-11-29T12:00:58.084139+00:00",
+  "generated_at": "2026-11-30T12:00:57.729084+00:00",
   "items": [
     {
-      "id": "ecb-de-cos-presidente",
+      "id": "boj-inflation-rate-hike",
       "type": "discurso",
-      "title": "Nuevo presidente del BCE: España pone a De Cos al frente del banco central de Europa",
-      "summary": "Pablo Hernández de Cos, ex gobernador del Banco de España, fue elegido para liderar el Banco Central Europeo y suceder a Christine Lagarde el año que viene.",
-      "detail": "El BCE es el banco central que fija las tasas de interés para toda la eurozona. Un cambio de conducción implica posibles cambios en la política monetaria europea, lo que afecta al euro, al crédito y a los mercados globales. Para alguien que aprende finanzas, es clave entender que los bancos centrales tienen un peso enorme sobre las economías y los activos financieros de todo el mundo, incluyendo Argentina.",
+      "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027",
+      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que la inflación mayorista se mantiene alta cerca del 7%, impulsada por la demanda de IA, los precios del petróleo y la depreciación del yen, lo que eleva las expectativas de una suba de tasas.",
+      "detail": "Cuando un banco central advierte que la inflación puede superar su objetivo, el mercado empieza a descontar que las tasas van a subir. Tasas más altas en Japón fortalecen el yen y pueden generar movimientos en activos globales, ya que muchos inversores financian posiciones en dólares y otras monedas con yenes baratos (el llamado 'carry trade'). Para alguien que aprende finanzas, este es un ejemplo claro de cómo las decisiones de política monetaria de un banco central afectan mercados de todo el mundo.",
       "tags": [
-        "BCE",
-        "tasas de interés",
-        "Europa"
+        "política monetaria",
+        "Japón",
+        "inflación"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "published_at": "2026-11-27T06:50:38Z",
-      "fecha_evento": "2026-11-26",
+      "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "published_at": "2026-11-30T06:43:14Z",
+      "fecha_evento": "2026-11-30",
       "tickers": []
     },
     {
-      "id": "eeuu-aranceles-socios-comerciales",
+      "id": "india-gdp-rate-hike",
       "type": "economia",
-      "title": "EE.UU. amenaza con más aranceles y presiona a sus socios para firmar acuerdos comerciales",
-      "summary": "Estados Unidos anunció una nueva ronda de aranceles contra 14 socios comerciales, aunque ofrece tasas más bajas a los países que cierren acuerdos de libre comercio con Washington.",
-      "detail": "Los aranceles son impuestos que un país cobra sobre productos importados. Cuando EE.UU. los sube, encarece los bienes extranjeros y presiona a otros países a negociar en sus términos. Esto puede generar tensiones comerciales globales, afectar cadenas de suministro y mover los mercados financieros. Para Argentina, que exporta materias primas, el contexto del comercio mundial siempre impacta en los precios de sus exportaciones.",
+      "title": "India creció 7,9%: la economía le da margen al banco central para subir tasas",
+      "summary": "La economía india se expandió un 7,9%, lo que le daría al banco central más espacio para endurecer la política monetaria y frenar la inflación en alza.",
+      "detail": "Un crecimiento económico fuerte es una señal de que la economía puede tolerar tasas de interés más altas sin caer en recesión. Los bancos centrales suelen usar las tasas como herramienta para controlar la inflación: si la economía crece rápido y los precios suben, pueden encarecer el crédito para moderar el gasto. Este caso de India ilustra cómo el dato del PBI influye directamente en las decisiones de política monetaria.",
       "tags": [
-        "aranceles",
-        "comercio",
-        "EE.UU."
+        "India",
+        "PBI",
+        "tasas de interés"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-      "published_at": "2026-11-26T12:46:55Z",
-      "fecha_evento": "2026-11-26",
+      "source_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "published_at": "2026-11-30T11:06:32Z",
+      "fecha_evento": "2026-11-30",
       "tickers": []
     },
     {
-      "id": "china-fabricas-ganancias-ia",
-      "type": "economia",
-      "title": "Las fábricas chinas vuelven a ganar, pero la IA está eligiendo a los ganadores",
-      "summary": "La economía china muestra dos velocidades: el sector manufacturero vinculado a la inteligencia artificial y las exportaciones crecen, mientras el consumo interno y el mercado inmobiliario siguen rezagados.",
-      "detail": "China es uno de los principales motores de la economía global y el mayor comprador de materias primas como la soja y el petróleo. Que su recuperación sea despareja —con fuerza en tecnología pero debilidad en consumo y real estate— es relevante para entender hacia dónde va la demanda mundial. Para quien aprende finanzas, esto muestra cómo dentro de una misma economía pueden coexistir sectores en auge y sectores en crisis.",
+      "id": "crowdstrike-zscaler-adquisicion",
+      "type": "empresa",
+      "title": "CrowdStrike compra Zscaler por 44.000 millones de dólares",
+      "summary": "CrowdStrike acordó adquirir la empresa de ciberseguridad Zscaler por 44.000 millones de dólares, en una de las mayores operaciones del sector tecnológico reciente.",
+      "detail": "Las fusiones y adquisiciones de este tamaño suelen mover los precios de las acciones de ambas empresas: la adquirida generalmente sube (porque se paga una prima sobre su valor de mercado) y la adquirente puede bajar o subir según cómo el mercado vea la operación. Este deal también refleja que el gasto en ciberseguridad sigue creciendo a medida que la adopción de IA abre nuevas vulnerabilidades. Es un buen ejemplo de cómo las grandes empresas usan adquisiciones para escalar rápidamente.",
       "tags": [
-        "China",
-        "inteligencia artificial",
-        "manufactura"
+        "ciberseguridad",
+        "fusiones",
+        "tecnología"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-      "published_at": "2026-11-27T06:09:51Z",
-      "fecha_evento": "2026-11-27",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/crowdstrike-just-agreed-buy-zscaler-44-billion-stock-buy",
+      "published_at": "2026-11-30T11:32:02Z",
+      "fecha_evento": "2026-11-30",
+      "tickers": [
+        "CRWD",
+        "ZS"
+      ]
+    },
+    {
+      "id": "asian-markets-surge",
+      "type": "mercado",
+      "title": "Los mercados asiáticos arrancaron la semana con fuertes subas",
+      "summary": "Las bolsas asiáticas tuvieron un rally importante el lunes, siguiendo las ganancias del viernes en Wall Street y por el renovado optimismo en torno a la inteligencia artificial. El índice KOSPI de Corea del Sur subió un 6,2%.",
+      "detail": "Los mercados asiáticos suelen reaccionar a lo que pasó en Wall Street el día anterior, ya que abren cuando EE.UU. está cerrado. Una suba del 6,2% en el KOSPI es un movimiento muy grande para un solo día, lo que indica que hubo un catalizador fuerte —en este caso, el entusiasmo por la IA. Para alguien que aprende finanzas, esto muestra cómo los mercados globales están interconectados y cómo un mismo tema (la IA) puede mover bolsas en distintos continentes.",
+      "tags": [
+        "mercados asiáticos",
+        "IA",
+        "Wall Street"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/asian-markets-surge-ahead",
+      "published_at": "2026-11-30T10:31:59Z",
+      "fecha_evento": "2026-11-30",
       "tickers": []
     },
     {
-      "id": "arabia-saudita-vision-2030-gasto",
-      "type": "economia",
-      "title": "Arabia Saudita ajusta el gasto de su ambicioso plan económico ante presiones internas",
-      "summary": "El ministro de Economía saudí anunció que el país pasa de \"gastar y entregar a cualquier costo\" a priorizar el \"costo adecuado\" en su plan de transformación económica Vision 2030.",
-      "detail": "Vision 2030 es el megaplan de Arabia Saudita para diversificar su economía más allá del petróleo, con proyectos de infraestructura, turismo y tecnología. Ajustar el ritmo de gasto ante presiones económicas y de seguridad muestra cómo hasta los planes más ambiciosos deben adaptarse a la realidad fiscal. Este tipo de decisiones impacta en empresas constructoras, proveedoras y en los mercados de commodities vinculados a la región.",
+      "id": "morgan-stanley-bull-market",
+      "type": "mercado",
+      "title": "Morgan Stanley dice que la próxima fase del mercado alcista está por comenzar",
+      "summary": "Analistas de Morgan Stanley recomiendan aumentar la exposición a acciones cíclicas de calidad y a empresas que se benefician del gasto en infraestructura de inteligencia artificial.",
+      "detail": "Cuando un banco de inversión de la talla de Morgan Stanley publica una recomendación de este tipo, muchos inversores institucionales la toman como referencia para ajustar sus carteras. Las acciones 'cíclicas' son aquellas cuyo desempeño está ligado al ciclo económico: suben cuando la economía crece y bajan cuando se contrae. Esta nota es útil para entender cómo los analistas de Wall Street usan el contexto macro para sugerir qué sectores pueden rendir mejor en cada etapa del ciclo.",
       "tags": [
-        "Arabia Saudita",
-        "gasto público",
-        "commodities"
+        "Wall Street",
+        "mercado alcista",
+        "IA"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "published_at": "2026-11-28T06:00:01Z",
-      "fecha_evento": "2026-11-28",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T11:51:00Z",
+      "fecha_evento": "2026-11-30",
       "tickers": []
     },
     {
-      "id": "inflacion-eeuu-fiestas-2026",
+      "id": "inflacion-eeuu-fiestas",
       "type": "economia",
-      "title": "La inflación se mete en las fiestas: los estadounidenses recortan gastos en viajes, comida y regalos",
-      "summary": "Los consumidores en EE.UU. enfrentan precios más altos en alimentos, viajes y regalos para las fiestas de 2026, producto de la inflación y el shock energético generado por el conflicto con Irán.",
-      "detail": "El consumo en EE.UU. es uno de los principales motores de la economía global. Cuando los hogares americanos recortan el gasto, las empresas de retail y las cadenas de suministro lo sienten. Para quienes aprenden finanzas, este dato muestra cómo eventos geopolíticos —como una guerra— pueden traducirse en inflación concreta en el bolsillo de las personas.",
+      "title": "La inflación en EE.UU. encarece las fiestas: comida, viajes y regalos cuestan más",
+      "summary": "Los consumidores estadounidenses enfrentan precios más altos en alimentos, viajes y regalos para las fiestas de 2026, afectados por la inflación y el impacto energético del conflicto con Irán.",
+      "detail": "La inflación en EE.UU. es un dato clave para la Reserva Federal (la Fed) a la hora de decidir si sube o baja las tasas de interés. Cuando los precios suben de forma generalizada —incluyendo energía por conflictos geopolíticos—, la Fed tiene menos margen para recortar tasas, lo que afecta el crédito y la inversión a nivel global. Para Argentina, esto importa porque tasas altas en EE.UU. suelen fortalecer el dólar y presionar a las monedas emergentes.",
       "tags": [
         "inflación",
-        "consumo",
-        "EE.UU."
+        "EE.UU",
+        "consumo"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
       "published_at": "2026-11-27T21:45:41Z",
-      "fecha_evento": "2026-11-27",
-      "tickers": []
-    },
-    {
-      "id": "shopify-black-friday-ventas-online",
-      "type": "empresa",
-      "title": "Las ventas online del Black Friday subieron 11% y Shopify se lleva las miradas",
-      "summary": "Adobe registró USD 13.100 millones en compras online en EE.UU. durante el Black Friday, un 11% más que el año anterior, lo que impulsa el interés en acciones como Shopify.",
-      "detail": "El Black Friday es uno de los indicadores más seguidos para medir la salud del consumo en EE.UU. Un crecimiento del 11% en ventas online es una señal fuerte para empresas de e-commerce y plataformas de pagos digitales. Para quien está aprendiendo a invertir, este tipo de datos ayuda a entender cómo los resultados de ventas sectoriales pueden mover el precio de las acciones de empresas relacionadas.",
-      "tags": [
-        "e-commerce",
-        "consumo",
-        "acciones"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/shopify-stock-buy-after-black-friday-online-sales-jumped-11",
-      "published_at": "2026-11-29T06:13:02Z",
-      "fecha_evento": "2026-11-28",
-      "tickers": [
-        "SHOP"
-      ]
-    },
-    {
-      "id": "emiratos-arabes-crecimiento-fmi",
-      "type": "economia",
-      "title": "Los Emiratos Árabes apuestan a crecer entre 7% y 8% el año que viene con el respaldo del FMI",
-      "summary": "Un ministro de los Emiratos dijo estar optimista sobre lograr un crecimiento económico de entre 7% y 8% en 2027, respaldado por una revisión al alza del FMI, pese al contexto de guerra con Irán.",
-      "detail": "Los Emiratos tienen un modelo económico diversificado que les permite mantener estabilidad incluso en contextos de conflicto regional. El FMI es un organismo internacional clave que evalúa y pronostica el desempeño de las economías mundiales; cuando sube sus proyecciones, es señal de confianza. Para quien aprende finanzas, es útil entender cómo los países buscan diferenciarse económicamente y qué rol juegan los organismos internacionales en validar esas proyecciones.",
-      "tags": [
-        "FMI",
-        "crecimiento",
-        "Medio Oriente"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
-      "published_at": "2026-11-27T08:47:36Z",
-      "fecha_evento": "2026-11-27",
+      "fecha_evento": "2026-11-25",
       "tickers": []
     }
   ],
@@ -150,9 +134,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 59.042",
-      "valor_num": 59042.0,
-      "delta_pct": -0.26
+      "valor": "US$ 59.350",
+      "valor_num": 59350.0,
+      "delta_pct": 0.52
     },
     {
       "label": "S&P 500",
@@ -162,9 +146,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.668",
-      "valor_num": 3668.5,
-      "delta_pct": 0.47
+      "valor": "US$ 3.683",
+      "valor_num": 3682.7,
+      "delta_pct": 3.39
     }
   ]
 }
