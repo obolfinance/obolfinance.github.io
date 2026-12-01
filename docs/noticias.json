@@ -1,15 +1,49 @@
 {
-  "generated_at": "2026-12-01T12:01:07.935896+00:00",
+  "generated_at": "2026-12-01T22:01:06.165267+00:00",
   "items": [
+    {
+      "id": "trump-immigration-gdp-2026",
+      "type": "economia",
+      "title": "La política migratoria de Trump le resta crecimiento a la economía de EE.UU.",
+      "summary": "La restricción a la inmigración impulsada por Trump reduciría el crecimiento del PBI estadounidense en alrededor de 0,2 puntos porcentuales este año, según un informe reciente.",
+      "detail": "Menos inmigrantes significa menos trabajadores y consumidores, lo que frena la producción y el gasto. Este tipo de impacto en el PBI muestra cómo las políticas migratorias tienen efectos económicos directos, no solo sociales. Para quien aprende finanzas, es un ejemplo claro de cómo decisiones políticas se traducen en indicadores macroeconómicos.",
+      "tags": [
+        "PBI",
+        "política migratoria",
+        "EE.UU."
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "published_at": "2026-12-01T19:57:38Z",
+      "fecha_evento": "2026-12-01",
+      "tickers": []
+    },
+    {
+      "id": "job-openings-october-2026",
+      "type": "economia",
+      "title": "Las ofertas de empleo en EE.UU. subieron a su nivel más alto en más de dos años",
+      "summary": "En octubre, los puestos de trabajo disponibles en EE.UU. llegaron a 7,74 millones, el nivel más alto desde mayo de 2024, con un aumento de 214.000 respecto a septiembre.",
+      "detail": "El número de puestos vacantes es un indicador adelantado del mercado laboral: cuando sube, significa que las empresas quieren contratar más, lo que suele reflejar confianza en la economía. Este dato también influye en las decisiones de la Reserva Federal, ya que un mercado laboral robusto puede alimentar la inflación y llevar a mantener tasas altas.",
+      "tags": [
+        "empleo",
+        "mercado laboral",
+        "EE.UU."
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "published_at": "2026-12-01T17:01:17Z",
+      "fecha_evento": "2026-12-01",
+      "tickers": []
+    },
     {
       "id": "eurozone-inflation-rate-hike-2026",
       "type": "economia",
-      "title": "La inflación de la eurozona cede, pero la suba de tasas sigue en carpeta",
-      "summary": "La inflación en la zona euro bajó desde su máximo en tres años, aunque el shock de precios de energía por la guerra en Irán y el conflicto Rusia-Ucrania sigue presionando. A pesar del alivio, se espera que el banco central igualmente suba las tasas.",
-      "detail": "Que la inflación baje no siempre implica que el banco central deje de subir tasas: lo importante es si el nivel sigue por encima de la meta. En la eurozona, el shock energético por dos guerras simultáneas mantiene los precios altos, lo que fuerza al banco central a actuar aunque la inflación muestre señales de mejora. Para quien aprende finanzas, esto ilustra cómo los eventos geopolíticos se traducen en decisiones de política monetaria que afectan a toda la economía global.",
+      "title": "La inflación en la eurozona baja desde un máximo de tres años, pero se anticipa una suba de tasas",
+      "summary": "La inflación en Europa había alcanzado un máximo de tres años impulsada por el shock energético del conflicto en Irán y la guerra Rusia-Ucrania, aunque ahora muestra cierto alivio. Aun así, se espera que el Banco Central Europeo suba las tasas.",
+      "detail": "Cuando la energía se encarece por conflictos geopolíticos, la inflación sube en toda la cadena de precios. Los bancos centrales responden subiendo tasas para enfriar la economía, aunque esto también puede frenar el crecimiento. Es un ejemplo clásico del dilema que enfrentan los bancos centrales: controlar la inflación sin hundir la actividad económica.",
       "tags": [
         "inflación",
-        "tasas",
+        "tasas de interés",
         "Europa"
       ],
       "source_name": "CNBC",
@@ -19,28 +53,28 @@
       "tickers": []
     },
     {
-      "id": "south-korea-exports-chips-nov2026",
-      "type": "economia",
+      "id": "south-korea-exports-chips-november-2026",
+      "type": "mercado",
       "title": "Las exportaciones de Corea del Sur se duplicaron en noviembre por el boom de semiconductores",
-      "summary": "Las exportaciones de Corea del Sur más que se duplicaron en noviembre respecto al año anterior, impulsadas por un salto del 265% en los envíos de semiconductores.",
-      "detail": "Los chips son hoy uno de los bienes más estratégicos del comercio mundial, y Corea del Sur es uno de los principales exportadores. Un salto del 265% en un mes refleja una demanda global extraordinaria, posiblemente ligada a la expansión de la inteligencia artificial y los centros de datos. Este dato sirve para entender cómo un solo sector puede mover toda la balanza comercial de un país, y por qué los inversores globales siguen de cerca las cifras de exportación de economías tecnológicas.",
+      "summary": "Las exportaciones de Corea del Sur más que se duplicaron interanualmente en noviembre, con los envíos de semiconductores disparándose un 265%.",
+      "detail": "Los semiconductores son el insumo clave de la economía digital global, y Corea del Sur es uno de los principales productores mundiales. Un salto tan grande en las exportaciones de chips refleja una demanda muy fuerte, probablemente vinculada al crecimiento de la inteligencia artificial y los centros de datos. Este tipo de dato sirve para entender qué sectores lideran la economía global en un momento dado.",
       "tags": [
         "semiconductores",
         "exportaciones",
-        "comercio"
+        "tecnología"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
       "published_at": "2026-12-01T08:27:32Z",
-      "fecha_evento": "2026-12-01",
+      "fecha_evento": "2026-11-30",
       "tickers": []
     },
     {
       "id": "china-outbound-investment-rules-2026",
       "type": "economia",
-      "title": "China endurece el control sobre las inversiones de sus empresas en el exterior",
-      "summary": "China empezó a aplicar reglas más estrictas para las inversiones que sus empresas hacen fuera del país, ampliando la supervisión de Beijing sobre el capital, la tecnología y el talento que sale de sus fronteras.",
-      "detail": "Cuando un país restringe la salida de capitales, lo hace para proteger su economía o para mantener el control sobre recursos estratégicos. En el caso de China, estas medidas también responden a tensiones comerciales y tecnológicas con Occidente. Para quienes aprenden finanzas, esto muestra cómo las decisiones regulatorias de un gobierno grande pueden cambiar los flujos de inversión globales y afectar a empresas de todo el mundo.",
+      "title": "China endurece el control sobre las inversiones al exterior de sus empresas",
+      "summary": "China comenzó a aplicar reglas más estrictas para las inversiones que sus empresas hacen en el extranjero, dándole a Beijing mayor supervisión sobre el capital, la tecnología y el talento que sale del país.",
+      "detail": "Este tipo de medidas busca evitar la fuga de tecnología estratégica y capital en un contexto de tensión con Occidente. Para los inversores globales, implica que las empresas chinas tendrán más restricciones para expandirse afuera, lo que puede afectar sus valuaciones. También es una señal de que China prioriza el control estatal sobre la globalización de sus empresas.",
       "tags": [
         "China",
         "inversión",
@@ -53,32 +87,15 @@
       "tickers": []
     },
     {
-      "id": "india-gdp-rate-hike-2026",
-      "type": "economia",
-      "title": "La economía de India creció 7,9% y abre la puerta a una suba de tasas",
-      "summary": "India registró un crecimiento económico del 7,9%, lo que le daría más margen a su banco central para subir las tasas de interés y frenar la inflación.",
-      "detail": "Cuando una economía crece fuerte, el banco central puede subir las tasas sin tanto riesgo de frenar la actividad: hay más margen para enfriar los precios sin dañar el empleo o la inversión. Este mecanismo, llamado política monetaria contractiva, es clave para entender por qué buenos datos de crecimiento a veces generan expectativas de tasas más altas y no necesariamente euforia en los mercados. India es hoy una de las economías de mayor crecimiento del mundo, y sus decisiones de tasa tienen impacto en flujos de capital globales.",
-      "tags": [
-        "India",
-        "tasas",
-        "crecimiento"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "published_at": "2026-11-30T11:06:32Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": []
-    },
-    {
-      "id": "boj-inflation-rate-hike-2027",
+      "id": "boj-inflation-rate-hike-2026",
       "type": "discurso",
-      "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027",
-      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que el índice de precios al productor se mantiene alto cerca del 7%, impulsado por la demanda de inteligencia artificial, el precio del petróleo y la depreciación del yen, lo que eleva las expectativas de una suba de tasas.",
-      "detail": "Japón estuvo décadas con tasas en cero o negativas, así que cualquier señal de endurecimiento monetario es un evento global importante. Cuando el yen se deprecia, las importaciones se encarecen y eso alimenta la inflación interna. El hecho de que la demanda de IA también esté presionando precios muestra cómo la tecnología puede tener efectos macro inesperados. Para quienes siguen mercados globales, las decisiones del Banco de Japón afectan el dólar, los bonos y los flujos de capital a nivel mundial.",
+      "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027 y anticipa nuevas subas de tasas",
+      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que el índice de precios al productor se mantiene alto cerca del 7%, impulsado por la demanda de IA, los precios del petróleo y la depreciación del yen, y advirtió que la inflación mensual podría superar el 3% en 2027.",
+      "detail": "Japón mantuvo tasas negativas o cercanas a cero por décadas, por lo que cualquier señal de suba es un evento global relevante. Cuando el Banco de Japón sube tasas, el yen suele apreciarse y los inversores que tomaron deuda barata en yenes para invertir en otros activos (el llamado 'carry trade') pueden verse forzados a deshacer posiciones, generando turbulencias en mercados globales.",
       "tags": [
         "Japón",
-        "inflación",
-        "banco central"
+        "tasas de interés",
+        "inflación"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
@@ -87,104 +104,107 @@
       "tickers": []
     },
     {
-      "id": "netflix-film-label-wbd-execs-2026",
+      "id": "ford-germany-production-end-2026",
       "type": "empresa",
-      "title": "Netflix suma ejecutivos de peso de Warner Bros. Discovery para lanzar un nuevo sello de cine",
-      "summary": "Pam Abdy y Mike De Luca, dos ejecutivos con historia en Warner Bros. Discovery, se unieron a Netflix para liderar un nuevo sello cinematográfico, un mes después de dejar la compañía tras la fusión con Skydance.",
-      "detail": "Las fusiones corporativas suelen generar movimientos de talento: cuando dos empresas se unen, hay roles duplicados y ejecutivos que quedan afuera. Que Netflix capture a figuras clave de un rival justo después de una fusión es una estrategia clásica de aprovechar la disrupción de la competencia. Para quien aprende finanzas, esto ilustra cómo las decisiones de M&A (fusiones y adquisiciones) tienen efectos más allá de los números: reorganizan industrias enteras.",
+      "title": "Ford cierra la producción de autos en Alemania y tomará cargos de hasta 2.200 millones de dólares",
+      "summary": "Ford anunció que cerrará su planta de Colonia en Alemania, donde produce dos modelos eléctricos, afectando a unos 2.300 empleados y generando cargos contables de hasta 2.200 millones de dólares.",
+      "detail": "Cuando una empresa toma 'cargos' por cierre de plantas, reconoce pérdidas contables que impactan en sus resultados del trimestre. Este movimiento de Ford refleja las dificultades que enfrenta la industria automotriz europea con la transición al eléctrico: altos costos y demanda más lenta de lo esperada. Es un ejemplo de cómo las decisiones estratégicas de una empresa se traducen en números concretos en sus estados financieros.",
       "tags": [
-        "Netflix",
-        "streaming",
-        "cine"
+        "Ford",
+        "autos eléctricos",
+        "Europa"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-      "published_at": "2026-11-30T20:58:36Z",
-      "fecha_evento": "2026-11-30",
+      "source_url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+      "published_at": "2026-12-01T15:07:46Z",
+      "fecha_evento": "2026-12-01",
       "tickers": [
-        "NFLX"
+        "F"
       ]
     },
     {
-      "id": "sp500-cape-warning-2026",
-      "type": "mercado",
-      "title": "El mercado bursátil de EE.UU. activa una señal de alerta que solo ocurrió 5 veces en este siglo",
-      "summary": "El ratio CAPE, que mide si las acciones están caras respecto a sus ganancias históricas, se encuentra en más del doble de su promedio histórico, lo que históricamente fue señal de retornos futuros bajos.",
-      "detail": "El CAPE (Cyclically Adjusted Price-to-Earnings) compara el precio de las acciones con las ganancias promedio de los últimos 10 años ajustadas por inflación. Cuando está muy alto, sugiere que el mercado está caro y que los retornos futuros podrían ser menores. No es una señal de caída inminente, pero históricamente las veces que estuvo tan elevado los inversores tuvieron que ser más pacientes para ver buenos rendimientos. Es un indicador útil para entender la valuación del mercado en perspectiva histórica.",
-      "tags": [
-        "valuación",
-        "S&P500",
-        "mercado"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/stock-market-signaling-warning-just-5th-time-century-and-history-crystal-clear-about-what",
-      "published_at": "2026-12-01T11:35:02Z",
-      "fecha_evento": "2026-12-01",
-      "tickers": []
-    },
-    {
-      "id": "summit-therapeutics-lung-cancer-keytruda-2026",
+      "id": "amazon-convertible-notes-ai-2026",
       "type": "empresa",
-      "title": "Una biotech subió 92% tras demostrar que su droga supera a Keytruda de Merck en cáncer de pulmón",
-      "summary": "Summit Therapeutics anunció que su medicamento experimental logró mejores resultados que Keytruda —la droga estrella de Merck— en pacientes con cáncer de pulmón, lo que disparó sus acciones un 92%.",
-      "detail": "Cuando una empresa chica de biotecnología demuestra que su droga supera a un tratamiento ya establecido y ampliamente utilizado, el mercado reacciona con fuerza porque eso implica un potencial de ventas enorme. Keytruda es uno de los medicamentos más vendidos del mundo, así que ganarle en un ensayo clínico es una señal muy poderosa. Este tipo de noticias muestra por qué el sector biotech puede tener movimientos de precio extremos en un solo día: el valor de la empresa depende casi completamente del éxito o fracaso de sus drogas.",
+      "title": "Amazon sale a buscar 15.000 millones de dólares emitiendo bonos convertibles para financiar su apuesta por la IA",
+      "summary": "Amazon planea recaudar hasta 15.000 millones de dólares mediante la emisión de notas convertibles, un mecanismo de financiamiento que fue popular en la era dot-com, para impulsar su inversión en inteligencia artificial.",
+      "detail": "Un bono convertible es deuda que puede transformarse en acciones bajo ciertas condiciones, lo que permite a la empresa conseguir financiamiento a menor costo que un bono tradicional. Que Amazon recurra a este instrumento muestra la magnitud de la inversión que requiere la carrera por la IA y la preferencia por no diluir directamente a los accionistas. Es una buena clase práctica sobre instrumentos de deuda corporativa y cómo las grandes empresas financian su crecimiento.",
       "tags": [
-        "biotech",
-        "farmacéutica",
-        "acciones"
+        "Amazon",
+        "bonos convertibles",
+        "inteligencia artificial"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "published_at": "2026-11-30T22:08:00Z",
-      "fecha_evento": "2026-11-30",
+      "source_url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+      "published_at": "2026-12-01T21:20:00Z",
+      "fecha_evento": "2026-12-01",
       "tickers": [
-        "SMMT",
-        "MRK"
+        "AMZN"
+      ]
+    },
+    {
+      "id": "neocloud-ai-nvidia-soaring-2026",
+      "type": "mercado",
+      "title": "Las acciones de empresas de infraestructura de IA se disparan tras comentarios optimistas de Nvidia",
+      "summary": "Declaraciones alentadoras del CEO de Nvidia, Jensen Huang, y anuncios de nuevos acuerdos en el sector impulsaron fuertemente las acciones de empresas de nube de IA como Coreweave y Nebius Group.",
+      "detail": "Las declaraciones de los CEO de empresas líderes pueden mover mercados enteros, especialmente en sectores de alto crecimiento como la IA. Cuando Nvidia —que fabrica los chips más demandados para IA— da señales positivas, las empresas que dependen de esa infraestructura también suben. Este tipo de movimiento muestra cómo el sentimiento del mercado y las noticias corporativas se retroalimentan.",
+      "tags": [
+        "inteligencia artificial",
+        "Nvidia",
+        "acciones tecnológicas"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+      "published_at": "2026-12-01T21:58:00Z",
+      "fecha_evento": "2026-12-01",
+      "tickers": [
+        "NVDA",
+        "CRWV",
+        "NBIS"
       ]
     }
   ],
   "ticker": [
     {
       "label": "DÓLAR OFICIAL",
-      "valor": "$1.630",
-      "valor_num": 1630.0,
-      "delta_pct": 0.31
+      "valor": "$1.640",
+      "valor_num": 1640.0,
+      "delta_pct": 0.92
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.680",
-      "valor_num": 1680.0,
-      "delta_pct": -0.88
+      "valor": "$1.665",
+      "valor_num": 1665.0,
+      "delta_pct": -1.77
     },
     {
       "label": "MEP",
-      "valor": "$1.668",
-      "valor_num": 1668.4,
-      "delta_pct": 0.39
+      "valor": "$1.660",
+      "valor_num": 1659.7,
+      "delta_pct": -0.13
     },
     {
       "label": "CCL",
-      "valor": "$1.753",
-      "valor_num": 1752.6,
-      "delta_pct": 0.07
+      "valor": "$1.747",
+      "valor_num": 1747.1,
+      "delta_pct": -0.24
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 61.194",
-      "valor_num": 61194.0,
-      "delta_pct": 3.21
+      "valor": "US$ 60.330",
+      "valor_num": 60330.0,
+      "delta_pct": 2.33
     },
     {
       "label": "S&P 500",
-      "valor": "7.345",
-      "valor_num": 7344.73,
-      "delta_pct": 6.29
+      "valor": "7.404",
+      "valor_num": 7404.2,
+      "delta_pct": 2.31
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.688",
-      "valor_num": 3687.9,
-      "delta_pct": 4.3
+      "valor": "US$ 3.629",
+      "valor_num": 3629.0,
+      "delta_pct": 2.64
     }
   ]
 }
