@@ -1,16 +1,67 @@
 {
-  "generated_at": "2026-11-30T22:00:50.444285+00:00",
+  "generated_at": "2026-12-01T12:01:07.935896+00:00",
   "items": [
     {
-      "id": "india-gdp-q2-2026",
+      "id": "eurozone-inflation-rate-hike-2026",
       "type": "economia",
-      "title": "India creció 7,9% y abre la puerta a una suba de tasas",
-      "summary": "La economía de India se expandió un 7,9%, lo que le da más margen al banco central del país para subir las tasas de interés y frenar la inflación.",
-      "detail": "Cuando una economía crece fuerte, los bancos centrales tienen más margen para subir tasas sin ahogar la actividad. Una suba de tasas encarece el crédito y enfría el consumo, pero también atrae capitales extranjeros en busca de mejor rendimiento. Este mecanismo es clave para entender cómo las decisiones de política monetaria afectan los mercados globales y, en cadena, a economías emergentes como la Argentina.",
+      "title": "La inflación de la eurozona cede, pero la suba de tasas sigue en carpeta",
+      "summary": "La inflación en la zona euro bajó desde su máximo en tres años, aunque el shock de precios de energía por la guerra en Irán y el conflicto Rusia-Ucrania sigue presionando. A pesar del alivio, se espera que el banco central igualmente suba las tasas.",
+      "detail": "Que la inflación baje no siempre implica que el banco central deje de subir tasas: lo importante es si el nivel sigue por encima de la meta. En la eurozona, el shock energético por dos guerras simultáneas mantiene los precios altos, lo que fuerza al banco central a actuar aunque la inflación muestre señales de mejora. Para quien aprende finanzas, esto ilustra cómo los eventos geopolíticos se traducen en decisiones de política monetaria que afectan a toda la economía global.",
       "tags": [
+        "inflación",
         "tasas",
-        "crecimiento",
-        "banco central"
+        "Europa"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "published_at": "2026-12-01T11:23:18Z",
+      "fecha_evento": "2026-12-01",
+      "tickers": []
+    },
+    {
+      "id": "south-korea-exports-chips-nov2026",
+      "type": "economia",
+      "title": "Las exportaciones de Corea del Sur se duplicaron en noviembre por el boom de semiconductores",
+      "summary": "Las exportaciones de Corea del Sur más que se duplicaron en noviembre respecto al año anterior, impulsadas por un salto del 265% en los envíos de semiconductores.",
+      "detail": "Los chips son hoy uno de los bienes más estratégicos del comercio mundial, y Corea del Sur es uno de los principales exportadores. Un salto del 265% en un mes refleja una demanda global extraordinaria, posiblemente ligada a la expansión de la inteligencia artificial y los centros de datos. Este dato sirve para entender cómo un solo sector puede mover toda la balanza comercial de un país, y por qué los inversores globales siguen de cerca las cifras de exportación de economías tecnológicas.",
+      "tags": [
+        "semiconductores",
+        "exportaciones",
+        "comercio"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "published_at": "2026-12-01T08:27:32Z",
+      "fecha_evento": "2026-12-01",
+      "tickers": []
+    },
+    {
+      "id": "china-outbound-investment-rules-2026",
+      "type": "economia",
+      "title": "China endurece el control sobre las inversiones de sus empresas en el exterior",
+      "summary": "China empezó a aplicar reglas más estrictas para las inversiones que sus empresas hacen fuera del país, ampliando la supervisión de Beijing sobre el capital, la tecnología y el talento que sale de sus fronteras.",
+      "detail": "Cuando un país restringe la salida de capitales, lo hace para proteger su economía o para mantener el control sobre recursos estratégicos. En el caso de China, estas medidas también responden a tensiones comerciales y tecnológicas con Occidente. Para quienes aprenden finanzas, esto muestra cómo las decisiones regulatorias de un gobierno grande pueden cambiar los flujos de inversión globales y afectar a empresas de todo el mundo.",
+      "tags": [
+        "China",
+        "inversión",
+        "regulación"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "published_at": "2026-12-01T05:07:54Z",
+      "fecha_evento": "2026-12-01",
+      "tickers": []
+    },
+    {
+      "id": "india-gdp-rate-hike-2026",
+      "type": "economia",
+      "title": "La economía de India creció 7,9% y abre la puerta a una suba de tasas",
+      "summary": "India registró un crecimiento económico del 7,9%, lo que le daría más margen a su banco central para subir las tasas de interés y frenar la inflación.",
+      "detail": "Cuando una economía crece fuerte, el banco central puede subir las tasas sin tanto riesgo de frenar la actividad: hay más margen para enfriar los precios sin dañar el empleo o la inversión. Este mecanismo, llamado política monetaria contractiva, es clave para entender por qué buenos datos de crecimiento a veces generan expectativas de tasas más altas y no necesariamente euforia en los mercados. India es hoy una de las economías de mayor crecimiento del mundo, y sus decisiones de tasa tienen impacto en flujos de capital globales.",
+      "tags": [
+        "India",
+        "tasas",
+        "crecimiento"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
@@ -19,15 +70,15 @@
       "tickers": []
     },
     {
-      "id": "boj-inflation-ueda-2026",
+      "id": "boj-inflation-rate-hike-2027",
       "type": "discurso",
       "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027",
-      "summary": "El presidente del Banco de Japón, Kazuo Ueda, señaló que el índice de precios al productor se mantiene alto cerca del 7%, impulsado por la demanda de IA, el precio del petróleo y la depreciación del yen, lo que eleva las expectativas de una suba de tasas.",
-      "detail": "Japón mantuvo tasas ultrabajas por décadas, pero una inflación persistente lo fuerza a reconsiderar esa política. Cuando el Banco de Japón sube tasas, el yen se fortalece y los inversores globales que tomaban deuda en yenes baratos para invertir en otros activos (carry trade) deshacen esas posiciones, generando movimientos bruscos en mercados de todo el mundo. Entender este mecanismo ayuda a ver por qué las decisiones de Japón importan más allá de sus fronteras.",
+      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que el índice de precios al productor se mantiene alto cerca del 7%, impulsado por la demanda de inteligencia artificial, el precio del petróleo y la depreciación del yen, lo que eleva las expectativas de una suba de tasas.",
+      "detail": "Japón estuvo décadas con tasas en cero o negativas, así que cualquier señal de endurecimiento monetario es un evento global importante. Cuando el yen se deprecia, las importaciones se encarecen y eso alimenta la inflación interna. El hecho de que la demanda de IA también esté presionando precios muestra cómo la tecnología puede tener efectos macro inesperados. Para quienes siguen mercados globales, las decisiones del Banco de Japón afectan el dólar, los bonos y los flujos de capital a nivel mundial.",
       "tags": [
-        "inflación",
         "Japón",
-        "tasas"
+        "inflación",
+        "banco central"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
@@ -36,15 +87,15 @@
       "tickers": []
     },
     {
-      "id": "netflix-film-label-2026",
+      "id": "netflix-film-label-wbd-execs-2026",
       "type": "empresa",
-      "title": "Netflix suma ejecutivos de peso y lanza un nuevo sello de cine",
-      "summary": "Netflix contrató a Pam Abdy y Mike De Luca, dos veteranos del mundo del cine que venían de Warner Bros. Discovery, para encabezar un nuevo sello cinematográfico.",
-      "detail": "Cuando una empresa grande como Netflix incorpora ejecutivos experimentados de la competencia, está apostando por expandir una línea de negocio con gente que ya sabe cómo funciona esa industria. Para un inversor, este tipo de movimiento puede ser señal de que la compañía quiere crecer en un segmento específico, en este caso el cine de alto perfil, lo que puede impactar en las expectativas de ingresos futuros y en el precio de la acción.",
+      "title": "Netflix suma ejecutivos de peso de Warner Bros. Discovery para lanzar un nuevo sello de cine",
+      "summary": "Pam Abdy y Mike De Luca, dos ejecutivos con historia en Warner Bros. Discovery, se unieron a Netflix para liderar un nuevo sello cinematográfico, un mes después de dejar la compañía tras la fusión con Skydance.",
+      "detail": "Las fusiones corporativas suelen generar movimientos de talento: cuando dos empresas se unen, hay roles duplicados y ejecutivos que quedan afuera. Que Netflix capture a figuras clave de un rival justo después de una fusión es una estrategia clásica de aprovechar la disrupción de la competencia. Para quien aprende finanzas, esto ilustra cómo las decisiones de M&A (fusiones y adquisiciones) tienen efectos más allá de los números: reorganizan industrias enteras.",
       "tags": [
         "Netflix",
-        "entretenimiento",
-        "estrategia"
+        "streaming",
+        "cine"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
@@ -55,47 +106,28 @@
       ]
     },
     {
-      "id": "spacex-tesla-merger-musk-2026",
-      "type": "empresa",
-      "title": "Un posible merger entre SpaceX y Tesla le daría a Musk el control que busca",
-      "summary": "Analistas señalan que una fusión entre SpaceX y Tesla le permitiría a Elon Musk obtener el control mayoritario de votos que hoy no tiene en Tesla por separado.",
-      "detail": "En el mundo corporativo, el control de los votos es poder real: quien tiene mayoría decide la dirección estratégica de la empresa. Hoy Musk no tiene esa mayoría en Tesla, pero una fusión con SpaceX —empresa que él sí controla— cambiaría eso. Para un inversor en Tesla, esta posibilidad es relevante porque alteraría la gobernanza corporativa y podría redefinir el perfil de riesgo de la acción.",
-      "tags": [
-        "Tesla",
-        "fusión",
-        "Musk"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-      "published_at": "2026-11-30T21:19:00Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "id": "cybersecurity-ai-encryption-2026",
+      "id": "sp500-cape-warning-2026",
       "type": "mercado",
-      "title": "Rumores de que la IA rompió el cifrado digital dispararon las acciones de ciberseguridad",
-      "summary": "Las acciones del sector de ciberseguridad subieron fuerte en el día después de rumores sobre un supuesto avance de la inteligencia artificial que podría vulnerar los sistemas de cifrado actuales, aunque analistas aclaran que la situación no es tan clara.",
-      "detail": "El cifrado digital es la base de la seguridad de bancos, transacciones y comunicaciones en internet. Si la IA pudiera romperlo, crearía una demanda enorme de nuevas soluciones de ciberseguridad, lo que explica el rally del sector. Este tipo de movimiento muestra cómo los rumores tecnológicos pueden mover mercados antes de que los hechos estén confirmados, un riesgo importante a considerar al invertir en sectores de alta innovación.",
+      "title": "El mercado bursátil de EE.UU. activa una señal de alerta que solo ocurrió 5 veces en este siglo",
+      "summary": "El ratio CAPE, que mide si las acciones están caras respecto a sus ganancias históricas, se encuentra en más del doble de su promedio histórico, lo que históricamente fue señal de retornos futuros bajos.",
+      "detail": "El CAPE (Cyclically Adjusted Price-to-Earnings) compara el precio de las acciones con las ganancias promedio de los últimos 10 años ajustadas por inflación. Cuando está muy alto, sugiere que el mercado está caro y que los retornos futuros podrían ser menores. No es una señal de caída inminente, pero históricamente las veces que estuvo tan elevado los inversores tuvieron que ser más pacientes para ver buenos rendimientos. Es un indicador útil para entender la valuación del mercado en perspectiva histórica.",
       "tags": [
-        "ciberseguridad",
-        "inteligencia artificial",
+        "valuación",
+        "S&P500",
         "mercado"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-      "published_at": "2026-11-30T21:50:00Z",
-      "fecha_evento": "2026-11-30",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/stock-market-signaling-warning-just-5th-time-century-and-history-crystal-clear-about-what",
+      "published_at": "2026-12-01T11:35:02Z",
+      "fecha_evento": "2026-12-01",
       "tickers": []
     },
     {
-      "id": "summit-therapeutics-keytruda-2026",
+      "id": "summit-therapeutics-lung-cancer-keytruda-2026",
       "type": "empresa",
-      "title": "Una biotech subió 92% tras superar al fármaco estrella de Merck en cáncer de pulmón",
-      "summary": "Las acciones de Summit Therapeutics se dispararon un 92% después de que su medicamento experimental contra el cáncer de pulmón mostró mejores resultados que Keytruda, el tratamiento líder de Merck.",
-      "detail": "En el sector farmacéutico, los resultados de ensayos clínicos pueden mover las acciones de forma brutal en un solo día. Si un fármaco demuestra ser más eficaz que el estándar del mercado, abre la puerta a aprobaciones regulatorias, contratos millonarios y cuota de mercado arrebatada a la competencia. Este caso ilustra por qué el sector biotech es de alto riesgo y alta recompensa: una sola noticia puede duplicar o hundir el valor de una empresa.",
+      "title": "Una biotech subió 92% tras demostrar que su droga supera a Keytruda de Merck en cáncer de pulmón",
+      "summary": "Summit Therapeutics anunció que su medicamento experimental logró mejores resultados que Keytruda —la droga estrella de Merck— en pacientes con cáncer de pulmón, lo que disparó sus acciones un 92%.",
+      "detail": "Cuando una empresa chica de biotecnología demuestra que su droga supera a un tratamiento ya establecido y ampliamente utilizado, el mercado reacciona con fuerza porque eso implica un potencial de ventas enorme. Keytruda es uno de los medicamentos más vendidos del mundo, así que ganarle en un ensayo clínico es una señal muy poderosa. Este tipo de noticias muestra por qué el sector biotech puede tener movimientos de precio extremos en un solo día: el valor de la empresa depende casi completamente del éxito o fracaso de sus drogas.",
       "tags": [
         "biotech",
         "farmacéutica",
@@ -103,7 +135,7 @@
       ],
       "source_name": "MarketWatch",
       "source_url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "published_at": "2026-11-30T21:10:00Z",
+      "published_at": "2026-11-30T22:08:00Z",
       "fecha_evento": "2026-11-30",
       "tickers": [
         "SMMT",
@@ -138,9 +170,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 58.886",
-      "valor_num": 58886.0,
-      "delta_pct": -0.93
+      "valor": "US$ 61.194",
+      "valor_num": 61194.0,
+      "delta_pct": 3.21
     },
     {
       "label": "S&P 500",
@@ -150,9 +182,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.653",
-      "valor_num": 3652.6,
-      "delta_pct": 2.55
+      "valor": "US$ 3.688",
+      "valor_num": 3687.9,
+      "delta_pct": 4.3
     }
   ]
 }
