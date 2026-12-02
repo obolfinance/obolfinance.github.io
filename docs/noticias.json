@@ -1,36 +1,33 @@
 {
-  "generated_at": "2026-12-02T12:01:15.463661+00:00",
+  "generated_at": "2026-12-02T22:01:17.025051+00:00",
   "items": [
     {
-      "id": "buffett-muerte-2026",
-      "type": "discurso",
-      "title": "Murió Warren Buffett, el inversor más famoso del mundo",
-      "summary": "Warren Buffett, conocido como el 'Oráculo de Omaha' y ex presidente de Berkshire Hathaway, falleció a los 96 años. Era considerado el inversor más exitoso de los últimos seis décadas.",
-      "detail": "Buffett es una figura central en la educación financiera mundial: su filosofía de inversión en valor, la paciencia a largo plazo y la importancia de entender los negocios antes de invertir son pilares que estudian millones de personas. Su muerte marca el fin de una era y abre preguntas sobre el futuro de Berkshire Hathaway y quién liderará la gestión de su enorme portafolio. Para quien aprende finanzas, es un momento ideal para revisar sus cartas anuales a accionistas y sus principios de inversión.",
+      "id": "adp-jobs-november-2026",
+      "type": "economia",
+      "title": "Las empresas privadas en EE.UU. crearon 76.000 empleos en noviembre",
+      "summary": "Según el reporte ADP, el sector privado estadounidense generó 76.000 puestos de trabajo en noviembre, una cifra cercana a las expectativas del mercado. Este dato es un anticipo del informe oficial de empleo (nonfarm payrolls) que el gobierno publicará el viernes.",
+      "detail": "El reporte ADP es uno de los indicadores más seguidos antes del dato oficial de empleo en EE.UU. Un mercado laboral fuerte puede llevar a la Reserva Federal a mantener tasas altas por más tiempo, lo que afecta a los mercados globales y al dólar. Para alguien en Argentina, entender estos datos ayuda a anticipar movimientos en el tipo de cambio y en activos como bonos o acciones.",
       "tags": [
-        "Berkshire Hathaway",
-        "inversión valor",
-        "mercado"
+        "empleo",
+        "EE.UU.",
+        "mercado laboral"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-      "published_at": "2026-12-02T01:07:00Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "published_at": "2026-12-02T15:25:52Z",
       "fecha_evento": "2026-12-02",
-      "tickers": [
-        "BRK.A",
-        "BRK.B"
-      ]
+      "tickers": []
     },
     {
-      "id": "eurozona-inflacion-suba-tasas",
+      "id": "eurozona-inflacion-diciembre-2026",
       "type": "economia",
-      "title": "La inflación de la eurozona bajó desde su máximo de tres años, pero se esperan más subas de tasas",
-      "summary": "La inflación en la zona euro descendió desde su pico más alto en tres años, aunque el impacto del encarecimiento de la energía por la guerra en Irán y el conflicto Rusia-Ucrania mantiene la presión. Los mercados siguen anticipando nuevas subas de tasas por parte del BCE.",
-      "detail": "Cuando la inflación es persistente, los bancos centrales suben las tasas de interés para enfriar la economía y el consumo. Esto encarece el crédito, afecta el precio de los bonos y puede frenar el crecimiento. Para inversores globales, el rumbo del Banco Central Europeo impacta en el valor del euro y en los mercados emergentes, incluida Argentina, que depende de condiciones financieras internacionales.",
+      "title": "La inflación en la eurozona baja desde su máximo de tres años, pero se esperan más subas de tasas",
+      "summary": "La inflación en la zona euro cedió levemente desde su máximo de tres años, aunque los analistas advierten que el Banco Central Europeo podría seguir subiendo las tasas de interés. El shock energético por la guerra en Irán y el conflicto Rusia-Ucrania sigue presionando los precios.",
+      "detail": "Cuando un banco central sube las tasas para combatir la inflación, el crédito se encarece y la economía se enfría. Este mecanismo es clave para entender cómo las decisiones monetarias afectan el crecimiento y los mercados financieros. Para inversores en Argentina, una Europa con tasas altas puede influir en el flujo de capitales globales y en el precio del euro.",
       "tags": [
         "inflación",
-        "BCE",
-        "eurozona"
+        "eurozona",
+        "tasas de interés"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -39,15 +36,15 @@
       "tickers": []
     },
     {
-      "id": "australia-pbi-desacelera",
+      "id": "australia-gdp-q3-2026",
       "type": "economia",
       "title": "La economía australiana creció 1,9% en el tercer trimestre, su ritmo más lento en más de un año",
-      "summary": "El PBI de Australia subió 1,9% interanual en el tercer trimestre, por debajo de lo esperado, lo que complica los planes del banco central de seguir subiendo las tasas para controlar la inflación.",
-      "detail": "Cuando el crecimiento económico decepciona, los bancos centrales enfrentan un dilema: si suben las tasas para combatir la inflación, pueden enfriar aún más la economía. Este tipo de tensión entre inflación y crecimiento es uno de los conceptos clave en macroeconomía y suele afectar el valor de la moneda local y los mercados de bonos del país en cuestión.",
+      "summary": "El PBI de Australia subió 1,9% interanual en el tercer trimestre, por debajo de las expectativas y en el nivel más bajo en más de un año. Este dato complica los planes del banco central para seguir subiendo las tasas de interés.",
+      "detail": "Cuando el crecimiento económico decepciona, los bancos centrales enfrentan un dilema: si suben las tasas para bajar la inflación, pueden enfriar aún más la economía. Este trade-off entre inflación y crecimiento es uno de los conceptos más importantes de la política monetaria. Australia es además un gran exportador de materias primas, por lo que su desempeño económico puede influir en los precios de commodities relevantes para Argentina.",
       "tags": [
         "PBI",
-        "banco central",
-        "Australia"
+        "Australia",
+        "banco central"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
@@ -56,45 +53,28 @@
       "tickers": []
     },
     {
-      "id": "japon-inflacion-boj-tasas",
-      "type": "discurso",
-      "title": "El Banco de Japón advierte que la inflación central podría superar el 3% en 2027",
-      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que el índice de precios al productor se mantiene alto cerca del 7%, impulsado por la demanda de inteligencia artificial, el precio del petróleo y la depreciación del yen. Esto eleva las expectativas de nuevas subas de tasas.",
-      "detail": "Japón mantuvo tasas de interés en cero o negativas durante décadas, por lo que cualquier suba tiene repercusiones globales: afecta el carry trade (estrategia donde inversores se endeudan en yenes para invertir en activos de mayor rendimiento) y puede provocar movimientos en mercados emergentes. Además, una suba de tasas en Japón fortalece el yen y puede reducir la liquidez global.",
-      "tags": [
-        "Banco de Japón",
-        "inflación",
-        "tasas"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "published_at": "2026-11-30T06:43:14Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": []
-    },
-    {
-      "id": "india-pbi-sube-tasas",
+      "id": "corea-sur-exportaciones-noviembre-2026",
       "type": "economia",
-      "title": "La economía india creció 7,9%, dándole margen al banco central para subir tasas",
-      "summary": "India registró un crecimiento del PBI del 7,9%, por encima de lo esperado, lo que le daría al Banco de la Reserva de India más espacio para endurecer su política monetaria y combatir la inflación creciente.",
-      "detail": "Un crecimiento económico robusto le da más margen a un banco central para subir tasas sin hundir la economía. India es uno de los motores de crecimiento global más importantes y su dinámica monetaria influye en los flujos de capital hacia mercados emergentes, incluyendo América Latina. Para quien aprende finanzas, este caso ilustra cómo crecimiento e inflación se relacionan con las decisiones de política monetaria.",
+      "title": "Las exportaciones de Corea del Sur se duplicaron en noviembre con un alza de 265% en chips",
+      "summary": "Las exportaciones de Corea del Sur más que duplicaron su valor interanual en noviembre, impulsadas por un aumento del 265% en los envíos de semiconductores. Es una señal fuerte de la demanda global por tecnología y chips.",
+      "detail": "Los semiconductores son un insumo clave para toda la industria tecnológica mundial, desde celulares hasta autos y centros de datos de inteligencia artificial. Un boom exportador en chips puede anticipar mayor gasto en tecnología a nivel global y es una señal positiva para empresas del sector. Para quienes aprenden finanzas, este dato muestra cómo los datos de comercio exterior de un país pueden reflejar tendencias en sectores enteros del mercado.",
       "tags": [
-        "PBI",
-        "India",
-        "política monetaria"
+        "exportaciones",
+        "semiconductores",
+        "tecnología"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "published_at": "2026-11-30T11:06:32Z",
-      "fecha_evento": "2026-11-30",
+      "source_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "published_at": "2026-12-01T08:27:32Z",
+      "fecha_evento": "2026-12-01",
       "tickers": []
     },
     {
-      "id": "ford-cierre-alemania",
+      "id": "ford-cierre-alemania-2026",
       "type": "empresa",
       "title": "Ford cerrará su producción de autos en Alemania y tomará cargos de hasta 2.200 millones de dólares",
-      "summary": "Ford anunció que pondrá fin a la fabricación de vehículos en su planta de Colonia-Niehl, Alemania, lo que afectará a unos 2.300 empleados. La planta produce dos modelos eléctricos y la empresa tomará cargos contables de hasta 2.200 millones de dólares.",
-      "detail": "Cuando una empresa toma cargos contables de esta magnitud, reduce sus ganancias reportadas en ese período, lo que puede impactar su cotización en bolsa. El cierre refleja también los desafíos de la transición al auto eléctrico en Europa, donde los costos de producción son altos y la demanda no creció al ritmo esperado. Este tipo de decisiones estratégicas son importantes para analizar la salud financiera de una empresa grande.",
+      "summary": "Ford anunció que pondrá fin a la fabricación de vehículos en su planta de Cologne Niehl, Alemania, lo que afectará a unos 2.300 empleados. La compañía registrará cargos de hasta 2.200 millones de dólares por esta decisión.",
+      "detail": "Cuando una empresa toma cargos contables de esta magnitud, está reconociendo pérdidas o costos extraordinarios que impactan directamente en sus resultados financieros. El cierre de plantas de autos eléctricos en Europa refleja los desafíos que enfrenta el sector automotriz en la transición energética. Para quienes aprenden finanzas, este caso ilustra cómo las decisiones estratégicas de una empresa se traducen en números concretos en sus estados financieros.",
       "tags": [
         "Ford",
         "autos eléctricos",
@@ -109,71 +89,77 @@
       ]
     },
     {
-      "id": "corea-sur-exportaciones-chips",
-      "type": "economia",
-      "title": "Las exportaciones de Corea del Sur se más que duplicaron en noviembre, impulsadas por los chips",
-      "summary": "Las exportaciones surcoreanas crecieron más del doble en términos interanuales en noviembre, con los envíos de semiconductores disparándose un 265%. Es una señal de la fuerte demanda global de chips, especialmente para aplicaciones de inteligencia artificial.",
-      "detail": "Corea del Sur es uno de los mayores productores mundiales de semiconductores a través de empresas como Samsung y SK Hynix. Un salto tan pronunciado en las exportaciones de chips refleja la demanda sostenida de hardware para IA y centros de datos. Para inversores, este dato sirve como indicador adelantado de la salud del sector tecnológico global y de empresas relacionadas.",
+      "id": "macy-resultados-diciembre-2026",
+      "type": "empresa",
+      "title": "Macy's cayó 15% en bolsa: las proyecciones decepcionaron a Wall Street",
+      "summary": "Las acciones de Macy's se desplomaron un 15% luego de que la empresa presentara sus resultados del tercer trimestre y diera una guía futura que no convenció a los inversores, a pesar de registrar su sexto trimestre consecutivo de crecimiento en ventas comparables.",
+      "detail": "En finanzas, no alcanza con que una empresa crezca: lo que mueve el precio de una acción es si los resultados y las perspectivas superan o no las expectativas del mercado. Macy's creció, pero sus proyecciones futuras quedaron por debajo de lo que esperaba Wall Street, lo que provocó la caída. Este fenómeno —buenos resultados que igual generan bajas— es muy común y es clave entenderlo para interpretar los mercados de acciones.",
       "tags": [
-        "semiconductores",
-        "exportaciones",
+        "Macy's",
+        "resultados",
+        "expectativas"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+      "published_at": "2026-12-02T17:39:37Z",
+      "fecha_evento": "2026-12-02",
+      "tickers": [
+        "M"
+      ]
+    },
+    {
+      "id": "salesforce-earnings-diciembre-2026",
+      "type": "empresa",
+      "title": "Salesforce cayó en bolsa: sus resultados avivaron el debate sobre el crecimiento de la IA",
+      "summary": "Salesforce superó las estimaciones de ganancias e ingresos, pero sus proyecciones para el próximo trimestre mostraron una desaceleración, lo que preocupó a los inversores sobre el ritmo de crecimiento ligado a la inteligencia artificial.",
+      "detail": "El mercado no solo mira los resultados pasados de una empresa sino sus perspectivas futuras. Cuando una compañía tecnológica anticipa un freno en el crecimiento, los inversores suelen castigar la acción incluso si los números actuales son buenos. En un contexto donde la IA es el gran motor de valuación del sector tech, cualquier señal de desaceleración genera reacciones fuertes en el mercado.",
+      "tags": [
+        "Salesforce",
+        "inteligencia artificial",
         "tecnología"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "published_at": "2026-12-01T08:27:32Z",
-      "fecha_evento": "2026-12-01",
-      "tickers": []
-    },
-    {
-      "id": "china-restricciones-inversion-exterior",
-      "type": "economia",
-      "title": "China endurece el control sobre las inversiones al exterior de sus empresas",
-      "summary": "China comenzó a aplicar reglas más estrictas para las inversiones que sus empresas hacen fuera del país, ampliando la supervisión del gobierno sobre el capital, la tecnología y el talento que sale de China.",
-      "detail": "Esta medida refleja la tensión entre China y Occidente, especialmente en un contexto de restricciones tecnológicas de EE.UU. (como los controles sobre Nvidia). Para inversores globales, el endurecimiento del control de capitales en China puede afectar los flujos de inversión internacional y la valuación de empresas chinas que operan en el exterior. También es una señal de mayor intervención estatal en las decisiones empresariales.",
-      "tags": [
-        "China",
-        "control de capitales",
-        "inversión"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-      "published_at": "2026-12-01T05:07:54Z",
-      "fecha_evento": "2026-12-01",
-      "tickers": []
-    },
-    {
-      "id": "insiders-compran-baja",
-      "type": "mercado",
-      "title": "Los ejecutivos de empresas compraron acciones propias en noviembre al mayor ritmo en tres años",
-      "summary": "Los directivos e insiders corporativos aprovecharon la caída de los mercados en noviembre para comprar acciones de sus propias empresas al ritmo más alto en tres años, lo que algunos analistas ven como una señal positiva para el mercado.",
-      "detail": "Cuando los ejecutivos de una empresa compran acciones de su propia compañía con su propio dinero, suele interpretarse como una señal de que creen que el precio está barato y que el futuro del negocio es bueno. Este indicador, conocido como 'insider buying', es seguido de cerca por inversores profesionales como señal de confianza desde adentro. No garantiza que los precios suban, pero históricamente ha sido un indicador positivo.",
-      "tags": [
-        "insiders",
-        "mercado acciones",
-        "señal compra"
-      ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-      "published_at": "2026-12-02T01:00:00Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": []
-    },
-    {
-      "id": "riesgos-2027-inflacion-elniño",
-      "type": "economia",
-      "title": "Inflación persistente, shock alimentario por El Niño e inversión de la curva de rendimientos: los riesgos que podrían sorprender a los mercados en 2027",
-      "summary": "Una firma de research advierte que los mercados están subestimando el riesgo de mayor ajuste monetario, inflación persistente y un posible shock de crecimiento global en 2027, que podría incluir un impacto en alimentos por El Niño.",
-      "detail": "La 'inversión de la curva de rendimientos' ocurre cuando los bonos de corto plazo pagan más que los de largo plazo, y suele anticipar recesiones. Un shock alimentario por El Niño podría elevar la inflación en países emergentes como Argentina, que ya tiene presiones inflacionarias propias. Anticipar estos riesgos es clave para entender por qué los mercados globales pueden volverse más volátiles en 2027.",
-      "tags": [
-        "riesgos 2027",
-        "inflación",
-        "curva de rendimientos"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
-      "published_at": "2026-12-02T11:05:00Z",
+      "source_url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "published_at": "2026-12-02T21:49:00Z",
       "fecha_evento": "2026-12-02",
+      "tickers": [
+        "CRM"
+      ]
+    },
+    {
+      "id": "snowflake-forecast-diciembre-2026",
+      "type": "empresa",
+      "title": "Snowflake subió fuerte en bolsa tras dar un pronóstico de ventas que superó todas las expectativas",
+      "summary": "Las acciones de Snowflake treparon después de que la empresa presentara una proyección de ingresos que superó ampliamente las estimaciones del mercado, acelerando el crecimiento de sus ingresos por productos por cuarto trimestre consecutivo.",
+      "detail": "Snowflake es una empresa de almacenamiento y análisis de datos en la nube, muy ligada al negocio de la inteligencia artificial. Que acelere su crecimiento de ingresos cuatro trimestres seguidos es una señal positiva para el sector tech. El contraste con Salesforce, que cayó el mismo día, muestra cómo dentro de un mismo sector las perspectivas de cada empresa pueden ser muy distintas y mover las acciones en direcciones opuestas.",
+      "tags": [
+        "Snowflake",
+        "nube",
+        "inteligencia artificial"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "published_at": "2026-12-02T21:53:00Z",
+      "fecha_evento": "2026-12-02",
+      "tickers": [
+        "SNOW"
+      ]
+    },
+    {
+      "id": "boj-inflacion-2027-2026",
+      "type": "economia",
+      "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027 y crece la expectativa de suba de tasas",
+      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que la inflación mensual core podría superar el 3% en 2027, impulsada por precios del productor altos, la demanda de IA y la depreciación del yen. Esto aviva las expectativas de que el banco central suba sus tasas de interés.",
+      "detail": "Japón mantuvo tasas de interés en cero o negativas por décadas, por lo que cualquier movimiento al alza es un evento de enorme relevancia global. Una suba de tasas en Japón puede provocar que inversores japoneses retiren capitales de otros mercados del mundo para colocarlos en activos locales, generando movimientos en bolsas y monedas a nivel global. Para Argentina, entender estas dinámicas ayuda a ver por qué los mercados locales a veces se mueven por razones que parecen lejanas.",
+      "tags": [
+        "Japón",
+        "tasas de interés",
+        "inflación"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "published_at": "2026-11-30T06:43:14Z",
+      "fecha_evento": "2026-11-30",
       "tickers": []
     }
   ],
@@ -186,39 +172,39 @@
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.665",
-      "valor_num": 1665.0,
-      "delta_pct": -0.89
+      "valor": "$1.670",
+      "valor_num": 1670.0,
+      "delta_pct": -0.6
     },
     {
       "label": "MEP",
       "valor": "$1.660",
-      "valor_num": 1659.7,
-      "delta_pct": -0.52
+      "valor_num": 1659.5,
+      "delta_pct": -0.53
     },
     {
       "label": "CCL",
-      "valor": "$1.747",
-      "valor_num": 1747.1,
-      "delta_pct": -0.31
+      "valor": "$1.751",
+      "valor_num": 1750.7,
+      "delta_pct": -0.11
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 59.988",
-      "valor_num": 59988.0,
-      "delta_pct": -1.98
+      "valor": "US$ 59.133",
+      "valor_num": 59133.0,
+      "delta_pct": -1.99
     },
     {
       "label": "S&P 500",
-      "valor": "7.404",
-      "valor_num": 7404.2,
-      "delta_pct": 2.31
+      "valor": "7.401",
+      "valor_num": 7401.26,
+      "delta_pct": 2.78
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.660",
-      "valor_num": 3659.9,
-      "delta_pct": 3.51
+      "valor": "US$ 3.688",
+      "valor_num": 3687.6,
+      "delta_pct": 4.29
     }
   ]
 }
