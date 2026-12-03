@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T22:01:17.025051+00:00",
+  "generated_at": "2026-12-03T12:01:17.419215+00:00",
   "items": [
     {
-      "id": "adp-jobs-november-2026",
+      "id": "adp-jobs-november",
       "type": "economia",
-      "title": "Las empresas privadas en EE.UU. crearon 76.000 empleos en noviembre",
-      "summary": "Según el reporte ADP, el sector privado estadounidense generó 76.000 puestos de trabajo en noviembre, una cifra cercana a las expectativas del mercado. Este dato es un anticipo del informe oficial de empleo (nonfarm payrolls) que el gobierno publicará el viernes.",
-      "detail": "El reporte ADP es uno de los indicadores más seguidos antes del dato oficial de empleo en EE.UU. Un mercado laboral fuerte puede llevar a la Reserva Federal a mantener tasas altas por más tiempo, lo que afecta a los mercados globales y al dólar. Para alguien en Argentina, entender estos datos ayuda a anticipar movimientos en el tipo de cambio y en activos como bonos o acciones.",
+      "title": "EE.UU. creó 76.000 empleos privados en noviembre",
+      "summary": "Según el reporte ADP, las empresas privadas de Estados Unidos sumaron 76.000 puestos de trabajo en noviembre, una cifra cercana a las expectativas del mercado. Este dato anticipa el informe oficial de empleo (nóminas no agrícolas) que se publicará el viernes.",
+      "detail": "El reporte ADP es un indicador adelantado del mercado laboral estadounidense que los inversores siguen de cerca porque da pistas sobre la salud de la economía antes del dato oficial. Un mercado laboral fuerte puede llevar a la Reserva Federal a mantener tasas altas por más tiempo, lo que afecta a los mercados de todo el mundo, incluida Argentina. Si el viernes el dato oficial confirma esta tendencia, podría influir en las expectativas sobre la política monetaria de la Fed.",
       "tags": [
         "empleo",
         "EE.UU.",
-        "mercado laboral"
+        "Fed"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
@@ -19,15 +19,15 @@
       "tickers": []
     },
     {
-      "id": "eurozona-inflacion-diciembre-2026",
+      "id": "eurozone-inflation-rate-hike",
       "type": "economia",
-      "title": "La inflación en la eurozona baja desde su máximo de tres años, pero se esperan más subas de tasas",
-      "summary": "La inflación en la zona euro cedió levemente desde su máximo de tres años, aunque los analistas advierten que el Banco Central Europeo podría seguir subiendo las tasas de interés. El shock energético por la guerra en Irán y el conflicto Rusia-Ucrania sigue presionando los precios.",
-      "detail": "Cuando un banco central sube las tasas para combatir la inflación, el crédito se encarece y la economía se enfría. Este mecanismo es clave para entender cómo las decisiones monetarias afectan el crecimiento y los mercados financieros. Para inversores en Argentina, una Europa con tasas altas puede influir en el flujo de capitales globales y en el precio del euro.",
+      "title": "La inflación en la eurozona baja desde máximos de tres años, pero se espera otra suba de tasas",
+      "summary": "La inflación en la zona euro cedió desde su nivel más alto en tres años, impulsada por un shock energético vinculado a la guerra con Irán y el conflicto Rusia-Ucrania. Aun así, el mercado anticipa una nueva suba de tasas por parte del Banco Central Europeo.",
+      "detail": "Cuando un banco central sube tasas de interés para combatir la inflación, el dinero se encarece y el crédito se contrae, lo que suele enfriar la economía. Este mecanismo es clave para entender cómo las decisiones del BCE afectan a los mercados globales, al euro y, en cadena, a las monedas y economías emergentes como la Argentina. La persistencia inflacionaria en Europa muestra que los shocks de oferta (como los energéticos por guerras) son difíciles de controlar solo con política monetaria.",
       "tags": [
         "inflación",
-        "eurozona",
-        "tasas de interés"
+        "BCE",
+        "Europa"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -36,49 +36,70 @@
       "tickers": []
     },
     {
-      "id": "australia-gdp-q3-2026",
-      "type": "economia",
-      "title": "La economía australiana creció 1,9% en el tercer trimestre, su ritmo más lento en más de un año",
-      "summary": "El PBI de Australia subió 1,9% interanual en el tercer trimestre, por debajo de las expectativas y en el nivel más bajo en más de un año. Este dato complica los planes del banco central para seguir subiendo las tasas de interés.",
-      "detail": "Cuando el crecimiento económico decepciona, los bancos centrales enfrentan un dilema: si suben las tasas para bajar la inflación, pueden enfriar aún más la economía. Este trade-off entre inflación y crecimiento es uno de los conceptos más importantes de la política monetaria. Australia es además un gran exportador de materias primas, por lo que su desempeño económico puede influir en los precios de commodities relevantes para Argentina.",
+      "id": "india-rbi-rate-decision",
+      "type": "reunion",
+      "title": "La India sube tasas mañana: mercados ya lo descuentan",
+      "summary": "Las acciones indias cerraron levemente a la baja mientras los inversores se posicionan antes de la decisión de política monetaria del Banco de Reserva de India prevista para el viernes, donde se espera una suba de 25 puntos básicos.",
+      "detail": "Cuando los mercados 'descuentan' una decisión, significa que los precios ya reflejan lo que se espera que pase. Si el banco central hace exactamente lo esperado, el impacto suele ser neutro; la sorpresa viene si hace algo distinto. Este concepto de 'expectativas de mercado' es fundamental en finanzas: los precios no reaccionan al hecho en sí, sino a la diferencia entre lo que ocurre y lo que se esperaba.",
       "tags": [
-        "PBI",
-        "Australia",
+        "tasas",
+        "India",
         "banco central"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "published_at": "2026-12-02T08:28:24Z",
-      "fecha_evento": "2026-12-02",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/indian-shares-end-days-lows",
+      "published_at": "2026-12-03T10:33:25Z",
+      "fecha_evento": "2026-12-05",
       "tickers": []
     },
     {
-      "id": "corea-sur-exportaciones-noviembre-2026",
-      "type": "economia",
-      "title": "Las exportaciones de Corea del Sur se duplicaron en noviembre con un alza de 265% en chips",
-      "summary": "Las exportaciones de Corea del Sur más que duplicaron su valor interanual en noviembre, impulsadas por un aumento del 265% en los envíos de semiconductores. Es una señal fuerte de la demanda global por tecnología y chips.",
-      "detail": "Los semiconductores son un insumo clave para toda la industria tecnológica mundial, desde celulares hasta autos y centros de datos de inteligencia artificial. Un boom exportador en chips puede anticipar mayor gasto en tecnología a nivel global y es una señal positiva para empresas del sector. Para quienes aprenden finanzas, este dato muestra cómo los datos de comercio exterior de un país pueden reflejar tendencias en sectores enteros del mercado.",
-      "tags": [
-        "exportaciones",
-        "semiconductores",
-        "tecnología"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "published_at": "2026-12-01T08:27:32Z",
-      "fecha_evento": "2026-12-01",
-      "tickers": []
-    },
-    {
-      "id": "ford-cierre-alemania-2026",
+      "id": "salesforce-earnings-slowdown",
       "type": "empresa",
-      "title": "Ford cerrará su producción de autos en Alemania y tomará cargos de hasta 2.200 millones de dólares",
-      "summary": "Ford anunció que pondrá fin a la fabricación de vehículos en su planta de Cologne Niehl, Alemania, lo que afectará a unos 2.300 empleados. La compañía registrará cargos de hasta 2.200 millones de dólares por esta decisión.",
-      "detail": "Cuando una empresa toma cargos contables de esta magnitud, está reconociendo pérdidas o costos extraordinarios que impactan directamente en sus resultados financieros. El cierre de plantas de autos eléctricos en Europa refleja los desafíos que enfrenta el sector automotriz en la transición energética. Para quienes aprenden finanzas, este caso ilustra cómo las decisiones estratégicas de una empresa se traducen en números concretos en sus estados financieros.",
+      "title": "Salesforce cae en bolsa tras proyectar una desaceleración de crecimiento",
+      "summary": "Salesforce superó las estimaciones de ganancias y ventas del último trimestre, pero sus proyecciones para el próximo trimestre decepcionaron a Wall Street, que teme una desaceleración del crecimiento vinculado a la inteligencia artificial. La acción cayó con fuerza tras el anuncio.",
+      "detail": "Este caso ilustra un principio clave de los mercados: no alcanza con tener buenos resultados, hay que superar las expectativas futuras. Salesforce ganó más de lo esperado hoy, pero si el mercado cree que el crecimiento se va a frenar mañana, el precio cae igual. Además, la preocupación sobre si la IA realmente impulsa ventas sostenidas es un debate central en el mercado tecnológico actual.",
       "tags": [
-        "Ford",
-        "autos eléctricos",
-        "reestructuración"
+        "tecnología",
+        "acciones",
+        "IA"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "published_at": "2026-12-03T01:05:00Z",
+      "fecha_evento": "2026-12-02",
+      "tickers": [
+        "CRM"
+      ]
+    },
+    {
+      "id": "snowflake-sales-forecast",
+      "type": "empresa",
+      "title": "Snowflake sube fuerte en bolsa tras un pronóstico de ventas que superó expectativas",
+      "summary": "Las acciones de Snowflake treparon después de que la empresa presentó un pronóstico de ventas que sorprendió positivamente al mercado, acelerando el crecimiento de ingresos por cuarto trimestre consecutivo. Las ganancias fueron menores a lo esperado, pero el outlook optimista pesó más.",
+      "detail": "Snowflake muestra el fenómeno opuesto a Salesforce: aunque las ganancias decepcionaron, las proyecciones de ventas futuras entusiasmaron a los inversores y el precio subió. Esto refleja que en empresas de alto crecimiento, el mercado suele priorizar la perspectiva futura sobre los resultados actuales. También es un ejemplo de cómo la inteligencia artificial está generando nuevas fuentes de ingresos para empresas de datos y nube.",
+      "tags": [
+        "tecnología",
+        "acciones",
+        "nube"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "published_at": "2026-12-03T11:16:00Z",
+      "fecha_evento": "2026-12-02",
+      "tickers": [
+        "SNOW"
+      ]
+    },
+    {
+      "id": "ford-germany-production-end",
+      "type": "empresa",
+      "title": "Ford cierra su planta de autos en Alemania y anunciará cargos de hasta USD 2.200 millones",
+      "summary": "Ford anunció que pondrá fin a la producción de vehículos en su planta de Colonia, Alemania, lo que afectará a unos 2.300 empleados. La compañía registrará cargos extraordinarios de hasta USD 2.200 millones por el cierre.",
+      "detail": "Los 'cargos extraordinarios' (charges) son costos que una empresa reconoce de una sola vez en sus estados financieros, por ejemplo por cerrar una fábrica o despedir empleados. Aunque no son gastos operativos normales, impactan en las ganancias del período y pueden mover el precio de la acción. Este cierre también refleja las dificultades de la industria automotriz europea para adaptarse a la transición eléctrica.",
+      "tags": [
+        "automotriz",
+        "Europa",
+        "acciones"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
@@ -89,15 +110,53 @@
       ]
     },
     {
-      "id": "macy-resultados-diciembre-2026",
-      "type": "empresa",
-      "title": "Macy's cayó 15% en bolsa: las proyecciones decepcionaron a Wall Street",
-      "summary": "Las acciones de Macy's se desplomaron un 15% luego de que la empresa presentara sus resultados del tercer trimestre y diera una guía futura que no convenció a los inversores, a pesar de registrar su sexto trimestre consecutivo de crecimiento en ventas comparables.",
-      "detail": "En finanzas, no alcanza con que una empresa crezca: lo que mueve el precio de una acción es si los resultados y las perspectivas superan o no las expectativas del mercado. Macy's creció, pero sus proyecciones futuras quedaron por debajo de lo que esperaba Wall Street, lo que provocó la caída. Este fenómeno —buenos resultados que igual generan bajas— es muy común y es clave entenderlo para interpretar los mercados de acciones.",
+      "id": "cybersecurity-stocks-encryption",
+      "type": "mercado",
+      "title": "Acciones de ciberseguridad suben tras advertencia de grandes tecnológicas sobre encriptación",
+      "summary": "Las acciones del sector de ciberseguridad treparon después de que Anthropic, Microsoft y OpenAI alertaron sobre riesgos en los sistemas de encriptación actuales y llamaron a las organizaciones a reforzar su seguridad. Bitcoin, en cambio, cayó ante las mismas noticias.",
+      "detail": "La advertencia de las grandes tecnológicas sobre vulnerabilidades en la encriptación impulsa la demanda de empresas especializadas en ciberseguridad, lo que se refleja en sus cotizaciones. Al mismo tiempo, Bitcoin bajó porque parte de su propuesta de valor se basa en la solidez de la criptografía: si esa seguridad se percibe como amenazada, los inversores reconsideran su posición. Este tipo de noticias muestra cómo los flujos de capital se mueven rápido entre sectores ante nuevos riesgos.",
       "tags": [
-        "Macy's",
-        "resultados",
-        "expectativas"
+        "ciberseguridad",
+        "Bitcoin",
+        "tecnología"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "published_at": "2026-12-03T10:48:00Z",
+      "fecha_evento": "2026-12-03",
+      "tickers": [
+        "MSFT"
+      ]
+    },
+    {
+      "id": "nvidia-scandals-2026",
+      "type": "empresa",
+      "title": "Nvidia cae 18% en 2026 por escándalos y envíos ilegales a China",
+      "summary": "Las acciones de Nvidia acumulan una baja del 18% en lo que va del año, afectadas por una serie de escándalos en torno a su CEO Jensen Huang y por acusaciones de envíos potencialmente ilegales de chips a China.",
+      "detail": "Nvidia es una de las empresas más importantes del mundo en semiconductores para inteligencia artificial, por lo que sus problemas legales y reputacionales tienen impacto en toda la cadena tecnológica global. Este caso muestra cómo el riesgo regulatorio y geopolítico puede erosionar el valor de una compañía incluso cuando su negocio central sigue siendo fuerte. Para un inversor, aprender a evaluar estos riesgos no financieros es tan importante como analizar los balances.",
+      "tags": [
+        "semiconductores",
+        "IA",
+        "acciones"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/super-semiconductor-stock-obliterating-nvidia-2026-and-it-could-soar-further-2027",
+      "published_at": "2026-12-03T10:39:02Z",
+      "fecha_evento": "2026-12-03",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "macy-stock-drop",
+      "type": "empresa",
+      "title": "Macy's cae 15% en bolsa: las proyecciones decepcionaron a Wall Street",
+      "summary": "Las acciones de Macy's se hundieron un 15% después de que la cadena minorista presentó proyecciones que quedaron por debajo de las expectativas del mercado, a pesar de registrar su sexto trimestre consecutivo de crecimiento en ventas comparables.",
+      "detail": "El caso de Macy's es un clásico ejemplo de 'vender con la noticia': la empresa mostró resultados positivos, pero si las expectativas del mercado eran más altas, el precio igual cae. Las proyecciones (guidance) que da una empresa sobre su futuro suelen pesar más que los resultados pasados, porque los inversores compran expectativas. Además, la caída en una empresa de consumo masivo puede ser señal de que el gasto de los hogares estadounidenses se está moderando.",
+      "tags": [
+        "retail",
+        "acciones",
+        "consumo"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
@@ -108,58 +167,20 @@
       ]
     },
     {
-      "id": "salesforce-earnings-diciembre-2026",
-      "type": "empresa",
-      "title": "Salesforce cayó en bolsa: sus resultados avivaron el debate sobre el crecimiento de la IA",
-      "summary": "Salesforce superó las estimaciones de ganancias e ingresos, pero sus proyecciones para el próximo trimestre mostraron una desaceleración, lo que preocupó a los inversores sobre el ritmo de crecimiento ligado a la inteligencia artificial.",
-      "detail": "El mercado no solo mira los resultados pasados de una empresa sino sus perspectivas futuras. Cuando una compañía tecnológica anticipa un freno en el crecimiento, los inversores suelen castigar la acción incluso si los números actuales son buenos. En un contexto donde la IA es el gran motor de valuación del sector tech, cualquier señal de desaceleración genera reacciones fuertes en el mercado.",
-      "tags": [
-        "Salesforce",
-        "inteligencia artificial",
-        "tecnología"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-      "published_at": "2026-12-02T21:49:00Z",
-      "fecha_evento": "2026-12-02",
-      "tickers": [
-        "CRM"
-      ]
-    },
-    {
-      "id": "snowflake-forecast-diciembre-2026",
-      "type": "empresa",
-      "title": "Snowflake subió fuerte en bolsa tras dar un pronóstico de ventas que superó todas las expectativas",
-      "summary": "Las acciones de Snowflake treparon después de que la empresa presentara una proyección de ingresos que superó ampliamente las estimaciones del mercado, acelerando el crecimiento de sus ingresos por productos por cuarto trimestre consecutivo.",
-      "detail": "Snowflake es una empresa de almacenamiento y análisis de datos en la nube, muy ligada al negocio de la inteligencia artificial. Que acelere su crecimiento de ingresos cuatro trimestres seguidos es una señal positiva para el sector tech. El contraste con Salesforce, que cayó el mismo día, muestra cómo dentro de un mismo sector las perspectivas de cada empresa pueden ser muy distintas y mover las acciones en direcciones opuestas.",
-      "tags": [
-        "Snowflake",
-        "nube",
-        "inteligencia artificial"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "published_at": "2026-12-02T21:53:00Z",
-      "fecha_evento": "2026-12-02",
-      "tickers": [
-        "SNOW"
-      ]
-    },
-    {
-      "id": "boj-inflacion-2027-2026",
+      "id": "china-outbound-investment-rules",
       "type": "economia",
-      "title": "El Banco de Japón advierte que la inflación podría superar el 3% en 2027 y crece la expectativa de suba de tasas",
-      "summary": "El gobernador del Banco de Japón, Kazuo Ueda, señaló que la inflación mensual core podría superar el 3% en 2027, impulsada por precios del productor altos, la demanda de IA y la depreciación del yen. Esto aviva las expectativas de que el banco central suba sus tasas de interés.",
-      "detail": "Japón mantuvo tasas de interés en cero o negativas por décadas, por lo que cualquier movimiento al alza es un evento de enorme relevancia global. Una suba de tasas en Japón puede provocar que inversores japoneses retiren capitales de otros mercados del mundo para colocarlos en activos locales, generando movimientos en bolsas y monedas a nivel global. Para Argentina, entender estas dinámicas ayuda a ver por qué los mercados locales a veces se mueven por razones que parecen lejanas.",
+      "title": "China endurece el control sobre inversiones al exterior",
+      "summary": "China comenzó a aplicar reglas más estrictas para las inversiones de sus empresas en el extranjero, dándole al gobierno mayor control sobre el capital, la tecnología y el talento que sale del país.",
+      "detail": "Este tipo de medidas de control de capitales afecta la forma en que el dinero chino fluye hacia el resto del mundo, lo que puede impactar en los mercados financieros globales y en la disponibilidad de inversión extranjera directa. Para Argentina, que busca atraer inversión china en sectores como minería y energía, cambios en las reglas de salida de capitales de China pueden tener consecuencias directas. Además, refleja la creciente tensión geopolítica entre China y EE.UU. en torno a la tecnología.",
       "tags": [
-        "Japón",
-        "tasas de interés",
-        "inflación"
+        "China",
+        "inversión",
+        "geopolítica"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "published_at": "2026-11-30T06:43:14Z",
-      "fecha_evento": "2026-11-30",
+      "source_url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "published_at": "2026-12-01T05:07:54Z",
+      "fecha_evento": "2026-12-01",
       "tickers": []
     }
   ],
@@ -168,31 +189,31 @@
       "label": "DÓLAR OFICIAL",
       "valor": "$1.640",
       "valor_num": 1640.0,
-      "delta_pct": 0.61
+      "delta_pct": -0.3
     },
     {
       "label": "DÓLAR BLUE",
       "valor": "$1.670",
       "valor_num": 1670.0,
-      "delta_pct": -0.6
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.660",
       "valor_num": 1659.5,
-      "delta_pct": -0.53
+      "delta_pct": 0.36
     },
     {
       "label": "CCL",
       "valor": "$1.751",
       "valor_num": 1750.7,
-      "delta_pct": -0.11
+      "delta_pct": 0.45
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 59.133",
-      "valor_num": 59133.0,
-      "delta_pct": -1.99
+      "valor": "US$ 52.453",
+      "valor_num": 52453.0,
+      "delta_pct": -12.53
     },
     {
       "label": "S&P 500",
@@ -202,9 +223,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.688",
-      "valor_num": 3687.6,
-      "delta_pct": 4.29
+      "valor": "US$ 3.766",
+      "valor_num": 3765.8,
+      "delta_pct": 2.73
     }
   ]
 }
