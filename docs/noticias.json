@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T12:01:17.419215+00:00",
+  "generated_at": "2026-12-03T22:01:11.118632+00:00",
   "items": [
     {
-      "id": "adp-jobs-november",
+      "id": "adp-private-jobs-november-2026",
       "type": "economia",
-      "title": "EE.UU. creó 76.000 empleos privados en noviembre",
-      "summary": "Según el reporte ADP, las empresas privadas de Estados Unidos sumaron 76.000 puestos de trabajo en noviembre, una cifra cercana a las expectativas del mercado. Este dato anticipa el informe oficial de empleo (nóminas no agrícolas) que se publicará el viernes.",
-      "detail": "El reporte ADP es un indicador adelantado del mercado laboral estadounidense que los inversores siguen de cerca porque da pistas sobre la salud de la economía antes del dato oficial. Un mercado laboral fuerte puede llevar a la Reserva Federal a mantener tasas altas por más tiempo, lo que afecta a los mercados de todo el mundo, incluida Argentina. Si el viernes el dato oficial confirma esta tendencia, podría influir en las expectativas sobre la política monetaria de la Fed.",
+      "title": "El sector privado de EE.UU. creó 76.000 empleos en noviembre",
+      "summary": "El informe ADP mostró que las empresas privadas sumaron 76.000 puestos en noviembre, cerca de lo que esperaban los analistas y consistente con una desaceleración del mercado laboral.",
+      "detail": "El reporte ADP se publica días antes del dato oficial del gobierno y funciona como anticipo del gran informe de empleo. Cuando ambos datos coinciden, el mercado suele reaccionar con menos sorpresas. Para quien aprende finanzas, este es un ejemplo de cómo los inversores usan datos previos para posicionarse antes de un evento importante.",
       "tags": [
         "empleo",
-        "EE.UU.",
-        "Fed"
+        "ADP",
+        "EE.UU."
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
@@ -19,15 +19,15 @@
       "tickers": []
     },
     {
-      "id": "eurozone-inflation-rate-hike",
+      "id": "eurozone-inflation-rate-hike-2026",
       "type": "economia",
-      "title": "La inflación en la eurozona baja desde máximos de tres años, pero se espera otra suba de tasas",
-      "summary": "La inflación en la zona euro cedió desde su nivel más alto en tres años, impulsada por un shock energético vinculado a la guerra con Irán y el conflicto Rusia-Ucrania. Aun así, el mercado anticipa una nueva suba de tasas por parte del Banco Central Europeo.",
-      "detail": "Cuando un banco central sube tasas de interés para combatir la inflación, el dinero se encarece y el crédito se contrae, lo que suele enfriar la economía. Este mecanismo es clave para entender cómo las decisiones del BCE afectan a los mercados globales, al euro y, en cadena, a las monedas y economías emergentes como la Argentina. La persistencia inflacionaria en Europa muestra que los shocks de oferta (como los energéticos por guerras) son difíciles de controlar solo con política monetaria.",
+      "title": "La inflación de la zona euro baja desde su máximo de tres años, pero igual se espera una suba de tasas",
+      "summary": "La inflación en Europa cedió desde su pico más alto en tres años, impulsada por el shock de precios de energía vinculado a la guerra con Irán y el conflicto Rusia-Ucrania. Aun así, se mantiene la expectativa de una nueva suba de tasas.",
+      "detail": "Cuando la inflación sube, los bancos centrales suelen responder subiendo las tasas de interés para enfriar la economía. En Europa, los conflictos bélicos encarecieron la energía y eso se trasladó a los precios. Las decisiones del Banco Central Europeo impactan en el dólar, el euro y los flujos de capital hacia mercados emergentes como Argentina, por eso vale la pena seguirlas.",
       "tags": [
         "inflación",
-        "BCE",
-        "Europa"
+        "zona euro",
+        "tasas de interés"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -36,70 +36,70 @@
       "tickers": []
     },
     {
-      "id": "india-rbi-rate-decision",
-      "type": "reunion",
-      "title": "La India sube tasas mañana: mercados ya lo descuentan",
-      "summary": "Las acciones indias cerraron levemente a la baja mientras los inversores se posicionan antes de la decisión de política monetaria del Banco de Reserva de India prevista para el viernes, donde se espera una suba de 25 puntos básicos.",
-      "detail": "Cuando los mercados 'descuentan' una decisión, significa que los precios ya reflejan lo que se espera que pase. Si el banco central hace exactamente lo esperado, el impacto suele ser neutro; la sorpresa viene si hace algo distinto. Este concepto de 'expectativas de mercado' es fundamental en finanzas: los precios no reaccionan al hecho en sí, sino a la diferencia entre lo que ocurre y lo que se esperaba.",
+      "id": "south-korea-exports-chips-november-2026",
+      "type": "economia",
+      "title": "Las exportaciones de Corea del Sur se duplicaron en noviembre por el boom de chips",
+      "summary": "Las exportaciones de Corea del Sur más que se duplicaron interanual en noviembre, con los envíos de semiconductores disparándose un 265%. Es una señal clara de la demanda global de chips, impulsada por la inteligencia artificial.",
+      "detail": "Corea del Sur es uno de los mayores exportadores de semiconductores del mundo. Un salto tan fuerte en sus exportaciones refleja que la demanda global de chips sigue siendo enorme, lo que beneficia a empresas como Samsung y SK Hynix. Para quien sigue mercados globales, este dato también indica que la economía global sigue apostando fuerte al hardware de IA.",
       "tags": [
-        "tasas",
-        "India",
-        "banco central"
+        "semiconductores",
+        "exportaciones",
+        "Corea del Sur"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/indian-shares-end-days-lows",
-      "published_at": "2026-12-03T10:33:25Z",
-      "fecha_evento": "2026-12-05",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "published_at": "2026-12-01T08:27:32Z",
+      "fecha_evento": "2026-12-01",
       "tickers": []
     },
     {
-      "id": "salesforce-earnings-slowdown",
-      "type": "empresa",
-      "title": "Salesforce cae en bolsa tras proyectar una desaceleración de crecimiento",
-      "summary": "Salesforce superó las estimaciones de ganancias y ventas del último trimestre, pero sus proyecciones para el próximo trimestre decepcionaron a Wall Street, que teme una desaceleración del crecimiento vinculado a la inteligencia artificial. La acción cayó con fuerza tras el anuncio.",
-      "detail": "Este caso ilustra un principio clave de los mercados: no alcanza con tener buenos resultados, hay que superar las expectativas futuras. Salesforce ganó más de lo esperado hoy, pero si el mercado cree que el crecimiento se va a frenar mañana, el precio cae igual. Además, la preocupación sobre si la IA realmente impulsa ventas sostenidas es un debate central en el mercado tecnológico actual.",
+      "id": "bitcoin-encryption-warning-crash-2026",
+      "type": "mercado",
+      "title": "Bitcoin se derrumba tras advertencia sobre vulnerabilidades de encriptación",
+      "summary": "El gobierno de EE.UU. y grandes empresas tecnológicas alertaron que los avances en inteligencia artificial podrían volver vulnerables las estructuras de encriptación más comunes, lo que golpeó fuerte al precio de Bitcoin.",
+      "detail": "Bitcoin y otras criptomonedas dependen de algoritmos de encriptación para garantizar la seguridad de las transacciones. Si la IA puede romper esa encriptación, toda la infraestructura cripto quedaría expuesta. Esta noticia es un ejemplo de cómo los riesgos tecnológicos pueden generar caídas abruptas en activos digitales, algo importante para entender la volatilidad del mercado cripto.",
       "tags": [
-        "tecnología",
-        "acciones",
-        "IA"
+        "Bitcoin",
+        "criptomonedas",
+        "ciberseguridad"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-      "published_at": "2026-12-03T01:05:00Z",
-      "fecha_evento": "2026-12-02",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/bitcoin-crashes-after-us-government-and-tech-companies-issue-urgent-encryption-warning",
+      "published_at": "2026-12-03T21:20:02Z",
+      "fecha_evento": "2026-12-03",
       "tickers": [
-        "CRM"
+        "BTC"
       ]
     },
     {
-      "id": "snowflake-sales-forecast",
-      "type": "empresa",
-      "title": "Snowflake sube fuerte en bolsa tras un pronóstico de ventas que superó expectativas",
-      "summary": "Las acciones de Snowflake treparon después de que la empresa presentó un pronóstico de ventas que sorprendió positivamente al mercado, acelerando el crecimiento de ingresos por cuarto trimestre consecutivo. Las ganancias fueron menores a lo esperado, pero el outlook optimista pesó más.",
-      "detail": "Snowflake muestra el fenómeno opuesto a Salesforce: aunque las ganancias decepcionaron, las proyecciones de ventas futuras entusiasmaron a los inversores y el precio subió. Esto refleja que en empresas de alto crecimiento, el mercado suele priorizar la perspectiva futura sobre los resultados actuales. También es un ejemplo de cómo la inteligencia artificial está generando nuevas fuentes de ingresos para empresas de datos y nube.",
+      "id": "nvidia-jensen-huang-congress-hearing-2026",
+      "type": "discurso",
+      "title": "Jensen Huang de Nvidia fue interrogado en el Congreso de EE.UU. y los senadores piden más audiencias",
+      "summary": "El CEO de Nvidia, Jensen Huang, compareció ante el Congreso este jueves y varios senadores ya anticiparon que quieren más interrogatorios e incluso citaciones judiciales. El S&P 500 tiene una exposición directa enorme al boom de la IA.",
+      "detail": "Nvidia es hoy una de las empresas más grandes del mundo por su rol central en la infraestructura de inteligencia artificial. Que el Congreso la llame a declarar muestra cómo el poder político empieza a querer regular o supervisar el ecosistema de IA. Se estima que cerca del 40% del valor del S&P 500 está ligado directa o indirectamente al desarrollo de IA, lo que hace que las noticias sobre Nvidia afecten a todo el mercado.",
       "tags": [
-        "tecnología",
-        "acciones",
-        "nube"
+        "Nvidia",
+        "regulación",
+        "inteligencia artificial"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "published_at": "2026-12-03T11:16:00Z",
-      "fecha_evento": "2026-12-02",
+      "source_url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+      "published_at": "2026-12-03T21:26:00Z",
+      "fecha_evento": "2026-12-03",
       "tickers": [
-        "SNOW"
+        "NVDA"
       ]
     },
     {
-      "id": "ford-germany-production-end",
+      "id": "ford-production-germany-charges-2026",
       "type": "empresa",
-      "title": "Ford cierra su planta de autos en Alemania y anunciará cargos de hasta USD 2.200 millones",
-      "summary": "Ford anunció que pondrá fin a la producción de vehículos en su planta de Colonia, Alemania, lo que afectará a unos 2.300 empleados. La compañía registrará cargos extraordinarios de hasta USD 2.200 millones por el cierre.",
-      "detail": "Los 'cargos extraordinarios' (charges) son costos que una empresa reconoce de una sola vez en sus estados financieros, por ejemplo por cerrar una fábrica o despedir empleados. Aunque no son gastos operativos normales, impactan en las ganancias del período y pueden mover el precio de la acción. Este cierre también refleja las dificultades de la industria automotriz europea para adaptarse a la transición eléctrica.",
+      "title": "Ford cierra su producción de autos en Alemania y tomará cargos de hasta 2.200 millones de dólares",
+      "summary": "Ford anunció que pondrá fin a la fabricación de vehículos en su planta de Colonia, Alemania, lo que afectará a unos 2.300 empleados y generará cargos contables de hasta 2.200 millones de dólares.",
+      "detail": "Cuando una empresa cierra una planta y toma cargos extraordinarios, eso impacta directamente en sus resultados financieros. Ford produce autos eléctricos en esa planta, y la decisión refleja las dificultades que enfrenta la industria automotriz europea con la transición eléctrica. Para quien aprende finanzas, este tipo de anuncios muestra cómo las decisiones estratégicas de una empresa se traducen en números concretos en su balance.",
       "tags": [
+        "Ford",
         "automotriz",
-        "Europa",
-        "acciones"
+        "Europa"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
@@ -110,53 +110,15 @@
       ]
     },
     {
-      "id": "cybersecurity-stocks-encryption",
-      "type": "mercado",
-      "title": "Acciones de ciberseguridad suben tras advertencia de grandes tecnológicas sobre encriptación",
-      "summary": "Las acciones del sector de ciberseguridad treparon después de que Anthropic, Microsoft y OpenAI alertaron sobre riesgos en los sistemas de encriptación actuales y llamaron a las organizaciones a reforzar su seguridad. Bitcoin, en cambio, cayó ante las mismas noticias.",
-      "detail": "La advertencia de las grandes tecnológicas sobre vulnerabilidades en la encriptación impulsa la demanda de empresas especializadas en ciberseguridad, lo que se refleja en sus cotizaciones. Al mismo tiempo, Bitcoin bajó porque parte de su propuesta de valor se basa en la solidez de la criptografía: si esa seguridad se percibe como amenazada, los inversores reconsideran su posición. Este tipo de noticias muestra cómo los flujos de capital se mueven rápido entre sectores ante nuevos riesgos.",
-      "tags": [
-        "ciberseguridad",
-        "Bitcoin",
-        "tecnología"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-      "published_at": "2026-12-03T10:48:00Z",
-      "fecha_evento": "2026-12-03",
-      "tickers": [
-        "MSFT"
-      ]
-    },
-    {
-      "id": "nvidia-scandals-2026",
+      "id": "macys-stock-drop-guidance-2026",
       "type": "empresa",
-      "title": "Nvidia cae 18% en 2026 por escándalos y envíos ilegales a China",
-      "summary": "Las acciones de Nvidia acumulan una baja del 18% en lo que va del año, afectadas por una serie de escándalos en torno a su CEO Jensen Huang y por acusaciones de envíos potencialmente ilegales de chips a China.",
-      "detail": "Nvidia es una de las empresas más importantes del mundo en semiconductores para inteligencia artificial, por lo que sus problemas legales y reputacionales tienen impacto en toda la cadena tecnológica global. Este caso muestra cómo el riesgo regulatorio y geopolítico puede erosionar el valor de una compañía incluso cuando su negocio central sigue siendo fuerte. Para un inversor, aprender a evaluar estos riesgos no financieros es tan importante como analizar los balances.",
+      "title": "La acción de Macy's cayó 15% porque sus proyecciones decepcionaron a Wall Street",
+      "summary": "Macy's reportó su sexto trimestre consecutivo de crecimiento en ventas comparables, pero las perspectivas que dio para adelante no convencieron al mercado y el papel se derrumbó 15%.",
+      "detail": "Este caso ilustra un concepto clave en finanzas: el mercado no reacciona solo a los resultados pasados, sino principalmente a las expectativas futuras. Macy's creció, pero si el guidance (proyección) que da la empresa es más bajo que lo que esperaban los analistas, los inversores venden. Así funciona la lógica del mercado: lo que importa no es si le fue bien, sino si le fue mejor o peor de lo esperado.",
       "tags": [
-        "semiconductores",
-        "IA",
-        "acciones"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/super-semiconductor-stock-obliterating-nvidia-2026-and-it-could-soar-further-2027",
-      "published_at": "2026-12-03T10:39:02Z",
-      "fecha_evento": "2026-12-03",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "macy-stock-drop",
-      "type": "empresa",
-      "title": "Macy's cae 15% en bolsa: las proyecciones decepcionaron a Wall Street",
-      "summary": "Las acciones de Macy's se hundieron un 15% después de que la cadena minorista presentó proyecciones que quedaron por debajo de las expectativas del mercado, a pesar de registrar su sexto trimestre consecutivo de crecimiento en ventas comparables.",
-      "detail": "El caso de Macy's es un clásico ejemplo de 'vender con la noticia': la empresa mostró resultados positivos, pero si las expectativas del mercado eran más altas, el precio igual cae. Las proyecciones (guidance) que da una empresa sobre su futuro suelen pesar más que los resultados pasados, porque los inversores compran expectativas. Además, la caída en una empresa de consumo masivo puede ser señal de que el gasto de los hogares estadounidenses se está moderando.",
-      "tags": [
-        "retail",
+        "Macy's",
         "acciones",
-        "consumo"
+        "resultados"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
@@ -167,11 +129,28 @@
       ]
     },
     {
-      "id": "china-outbound-investment-rules",
+      "id": "anthropic-shares-cybersecurity-2026",
+      "type": "empresa",
+      "title": "Las acciones de Anthropic tocan nuevos máximos en medio del pánico por ciberseguridad",
+      "summary": "Las acciones de Anthropic, startup de inteligencia artificial, alcanzaron un nuevo récord mientras crecen los temores por vulnerabilidades de encriptación relacionadas con la IA.",
+      "detail": "Anthropic es una de las empresas de IA más importantes del mundo y competidora directa de OpenAI. El hecho de que sus acciones suban mientras el mercado cripto cae muestra cómo en momentos de pánico tecnológico algunos activos pierden valor y otros ganan, dependiendo de dónde ven oportunidad los inversores. La empresa posicionó la ciberseguridad como una de sus prioridades estratégicas más importantes a corto plazo.",
+      "tags": [
+        "Anthropic",
+        "inteligencia artificial",
+        "ciberseguridad"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+      "published_at": "2026-12-03T21:39:00Z",
+      "fecha_evento": "2026-12-03",
+      "tickers": []
+    },
+    {
+      "id": "china-outbound-investment-rules-2026",
       "type": "economia",
-      "title": "China endurece el control sobre inversiones al exterior",
-      "summary": "China comenzó a aplicar reglas más estrictas para las inversiones de sus empresas en el extranjero, dándole al gobierno mayor control sobre el capital, la tecnología y el talento que sale del país.",
-      "detail": "Este tipo de medidas de control de capitales afecta la forma en que el dinero chino fluye hacia el resto del mundo, lo que puede impactar en los mercados financieros globales y en la disponibilidad de inversión extranjera directa. Para Argentina, que busca atraer inversión china en sectores como minería y energía, cambios en las reglas de salida de capitales de China pueden tener consecuencias directas. Además, refleja la creciente tensión geopolítica entre China y EE.UU. en torno a la tecnología.",
+      "title": "China endurece el control sobre inversiones que salen del país",
+      "summary": "China comenzó a aplicar reglas más estrictas para las inversiones que sus empresas hacen en el exterior, dando al gobierno de Beijing mayor supervisión sobre el capital, la tecnología y el talento que cruza la frontera.",
+      "detail": "Este movimiento de China es parte de una tendencia más amplia de los grandes países a controlar los flujos de capital en un contexto de tensión geopolítica con EE.UU. Para los mercados globales, cuando China restringe la salida de capitales, puede haber menos inversión china en empresas y mercados del resto del mundo. Entender cómo los gobiernos regulan los flujos de dinero es fundamental para comprender la economía global.",
       "tags": [
         "China",
         "inversión",
@@ -187,45 +166,45 @@
   "ticker": [
     {
       "label": "DÓLAR OFICIAL",
-      "valor": "$1.640",
-      "valor_num": 1640.0,
-      "delta_pct": -0.3
-    },
-    {
-      "label": "DÓLAR BLUE",
-      "valor": "$1.670",
-      "valor_num": 1670.0,
+      "valor": "$1.645",
+      "valor_num": 1645.0,
       "delta_pct": 0.0
     },
     {
+      "label": "DÓLAR BLUE",
+      "valor": "$1.665",
+      "valor_num": 1665.0,
+      "delta_pct": -0.3
+    },
+    {
       "label": "MEP",
-      "valor": "$1.660",
-      "valor_num": 1659.5,
-      "delta_pct": 0.36
+      "valor": "$1.662",
+      "valor_num": 1662.3,
+      "delta_pct": 0.53
     },
     {
       "label": "CCL",
       "valor": "$1.751",
-      "valor_num": 1750.7,
-      "delta_pct": 0.45
+      "valor_num": 1750.6,
+      "delta_pct": 0.44
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 52.453",
-      "valor_num": 52453.0,
-      "delta_pct": -12.53
+      "valor": "US$ 53.676",
+      "valor_num": 53676.0,
+      "delta_pct": -9.22
     },
     {
       "label": "S&P 500",
-      "valor": "7.401",
-      "valor_num": 7401.26,
-      "delta_pct": 2.78
+      "valor": "7.406",
+      "valor_num": 7405.98,
+      "delta_pct": 3.11
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.766",
-      "valor_num": 3765.8,
-      "delta_pct": 2.73
+      "valor": "US$ 3.756",
+      "valor_num": 3756.4,
+      "delta_pct": 2.47
     }
   ]
 }
