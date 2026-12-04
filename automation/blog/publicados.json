@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "diversificacion-correlacion-riesgo-cartera",
+      "titulo": "Diversificar no es tener muchas cosas, es tener cosas distintas",
+      "bajada": "Tener seis inversiones que suben y bajan juntas no es diversificar: es la misma apuesta repetida seis veces. Cómo funciona la correlación.",
+      "categoria": "Inversión",
+      "mundo": "inversion",
+      "fecha": "2026-12-04"
+    },
+    {
       "slug": "inflacion-baja-precios-siguen-subiendo",
       "titulo": "La inflación baja y todo sigue caro: el mecanismo del nivel de precios",
       "bajada": "Desaceleración no es baja de precios. El mecanismo detrás de por qué un índice que mejora convive con una góndola que no perdona.",
