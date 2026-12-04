@@ -1,16 +1,89 @@
 {
-  "generated_at": "2026-12-04T12:01:11.492964+00:00",
+  "generated_at": "2026-12-04T22:01:02.108438+00:00",
   "items": [
     {
-      "id": "india-rbi-rate-hike-dec2026",
+      "id": "jobs-report-nov-2026",
       "type": "economia",
-      "title": "India sube las tasas 50 puntos básicos por presión inflacionaria",
-      "summary": "El banco central de India subió su tasa de referencia en 50 puntos básicos, más de lo que esperaba el mercado, ante una inflación minorista que llegó al 6,09% en octubre y que varios economistas esperan que se mantenga elevada hasta mediados de 2027.",
-      "detail": "Cuando un banco central sube las tasas más de lo esperado, manda una señal fuerte de que la inflación está fuera de control. Subir las tasas encarece el crédito para frenar el consumo y la inversión, con el objetivo de bajar los precios. Este tipo de decisiones en economías emergentes grandes como India suelen afectar los flujos de capitales globales, porque los inversores reasignan dinero buscando mejores rendimientos. Es un ejemplo clásico del dilema que enfrentan los bancos centrales: frenar la inflación sin ahogar el crecimiento.",
+      "title": "El mercado laboral de EE.UU. sorprendió con una caída de 6.000 empleos en noviembre",
+      "summary": "El informe de empleo de noviembre mostró una pérdida de 6.000 puestos de trabajo, muy por debajo de las expectativas, aunque la tasa de desempleo bajó levemente. Es uno de los datos más débiles de los últimos tiempos.",
+      "detail": "El informe de nóminas no agrícolas (nonfarm payrolls) es uno de los indicadores más seguidos por la Reserva Federal para decidir si sube o baja las tasas de interés. Un número tan malo como este genera presión para que la Fed sea más cauta con su política monetaria, lo que a su vez puede afectar al dólar y a los mercados de todo el mundo, incluyendo Argentina.",
       "tags": [
-        "banco central",
-        "inflación",
-        "tasas"
+        "empleo",
+        "Fed",
+        "economía EE.UU."
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "published_at": "2026-12-04T15:52:20Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": []
+    },
+    {
+      "id": "ai-stocks-openai-fall",
+      "type": "mercado",
+      "title": "Acciones de IA caen por dudas sobre las finanzas de OpenAI",
+      "summary": "Nvidia, Oracle y otras empresas ligadas a la inteligencia artificial sufrieron fuertes bajas luego de un reporte que indica que OpenAI está por debajo de sus proyecciones internas en una métrica financiera clave.",
+      "detail": "Cuando hay dudas sobre el crecimiento de una empresa tan central como OpenAI, los inversores se preguntan si toda la cadena de proveedores de IA —chips, servidores en la nube, software— va a seguir creciendo al ritmo esperado. Esto muestra cómo las expectativas futuras (no solo los resultados presentes) mueven los precios de las acciones tecnológicas.",
+      "tags": [
+        "inteligencia artificial",
+        "tecnología",
+        "mercados"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "published_at": "2026-12-04T21:30:00Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": [
+        "NVDA",
+        "ORCL"
+      ]
+    },
+    {
+      "id": "nvidia-10q-filing",
+      "type": "empresa",
+      "title": "Nvidia podría no presentar su informe trimestral a tiempo ante la SEC",
+      "summary": "Según reportes, Nvidia podría perder el plazo para presentar su informe financiero 10-Q ante la SEC, lo que hizo caer su acción y aumentó el escrutinio sobre su contabilidad.",
+      "detail": "El 10-Q es el reporte trimestral obligatorio que las empresas que cotizan en bolsa en EE.UU. deben presentar ante la SEC. No cumplir con ese plazo es una señal de alerta para los inversores porque puede indicar problemas internos o contables. Entender este tipo de obligaciones regulatorias es clave para evaluar la transparencia de una empresa.",
+      "tags": [
+        "Nvidia",
+        "regulación",
+        "bolsa"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "published_at": "2026-12-04T21:44:00Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "oecd-growth-forecast",
+      "type": "economia",
+      "title": "La OCDE advierte que los 'amortiguadores' de la economía global se están agotando",
+      "summary": "La OCDE subió su pronóstico de crecimiento global, pero alertó que la inflación, el alto endeudamiento y los riesgos en los mercados financieros —incluyendo una posible caída del sector IA— amenazan la estabilidad económica mundial.",
+      "detail": "La OCDE es uno de los organismos internacionales de referencia para medir la salud de la economía global. Cuando advierte que los 'colchones' económicos están finos, significa que los países tienen menos margen para absorber shocks. Para Argentina, que depende del contexto internacional para financiarse, esto es especialmente relevante.",
+      "tags": [
+        "OCDE",
+        "crecimiento global",
+        "riesgo"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "published_at": "2026-12-04T13:57:27Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": []
+    },
+    {
+      "id": "india-rate-hike",
+      "type": "economia",
+      "title": "El banco central de India subió las tasas 50 puntos básicos ante la suba de la inflación",
+      "summary": "El Banco de la Reserva de India sorprendió con una suba de tasas mayor a la esperada, luego de que la inflación minorista de octubre alcanzara el 6,09%, y se espera que se mantenga elevada hasta mediados de 2027.",
+      "detail": "Cuando un banco central sube las tasas de interés más de lo esperado, busca frenar la inflación encareciendo el crédito. Este tipo de decisiones muestra cómo la inflación obliga a los bancos centrales a actuar aunque eso frene el crecimiento. Es un mecanismo muy familiar para los argentinos, y útil para entender la política monetaria global.",
+      "tags": [
+        "India",
+        "tasas de interés",
+        "inflación"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
@@ -19,147 +92,59 @@
       "tickers": []
     },
     {
-      "id": "us-jobs-report-november-preview",
-      "type": "reunion",
-      "title": "El viernes se publica el informe de empleo de noviembre en EE.UU.",
-      "summary": "Se espera que los empleos no agrícolas de EE.UU. hayan crecido unos 86.000 en noviembre, bastante menos que los 165.000 de octubre. El informe se publica este viernes.",
-      "detail": "El informe mensual de empleo de EE.UU. (nonfarm payrolls) es uno de los datos más importantes para los mercados globales porque la Reserva Federal lo usa para decidir si sube, baja o mantiene las tasas de interés. Un número débil podría reforzar las expectativas de recortes de tasas, lo que suele impulsar los bonos y las acciones. Los mercados emergentes, incluida Argentina, se ven afectados porque las tasas de EE.UU. influyen en el costo del financiamiento global y en el flujo de capitales.",
-      "tags": [
-        "empleo",
-        "Fed",
-        "EE.UU."
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "published_at": "2026-12-03T21:28:10Z",
-      "fecha_evento": "2026-12-05",
-      "tickers": []
-    },
-    {
-      "id": "adp-private-jobs-november",
-      "type": "economia",
-      "title": "El sector privado de EE.UU. creó 76.000 empleos en noviembre",
-      "summary": "El reporte ADP mostró que las empresas privadas sumaron 76.000 empleos en noviembre, en línea con lo esperado por el mercado. Este dato anticipa el informe oficial de empleo que se publica el viernes.",
-      "detail": "El reporte ADP es un adelanto del dato oficial de empleo del gobierno de EE.UU. Cuando el empleo privado crece pero de forma moderada, el mercado interpreta que la economía no está recalentada, lo que puede dar margen a la Fed para bajar tasas. Entender la diferencia entre el dato privado (ADP) y el oficial (nonfarm payrolls) es útil para saber cómo leer los mercados en la semana de publicación de empleo.",
-      "tags": [
-        "empleo",
-        "EE.UU.",
-        "mercado laboral"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "published_at": "2026-12-02T15:25:52Z",
-      "fecha_evento": "2026-12-02",
-      "tickers": []
-    },
-    {
-      "id": "ford-cierre-alemania",
-      "type": "empresa",
-      "title": "Ford cierra su producción de autos en Alemania y toma cargos de hasta USD 2.200 millones",
-      "summary": "Ford anunció que va a terminar con la producción de vehículos en su planta de Colonia, Alemania, lo que afectará unos 2.300 empleos. La planta fabricaba dos modelos eléctricos.",
-      "detail": "Este anuncio muestra las dificultades que enfrentan los fabricantes tradicionales para rentabilizar sus apuestas por los autos eléctricos en Europa. Los \"cargos\" (charges) que toma Ford son pérdidas contables que reconoce por cerrar la operación, lo que impacta sus resultados financieros. Para un inversor, seguir este tipo de noticias ayuda a entender cómo las grandes empresas gestionan la transición energética y las consecuencias en sus balances.",
-      "tags": [
-        "autos eléctricos",
-        "empresa",
-        "Europa"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-      "published_at": "2026-12-01T15:07:46Z",
-      "fecha_evento": "2026-12-01",
-      "tickers": [
-        "F"
-      ]
-    },
-    {
-      "id": "nvidia-sp500-ai-exposure",
+      "id": "treasury-yields-falling",
       "type": "mercado",
-      "title": "El S&P 500 tiene una exposición enorme a la inteligencia artificial",
-      "summary": "Según una estimación citada por MarketWatch, aproximadamente 4 de cada 10 dólares del S&P 500 dependen directamente del boom de la IA. Mientras tanto, Nvidia y su CEO Jensen Huang enfrentan cuestionamientos del Congreso de EE.UU.",
-      "detail": "La alta concentración del índice S&P 500 en empresas relacionadas con IA significa que si el entusiasmo por esa tecnología se enfría, todo el mercado puede caer. Esto es importante para entender el concepto de riesgo de concentración: cuando unos pocos activos dominan un índice, una mala noticia sectorial se convierte en un problema para todos los que invierten en ese índice, incluso a través de ETFs o fondos. Para inversores argentinos que tienen exposición a fondos globales, este riesgo es muy relevante.",
+      "title": "Los rendimientos de los bonos del Tesoro de EE.UU. cayeron, pero no por el mal dato de empleo",
+      "summary": "Los rendimientos de los Treasuries bajaron el viernes, aunque los analistas señalan que la caída se explica más por la debilidad del mercado bursátil que por el flojo informe de empleo.",
+      "detail": "Los rendimientos de los bonos del Tesoro de EE.UU. son la tasa de referencia global: cuando bajan, el costo de financiamiento cae en todo el mundo. Entender qué mueve estos rendimientos —si el empleo, la inflación o el mercado de acciones— es clave para comprender cómo se interconectan los distintos activos financieros.",
       "tags": [
-        "inteligencia artificial",
-        "S&P 500",
-        "Nvidia"
+        "bonos",
+        "tasas",
+        "Fed"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T00:17:00Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": [
-        "NVDA",
-        "SPY"
-      ]
-    },
-    {
-      "id": "anthropic-nasdaq100-inclusion",
-      "type": "mercado",
-      "title": "Anthropic entra al Nasdaq-100 pocas semanas después de su debut bursátil",
-      "summary": "Anthropic, la empresa de inteligencia artificial detrás del asistente Claude, fue incluida de forma acelerada en el Nasdaq-100 apenas semanas después de su salida a bolsa, impulsada por la fuerte suba de su acción.",
-      "detail": "La inclusión en un índice importante como el Nasdaq-100 es un evento financiero relevante porque obliga a todos los fondos y ETFs que replican ese índice a comprar acciones de la empresa, lo que genera demanda adicional y suele impulsar el precio. Es un buen ejemplo de cómo los índices bursátiles funcionan como mecanismos que amplifican el movimiento de ciertas acciones. Para alguien que aprende finanzas, entender cómo funciona la inclusión en índices es clave para interpretar movimientos de precios aparentemente inexplicables.",
-      "tags": [
-        "inteligencia artificial",
-        "Nasdaq",
-        "IPO"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T02:34:00Z",
+      "source_url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "published_at": "2026-12-04T21:07:00Z",
       "fecha_evento": "2026-12-04",
       "tickers": []
     },
     {
-      "id": "youtube-oscars-deal",
+      "id": "oracle-worst-year",
       "type": "empresa",
-      "title": "YouTube pagará USD 415 millones por transmitir los Oscar en un acuerdo multianual",
-      "summary": "YouTube cerró un acuerdo multianual para emitir la ceremonia de los Oscar, pagando un promedio anual menor al que pagaba Disney por los mismos derechos.",
-      "detail": "Este acuerdo muestra cómo las plataformas de streaming y video online están compitiendo con la televisión tradicional por los derechos de eventos en vivo, que son uno de los últimos reductos donde la TV lineal mantenía ventaja. Para entender finanzas de medios, es importante saber que los derechos de transmisión son activos valiosos que generan ingresos por publicidad y suscripciones. El hecho de que YouTube pague menos que Disney sugiere que la academia aceptó un trato diferente, posiblemente por el alcance global de la plataforma.",
+      "title": "Oracle se encamina a su peor año bursátil desde 2001 por temores a su deuda y la crisis de OpenAI",
+      "summary": "Las acciones de Oracle siguen cayendo en medio de dudas sobre el crecimiento de OpenAI y preocupaciones por los niveles de deuda de la compañía, que podrían llevarla a su peor desempeño anual en más de dos décadas.",
+      "detail": "Oracle tiene una deuda elevada y parte de su crecimiento esperado depende de contratos con empresas de IA como OpenAI. Si esas empresas no crecen como se proyectaba, Oracle tiene menos ingresos para cubrir esa deuda. Esto ilustra cómo el riesgo de deuda corporativa y las expectativas de crecimiento están íntimamente ligados en el mercado de acciones.",
       "tags": [
-        "medios",
-        "streaming",
-        "entretenimiento"
+        "Oracle",
+        "deuda",
+        "tecnología"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-      "published_at": "2026-12-03T23:08:47Z",
-      "fecha_evento": "2026-12-03",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+      "published_at": "2026-12-04T20:16:00Z",
+      "fecha_evento": "2026-12-04",
       "tickers": [
-        "GOOGL"
+        "ORCL"
       ]
     },
     {
-      "id": "black-friday-cyber-monday-gasto",
-      "type": "economia",
-      "title": "El gasto en Black Friday y Cyber Monday se mantuvo fuerte pese a la inflación",
-      "summary": "A pesar de las preocupaciones económicas, los consumidores estadounidenses siguieron gastando a niveles altos durante el período promocional de Black Friday y Cyber Monday de este año.",
-      "detail": "El consumo privado es uno de los principales motores de la economía de EE.UU., y datos como el gasto en fechas clave ayudan a anticipar cómo viene el PBI del trimestre. Un consumo fuerte puede complicar los planes de la Fed de bajar tasas, porque muestra que la economía no se enfría. Para un argentino que aprende finanzas, este dato sirve para entender cómo el comportamiento del consumidor en EE.UU. influye en las decisiones de política monetaria global.",
+      "id": "freedom-holding-sec-fraud",
+      "type": "empresa",
+      "title": "La SEC acusó de fraude al CEO de Freedom Holding y la acción se desplomó un 25%",
+      "summary": "El regulador bursátil de EE.UU. presentó cargos por fraude contra el CEO de Freedom Holding Corp., un holding financiero kazajo que cotiza en el Nasdaq, provocando una caída del 25% en su acción.",
+      "detail": "La SEC es el organismo que regula los mercados de valores en EE.UU. y cuando acusa de fraude a una empresa que cotiza en bolsa, los inversores venden rápido porque el riesgo legal puede ser enorme. Este caso muestra la importancia de la supervisión regulatoria y el impacto que tienen las acusaciones formales sobre el precio de las acciones.",
       "tags": [
-        "consumo",
-        "EE.UU.",
-        "inflación"
+        "fraude",
+        "SEC",
+        "regulación"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "published_at": "2026-12-01T18:16:10Z",
-      "fecha_evento": "2026-12-01",
-      "tickers": []
-    },
-    {
-      "id": "australia-gdp-q3-miss",
-      "type": "economia",
-      "title": "Australia creció solo 1,9% anual en el tercer trimestre, el ritmo más bajo en más de un año",
-      "summary": "El PBI de Australia creció 1,9% interanual en el tercer trimestre, por debajo de lo esperado, lo que complica los planes del banco central de seguir subiendo tasas para combatir la inflación.",
-      "detail": "Este dato ilustra el clásico dilema de los bancos centrales: si la economía se frena, subir tasas para controlar la inflación puede empeorar las cosas. Un crecimiento débil reduce los ingresos fiscales y puede aumentar el desempleo. Para quien estudia finanzas, Australia es un ejemplo interesante porque su economía está muy ligada al comercio con China, lo que la hace sensible a cambios en la demanda global de materias primas, algo que también afecta a países como Argentina.",
-      "tags": [
-        "PBI",
-        "banco central",
-        "Australia"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-      "published_at": "2026-12-02T08:28:24Z",
-      "fecha_evento": "2026-12-02",
-      "tickers": []
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+      "published_at": "2026-12-04T21:41:00Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": [
+        "FRHC"
+      ]
     }
   ],
   "ticker": [
@@ -171,39 +156,39 @@
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.665",
-      "valor_num": 1665.0,
-      "delta_pct": 0.0
+      "valor": "$1.660",
+      "valor_num": 1660.0,
+      "delta_pct": -0.3
     },
     {
       "label": "MEP",
-      "valor": "$1.662",
-      "valor_num": 1662.3,
-      "delta_pct": 0.0
+      "valor": "$1.659",
+      "valor_num": 1659.4,
+      "delta_pct": -0.17
     },
     {
       "label": "CCL",
-      "valor": "$1.751",
-      "valor_num": 1750.6,
-      "delta_pct": 0.0
+      "valor": "$1.749",
+      "valor_num": 1749.1,
+      "delta_pct": -0.09
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 51.049",
-      "valor_num": 51049.0,
-      "delta_pct": -2.65
+      "valor": "US$ 48.022",
+      "valor_num": 48022.0,
+      "delta_pct": -10.54
     },
     {
       "label": "S&P 500",
-      "valor": "7.406",
-      "valor_num": 7405.98,
-      "delta_pct": 3.11
+      "valor": "7.297",
+      "valor_num": 7297.07,
+      "delta_pct": -0.01
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.679",
-      "valor_num": 3679.2,
-      "delta_pct": 0.37
+      "valor": "US$ 3.817",
+      "valor_num": 3817.3,
+      "delta_pct": 4.13
     }
   ]
 }
