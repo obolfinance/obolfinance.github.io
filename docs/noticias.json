@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T22:01:02.108438+00:00",
+  "generated_at": "2026-12-05T12:01:09.067106+00:00",
   "items": [
     {
-      "id": "jobs-report-nov-2026",
+      "id": "jobs-noviembre-2026",
       "type": "economia",
-      "title": "El mercado laboral de EE.UU. sorprendió con una caída de 6.000 empleos en noviembre",
-      "summary": "El informe de empleo de noviembre mostró una pérdida de 6.000 puestos de trabajo, muy por debajo de las expectativas, aunque la tasa de desempleo bajó levemente. Es uno de los datos más débiles de los últimos tiempos.",
-      "detail": "El informe de nóminas no agrícolas (nonfarm payrolls) es uno de los indicadores más seguidos por la Reserva Federal para decidir si sube o baja las tasas de interés. Un número tan malo como este genera presión para que la Fed sea más cauta con su política monetaria, lo que a su vez puede afectar al dólar y a los mercados de todo el mundo, incluyendo Argentina.",
+      "title": "El mercado laboral de EE.UU. frenó en seco: solo 6.000 empleos en noviembre",
+      "summary": "El informe de empleo de noviembre sorprendió negativamente con apenas 6.000 puestos nuevos, muy por debajo de las expectativas, aunque la tasa de desempleo bajó levemente.",
+      "detail": "El dato de empleo no agrícola (nonfarm payrolls) es uno de los indicadores más seguidos por la Reserva Federal para decidir si sube o baja las tasas de interés. Un número tan bajo complica el panorama: si el mercado laboral se enfría demasiado, la Fed podría verse presionada a bajar tasas antes de lo previsto, lo que afecta al dólar y a los mercados globales, incluyendo activos argentinos dolarizados.",
       "tags": [
         "empleo",
         "Fed",
-        "economía EE.UU."
+        "EE.UU."
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
@@ -19,54 +19,15 @@
       "tickers": []
     },
     {
-      "id": "ai-stocks-openai-fall",
-      "type": "mercado",
-      "title": "Acciones de IA caen por dudas sobre las finanzas de OpenAI",
-      "summary": "Nvidia, Oracle y otras empresas ligadas a la inteligencia artificial sufrieron fuertes bajas luego de un reporte que indica que OpenAI está por debajo de sus proyecciones internas en una métrica financiera clave.",
-      "detail": "Cuando hay dudas sobre el crecimiento de una empresa tan central como OpenAI, los inversores se preguntan si toda la cadena de proveedores de IA —chips, servidores en la nube, software— va a seguir creciendo al ritmo esperado. Esto muestra cómo las expectativas futuras (no solo los resultados presentes) mueven los precios de las acciones tecnológicas.",
-      "tags": [
-        "inteligencia artificial",
-        "tecnología",
-        "mercados"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T21:30:00Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": [
-        "NVDA",
-        "ORCL"
-      ]
-    },
-    {
-      "id": "nvidia-10q-filing",
-      "type": "empresa",
-      "title": "Nvidia podría no presentar su informe trimestral a tiempo ante la SEC",
-      "summary": "Según reportes, Nvidia podría perder el plazo para presentar su informe financiero 10-Q ante la SEC, lo que hizo caer su acción y aumentó el escrutinio sobre su contabilidad.",
-      "detail": "El 10-Q es el reporte trimestral obligatorio que las empresas que cotizan en bolsa en EE.UU. deben presentar ante la SEC. No cumplir con ese plazo es una señal de alerta para los inversores porque puede indicar problemas internos o contables. Entender este tipo de obligaciones regulatorias es clave para evaluar la transparencia de una empresa.",
-      "tags": [
-        "Nvidia",
-        "regulación",
-        "bolsa"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T21:44:00Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "oecd-growth-forecast",
+      "id": "ocde-crecimiento-global-2026",
       "type": "economia",
-      "title": "La OCDE advierte que los 'amortiguadores' de la economía global se están agotando",
-      "summary": "La OCDE subió su pronóstico de crecimiento global, pero alertó que la inflación, el alto endeudamiento y los riesgos en los mercados financieros —incluyendo una posible caída del sector IA— amenazan la estabilidad económica mundial.",
-      "detail": "La OCDE es uno de los organismos internacionales de referencia para medir la salud de la economía global. Cuando advierte que los 'colchones' económicos están finos, significa que los países tienen menos margen para absorber shocks. Para Argentina, que depende del contexto internacional para financiarse, esto es especialmente relevante.",
+      "title": "La OCDE advierte que los 'amortiguadores' de la economía mundial se están agotando",
+      "summary": "La OCDE subió su pronóstico de crecimiento global, pero alertó que la inflación persistente, el alto endeudamiento y una posible caída en los mercados de IA podrían poner en jaque a la economía mundial.",
+      "detail": "Cuando organismos como la OCDE hablan de 'buffers' o amortiguadores que se adelgazan, se refieren a que los países tienen cada vez menos margen para responder a una crisis: las tasas siguen altas, las deudas son grandes y los mercados financieros están volátiles. Para Argentina, que depende del contexto global para atraer inversiones y financiamiento, un enfriamiento mundial impacta directamente en las condiciones externas.",
       "tags": [
-        "OCDE",
         "crecimiento global",
-        "riesgo"
+        "OCDE",
+        "riesgo financiero"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
@@ -75,15 +36,15 @@
       "tickers": []
     },
     {
-      "id": "india-rate-hike",
+      "id": "india-sube-tasas-2026",
       "type": "economia",
-      "title": "El banco central de India subió las tasas 50 puntos básicos ante la suba de la inflación",
-      "summary": "El Banco de la Reserva de India sorprendió con una suba de tasas mayor a la esperada, luego de que la inflación minorista de octubre alcanzara el 6,09%, y se espera que se mantenga elevada hasta mediados de 2027.",
-      "detail": "Cuando un banco central sube las tasas de interés más de lo esperado, busca frenar la inflación encareciendo el crédito. Este tipo de decisiones muestra cómo la inflación obliga a los bancos centrales a actuar aunque eso frene el crecimiento. Es un mecanismo muy familiar para los argentinos, y útil para entender la política monetaria global.",
+      "title": "India sube las tasas 50 puntos básicos ante el avance de la inflación",
+      "summary": "El banco central de India (RBI) aumentó su tasa de referencia más de lo esperado luego de que la inflación minorista de octubre alcanzó el 6,09%, y se prevé que se mantenga elevada hasta mediados de 2027.",
+      "detail": "Cuando un banco central sube las tasas más de lo que el mercado esperaba, generalmente fortalece su moneda pero frena el crédito y el consumo. Este tipo de decisiones muestra cómo la inflación sigue siendo un problema global, no solo argentino. Además, ilustra el dilema clásico de política monetaria: controlar precios versus sostener el crecimiento económico.",
       "tags": [
-        "India",
-        "tasas de interés",
-        "inflación"
+        "banco central",
+        "inflación",
+        "tasas de interés"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
@@ -92,58 +53,114 @@
       "tickers": []
     },
     {
-      "id": "treasury-yields-falling",
-      "type": "mercado",
-      "title": "Los rendimientos de los bonos del Tesoro de EE.UU. cayeron, pero no por el mal dato de empleo",
-      "summary": "Los rendimientos de los Treasuries bajaron el viernes, aunque los analistas señalan que la caída se explica más por la debilidad del mercado bursátil que por el flojo informe de empleo.",
-      "detail": "Los rendimientos de los bonos del Tesoro de EE.UU. son la tasa de referencia global: cuando bajan, el costo de financiamiento cae en todo el mundo. Entender qué mueve estos rendimientos —si el empleo, la inflación o el mercado de acciones— es clave para comprender cómo se interconectan los distintos activos financieros.",
-      "tags": [
-        "bonos",
-        "tasas",
-        "Fed"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T21:07:00Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": []
-    },
-    {
-      "id": "oracle-worst-year",
+      "id": "nvidia-caida-huang-testimonio",
       "type": "empresa",
-      "title": "Oracle se encamina a su peor año bursátil desde 2001 por temores a su deuda y la crisis de OpenAI",
-      "summary": "Las acciones de Oracle siguen cayendo en medio de dudas sobre el crecimiento de OpenAI y preocupaciones por los niveles de deuda de la compañía, que podrían llevarla a su peor desempeño anual en más de dos décadas.",
-      "detail": "Oracle tiene una deuda elevada y parte de su crecimiento esperado depende de contratos con empresas de IA como OpenAI. Si esas empresas no crecen como se proyectaba, Oracle tiene menos ingresos para cubrir esa deuda. Esto ilustra cómo el riesgo de deuda corporativa y las expectativas de crecimiento están íntimamente ligados en el mercado de acciones.",
+      "title": "Nvidia cayó más del 40% desde su máximo y el CEO Jensen Huang declaró ante el Congreso de EE.UU.",
+      "summary": "Las acciones de Nvidia perdieron más del 40% desde su pico de octubre, en medio de la controversia por el testimonio de su CEO Jensen Huang ante la Cámara de Representantes de EE.UU.",
+      "detail": "Nvidia es una de las empresas más grandes del mundo y su desempeño influye directamente en los índices bursátiles globales como el Nasdaq. Una caída de esta magnitud en una empresa tan pesada arrastra a todo el mercado tecnológico y afecta fondos de inversión que argentinos también pueden tener en su portafolio. Además, el escrutinio regulatorio sobre grandes tecnológicas es un riesgo creciente que los inversores deben seguir de cerca.",
       "tags": [
-        "Oracle",
-        "deuda",
-        "tecnología"
+        "Nvidia",
+        "tecnología",
+        "regulación"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T20:16:00Z",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/nvidia-stock-buy-below-140",
+      "published_at": "2026-12-05T09:46:02Z",
       "fecha_evento": "2026-12-04",
       "tickers": [
-        "ORCL"
+        "NVDA"
       ]
     },
     {
-      "id": "freedom-holding-sec-fraud",
+      "id": "buffett-fallecimiento-berkshire",
       "type": "empresa",
-      "title": "La SEC acusó de fraude al CEO de Freedom Holding y la acción se desplomó un 25%",
-      "summary": "El regulador bursátil de EE.UU. presentó cargos por fraude contra el CEO de Freedom Holding Corp., un holding financiero kazajo que cotiza en el Nasdaq, provocando una caída del 25% en su acción.",
-      "detail": "La SEC es el organismo que regula los mercados de valores en EE.UU. y cuando acusa de fraude a una empresa que cotiza en bolsa, los inversores venden rápido porque el riesgo legal puede ser enorme. Este caso muestra la importancia de la supervisión regulatoria y el impacto que tienen las acusaciones formales sobre el precio de las acciones.",
+      "title": "Murió Warren Buffett y el mundo inversor analiza qué pasa con Berkshire Hathaway",
+      "summary": "Warren Buffett, uno de los inversores más influyentes de la historia y presidente emérito de Berkshire Hathaway, falleció esta semana, generando interrogantes sobre el futuro del conglomerado.",
+      "detail": "Berkshire Hathaway es uno de los conglomerados más grandes del mundo, con participaciones en decenas de empresas. La muerte de Buffett plantea preguntas sobre la continuidad de su estrategia de inversión y si el mercado seguirá confiando en la empresa sin su figura. Para quienes aprenden finanzas, Buffett es una referencia obligada: su filosofía de inversión en valor y largo plazo marcó a generaciones de inversores.",
       "tags": [
-        "fraude",
-        "SEC",
-        "regulación"
+        "Buffett",
+        "Berkshire",
+        "inversión"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T21:41:00Z",
+      "source_url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "published_at": "2026-12-04T23:07:00Z",
       "fecha_evento": "2026-12-04",
       "tickers": [
-        "FRHC"
+        "BRK.A",
+        "BRK.B"
+      ]
+    },
+    {
+      "id": "trading-23-5-nasdaq-nyse",
+      "type": "mercado",
+      "title": "Pronto se podrá operar acciones casi las 24 horas: Nasdaq y NYSE lanzarán sesión nocturna de 23 horas",
+      "summary": "Nasdaq y NYSE Arca anunciaron que agregarán una sesión nocturna para expandir la operatoria bursátil a 23 horas diarias, conocida como trading 23/5.",
+      "detail": "Hoy los mercados de acciones de EE.UU. operan aproximadamente 6,5 horas por día. Extender eso a 23 horas cambia cómo los inversores reaccionan a noticias que llegan fuera del horario habitual, como reportes de ganancias o datos económicos. Para inversores argentinos que operan en el exterior, esto puede significar más oportunidades pero también más volatilidad en horas no convencionales.",
+      "tags": [
+        "bolsa",
+        "horario",
+        "mercado"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "published_at": "2026-12-05T02:02:00Z",
+      "fecha_evento": "2026-12-05",
+      "tickers": []
+    },
+    {
+      "id": "quiebra-banco-eeuu-fdic",
+      "type": "economia",
+      "title": "EE.UU. vivió su mayor quiebra bancaria en dos años",
+      "summary": "Un banco estadounidense colapsó y fue adquirido por otro a través de la FDIC, el organismo que regula y garantiza los depósitos bancarios en EE.UU., marcando la mayor caída bancaria en dos años.",
+      "detail": "Las quiebras bancarias son un indicador de tensión en el sistema financiero. La FDIC actúa como red de seguridad para los depositantes, garantizando sus fondos hasta cierto límite. Aunque el artículo aclara que el caso no representa un problema sistémico, es útil para entender cómo funciona la regulación bancaria en EE.UU. y por qué los mercados siguen de cerca la salud del sector financiero.",
+      "tags": [
+        "banco",
+        "quiebra",
+        "FDIC"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/us-just-experienced-its-largest-bank-failure-2-years-buy-stock-just-purchased-it-out-fdic",
+      "published_at": "2026-12-05T10:50:02Z",
+      "fecha_evento": "2026-12-05",
+      "tickers": []
+    },
+    {
+      "id": "youtube-oscars-deal",
+      "type": "empresa",
+      "title": "YouTube pagará 415 millones de dólares por transmitir los Premios Oscar en un acuerdo multianual",
+      "summary": "YouTube cerró un acuerdo multianual con la Academia de Hollywood para transmitir los Premios Oscar por 415 millones de dólares, pagando un promedio anual menor al que pagaba Disney.",
+      "detail": "Este acuerdo muestra cómo las plataformas de streaming y video online están desplazando a la televisión tradicional en la compra de derechos de contenido premium. Para inversores, es una señal de la estrategia de Alphabet (dueña de YouTube) de competir en el mercado de contenidos en vivo, un segmento que genera publicidad y retención de usuarios. Demuestra además cómo los grandes eventos culturales se están convirtiendo en activos financieros clave.",
+      "tags": [
+        "YouTube",
+        "streaming",
+        "medios"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+      "published_at": "2026-12-03T23:08:47Z",
+      "fecha_evento": "2026-12-03",
+      "tickers": [
+        "GOOGL"
+      ]
+    },
+    {
+      "id": "barrick-ataque-pakistan",
+      "type": "empresa",
+      "title": "Barrick Mining confirmó un ataque armado en su proyecto minero Reko Diq en Pakistán",
+      "summary": "La minera Barrick Mining confirmó que hubo un ataque en su proyecto Reko Diq, ubicado en Pakistán, y que está trabajando con las autoridades locales para responder a la situación.",
+      "detail": "Reko Diq es uno de los proyectos de cobre y oro más grandes del mundo, estratégico para Barrick. Los ataques a infraestructura minera en zonas de conflicto son un riesgo geopolítico concreto que afecta la producción, los costos y el precio de las acciones de las mineras. Para inversores en activos relacionados con metales o mineras, este tipo de eventos muestra la importancia de considerar el riesgo político en las inversiones.",
+      "tags": [
+        "minería",
+        "geopolítica",
+        "riesgo"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/barrick-mining-confirms-attack-pakistans-reko-diq-project",
+      "published_at": "2026-12-05T09:23:53Z",
+      "fecha_evento": "2026-12-05",
+      "tickers": [
+        "ABX"
       ]
     }
   ],
@@ -174,9 +191,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.022",
-      "valor_num": 48022.0,
-      "delta_pct": -10.54
+      "valor": "US$ 43.293",
+      "valor_num": 43293.0,
+      "delta_pct": -15.2
     },
     {
       "label": "S&P 500",
@@ -186,9 +203,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.817",
-      "valor_num": 3817.3,
-      "delta_pct": 4.13
+      "valor": "US$ 3.783",
+      "valor_num": 3783.3,
+      "delta_pct": 3.21
     }
   ]
 }
