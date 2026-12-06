@@ -1,14 +1,31 @@
 {
-  "generated_at": "2026-12-06T12:01:10.314328+00:00",
+  "generated_at": "2026-12-06T22:01:04.742560+00:00",
   "items": [
     {
-      "id": "india-rates-hike-dec2026",
+      "id": "jobs-november-2026",
       "type": "economia",
-      "title": "India subió las tasas de interés más de lo esperado ante la suba de la inflación",
-      "summary": "El banco central de India aumentó su tasa de referencia en 50 puntos básicos, más de lo que el mercado anticipaba, luego de que la inflación minorista de octubre llegara al 6,09%. Varios economistas esperan que la inflación se mantenga elevada hasta mediados de 2027.",
-      "detail": "Cuando un banco central sube las tasas más de lo esperado, suele sorprender a los mercados y generar movimientos bruscos en bonos y monedas. En este caso, el Banco de Reserva de India respondió a una inflación que superó su zona de confort, lo que muestra cómo los precios altos obligan a los bancos centrales a actuar aunque eso frene el crecimiento. Es un mecanismo clave para entender por qué las decisiones de política monetaria importan tanto en economías emergentes como la argentina.",
+      "title": "El mercado laboral de EE.UU. frenó en seco: solo 6.000 empleos en noviembre",
+      "summary": "El informe de empleo de noviembre en EE.UU. sorprendió negativamente con apenas 6.000 puestos nuevos, una caída muy por debajo de lo esperado, aunque la tasa de desempleo bajó levemente.",
+      "detail": "El dato de empleo es uno de los indicadores más seguidos por la Reserva Federal para decidir si sube o baja las tasas de interés. Un número tan bajo genera dudas sobre la salud de la economía y complica el panorama para la Fed: si la economía se enfría demasiado, podría presionar a bajar tasas, pero si la inflación sigue alta, no tiene margen para hacerlo. Este tipo de sorpresas negativas suelen mover los mercados globales.",
       "tags": [
-        "tasas de interés",
+        "empleo",
+        "Fed",
+        "economía EE.UU."
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "published_at": "2026-12-04T15:52:20Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": []
+    },
+    {
+      "id": "india-rates-hike-2026",
+      "type": "economia",
+      "title": "India subió las tasas de interés más de lo esperado por la inflación",
+      "summary": "El banco central de India subió las tasas en 50 puntos básicos, más de lo que anticipaba el mercado, ante una inflación que llegó al 6,09% en octubre y se espera que siga alta hasta mediados de 2027.",
+      "detail": "Cuando un banco central sube las tasas de interés, encarece el crédito para frenar la inflación. Que la suba sea mayor a la esperada muestra que las autoridades están priorizando controlar los precios aunque eso frene el crecimiento. Esto es relevante para aprender finanzas porque ilustra el dilema clásico de la política monetaria: estabilidad de precios versus crecimiento económico.",
+      "tags": [
+        "tasas",
         "inflación",
         "banco central"
       ],
@@ -19,32 +36,15 @@
       "tickers": []
     },
     {
-      "id": "jobs-report-nov2026-resultado",
+      "id": "oecd-growth-forecast-2026",
       "type": "economia",
-      "title": "El mercado laboral de EE.UU. se frenó en seco: solo 6.000 empleos nuevos en noviembre",
-      "summary": "El informe de empleo de noviembre en Estados Unidos mostró una caída 'sorprendente' de apenas 6.000 puestos de trabajo nuevos, muy por debajo de lo esperado, aunque la tasa de desempleo bajó levemente. El dato complica el panorama para la Reserva Federal.",
-      "detail": "El informe de nóminas no agrícolas (nonfarm payrolls) es uno de los datos más importantes para los mercados globales porque la Fed lo usa para decidir si sube, baja o mantiene las tasas de interés. Un número tan bajo genera incertidumbre: puede indicar que la economía se está desacelerando más rápido de lo previsto, lo que presiona a la Fed a considerar recortes de tasas. Eso tiene impacto directo en el dólar, los bonos y los mercados de todo el mundo, incluida Argentina.",
-      "tags": [
-        "empleo",
-        "Reserva Federal",
-        "EE.UU."
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "published_at": "2026-12-04T15:52:20Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": []
-    },
-    {
-      "id": "oecd-crecimiento-global-dic2026",
-      "type": "economia",
-      "title": "La OCDE advierte que una caída de las acciones de IA podría frenar el crecimiento mundial",
-      "summary": "La OCDE mejoró su pronóstico de crecimiento global, pero alertó que la inflación persistente, el alto endeudamiento y una posible caída en los mercados financieros vinculada a la IA podrían erosionar los márgenes de seguridad de la economía mundial.",
-      "detail": "La OCDE es una organización que agrupa a las principales economías del mundo y sus pronósticos son referencia para inversores y gobiernos. Que advierta sobre el riesgo de un sell-off en acciones de IA es relevante porque esas empresas concentran una parte enorme de la valuación de los mercados globales; si caen, arrastran carteras de inversión en todo el mundo. Para alguien aprendiendo finanzas, esto ilustra cómo la concentración del mercado en pocos sectores genera vulnerabilidad sistémica.",
+      "title": "La OCDE subió su pronóstico de crecimiento global pero advierte sobre riesgos de una caída en el mercado de IA",
+      "summary": "La OCDE mejoró su previsión de crecimiento mundial, pero alertó que la inflación persistente, la deuda alta y una posible corrección brusca en el mercado de IA podrían debilitar la economía global.",
+      "detail": "La OCDE es una organización internacional que reúne a las economías más desarrolladas y sus pronósticos son muy seguidos por inversores y gobiernos. El concepto de 'buffers' o colchones económicos hace referencia a los márgenes que tienen los países para responder a shocks: si la deuda es alta y la inflación no baja, esos márgenes se achican. El riesgo de una caída en activos de IA es relevante porque ese sector tiene un peso enorme en los mercados bursátiles globales.",
       "tags": [
         "crecimiento global",
-        "IA",
-        "riesgo financiero"
+        "OCDE",
+        "IA"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
@@ -53,73 +53,49 @@
       "tickers": []
     },
     {
-      "id": "sp500-peor-noviembre-2008",
+      "id": "ai-labor-market-2026",
+      "type": "economia",
+      "title": "La IA transforma el mercado laboral sin destruir empleos masivamente (por ahora)",
+      "summary": "Según datos recientes, la inteligencia artificial no eliminó empleos en masa en EE.UU., pero sí está cambiando la forma en que se contrata, se busca trabajo y se distribuyen las tareas dentro de las empresas.",
+      "detail": "Entender el impacto de la IA en el empleo es clave para las finanzas porque afecta la productividad, los salarios y la inflación, variables que los bancos centrales usan para tomar decisiones sobre tasas de interés. Que el cambio sea gradual y no catastrófico tiene implicancias distintas para los mercados que un shock repentino de desempleo.",
+      "tags": [
+        "inteligencia artificial",
+        "empleo",
+        "productividad"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "published_at": "2026-12-06T15:06:45Z",
+      "fecha_evento": "2026-12-05",
+      "tickers": []
+    },
+    {
+      "id": "stocks-ai-fed-2026",
       "type": "mercado",
-      "title": "El S&P 500 tuvo su peor noviembre desde 2008 y cayó en zona de corrección",
-      "summary": "El índice S&P 500 cayó un 3,1% en noviembre, su peor performance para ese mes desde la crisis financiera de 2008, y junto al Nasdaq ingresó en territorio de corrección. Varios eventos sacudieron al mercado durante el mes.",
-      "detail": "Una 'corrección' en jerga financiera significa que un índice cayó más del 10% desde su máximo reciente. Que el S&P 500 y el Nasdaq hayan entrado en ese territorio en noviembre es una señal de que los inversores están vendiendo activos de riesgo, algo que suele impactar también en mercados emergentes y en el precio de activos como bonos argentinos. Entender qué es una corrección y cómo difiere de un mercado bajista es fundamental para no entrar en pánico ante caídas normales del mercado.",
+      "title": "Las bolsas enfrentan dos presiones: dudas sobre la IA y la próxima decisión de la Fed",
+      "summary": "Los mercados bursátiles lidian con incertidumbre sobre el rol de la IA en la economía y esperan la próxima decisión de la Reserva Federal sobre tasas de interés, dos factores que pueden mover fuerte los precios.",
+      "detail": "La IA tiene un peso muy grande en las valuaciones del mercado, especialmente en empresas tecnológicas; cualquier duda sobre su impacto real en productividad o ganancias puede generar ventas. Al mismo tiempo, la Fed observa datos como el empleo y la inflación para decidir si baja tasas, lo que afecta directamente el atractivo de las acciones frente a otros activos. Seguir estos dos factores en simultáneo es un buen ejercicio para entender cómo se mueven los mercados.",
       "tags": [
-        "S&P 500",
-        "corrección",
-        "mercados"
+        "bolsa",
+        "Fed",
+        "inteligencia artificial"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/stocks-just-had-their-worst-november-2008-heres-what-history-says-happens-december",
-      "published_at": "2026-12-06T11:12:02Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": [
-        "SPY",
-        "QQQ"
-      ]
-    },
-    {
-      "id": "shopify-black-friday-2026",
-      "type": "empresa",
-      "title": "Los comerciantes de Shopify vendieron u$s 18.100 millones en el fin de semana de Black Friday",
-      "summary": "Shopify registró un récord de ventas entre sus comerciantes durante el fin de semana de Black Friday, lo que muestra que su base de clientes sigue creciendo.",
-      "detail": "El volumen de ventas de los comerciantes que usan la plataforma es un indicador clave de la salud del negocio de Shopify: la empresa cobra comisiones y suscripciones sobre esas transacciones, así que más ventas implican más ingresos. Para un inversor en formación, este tipo de dato ayuda a entender cómo evaluar empresas de tecnología que dependen del crecimiento de su ecosistema, no solo de sus ventas directas.",
-      "tags": [
-        "Shopify",
-        "e-commerce",
-        "resultados"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/shopify-merchants-sold-181-billion-over-black-friday-weekend-heres-why-matters-investors",
-      "published_at": "2026-12-06T10:35:02Z",
-      "fecha_evento": "2026-11-30",
-      "tickers": [
-        "SHOP"
-      ]
-    },
-    {
-      "id": "buffett-fallecimiento-berkshire",
-      "type": "empresa",
-      "title": "Murió Warren Buffett a los 96 años: qué pasa ahora con Berkshire Hathaway",
-      "summary": "Falleció Warren Buffett, uno de los inversores más influyentes de la historia, conocido como el 'Oráculo de Omaha'. Su conglomerado Berkshire Hathaway, que transformó de una textilera en quiebra en una de las empresas más grandes del mundo, enfrenta ahora su etapa de transición.",
-      "detail": "La muerte de Buffett es un hito histórico en el mundo financiero. Berkshire Hathaway es un caso de estudio clásico sobre inversión en valor (value investing): comprar empresas sólidas a buen precio y mantenerlas a largo plazo. Para alguien aprendiendo finanzas, esta noticia abre la puerta a estudiar su legado y entender cómo la sucesión de liderazgo puede afectar el precio de una acción y la confianza de los inversores.",
-      "tags": [
-        "Berkshire Hathaway",
-        "Buffett",
-        "inversión en valor"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/warren-buffett-died-age-96-here-are-5-oracle-omahas-best-investments-berkshire-hathaway",
-      "published_at": "2026-12-06T11:20:02Z",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "published_at": "2026-12-06T14:00:00Z",
       "fecha_evento": "2026-12-06",
-      "tickers": [
-        "BRK.B"
-      ]
+      "tickers": []
     },
     {
       "id": "youtube-oscars-deal-2026",
       "type": "empresa",
-      "title": "YouTube pagará u$s 415 millones para transmitir los Premios Oscar en un acuerdo multianual",
-      "summary": "YouTube cerró un acuerdo multianual con la Academia de Artes y Ciencias Cinematográficas para emitir los Oscar, pagando un promedio anual menor al que abonaba Disney actualmente.",
-      "detail": "Este acuerdo muestra cómo las plataformas de streaming y video online compiten cada vez más por los derechos de eventos en vivo, que hasta hace poco eran territorio exclusivo de la TV tradicional. Para YouTube (propiedad de Alphabet), asegurarse contenido exclusivo de alto perfil es una forma de atraer suscriptores y anunciantes. Es un buen ejemplo de cómo los activos intangibles —como derechos de transmisión— se convierten en valor de negocio para las empresas de tecnología.",
+      "title": "YouTube pagará 415 millones de dólares por transmitir los Premios Oscar en un acuerdo multianual",
+      "summary": "YouTube cerró un acuerdo multianual para transmitir los Premios Oscar, pagando a la Academia un promedio anual menor al que pagaba Disney hasta ahora.",
+      "detail": "Este tipo de acuerdos de derechos de transmisión son importantes para entender cómo las grandes plataformas tecnológicas compiten con los medios tradicionales por audiencias y publicidad. Que YouTube pague menos que Disney puede indicar que el valor percibido del evento bajó, o que la Academia aceptó condiciones menores a cambio de llegar a la audiencia digital de YouTube. También ilustra el avance de las plataformas de streaming sobre la TV abierta.",
       "tags": [
         "YouTube",
         "medios",
-        "Alphabet"
+        "streaming"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
@@ -130,20 +106,39 @@
       ]
     },
     {
-      "id": "gobierno-shutdown-riesgo-dic2026",
-      "type": "economia",
-      "title": "Un posible cierre del gobierno de EE.UU. amenaza los planes de viaje navideños",
-      "summary": "Más de la mitad de los estadounidenses con planes de viaje para las fiestas dijeron que los cambiarían o cancelarían si el gobierno federal cierra sus operaciones, según una encuesta de Morning Consult.",
-      "detail": "Un 'government shutdown' ocurre cuando el Congreso no aprueba el presupuesto y el gobierno federal deja de pagar a empleados públicos y detiene servicios no esenciales. Para los mercados, es una señal de incertidumbre política que puede generar volatilidad; además, afecta datos económicos clave como el empleo federal. Es un concepto importante para entender cómo las decisiones políticas en EE.UU. tienen consecuencias económicas directas e indirectas a nivel global.",
+      "id": "crypto-sentiment-low-2026",
+      "type": "mercado",
+      "title": "El sentimiento cripto cayó a su nivel más bajo histórico, pero algunos ven oportunidad",
+      "summary": "El índice de sentimiento del mercado cripto pasó de máxima codicia a miedo récord en apenas tres meses, lo que algunos inversores interpretan como una señal de posible rebote para Bitcoin.",
+      "detail": "El 'sentimiento de mercado' mide si los inversores están en modo euforia o pánico. En finanzas existe el concepto contrarian: cuando todos tienen miedo extremo, puede ser una señal de que el activo está sobrevendido y podría rebotar. Sin embargo, esto no es una garantía y el miedo extremo también puede anteceder caídas adicionales, por eso es importante entender el concepto sin tomarlo como receta.",
       "tags": [
-        "gobierno EE.UU.",
-        "riesgo político",
-        "economía"
+        "cripto",
+        "Bitcoin",
+        "sentimiento"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-      "published_at": "2026-12-04T19:44:58Z",
-      "fecha_evento": "2026-12-04",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/crypto-sentiment-just-hit-record-low-why-could-be-good-news-bitcoin-investors",
+      "published_at": "2026-12-06T21:28:26Z",
+      "fecha_evento": "2026-12-06",
+      "tickers": [
+        "BTC"
+      ]
+    },
+    {
+      "id": "overnight-trading-2026",
+      "type": "mercado",
+      "title": "Las bolsas de EE.UU. avanzan hacia el trading de casi 24 horas",
+      "summary": "El mercado bursátil estadounidense se acerca a una operatoria de 23 horas diarias, una tendencia que ya tiene implicancias concretas para los inversores individuales.",
+      "detail": "La extensión horaria del mercado cambia la dinámica de precios: las noticias que salen fuera del horario tradicional ahora pueden mover las acciones antes de que la mayoría de los inversores reaccione. Para alguien que está aprendiendo finanzas, esto implica que el precio de apertura ya no siempre refleja solo lo que pasó durante el día anterior, sino también movimientos nocturnos. Es un cambio estructural relevante para entender cómo funciona hoy el mercado.",
+      "tags": [
+        "mercado",
+        "trading",
+        "horarios"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "published_at": "2026-12-06T17:32:00Z",
+      "fecha_evento": "2026-12-06",
       "tickers": []
     }
   ],
@@ -174,9 +169,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 44.996",
-      "valor_num": 44996.0,
-      "delta_pct": 3.76
+      "valor": "US$ 46.507",
+      "valor_num": 46507.0,
+      "delta_pct": 6.64
     },
     {
       "label": "S&P 500",
