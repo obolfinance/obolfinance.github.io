@@ -1,15 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:01:09.067106+00:00",
+  "generated_at": "2026-12-06T12:01:10.314328+00:00",
   "items": [
     {
-      "id": "jobs-noviembre-2026",
+      "id": "india-rates-hike-dec2026",
       "type": "economia",
-      "title": "El mercado laboral de EE.UU. frenó en seco: solo 6.000 empleos en noviembre",
-      "summary": "El informe de empleo de noviembre sorprendió negativamente con apenas 6.000 puestos nuevos, muy por debajo de las expectativas, aunque la tasa de desempleo bajó levemente.",
-      "detail": "El dato de empleo no agrícola (nonfarm payrolls) es uno de los indicadores más seguidos por la Reserva Federal para decidir si sube o baja las tasas de interés. Un número tan bajo complica el panorama: si el mercado laboral se enfría demasiado, la Fed podría verse presionada a bajar tasas antes de lo previsto, lo que afecta al dólar y a los mercados globales, incluyendo activos argentinos dolarizados.",
+      "title": "India subió las tasas de interés más de lo esperado ante la suba de la inflación",
+      "summary": "El banco central de India aumentó su tasa de referencia en 50 puntos básicos, más de lo que el mercado anticipaba, luego de que la inflación minorista de octubre llegara al 6,09%. Varios economistas esperan que la inflación se mantenga elevada hasta mediados de 2027.",
+      "detail": "Cuando un banco central sube las tasas más de lo esperado, suele sorprender a los mercados y generar movimientos bruscos en bonos y monedas. En este caso, el Banco de Reserva de India respondió a una inflación que superó su zona de confort, lo que muestra cómo los precios altos obligan a los bancos centrales a actuar aunque eso frene el crecimiento. Es un mecanismo clave para entender por qué las decisiones de política monetaria importan tanto en economías emergentes como la argentina.",
+      "tags": [
+        "tasas de interés",
+        "inflación",
+        "banco central"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "published_at": "2026-12-04T06:03:37Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": []
+    },
+    {
+      "id": "jobs-report-nov2026-resultado",
+      "type": "economia",
+      "title": "El mercado laboral de EE.UU. se frenó en seco: solo 6.000 empleos nuevos en noviembre",
+      "summary": "El informe de empleo de noviembre en Estados Unidos mostró una caída 'sorprendente' de apenas 6.000 puestos de trabajo nuevos, muy por debajo de lo esperado, aunque la tasa de desempleo bajó levemente. El dato complica el panorama para la Reserva Federal.",
+      "detail": "El informe de nóminas no agrícolas (nonfarm payrolls) es uno de los datos más importantes para los mercados globales porque la Fed lo usa para decidir si sube, baja o mantiene las tasas de interés. Un número tan bajo genera incertidumbre: puede indicar que la economía se está desacelerando más rápido de lo previsto, lo que presiona a la Fed a considerar recortes de tasas. Eso tiene impacto directo en el dólar, los bonos y los mercados de todo el mundo, incluida Argentina.",
       "tags": [
         "empleo",
-        "Fed",
+        "Reserva Federal",
         "EE.UU."
       ],
       "source_name": "CNBC",
@@ -19,14 +36,14 @@
       "tickers": []
     },
     {
-      "id": "ocde-crecimiento-global-2026",
+      "id": "oecd-crecimiento-global-dic2026",
       "type": "economia",
-      "title": "La OCDE advierte que los 'amortiguadores' de la economía mundial se están agotando",
-      "summary": "La OCDE subió su pronóstico de crecimiento global, pero alertó que la inflación persistente, el alto endeudamiento y una posible caída en los mercados de IA podrían poner en jaque a la economía mundial.",
-      "detail": "Cuando organismos como la OCDE hablan de 'buffers' o amortiguadores que se adelgazan, se refieren a que los países tienen cada vez menos margen para responder a una crisis: las tasas siguen altas, las deudas son grandes y los mercados financieros están volátiles. Para Argentina, que depende del contexto global para atraer inversiones y financiamiento, un enfriamiento mundial impacta directamente en las condiciones externas.",
+      "title": "La OCDE advierte que una caída de las acciones de IA podría frenar el crecimiento mundial",
+      "summary": "La OCDE mejoró su pronóstico de crecimiento global, pero alertó que la inflación persistente, el alto endeudamiento y una posible caída en los mercados financieros vinculada a la IA podrían erosionar los márgenes de seguridad de la economía mundial.",
+      "detail": "La OCDE es una organización que agrupa a las principales economías del mundo y sus pronósticos son referencia para inversores y gobiernos. Que advierta sobre el riesgo de un sell-off en acciones de IA es relevante porque esas empresas concentran una parte enorme de la valuación de los mercados globales; si caen, arrastran carteras de inversión en todo el mundo. Para alguien aprendiendo finanzas, esto ilustra cómo la concentración del mercado en pocos sectores genera vulnerabilidad sistémica.",
       "tags": [
         "crecimiento global",
-        "OCDE",
+        "IA",
         "riesgo financiero"
       ],
       "source_name": "CNBC",
@@ -36,105 +53,73 @@
       "tickers": []
     },
     {
-      "id": "india-sube-tasas-2026",
-      "type": "economia",
-      "title": "India sube las tasas 50 puntos básicos ante el avance de la inflación",
-      "summary": "El banco central de India (RBI) aumentó su tasa de referencia más de lo esperado luego de que la inflación minorista de octubre alcanzó el 6,09%, y se prevé que se mantenga elevada hasta mediados de 2027.",
-      "detail": "Cuando un banco central sube las tasas más de lo que el mercado esperaba, generalmente fortalece su moneda pero frena el crédito y el consumo. Este tipo de decisiones muestra cómo la inflación sigue siendo un problema global, no solo argentino. Además, ilustra el dilema clásico de política monetaria: controlar precios versus sostener el crecimiento económico.",
+      "id": "sp500-peor-noviembre-2008",
+      "type": "mercado",
+      "title": "El S&P 500 tuvo su peor noviembre desde 2008 y cayó en zona de corrección",
+      "summary": "El índice S&P 500 cayó un 3,1% en noviembre, su peor performance para ese mes desde la crisis financiera de 2008, y junto al Nasdaq ingresó en territorio de corrección. Varios eventos sacudieron al mercado durante el mes.",
+      "detail": "Una 'corrección' en jerga financiera significa que un índice cayó más del 10% desde su máximo reciente. Que el S&P 500 y el Nasdaq hayan entrado en ese territorio en noviembre es una señal de que los inversores están vendiendo activos de riesgo, algo que suele impactar también en mercados emergentes y en el precio de activos como bonos argentinos. Entender qué es una corrección y cómo difiere de un mercado bajista es fundamental para no entrar en pánico ante caídas normales del mercado.",
       "tags": [
-        "banco central",
-        "inflación",
-        "tasas de interés"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "published_at": "2026-12-04T06:03:37Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": []
-    },
-    {
-      "id": "nvidia-caida-huang-testimonio",
-      "type": "empresa",
-      "title": "Nvidia cayó más del 40% desde su máximo y el CEO Jensen Huang declaró ante el Congreso de EE.UU.",
-      "summary": "Las acciones de Nvidia perdieron más del 40% desde su pico de octubre, en medio de la controversia por el testimonio de su CEO Jensen Huang ante la Cámara de Representantes de EE.UU.",
-      "detail": "Nvidia es una de las empresas más grandes del mundo y su desempeño influye directamente en los índices bursátiles globales como el Nasdaq. Una caída de esta magnitud en una empresa tan pesada arrastra a todo el mercado tecnológico y afecta fondos de inversión que argentinos también pueden tener en su portafolio. Además, el escrutinio regulatorio sobre grandes tecnológicas es un riesgo creciente que los inversores deben seguir de cerca.",
-      "tags": [
-        "Nvidia",
-        "tecnología",
-        "regulación"
+        "S&P 500",
+        "corrección",
+        "mercados"
       ],
       "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/nvidia-stock-buy-below-140",
-      "published_at": "2026-12-05T09:46:02Z",
-      "fecha_evento": "2026-12-04",
+      "source_url": "https://www.nasdaq.com/articles/stocks-just-had-their-worst-november-2008-heres-what-history-says-happens-december",
+      "published_at": "2026-12-06T11:12:02Z",
+      "fecha_evento": "2026-11-30",
       "tickers": [
-        "NVDA"
+        "SPY",
+        "QQQ"
+      ]
+    },
+    {
+      "id": "shopify-black-friday-2026",
+      "type": "empresa",
+      "title": "Los comerciantes de Shopify vendieron u$s 18.100 millones en el fin de semana de Black Friday",
+      "summary": "Shopify registró un récord de ventas entre sus comerciantes durante el fin de semana de Black Friday, lo que muestra que su base de clientes sigue creciendo.",
+      "detail": "El volumen de ventas de los comerciantes que usan la plataforma es un indicador clave de la salud del negocio de Shopify: la empresa cobra comisiones y suscripciones sobre esas transacciones, así que más ventas implican más ingresos. Para un inversor en formación, este tipo de dato ayuda a entender cómo evaluar empresas de tecnología que dependen del crecimiento de su ecosistema, no solo de sus ventas directas.",
+      "tags": [
+        "Shopify",
+        "e-commerce",
+        "resultados"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/shopify-merchants-sold-181-billion-over-black-friday-weekend-heres-why-matters-investors",
+      "published_at": "2026-12-06T10:35:02Z",
+      "fecha_evento": "2026-11-30",
+      "tickers": [
+        "SHOP"
       ]
     },
     {
       "id": "buffett-fallecimiento-berkshire",
       "type": "empresa",
-      "title": "Murió Warren Buffett y el mundo inversor analiza qué pasa con Berkshire Hathaway",
-      "summary": "Warren Buffett, uno de los inversores más influyentes de la historia y presidente emérito de Berkshire Hathaway, falleció esta semana, generando interrogantes sobre el futuro del conglomerado.",
-      "detail": "Berkshire Hathaway es uno de los conglomerados más grandes del mundo, con participaciones en decenas de empresas. La muerte de Buffett plantea preguntas sobre la continuidad de su estrategia de inversión y si el mercado seguirá confiando en la empresa sin su figura. Para quienes aprenden finanzas, Buffett es una referencia obligada: su filosofía de inversión en valor y largo plazo marcó a generaciones de inversores.",
+      "title": "Murió Warren Buffett a los 96 años: qué pasa ahora con Berkshire Hathaway",
+      "summary": "Falleció Warren Buffett, uno de los inversores más influyentes de la historia, conocido como el 'Oráculo de Omaha'. Su conglomerado Berkshire Hathaway, que transformó de una textilera en quiebra en una de las empresas más grandes del mundo, enfrenta ahora su etapa de transición.",
+      "detail": "La muerte de Buffett es un hito histórico en el mundo financiero. Berkshire Hathaway es un caso de estudio clásico sobre inversión en valor (value investing): comprar empresas sólidas a buen precio y mantenerlas a largo plazo. Para alguien aprendiendo finanzas, esta noticia abre la puerta a estudiar su legado y entender cómo la sucesión de liderazgo puede afectar el precio de una acción y la confianza de los inversores.",
       "tags": [
+        "Berkshire Hathaway",
         "Buffett",
-        "Berkshire",
-        "inversión"
+        "inversión en valor"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "published_at": "2026-12-04T23:07:00Z",
-      "fecha_evento": "2026-12-04",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/warren-buffett-died-age-96-here-are-5-oracle-omahas-best-investments-berkshire-hathaway",
+      "published_at": "2026-12-06T11:20:02Z",
+      "fecha_evento": "2026-12-06",
       "tickers": [
-        "BRK.A",
         "BRK.B"
       ]
     },
     {
-      "id": "trading-23-5-nasdaq-nyse",
-      "type": "mercado",
-      "title": "Pronto se podrá operar acciones casi las 24 horas: Nasdaq y NYSE lanzarán sesión nocturna de 23 horas",
-      "summary": "Nasdaq y NYSE Arca anunciaron que agregarán una sesión nocturna para expandir la operatoria bursátil a 23 horas diarias, conocida como trading 23/5.",
-      "detail": "Hoy los mercados de acciones de EE.UU. operan aproximadamente 6,5 horas por día. Extender eso a 23 horas cambia cómo los inversores reaccionan a noticias que llegan fuera del horario habitual, como reportes de ganancias o datos económicos. Para inversores argentinos que operan en el exterior, esto puede significar más oportunidades pero también más volatilidad en horas no convencionales.",
-      "tags": [
-        "bolsa",
-        "horario",
-        "mercado"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-      "published_at": "2026-12-05T02:02:00Z",
-      "fecha_evento": "2026-12-05",
-      "tickers": []
-    },
-    {
-      "id": "quiebra-banco-eeuu-fdic",
-      "type": "economia",
-      "title": "EE.UU. vivió su mayor quiebra bancaria en dos años",
-      "summary": "Un banco estadounidense colapsó y fue adquirido por otro a través de la FDIC, el organismo que regula y garantiza los depósitos bancarios en EE.UU., marcando la mayor caída bancaria en dos años.",
-      "detail": "Las quiebras bancarias son un indicador de tensión en el sistema financiero. La FDIC actúa como red de seguridad para los depositantes, garantizando sus fondos hasta cierto límite. Aunque el artículo aclara que el caso no representa un problema sistémico, es útil para entender cómo funciona la regulación bancaria en EE.UU. y por qué los mercados siguen de cerca la salud del sector financiero.",
-      "tags": [
-        "banco",
-        "quiebra",
-        "FDIC"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/us-just-experienced-its-largest-bank-failure-2-years-buy-stock-just-purchased-it-out-fdic",
-      "published_at": "2026-12-05T10:50:02Z",
-      "fecha_evento": "2026-12-05",
-      "tickers": []
-    },
-    {
-      "id": "youtube-oscars-deal",
+      "id": "youtube-oscars-deal-2026",
       "type": "empresa",
-      "title": "YouTube pagará 415 millones de dólares por transmitir los Premios Oscar en un acuerdo multianual",
-      "summary": "YouTube cerró un acuerdo multianual con la Academia de Hollywood para transmitir los Premios Oscar por 415 millones de dólares, pagando un promedio anual menor al que pagaba Disney.",
-      "detail": "Este acuerdo muestra cómo las plataformas de streaming y video online están desplazando a la televisión tradicional en la compra de derechos de contenido premium. Para inversores, es una señal de la estrategia de Alphabet (dueña de YouTube) de competir en el mercado de contenidos en vivo, un segmento que genera publicidad y retención de usuarios. Demuestra además cómo los grandes eventos culturales se están convirtiendo en activos financieros clave.",
+      "title": "YouTube pagará u$s 415 millones para transmitir los Premios Oscar en un acuerdo multianual",
+      "summary": "YouTube cerró un acuerdo multianual con la Academia de Artes y Ciencias Cinematográficas para emitir los Oscar, pagando un promedio anual menor al que abonaba Disney actualmente.",
+      "detail": "Este acuerdo muestra cómo las plataformas de streaming y video online compiten cada vez más por los derechos de eventos en vivo, que hasta hace poco eran territorio exclusivo de la TV tradicional. Para YouTube (propiedad de Alphabet), asegurarse contenido exclusivo de alto perfil es una forma de atraer suscriptores y anunciantes. Es un buen ejemplo de cómo los activos intangibles —como derechos de transmisión— se convierten en valor de negocio para las empresas de tecnología.",
       "tags": [
         "YouTube",
-        "streaming",
-        "medios"
+        "medios",
+        "Alphabet"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
@@ -145,23 +130,21 @@
       ]
     },
     {
-      "id": "barrick-ataque-pakistan",
-      "type": "empresa",
-      "title": "Barrick Mining confirmó un ataque armado en su proyecto minero Reko Diq en Pakistán",
-      "summary": "La minera Barrick Mining confirmó que hubo un ataque en su proyecto Reko Diq, ubicado en Pakistán, y que está trabajando con las autoridades locales para responder a la situación.",
-      "detail": "Reko Diq es uno de los proyectos de cobre y oro más grandes del mundo, estratégico para Barrick. Los ataques a infraestructura minera en zonas de conflicto son un riesgo geopolítico concreto que afecta la producción, los costos y el precio de las acciones de las mineras. Para inversores en activos relacionados con metales o mineras, este tipo de eventos muestra la importancia de considerar el riesgo político en las inversiones.",
+      "id": "gobierno-shutdown-riesgo-dic2026",
+      "type": "economia",
+      "title": "Un posible cierre del gobierno de EE.UU. amenaza los planes de viaje navideños",
+      "summary": "Más de la mitad de los estadounidenses con planes de viaje para las fiestas dijeron que los cambiarían o cancelarían si el gobierno federal cierra sus operaciones, según una encuesta de Morning Consult.",
+      "detail": "Un 'government shutdown' ocurre cuando el Congreso no aprueba el presupuesto y el gobierno federal deja de pagar a empleados públicos y detiene servicios no esenciales. Para los mercados, es una señal de incertidumbre política que puede generar volatilidad; además, afecta datos económicos clave como el empleo federal. Es un concepto importante para entender cómo las decisiones políticas en EE.UU. tienen consecuencias económicas directas e indirectas a nivel global.",
       "tags": [
-        "minería",
-        "geopolítica",
-        "riesgo"
+        "gobierno EE.UU.",
+        "riesgo político",
+        "economía"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/barrick-mining-confirms-attack-pakistans-reko-diq-project",
-      "published_at": "2026-12-05T09:23:53Z",
-      "fecha_evento": "2026-12-05",
-      "tickers": [
-        "ABX"
-      ]
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "published_at": "2026-12-04T19:44:58Z",
+      "fecha_evento": "2026-12-04",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -175,25 +158,25 @@
       "label": "DÓLAR BLUE",
       "valor": "$1.660",
       "valor_num": 1660.0,
-      "delta_pct": -0.3
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.659",
       "valor_num": 1659.4,
-      "delta_pct": -0.17
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.749",
       "valor_num": 1749.1,
-      "delta_pct": -0.09
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 43.293",
-      "valor_num": 43293.0,
-      "delta_pct": -15.2
+      "valor": "US$ 44.996",
+      "valor_num": 44996.0,
+      "delta_pct": 3.76
     },
     {
       "label": "S&P 500",
@@ -205,7 +188,7 @@
       "label": "ORO (ONZA)",
       "valor": "US$ 3.783",
       "valor_num": 3783.3,
-      "delta_pct": 3.21
+      "delta_pct": 4.29
     }
   ]
 }
