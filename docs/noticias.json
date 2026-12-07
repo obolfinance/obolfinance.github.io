@@ -1,50 +1,16 @@
 {
-  "generated_at": "2026-12-07T12:01:07.143664+00:00",
+  "generated_at": "2026-12-07T22:01:02.276771+00:00",
   "items": [
     {
-      "id": "jobs-november-2026",
-      "type": "economia",
-      "title": "El mercado laboral de EE.UU. frenó en seco: solo 6.000 empleos en noviembre",
-      "summary": "El informe de empleo de noviembre sorprendió negativamente con apenas 6.000 puestos de trabajo nuevos, muy por debajo de lo esperado, aunque la tasa de desempleo bajó levemente.",
-      "detail": "Este dato es clave porque la Fed (banco central de EE.UU.) mira de cerca el empleo para decidir si sube, baja o mantiene las tasas de interés. Un mercado laboral débil aumenta las chances de que la Fed recorte tasas, lo que suele impulsar los mercados. Para quienes aprenden finanzas, este tipo de dato muestra cómo un solo número puede mover expectativas y precios en todo el mundo.",
-      "tags": [
-        "empleo",
-        "Fed",
-        "tasas"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "published_at": "2026-12-04T15:52:20Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": []
-    },
-    {
-      "id": "oecd-crecimiento-ia",
-      "type": "economia",
-      "title": "La OCDE advierte: una caída en activos de IA podría frenar el crecimiento mundial",
-      "summary": "La OCDE subió su previsión de crecimiento global, pero alertó que la inflación, el alto endeudamiento y una posible corrección en el mercado de IA son riesgos reales para la economía mundial.",
-      "detail": "Cuando un organismo como la OCDE habla de 'buffers que se adelgazan', está diciendo que los países tienen menos margen para absorber shocks económicos que antes. Para inversores, esto implica que los mercados están más vulnerables a correcciones bruscas. El riesgo específico de una 'venta masiva de activos de IA' refleja cuánto peso tienen esas empresas hoy en las carteras globales.",
-      "tags": [
-        "OCDE",
-        "IA",
-        "crecimiento global"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "published_at": "2026-12-04T13:57:27Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": []
-    },
-    {
-      "id": "eli-lilly-retatrutide",
+      "id": "eli-lilly-retatrutide-2026-12-07",
       "type": "empresa",
-      "title": "Eli Lilly presentó un nuevo fármaco para la obesidad que supera a su propio Zepbound",
-      "summary": "Un ensayo clínico de fase avanzada mostró que retatrutide, el nuevo medicamento de Eli Lilly, logra mayor pérdida de peso que Zepbound. La empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
-      "detail": "Eli Lilly ya es una de las empresas más valiosas del mundo en parte gracias al boom de los fármacos contra la obesidad. Que su propio producto nuevo supere al anterior en eficacia puede impulsar la acción, pero también genera competencia interna y presión para acelerar la aprobación regulatoria. Para quienes aprenden finanzas, este caso muestra cómo la innovación dentro de una misma empresa puede cambiar el valor de sus productos existentes.",
+      "title": "Eli Lilly presentó un nuevo fármaco para la obesidad que supera a Zepbound",
+      "summary": "El nuevo medicamento de Eli Lilly, llamado retatrutide, logró mejores resultados de pérdida de peso que Zepbound en un ensayo clínico avanzado. La empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
+      "detail": "Cuando una empresa farmacéutica publica resultados positivos de un ensayo de fase tardía, es una señal fuerte de que el producto tiene chances reales de llegar al mercado, lo que puede impactar directamente en el precio de la acción. Para Lilly, que ya tiene a Zepbound como uno de sus productos estrella, superarlo con un fármaco propio muestra una estrategia de renovación de portafolio para mantener su liderazgo en el segmento de obesidad. Este tipo de noticias también afecta a competidores como Novo Nordisk, que compite en el mismo mercado.",
       "tags": [
         "farmacéutica",
-        "obesidad",
-        "FDA"
+        "FDA",
+        "obesidad"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
@@ -55,92 +21,135 @@
       ]
     },
     {
-      "id": "nvidia-sec-controles",
+      "id": "nyt-letterboxd-2026-12-07",
       "type": "empresa",
-      "title": "Nvidia tiene hasta el 9 de diciembre para demostrar que sus reportes financieros son confiables",
-      "summary": "Nvidia informó a la SEC que ya no puede respaldar evaluaciones previas sobre sus controles de reporte financiero, incluyendo las de su auditor. Tiene un plazo hasta el 9 de diciembre para resolver la situación.",
-      "detail": "Los controles internos de reporte financiero son el mecanismo que garantiza que los números que una empresa publica son reales y confiables. Si una empresa dice que esos controles fallaron, es una señal de alerta seria para inversores, ya que implica que los datos pasados podrían no ser del todo exactos. Para quienes aprenden finanzas, esto ilustra por qué la transparencia contable es tan importante a la hora de evaluar una inversión.",
+      "title": "The New York Times compra Letterboxd por 330 millones de dólares",
+      "summary": "The New York Times anunció la adquisición de Letterboxd, la plataforma social de reseñas de cine, por 330 millones de dólares. El acuerdo está previsto para cerrarse a principios de 2027.",
+      "detail": "Las adquisiciones son una forma en que las empresas buscan crecer más rápido comprando usuarios, tecnología o contenido en lugar de desarrollarlos desde cero. Para el New York Times, sumar una plataforma con comunidad activa como Letterboxd apunta a diversificar sus ingresos más allá del periodismo. Este tipo de movimientos corporativos suele mover el precio de las acciones del comprador, ya que el mercado evalúa si el precio pagado justifica el valor estratégico del activo.",
       "tags": [
-        "Nvidia",
-        "SEC",
-        "transparencia"
+        "adquisición",
+        "medios",
+        "tech"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+      "published_at": "2026-12-07T17:15:51Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": [
+        "NYT"
+      ]
+    },
+    {
+      "id": "us-stocks-tesla-nvidia-plunge-2026-12-07",
+      "type": "mercado",
+      "title": "Wall Street cayó fuerte: Tesla y Nvidia lideraron las bajas",
+      "summary": "Las bolsas estadounidenses tuvieron una jornada con caídas pronunciadas este lunes, con el Nasdaq a la cabeza de las pérdidas. Tesla y Nvidia fueron las acciones que más bajaron.",
+      "detail": "Cuando empresas de gran peso como Tesla y Nvidia caen con fuerza, arrastran a los índices tecnológicos porque representan una porción significativa de su capitalización total. El Nasdaq es el índice con mayor exposición a tecnología, por eso es el que más se mueve en estas situaciones. Para quien está aprendiendo finanzas, esta jornada es un ejemplo de cómo la performance de pocas empresas grandes puede definir el humor general del mercado.",
+      "tags": [
+        "bolsa",
+        "Nasdaq",
+        "tecnología"
       ],
       "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/nvidia-has-until-dec-9-show-its-reporting-can-be-trusted",
-      "published_at": "2026-12-07T10:55:02Z",
+      "source_url": "https://www.nasdaq.com/articles/us-stocks-move-sharply-lower-tesla-nvidia-plunge",
+      "published_at": "2026-12-07T21:18:32Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": [
+        "TSLA",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "tesla-spacex-merger-off-2026-12-07",
+      "type": "empresa",
+      "title": "Tesla cayó en bolsa tras cancelarse las conversaciones de fusión con SpaceX",
+      "summary": "Las acciones de Tesla bajaron luego de que se conociera que las negociaciones para una posible fusión con SpaceX se dieron por terminadas. Un analista señala que hay un \"lado positivo\" en la noticia.",
+      "detail": "Una fusión entre Tesla y SpaceX hubiera sido una operación enorme que mezclaría dos empresas con valuaciones altísimas. Cuando esas negociaciones se rompen, el mercado suele interpretar que el potencial de crecimiento vía esa combinación desaparece, lo que presiona el precio hacia abajo. El comentario del analista sobre la \"prima de valuación\" ilustra un concepto clave: las empresas no aceptan fusiones si creen que el precio ofrecido está por debajo de lo que valen.",
+      "tags": [
+        "fusiones",
+        "Tesla",
+        "SpaceX"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a",
+      "published_at": "2026-12-07T21:20:00Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "nvidia-10q-delay-2026-12-07",
+      "type": "empresa",
+      "title": "Nvidia postergó la presentación de su informe trimestral y sus acciones cayeron",
+      "summary": "Las acciones de Nvidia bajaron este lunes después de que la empresa retrasara la presentación de su informe financiero trimestral (10-Q). Los analistas esperan ver nuevos factores de riesgo el miércoles, cuando vence el plazo extendido.",
+      "detail": "El 10-Q es el reporte financiero trimestral obligatorio que las empresas que cotizan en bolsa deben presentar ante la SEC en Estados Unidos. Cuando una empresa demora ese tipo de presentación, el mercado lo interpreta como una señal de alerta, ya que puede indicar problemas contables o información sensible que aún no está lista para publicar. Para inversores y analistas, este tipo de demoras aumentan la incertidumbre y suelen generar ventas preventivas.",
+      "tags": [
+        "Nvidia",
+        "regulación",
+        "reportes"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36",
+      "published_at": "2026-12-07T21:11:00Z",
       "fecha_evento": "2026-12-07",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "deficit-eeuu-2-billones",
-      "type": "economia",
-      "title": "El déficit fiscal de EE.UU. alcanzó los 2 billones de dólares en 2026, el mayor en cinco años",
-      "summary": "El déficit presupuestario federal de EE.UU. llegó a 2 billones de dólares en el año fiscal 2026, marcando el mayor desequilibrio en cinco años.",
-      "detail": "Un déficit fiscal tan grande significa que el gobierno gasta mucho más de lo que recauda, y para financiarlo emite más deuda. Esto puede presionar al alza las tasas de interés de largo plazo, encarecer el crédito y generar incertidumbre en los mercados. Para inversores en todo el mundo, el nivel de deuda de EE.UU. importa porque los bonos del Tesoro americano son la referencia global de tasas y riesgo.",
+      "id": "boc-fed-rate-decision-2026-12-11",
+      "type": "reunion",
+      "title": "El Banco de Canadá y la Fed anunciarán tasas el miércoles",
+      "summary": "Los mercados canadienses cayeron este lunes mientras los inversores esperan las decisiones de tasas de interés del Banco de Canadá y la Reserva Federal de EE.UU., previstas para el miércoles.",
+      "detail": "Las decisiones de tasas de interés de los bancos centrales son uno de los eventos más importantes para los mercados financieros globales. Una suba de tasas encarece el crédito y puede frenar la economía, mientras que una baja la estimula. Que dos grandes bancos centrales anuncien el mismo día genera mucha expectativa y hace que los inversores moderen sus operaciones hasta conocer los resultados, algo que explica por qué las bolsas canadienses cayeron incluso antes del anuncio.",
       "tags": [
-        "déficit",
-        "deuda",
-        "economía EE.UU."
+        "tasas",
+        "Fed",
+        "bancos centrales"
       ],
       "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/stock-market-investors-get-bad-news-president-trumps-economy-hits-2-trillion-milestone",
-      "published_at": "2026-12-07T10:45:02Z",
-      "fecha_evento": "2026-12-07",
+      "source_url": "https://www.nasdaq.com/articles/canadian-stocks-slide-investors-await-interest-rate-decisions-boc-fed",
+      "published_at": "2026-12-07T21:27:38Z",
+      "fecha_evento": "2026-12-10",
       "tickers": []
     },
     {
-      "id": "goldman-sachs-ia-sectores",
+      "id": "coreweave-neocloud-caida-2026-12-07",
       "type": "mercado",
-      "title": "Goldman Sachs dice que los próximos ganadores de la IA no serán empresas tecnológicas",
-      "summary": "Goldman Sachs sostiene que los sectores fuera de la tecnología serán los grandes beneficiados de la IA en la próxima etapa, y proyecta que las recompras de acciones en el S&P 500 superarán el billón de dólares como nueva norma.",
-      "detail": "Cuando los grandes bancos de inversión cambian su visión sobre qué sectores van a liderar el mercado, muchos gestores de fondos ajustan sus carteras. Goldman argumenta que las empresas con flujo de caja robusto para hacer buybacks serán las favoritas. Para quienes aprenden finanzas, esto enseña cómo el 'ciclo de adopción' de una tecnología puede beneficiar más a quienes la usan que a quienes la crean.",
+      "title": "CoreWeave y otras empresas de nube para IA cayeron en bolsa",
+      "summary": "Las acciones de CoreWeave y otras compañías de infraestructura en la nube para IA bajaron este lunes. Los motivos fueron un aumento de capital que diluiría a los accionistas actuales y un informe que cuestiona sus perspectivas de ingresos.",
+      "detail": "Cuando una empresa lanza una nueva emisión de acciones para recaudar dinero, los accionistas actuales ven diluida su participación, lo que suele bajar el precio de la acción. Sumado a esto, un informe escéptico sobre los ingresos futuros del sector neocloud genera dudas sobre si las valuaciones actuales están justificadas. Esta combinación de señales negativas explica por qué el sector entero cayó y no solo CoreWeave.",
       "tags": [
-        "Goldman Sachs",
+        "nube",
         "IA",
-        "sectores"
+        "acciones"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
-      "published_at": "2026-12-07T10:38:00Z",
-      "fecha_evento": "2026-12-07",
-      "tickers": []
-    },
-    {
-      "id": "ia-mercado-laboral",
-      "type": "economia",
-      "title": "La IA cambia el mercado laboral aunque todavía no destruye empleos masivamente",
-      "summary": "Según datos recientes, la inteligencia artificial no provocó grandes pérdidas de empleo en EE.UU., pero sí está modificando cómo se contrata, cómo se busca trabajo y cómo los empleados pasan su tiempo.",
-      "detail": "Este punto es importante para entender el impacto real de la IA en la economía: por ahora transforma los trabajos más que eliminarlos, lo que tiene implicancias distintas para la productividad y los salarios. Desde el punto de vista financiero, si la IA aumenta la productividad sin destruir empleo masivamente, puede ser un escenario positivo para el crecimiento económico. Para inversores, entender estos efectos ayuda a evaluar mejor qué sectores y empresas se benefician de verdad.",
-      "tags": [
-        "inteligencia artificial",
-        "empleo",
-        "productividad"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "published_at": "2026-12-06T15:06:45Z",
-      "fecha_evento": "2026-12-05",
-      "tickers": []
-    },
-    {
-      "id": "micron-bernstein-advertencia",
-      "type": "empresa",
-      "title": "Un analista de Bernstein advierte que la ventaja de Micron en chips de memoria podría convertirse en desventaja",
-      "summary": "Bernstein alertó que la alta exposición de Micron a la memoria DRAM convencional, que hasta ahora fue un punto a favor, pronto podría perjudicarla frente a competidores.",
-      "detail": "El mercado de chips de memoria es muy cíclico: lo que hoy es una ventaja competitiva puede volverse un problema si cambia la demanda o la tecnología. Este análisis muestra cómo los inversores deben mirar no solo el presente de una empresa sino también la evolución de su modelo de negocio. Para quienes aprenden finanzas, es un buen ejemplo de cómo los reportes de analistas pueden mover el precio de una acción.",
-      "tags": [
-        "Micron",
-        "chips",
-        "análisis"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-      "published_at": "2026-12-07T10:06:00Z",
+      "source_url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642",
+      "published_at": "2026-12-07T21:24:00Z",
       "fecha_evento": "2026-12-07",
       "tickers": [
-        "MU"
+        "CRWV"
+      ]
+    },
+    {
+      "id": "mercadolibre-meli-analisis-2026-12-07",
+      "type": "mercado",
+      "title": "MercadoLibre acumula una caída de más del 40% desde su máximo histórico",
+      "summary": "Las acciones de MercadoLibre (MELI) bajaron más del 40% desde su punto más alto, lo que reaviva el debate sobre si es momento de comprar, mantener o evitar el papel.",
+      "detail": "Una caída del 40% desde máximos es un dato que los inversores usan para evaluar si una acción está \"barata\" respecto a su potencial, aunque el precio pasado no garantiza recuperación futura. Para alguien en Argentina, MercadoLibre es especialmente relevante porque es una empresa regional con operaciones en el país y su acción cotiza en el Nasdaq. Analizar si una caída refleja problemas estructurales o es una oportunidad de entrada es una habilidad clave en educación financiera.",
+      "tags": [
+        "MercadoLibre",
+        "acciones",
+        "Latinoamérica"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/mercadolibre-meli-stock-next-3-years-buy-hold-or-avoid",
+      "published_at": "2026-12-07T21:35:02Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": [
+        "MELI"
       ]
     }
   ],
@@ -159,9 +168,9 @@
     },
     {
       "label": "MEP",
-      "valor": "$1.659",
-      "valor_num": 1659.4,
-      "delta_pct": 0.0
+      "valor": "$1.663",
+      "valor_num": 1662.9,
+      "delta_pct": 0.21
     },
     {
       "label": "CCL",
@@ -171,21 +180,21 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.568",
-      "valor_num": 47568.0,
-      "delta_pct": 5.77
+      "valor": "US$ 47.705",
+      "valor_num": 47705.0,
+      "delta_pct": 2.69
     },
     {
       "label": "S&P 500",
-      "valor": "7.297",
-      "valor_num": 7297.07,
-      "delta_pct": -0.01
+      "valor": "7.223",
+      "valor_num": 7222.54,
+      "delta_pct": -1.66
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.790",
-      "valor_num": 3789.8,
-      "delta_pct": 3.0
+      "valor": "US$ 3.802",
+      "valor_num": 3802.3,
+      "delta_pct": 3.34
     }
   ]
 }
