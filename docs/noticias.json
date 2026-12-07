@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T22:01:04.742560+00:00",
+  "generated_at": "2026-12-07T12:01:07.143664+00:00",
   "items": [
     {
       "id": "jobs-november-2026",
       "type": "economia",
       "title": "El mercado laboral de EE.UU. frenó en seco: solo 6.000 empleos en noviembre",
-      "summary": "El informe de empleo de noviembre en EE.UU. sorprendió negativamente con apenas 6.000 puestos nuevos, una caída muy por debajo de lo esperado, aunque la tasa de desempleo bajó levemente.",
-      "detail": "El dato de empleo es uno de los indicadores más seguidos por la Reserva Federal para decidir si sube o baja las tasas de interés. Un número tan bajo genera dudas sobre la salud de la economía y complica el panorama para la Fed: si la economía se enfría demasiado, podría presionar a bajar tasas, pero si la inflación sigue alta, no tiene margen para hacerlo. Este tipo de sorpresas negativas suelen mover los mercados globales.",
+      "summary": "El informe de empleo de noviembre sorprendió negativamente con apenas 6.000 puestos de trabajo nuevos, muy por debajo de lo esperado, aunque la tasa de desempleo bajó levemente.",
+      "detail": "Este dato es clave porque la Fed (banco central de EE.UU.) mira de cerca el empleo para decidir si sube, baja o mantiene las tasas de interés. Un mercado laboral débil aumenta las chances de que la Fed recorte tasas, lo que suele impulsar los mercados. Para quienes aprenden finanzas, este tipo de dato muestra cómo un solo número puede mover expectativas y precios en todo el mundo.",
       "tags": [
         "empleo",
         "Fed",
-        "economía EE.UU."
+        "tasas"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
@@ -19,32 +19,15 @@
       "tickers": []
     },
     {
-      "id": "india-rates-hike-2026",
+      "id": "oecd-crecimiento-ia",
       "type": "economia",
-      "title": "India subió las tasas de interés más de lo esperado por la inflación",
-      "summary": "El banco central de India subió las tasas en 50 puntos básicos, más de lo que anticipaba el mercado, ante una inflación que llegó al 6,09% en octubre y se espera que siga alta hasta mediados de 2027.",
-      "detail": "Cuando un banco central sube las tasas de interés, encarece el crédito para frenar la inflación. Que la suba sea mayor a la esperada muestra que las autoridades están priorizando controlar los precios aunque eso frene el crecimiento. Esto es relevante para aprender finanzas porque ilustra el dilema clásico de la política monetaria: estabilidad de precios versus crecimiento económico.",
+      "title": "La OCDE advierte: una caída en activos de IA podría frenar el crecimiento mundial",
+      "summary": "La OCDE subió su previsión de crecimiento global, pero alertó que la inflación, el alto endeudamiento y una posible corrección en el mercado de IA son riesgos reales para la economía mundial.",
+      "detail": "Cuando un organismo como la OCDE habla de 'buffers que se adelgazan', está diciendo que los países tienen menos margen para absorber shocks económicos que antes. Para inversores, esto implica que los mercados están más vulnerables a correcciones bruscas. El riesgo específico de una 'venta masiva de activos de IA' refleja cuánto peso tienen esas empresas hoy en las carteras globales.",
       "tags": [
-        "tasas",
-        "inflación",
-        "banco central"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "published_at": "2026-12-04T06:03:37Z",
-      "fecha_evento": "2026-12-04",
-      "tickers": []
-    },
-    {
-      "id": "oecd-growth-forecast-2026",
-      "type": "economia",
-      "title": "La OCDE subió su pronóstico de crecimiento global pero advierte sobre riesgos de una caída en el mercado de IA",
-      "summary": "La OCDE mejoró su previsión de crecimiento mundial, pero alertó que la inflación persistente, la deuda alta y una posible corrección brusca en el mercado de IA podrían debilitar la economía global.",
-      "detail": "La OCDE es una organización internacional que reúne a las economías más desarrolladas y sus pronósticos son muy seguidos por inversores y gobiernos. El concepto de 'buffers' o colchones económicos hace referencia a los márgenes que tienen los países para responder a shocks: si la deuda es alta y la inflación no baja, esos márgenes se achican. El riesgo de una caída en activos de IA es relevante porque ese sector tiene un peso enorme en los mercados bursátiles globales.",
-      "tags": [
-        "crecimiento global",
         "OCDE",
-        "IA"
+        "IA",
+        "crecimiento global"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
@@ -53,11 +36,83 @@
       "tickers": []
     },
     {
-      "id": "ai-labor-market-2026",
+      "id": "eli-lilly-retatrutide",
+      "type": "empresa",
+      "title": "Eli Lilly presentó un nuevo fármaco para la obesidad que supera a su propio Zepbound",
+      "summary": "Un ensayo clínico de fase avanzada mostró que retatrutide, el nuevo medicamento de Eli Lilly, logra mayor pérdida de peso que Zepbound. La empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
+      "detail": "Eli Lilly ya es una de las empresas más valiosas del mundo en parte gracias al boom de los fármacos contra la obesidad. Que su propio producto nuevo supere al anterior en eficacia puede impulsar la acción, pero también genera competencia interna y presión para acelerar la aprobación regulatoria. Para quienes aprenden finanzas, este caso muestra cómo la innovación dentro de una misma empresa puede cambiar el valor de sus productos existentes.",
+      "tags": [
+        "farmacéutica",
+        "obesidad",
+        "FDA"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+      "published_at": "2026-12-07T11:30:01Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": [
+        "LLY"
+      ]
+    },
+    {
+      "id": "nvidia-sec-controles",
+      "type": "empresa",
+      "title": "Nvidia tiene hasta el 9 de diciembre para demostrar que sus reportes financieros son confiables",
+      "summary": "Nvidia informó a la SEC que ya no puede respaldar evaluaciones previas sobre sus controles de reporte financiero, incluyendo las de su auditor. Tiene un plazo hasta el 9 de diciembre para resolver la situación.",
+      "detail": "Los controles internos de reporte financiero son el mecanismo que garantiza que los números que una empresa publica son reales y confiables. Si una empresa dice que esos controles fallaron, es una señal de alerta seria para inversores, ya que implica que los datos pasados podrían no ser del todo exactos. Para quienes aprenden finanzas, esto ilustra por qué la transparencia contable es tan importante a la hora de evaluar una inversión.",
+      "tags": [
+        "Nvidia",
+        "SEC",
+        "transparencia"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/nvidia-has-until-dec-9-show-its-reporting-can-be-trusted",
+      "published_at": "2026-12-07T10:55:02Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "deficit-eeuu-2-billones",
       "type": "economia",
-      "title": "La IA transforma el mercado laboral sin destruir empleos masivamente (por ahora)",
-      "summary": "Según datos recientes, la inteligencia artificial no eliminó empleos en masa en EE.UU., pero sí está cambiando la forma en que se contrata, se busca trabajo y se distribuyen las tareas dentro de las empresas.",
-      "detail": "Entender el impacto de la IA en el empleo es clave para las finanzas porque afecta la productividad, los salarios y la inflación, variables que los bancos centrales usan para tomar decisiones sobre tasas de interés. Que el cambio sea gradual y no catastrófico tiene implicancias distintas para los mercados que un shock repentino de desempleo.",
+      "title": "El déficit fiscal de EE.UU. alcanzó los 2 billones de dólares en 2026, el mayor en cinco años",
+      "summary": "El déficit presupuestario federal de EE.UU. llegó a 2 billones de dólares en el año fiscal 2026, marcando el mayor desequilibrio en cinco años.",
+      "detail": "Un déficit fiscal tan grande significa que el gobierno gasta mucho más de lo que recauda, y para financiarlo emite más deuda. Esto puede presionar al alza las tasas de interés de largo plazo, encarecer el crédito y generar incertidumbre en los mercados. Para inversores en todo el mundo, el nivel de deuda de EE.UU. importa porque los bonos del Tesoro americano son la referencia global de tasas y riesgo.",
+      "tags": [
+        "déficit",
+        "deuda",
+        "economía EE.UU."
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/stock-market-investors-get-bad-news-president-trumps-economy-hits-2-trillion-milestone",
+      "published_at": "2026-12-07T10:45:02Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": []
+    },
+    {
+      "id": "goldman-sachs-ia-sectores",
+      "type": "mercado",
+      "title": "Goldman Sachs dice que los próximos ganadores de la IA no serán empresas tecnológicas",
+      "summary": "Goldman Sachs sostiene que los sectores fuera de la tecnología serán los grandes beneficiados de la IA en la próxima etapa, y proyecta que las recompras de acciones en el S&P 500 superarán el billón de dólares como nueva norma.",
+      "detail": "Cuando los grandes bancos de inversión cambian su visión sobre qué sectores van a liderar el mercado, muchos gestores de fondos ajustan sus carteras. Goldman argumenta que las empresas con flujo de caja robusto para hacer buybacks serán las favoritas. Para quienes aprenden finanzas, esto enseña cómo el 'ciclo de adopción' de una tecnología puede beneficiar más a quienes la usan que a quienes la crean.",
+      "tags": [
+        "Goldman Sachs",
+        "IA",
+        "sectores"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+      "published_at": "2026-12-07T10:38:00Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": []
+    },
+    {
+      "id": "ia-mercado-laboral",
+      "type": "economia",
+      "title": "La IA cambia el mercado laboral aunque todavía no destruye empleos masivamente",
+      "summary": "Según datos recientes, la inteligencia artificial no provocó grandes pérdidas de empleo en EE.UU., pero sí está modificando cómo se contrata, cómo se busca trabajo y cómo los empleados pasan su tiempo.",
+      "detail": "Este punto es importante para entender el impacto real de la IA en la economía: por ahora transforma los trabajos más que eliminarlos, lo que tiene implicancias distintas para la productividad y los salarios. Desde el punto de vista financiero, si la IA aumenta la productividad sin destruir empleo masivamente, puede ser un escenario positivo para el crecimiento económico. Para inversores, entender estos efectos ayuda a evaluar mejor qué sectores y empresas se benefician de verdad.",
       "tags": [
         "inteligencia artificial",
         "empleo",
@@ -70,76 +125,23 @@
       "tickers": []
     },
     {
-      "id": "stocks-ai-fed-2026",
-      "type": "mercado",
-      "title": "Las bolsas enfrentan dos presiones: dudas sobre la IA y la próxima decisión de la Fed",
-      "summary": "Los mercados bursátiles lidian con incertidumbre sobre el rol de la IA en la economía y esperan la próxima decisión de la Reserva Federal sobre tasas de interés, dos factores que pueden mover fuerte los precios.",
-      "detail": "La IA tiene un peso muy grande en las valuaciones del mercado, especialmente en empresas tecnológicas; cualquier duda sobre su impacto real en productividad o ganancias puede generar ventas. Al mismo tiempo, la Fed observa datos como el empleo y la inflación para decidir si baja tasas, lo que afecta directamente el atractivo de las acciones frente a otros activos. Seguir estos dos factores en simultáneo es un buen ejercicio para entender cómo se mueven los mercados.",
-      "tags": [
-        "bolsa",
-        "Fed",
-        "inteligencia artificial"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-      "published_at": "2026-12-06T14:00:00Z",
-      "fecha_evento": "2026-12-06",
-      "tickers": []
-    },
-    {
-      "id": "youtube-oscars-deal-2026",
+      "id": "micron-bernstein-advertencia",
       "type": "empresa",
-      "title": "YouTube pagará 415 millones de dólares por transmitir los Premios Oscar en un acuerdo multianual",
-      "summary": "YouTube cerró un acuerdo multianual para transmitir los Premios Oscar, pagando a la Academia un promedio anual menor al que pagaba Disney hasta ahora.",
-      "detail": "Este tipo de acuerdos de derechos de transmisión son importantes para entender cómo las grandes plataformas tecnológicas compiten con los medios tradicionales por audiencias y publicidad. Que YouTube pague menos que Disney puede indicar que el valor percibido del evento bajó, o que la Academia aceptó condiciones menores a cambio de llegar a la audiencia digital de YouTube. También ilustra el avance de las plataformas de streaming sobre la TV abierta.",
+      "title": "Un analista de Bernstein advierte que la ventaja de Micron en chips de memoria podría convertirse en desventaja",
+      "summary": "Bernstein alertó que la alta exposición de Micron a la memoria DRAM convencional, que hasta ahora fue un punto a favor, pronto podría perjudicarla frente a competidores.",
+      "detail": "El mercado de chips de memoria es muy cíclico: lo que hoy es una ventaja competitiva puede volverse un problema si cambia la demanda o la tecnología. Este análisis muestra cómo los inversores deben mirar no solo el presente de una empresa sino también la evolución de su modelo de negocio. Para quienes aprenden finanzas, es un buen ejemplo de cómo los reportes de analistas pueden mover el precio de una acción.",
       "tags": [
-        "YouTube",
-        "medios",
-        "streaming"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-      "published_at": "2026-12-03T23:08:47Z",
-      "fecha_evento": "2026-12-03",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "crypto-sentiment-low-2026",
-      "type": "mercado",
-      "title": "El sentimiento cripto cayó a su nivel más bajo histórico, pero algunos ven oportunidad",
-      "summary": "El índice de sentimiento del mercado cripto pasó de máxima codicia a miedo récord en apenas tres meses, lo que algunos inversores interpretan como una señal de posible rebote para Bitcoin.",
-      "detail": "El 'sentimiento de mercado' mide si los inversores están en modo euforia o pánico. En finanzas existe el concepto contrarian: cuando todos tienen miedo extremo, puede ser una señal de que el activo está sobrevendido y podría rebotar. Sin embargo, esto no es una garantía y el miedo extremo también puede anteceder caídas adicionales, por eso es importante entender el concepto sin tomarlo como receta.",
-      "tags": [
-        "cripto",
-        "Bitcoin",
-        "sentimiento"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/crypto-sentiment-just-hit-record-low-why-could-be-good-news-bitcoin-investors",
-      "published_at": "2026-12-06T21:28:26Z",
-      "fecha_evento": "2026-12-06",
-      "tickers": [
-        "BTC"
-      ]
-    },
-    {
-      "id": "overnight-trading-2026",
-      "type": "mercado",
-      "title": "Las bolsas de EE.UU. avanzan hacia el trading de casi 24 horas",
-      "summary": "El mercado bursátil estadounidense se acerca a una operatoria de 23 horas diarias, una tendencia que ya tiene implicancias concretas para los inversores individuales.",
-      "detail": "La extensión horaria del mercado cambia la dinámica de precios: las noticias que salen fuera del horario tradicional ahora pueden mover las acciones antes de que la mayoría de los inversores reaccione. Para alguien que está aprendiendo finanzas, esto implica que el precio de apertura ya no siempre refleja solo lo que pasó durante el día anterior, sino también movimientos nocturnos. Es un cambio estructural relevante para entender cómo funciona hoy el mercado.",
-      "tags": [
-        "mercado",
-        "trading",
-        "horarios"
+        "Micron",
+        "chips",
+        "análisis"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-      "published_at": "2026-12-06T17:32:00Z",
-      "fecha_evento": "2026-12-06",
-      "tickers": []
+      "source_url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "published_at": "2026-12-07T10:06:00Z",
+      "fecha_evento": "2026-12-07",
+      "tickers": [
+        "MU"
+      ]
     }
   ],
   "ticker": [
@@ -169,9 +171,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 46.507",
-      "valor_num": 46507.0,
-      "delta_pct": 6.64
+      "valor": "US$ 47.568",
+      "valor_num": 47568.0,
+      "delta_pct": 5.77
     },
     {
       "label": "S&P 500",
@@ -181,9 +183,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.783",
-      "valor_num": 3783.3,
-      "delta_pct": 4.29
+      "valor": "US$ 3.790",
+      "valor_num": 3789.8,
+      "delta_pct": 3.0
     }
   ]
 }
