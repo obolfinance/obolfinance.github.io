@@ -1,12 +1,29 @@
 {
-  "generated_at": "2026-12-07T22:01:02.276771+00:00",
+  "generated_at": "2026-12-08T12:01:02.496620+00:00",
   "items": [
     {
-      "id": "eli-lilly-retatrutide-2026-12-07",
+      "id": "warsh-fed-debate",
+      "type": "discurso",
+      "title": "El nuevo jefe de la Fed quiere cambiar cómo se debate la política monetaria",
+      "summary": "Kevin Warsh, el nuevo presidente de la Reserva Federal, busca abrir más el debate interno y cambiar la forma en que el banco central comunica sus decisiones, aunque enfrenta resistencia dentro de la institución.",
+      "detail": "La Fed es el banco central más influyente del mundo y sus decisiones sobre tasas de interés impactan directamente en los mercados globales, incluyendo Argentina. Que su nuevo presidente quiera reformar cómo se debate internamente puede cambiar la previsibilidad de las decisiones monetarias, algo clave para inversores. Cuando la Fed es menos predecible, los mercados suelen volverse más volátiles.",
+      "tags": [
+        "Reserva Federal",
+        "política monetaria",
+        "tasas"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "published_at": "2026-12-08T10:00:01Z",
+      "fecha_evento": "2026-12-08",
+      "tickers": []
+    },
+    {
+      "id": "eli-lilly-retatrutide",
       "type": "empresa",
-      "title": "Eli Lilly presentó un nuevo fármaco para la obesidad que supera a Zepbound",
-      "summary": "El nuevo medicamento de Eli Lilly, llamado retatrutide, logró mejores resultados de pérdida de peso que Zepbound en un ensayo clínico avanzado. La empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
-      "detail": "Cuando una empresa farmacéutica publica resultados positivos de un ensayo de fase tardía, es una señal fuerte de que el producto tiene chances reales de llegar al mercado, lo que puede impactar directamente en el precio de la acción. Para Lilly, que ya tiene a Zepbound como uno de sus productos estrella, superarlo con un fármaco propio muestra una estrategia de renovación de portafolio para mantener su liderazgo en el segmento de obesidad. Este tipo de noticias también afecta a competidores como Novo Nordisk, que compite en el mismo mercado.",
+      "title": "Eli Lilly presentará en 2027 un nuevo medicamento para la obesidad que superó a su propio Zepbound",
+      "summary": "El nuevo fármaco de Eli Lilly llamado retatrutide demostró mejores resultados que Zepbound en un ensayo clínico de última etapa, y la empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
+      "detail": "El mercado de medicamentos para la obesidad es uno de los más grandes y dinámicos del mundo, y Eli Lilly es uno de sus jugadores centrales. Que su nuevo fármaco supere al anterior en eficacia puede aumentar su participación de mercado y fortalecer la cotización de la acción. Esto también muestra cómo los anuncios de aprobación regulatoria pueden ser catalizadores importantes para el precio de una empresa farmacéutica.",
       "tags": [
         "farmacéutica",
         "FDA",
@@ -21,15 +38,15 @@
       ]
     },
     {
-      "id": "nyt-letterboxd-2026-12-07",
+      "id": "nyt-letterboxd",
       "type": "empresa",
-      "title": "The New York Times compra Letterboxd por 330 millones de dólares",
-      "summary": "The New York Times anunció la adquisición de Letterboxd, la plataforma social de reseñas de cine, por 330 millones de dólares. El acuerdo está previsto para cerrarse a principios de 2027.",
-      "detail": "Las adquisiciones son una forma en que las empresas buscan crecer más rápido comprando usuarios, tecnología o contenido en lugar de desarrollarlos desde cero. Para el New York Times, sumar una plataforma con comunidad activa como Letterboxd apunta a diversificar sus ingresos más allá del periodismo. Este tipo de movimientos corporativos suele mover el precio de las acciones del comprador, ya que el mercado evalúa si el precio pagado justifica el valor estratégico del activo.",
+      "title": "The New York Times comprará la red social de cine Letterboxd por 330 millones de dólares",
+      "summary": "The New York Times anunció la compra de Letterboxd, una plataforma social de reseñas de películas, por 330 millones de dólares; el acuerdo se cerraría a comienzos de 2027.",
+      "detail": "Las adquisiciones son una estrategia común de las empresas para crecer o diversificarse sin desarrollar productos propios desde cero. En este caso, el NYT apuesta por ampliar su ecosistema digital más allá del periodismo. Para inversores principiantes, este tipo de movimiento muestra cómo una empresa puede cambiar su modelo de negocio y cómo las adquisiciones impactan en la valuación de ambas partes involucradas.",
       "tags": [
         "adquisición",
         "medios",
-        "tech"
+        "tecnología"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
@@ -40,116 +57,92 @@
       ]
     },
     {
-      "id": "us-stocks-tesla-nvidia-plunge-2026-12-07",
-      "type": "mercado",
-      "title": "Wall Street cayó fuerte: Tesla y Nvidia lideraron las bajas",
-      "summary": "Las bolsas estadounidenses tuvieron una jornada con caídas pronunciadas este lunes, con el Nasdaq a la cabeza de las pérdidas. Tesla y Nvidia fueron las acciones que más bajaron.",
-      "detail": "Cuando empresas de gran peso como Tesla y Nvidia caen con fuerza, arrastran a los índices tecnológicos porque representan una porción significativa de su capitalización total. El Nasdaq es el índice con mayor exposición a tecnología, por eso es el que más se mueve en estas situaciones. Para quien está aprendiendo finanzas, esta jornada es un ejemplo de cómo la performance de pocas empresas grandes puede definir el humor general del mercado.",
+      "id": "thyssenkrupp-perdida-fy26",
+      "type": "empresa",
+      "title": "ThyssenKrupp registró pérdidas en su año fiscal 2026 y su acción cayó 11%",
+      "summary": "El conglomerado industrial alemán ThyssenKrupp reportó una pérdida neta en el año fiscal 2026 y su acción cayó alrededor de 11% en la bolsa de Frankfurt.",
+      "detail": "ThyssenKrupp es uno de los grupos industriales más grandes de Europa, por lo que sus resultados reflejan parte del estado de la industria pesada europea. Una caída del 11% en un día es una señal de que el mercado castigó fuerte las noticias negativas, algo habitual cuando los resultados están por debajo de las expectativas. Esto ilustra cómo los reportes de ganancias o pérdidas mueven el precio de las acciones de forma inmediata.",
       "tags": [
-        "bolsa",
-        "Nasdaq",
-        "tecnología"
+        "industria",
+        "Europa",
+        "resultados"
       ],
       "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/us-stocks-move-sharply-lower-tesla-nvidia-plunge",
-      "published_at": "2026-12-07T21:18:32Z",
-      "fecha_evento": "2026-12-07",
-      "tickers": [
-        "TSLA",
-        "NVDA"
-      ]
-    },
-    {
-      "id": "tesla-spacex-merger-off-2026-12-07",
-      "type": "empresa",
-      "title": "Tesla cayó en bolsa tras cancelarse las conversaciones de fusión con SpaceX",
-      "summary": "Las acciones de Tesla bajaron luego de que se conociera que las negociaciones para una posible fusión con SpaceX se dieron por terminadas. Un analista señala que hay un \"lado positivo\" en la noticia.",
-      "detail": "Una fusión entre Tesla y SpaceX hubiera sido una operación enorme que mezclaría dos empresas con valuaciones altísimas. Cuando esas negociaciones se rompen, el mercado suele interpretar que el potencial de crecimiento vía esa combinación desaparece, lo que presiona el precio hacia abajo. El comentario del analista sobre la \"prima de valuación\" ilustra un concepto clave: las empresas no aceptan fusiones si creen que el precio ofrecido está por debajo de lo que valen.",
-      "tags": [
-        "fusiones",
-        "Tesla",
-        "SpaceX"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a",
-      "published_at": "2026-12-07T21:20:00Z",
-      "fecha_evento": "2026-12-07",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "id": "nvidia-10q-delay-2026-12-07",
-      "type": "empresa",
-      "title": "Nvidia postergó la presentación de su informe trimestral y sus acciones cayeron",
-      "summary": "Las acciones de Nvidia bajaron este lunes después de que la empresa retrasara la presentación de su informe financiero trimestral (10-Q). Los analistas esperan ver nuevos factores de riesgo el miércoles, cuando vence el plazo extendido.",
-      "detail": "El 10-Q es el reporte financiero trimestral obligatorio que las empresas que cotizan en bolsa deben presentar ante la SEC en Estados Unidos. Cuando una empresa demora ese tipo de presentación, el mercado lo interpreta como una señal de alerta, ya que puede indicar problemas contables o información sensible que aún no está lista para publicar. Para inversores y analistas, este tipo de demoras aumentan la incertidumbre y suelen generar ventas preventivas.",
-      "tags": [
-        "Nvidia",
-        "regulación",
-        "reportes"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36",
-      "published_at": "2026-12-07T21:11:00Z",
-      "fecha_evento": "2026-12-07",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "boc-fed-rate-decision-2026-12-11",
-      "type": "reunion",
-      "title": "El Banco de Canadá y la Fed anunciarán tasas el miércoles",
-      "summary": "Los mercados canadienses cayeron este lunes mientras los inversores esperan las decisiones de tasas de interés del Banco de Canadá y la Reserva Federal de EE.UU., previstas para el miércoles.",
-      "detail": "Las decisiones de tasas de interés de los bancos centrales son uno de los eventos más importantes para los mercados financieros globales. Una suba de tasas encarece el crédito y puede frenar la economía, mientras que una baja la estimula. Que dos grandes bancos centrales anuncien el mismo día genera mucha expectativa y hace que los inversores moderen sus operaciones hasta conocer los resultados, algo que explica por qué las bolsas canadienses cayeron incluso antes del anuncio.",
-      "tags": [
-        "tasas",
-        "Fed",
-        "bancos centrales"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/canadian-stocks-slide-investors-await-interest-rate-decisions-boc-fed",
-      "published_at": "2026-12-07T21:27:38Z",
-      "fecha_evento": "2026-12-10",
+      "source_url": "https://www.nasdaq.com/articles/thyssenkrupp-slips-attributable-loss-fy26-issues-fy27-outlook-stock-drops-11",
+      "published_at": "2026-12-08T11:22:24Z",
+      "fecha_evento": "2026-12-08",
       "tickers": []
     },
     {
-      "id": "coreweave-neocloud-caida-2026-12-07",
-      "type": "mercado",
-      "title": "CoreWeave y otras empresas de nube para IA cayeron en bolsa",
-      "summary": "Las acciones de CoreWeave y otras compañías de infraestructura en la nube para IA bajaron este lunes. Los motivos fueron un aumento de capital que diluiría a los accionistas actuales y un informe que cuestiona sus perspectivas de ingresos.",
-      "detail": "Cuando una empresa lanza una nueva emisión de acciones para recaudar dinero, los accionistas actuales ven diluida su participación, lo que suele bajar el precio de la acción. Sumado a esto, un informe escéptico sobre los ingresos futuros del sector neocloud genera dudas sobre si las valuaciones actuales están justificadas. Esta combinación de señales negativas explica por qué el sector entero cayó y no solo CoreWeave.",
+      "id": "alemania-produccion-industrial",
+      "type": "economia",
+      "title": "La producción industrial de Alemania cayó más de lo esperado en octubre",
+      "summary": "Alemania registró una baja mayor a la prevista en su producción industrial en octubre, aunque las acciones alemanas igualmente subieron ese día por la caída en el precio del petróleo y en los rendimientos de los bonos.",
+      "detail": "Alemania es la mayor economía de Europa y su desempeño industrial es un termómetro del ciclo económico global. Una caída sostenida en su producción puede anticipar menor demanda de materias primas y presión a la baja en los mercados emergentes, incluida América Latina. Que las bolsas hayan subido igual muestra que los mercados no siempre reaccionan de manera directa a los datos económicos, sino que ponderan varios factores a la vez.",
       "tags": [
-        "nube",
-        "IA",
-        "acciones"
+        "Alemania",
+        "industria",
+        "economía europea"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/german-stocks-rise-despite-sharp-industrial-production-drop",
+      "published_at": "2026-12-08T10:41:59Z",
+      "fecha_evento": "2026-12-08",
+      "tickers": []
+    },
+    {
+      "id": "trading-23-5-nasdaq-nyse",
+      "type": "mercado",
+      "title": "Nasdaq y NYSE Arca lanzaron sesiones nocturnas: así van las primeras jornadas de trading 23/5",
+      "summary": "El Nasdaq y NYSE Arca pusieron en marcha horarios extendidos de operaciones, permitiendo negociar acciones casi las 24 horas, 5 días a la semana, en lo que representa un cambio importante en el funcionamiento de los mercados de EE.UU.",
+      "detail": "Extender el horario de trading busca dar más acceso a inversores de distintos husos horarios, incluidos los de América Latina, que hasta ahora no podían operar durante el horario habitual de Wall Street. Sin embargo, los mercados fuera de horario suelen tener menor volumen, lo que puede aumentar la volatilidad y los spreads. Es un cambio estructural relevante para cualquiera que esté aprendiendo cómo funcionan las bolsas.",
+      "tags": [
+        "bolsas",
+        "mercado",
+        "horario extendido"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642",
-      "published_at": "2026-12-07T21:24:00Z",
-      "fecha_evento": "2026-12-07",
+      "source_url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "published_at": "2026-12-08T11:46:00Z",
+      "fecha_evento": "2026-12-08",
+      "tickers": []
+    },
+    {
+      "id": "nvidia-sec-filing",
+      "type": "empresa",
+      "title": "Nvidia está apurada para cumplir un plazo de presentación ante la SEC",
+      "summary": "Nvidia está corriendo para entregar un reporte regulatorio a la SEC antes del vencimiento, y un análisis histórico sugiere que las empresas que presentan tarde suelen ver caer sus acciones después.",
+      "detail": "La SEC es el organismo regulador del mercado de valores de EE.UU. y las empresas están obligadas a presentar sus reportes financieros en tiempo y forma. Los retrasos en estas presentaciones suelen generar desconfianza entre los inversores, ya que pueden indicar problemas internos no resueltos. Para quien aprende finanzas, es un ejemplo de cómo el cumplimiento regulatorio influye directamente en la percepción del mercado sobre una empresa.",
+      "tags": [
+        "regulación",
+        "SEC",
+        "Nvidia"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+      "published_at": "2026-12-08T09:06:00Z",
+      "fecha_evento": "2026-12-08",
       "tickers": [
-        "CRWV"
+        "NVDA"
       ]
     },
     {
-      "id": "mercadolibre-meli-analisis-2026-12-07",
+      "id": "anthropic-crypto-encriptacion",
       "type": "mercado",
-      "title": "MercadoLibre acumula una caída de más del 40% desde su máximo histórico",
-      "summary": "Las acciones de MercadoLibre (MELI) bajaron más del 40% desde su punto más alto, lo que reaviva el debate sobre si es momento de comprar, mantener o evitar el papel.",
-      "detail": "Una caída del 40% desde máximos es un dato que los inversores usan para evaluar si una acción está \"barata\" respecto a su potencial, aunque el precio pasado no garantiza recuperación futura. Para alguien en Argentina, MercadoLibre es especialmente relevante porque es una empresa regional con operaciones en el país y su acción cotiza en el Nasdaq. Analizar si una caída refleja problemas estructurales o es una oportunidad de entrada es una habilidad clave en educación financiera.",
+      "title": "Un anuncio de Anthropic sobre encriptación generó pánico en el mercado cripto",
+      "summary": "Anthropic publicó una investigación sobre la encriptación que protege a la mayoría de las criptomonedas, lo que desató temores en el mercado cripto sobre la vulnerabilidad de esa tecnología ante la inteligencia artificial avanzada.",
+      "detail": "Las criptomonedas como Bitcoin dependen de algoritmos criptográficos para su seguridad; si la IA pudiera romper esa encriptación, toda la infraestructura cripto estaría en riesgo. Este tipo de noticias muestra cómo los avances tecnológicos pueden generar shocks en mercados que parecen no estar directamente relacionados. Para quien aprende finanzas, es un ejemplo de riesgo tecnológico y de cómo la percepción de vulnerabilidad puede mover precios aunque el riesgo aún no sea real.",
       "tags": [
-        "MercadoLibre",
-        "acciones",
-        "Latinoamérica"
+        "cripto",
+        "inteligencia artificial",
+        "encriptación"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/mercadolibre-meli-stock-next-3-years-buy-hold-or-avoid",
-      "published_at": "2026-12-07T21:35:02Z",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "published_at": "2026-12-07T21:51:00Z",
       "fecha_evento": "2026-12-07",
       "tickers": [
-        "MELI"
+        "BTC"
       ]
     }
   ],
@@ -180,9 +173,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.705",
-      "valor_num": 47705.0,
-      "delta_pct": 2.69
+      "valor": "US$ 47.827",
+      "valor_num": 47827.0,
+      "delta_pct": 0.55
     },
     {
       "label": "S&P 500",
@@ -192,9 +185,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.802",
-      "valor_num": 3802.3,
-      "delta_pct": 3.34
+      "valor": "US$ 3.808",
+      "valor_num": 3807.6,
+      "delta_pct": 0.97
     }
   ]
 }
