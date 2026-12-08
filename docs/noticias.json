@@ -1,33 +1,69 @@
 {
-  "generated_at": "2026-12-08T12:01:02.496620+00:00",
+  "generated_at": "2026-12-08T22:01:02.693433+00:00",
   "items": [
     {
-      "id": "warsh-fed-debate",
-      "type": "discurso",
-      "title": "El nuevo jefe de la Fed quiere cambiar cómo se debate la política monetaria",
-      "summary": "Kevin Warsh, el nuevo presidente de la Reserva Federal, busca abrir más el debate interno y cambiar la forma en que el banco central comunica sus decisiones, aunque enfrenta resistencia dentro de la institución.",
-      "detail": "La Fed es el banco central más influyente del mundo y sus decisiones sobre tasas de interés impactan directamente en los mercados globales, incluyendo Argentina. Que su nuevo presidente quiera reformar cómo se debate internamente puede cambiar la previsibilidad de las decisiones monetarias, algo clave para inversores. Cuando la Fed es menos predecible, los mercados suelen volverse más volátiles.",
+      "id": "fed-rate-hike-inflation-survey",
+      "type": "economia",
+      "title": "La Fed subiría tasas en diciembre y posiblemente de nuevo en primavera",
+      "summary": "Una encuesta indica que la mayoría de los analistas espera que la Fed suba las tasas en diciembre y anticipa otra suba para la primavera de 2027, ya que el problema inflacionario se percibe como más amplio que solo los precios de energía.",
+      "detail": "Cuando la Fed sube las tasas de interés, el crédito se encarece en todo el mundo: impacta en los mercados emergentes, el dólar se fortalece y los activos de riesgo suelen caer. Para Argentina, un dólar más fuerte y tasas altas en EE.UU. implican mayores costos de financiamiento y presión sobre las monedas de la región. Entender qué factores mira la Fed para decidir sus movimientos es clave para anticipar tendencias globales.",
       "tags": [
-        "Reserva Federal",
-        "política monetaria",
-        "tasas"
+        "Fed",
+        "tasas",
+        "inflación"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "published_at": "2026-12-08T10:00:01Z",
+      "source_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "published_at": "2026-12-08T14:32:57Z",
       "fecha_evento": "2026-12-08",
       "tickers": []
     },
     {
-      "id": "eli-lilly-retatrutide",
+      "id": "fed-warsh-comunicacion",
+      "type": "discurso",
+      "title": "El nuevo presidente de la Fed quiere cambiar cómo el banco central debate y comunica sus decisiones",
+      "summary": "Kevin Warsh, el nuevo titular de la Reserva Federal, busca transformar la forma en que la Fed discute y comunica su política monetaria, aunque enfrenta una fuerte resistencia interna.",
+      "detail": "La comunicación de un banco central es en sí misma una herramienta de política monetaria: lo que dice (o deja de decir) mueve mercados antes de que haya cualquier decisión concreta. Si Warsh cambia el tono o el formato con que la Fed se expresa, puede generar incertidumbre en los inversores hasta que se adapten al nuevo estilo. Para alguien que aprende finanzas, es importante entender que los mercados no solo reaccionan a lo que los bancos centrales hacen, sino también a lo que anticipan que harán.",
+      "tags": [
+        "Fed",
+        "política monetaria",
+        "Warsh"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "published_at": "2026-12-08T16:05:05Z",
+      "fecha_evento": "2026-12-08",
+      "tickers": []
+    },
+    {
+      "id": "lululemon-footwear-ventas",
       "type": "empresa",
-      "title": "Eli Lilly presentará en 2027 un nuevo medicamento para la obesidad que superó a su propio Zepbound",
-      "summary": "El nuevo fármaco de Eli Lilly llamado retatrutide demostró mejores resultados que Zepbound en un ensayo clínico de última etapa, y la empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
-      "detail": "El mercado de medicamentos para la obesidad es uno de los más grandes y dinámicos del mundo, y Eli Lilly es uno de sus jugadores centrales. Que su nuevo fármaco supere al anterior en eficacia puede aumentar su participación de mercado y fortalecer la cotización de la acción. Esto también muestra cómo los anuncios de aprobación regulatoria pueden ser catalizadores importantes para el precio de una empresa farmacéutica.",
+      "title": "Lululemon abandona el calzado y anuncia despidos tras caída en ventas",
+      "summary": "Lululemon anunció que sale del segmento de calzado y despide empleados de esa área, en un contexto de ventas en declive.",
+      "detail": "Cuando una empresa abandona una categoría de productos, suele ser señal de que no pudo competir de forma rentable en ese mercado. Las caídas de ventas de una empresa grande como Lululemon pueden indicar cambios en el consumo o presión sobre el gasto discrecional en EE.UU. Para un inversor, estas decisiones estratégicas afectan la valuación de la compañía y pueden impactar en ETFs o fondos que la tengan en cartera.",
+      "tags": [
+        "consumo",
+        "empresa",
+        "despidos"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+      "published_at": "2026-12-08T21:36:51Z",
+      "fecha_evento": "2026-12-08",
+      "tickers": [
+        "LULU"
+      ]
+    },
+    {
+      "id": "eli-lilly-retatrutida",
+      "type": "empresa",
+      "title": "Eli Lilly presentaría un nuevo fármaco para la obesidad que supera a Zepbound en ensayos clínicos",
+      "summary": "El nuevo medicamento de Eli Lilly para la obesidad, retatrutida, superó a Zepbound en pérdida de peso en un ensayo clínico de última etapa, y la empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
+      "detail": "El mercado de medicamentos para la obesidad es uno de los más observados por inversores en el sector salud, dado su enorme potencial de ingresos. Que un fármaco supere a otro ya aprobado en un ensayo de fase tardía es una señal muy positiva para la empresa, ya que aumenta las probabilidades de aprobación regulatoria y de capturar mercado. Este tipo de anuncios suele mover fuerte las acciones de las compañías involucradas y de sus competidores.",
       "tags": [
         "farmacéutica",
-        "FDA",
-        "obesidad"
+        "salud",
+        "FDA"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
@@ -38,15 +74,15 @@
       ]
     },
     {
-      "id": "nyt-letterboxd",
+      "id": "nyt-letterboxd-adquisicion",
       "type": "empresa",
-      "title": "The New York Times comprará la red social de cine Letterboxd por 330 millones de dólares",
-      "summary": "The New York Times anunció la compra de Letterboxd, una plataforma social de reseñas de películas, por 330 millones de dólares; el acuerdo se cerraría a comienzos de 2027.",
-      "detail": "Las adquisiciones son una estrategia común de las empresas para crecer o diversificarse sin desarrollar productos propios desde cero. En este caso, el NYT apuesta por ampliar su ecosistema digital más allá del periodismo. Para inversores principiantes, este tipo de movimiento muestra cómo una empresa puede cambiar su modelo de negocio y cómo las adquisiciones impactan en la valuación de ambas partes involucradas.",
+      "title": "The New York Times compra Letterboxd por 330 millones de dólares",
+      "summary": "The New York Times anunció la adquisición de Letterboxd, la plataforma social de reseñas de cine, por 330 millones de dólares; el acuerdo se cerraría a principios de 2027.",
+      "detail": "Las adquisiciones son una estrategia habitual de las empresas para crecer rápido en nuevos mercados o audiencias, en lugar de construir desde cero. Para el NYT, sumar una plataforma con comunidad propia es una forma de diversificar sus ingresos más allá del periodismo tradicional. Para un inversor, es importante analizar si el precio pagado tiene sentido respecto al valor actual y futuro del activo adquirido.",
       "tags": [
         "adquisición",
         "medios",
-        "tecnología"
+        "empresa"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
@@ -57,92 +93,61 @@
       ]
     },
     {
-      "id": "thyssenkrupp-perdida-fy26",
-      "type": "empresa",
-      "title": "ThyssenKrupp registró pérdidas en su año fiscal 2026 y su acción cayó 11%",
-      "summary": "El conglomerado industrial alemán ThyssenKrupp reportó una pérdida neta en el año fiscal 2026 y su acción cayó alrededor de 11% en la bolsa de Frankfurt.",
-      "detail": "ThyssenKrupp es uno de los grupos industriales más grandes de Europa, por lo que sus resultados reflejan parte del estado de la industria pesada europea. Una caída del 11% en un día es una señal de que el mercado castigó fuerte las noticias negativas, algo habitual cuando los resultados están por debajo de las expectativas. Esto ilustra cómo los reportes de ganancias o pérdidas mueven el precio de las acciones de forma inmediata.",
-      "tags": [
-        "industria",
-        "Europa",
-        "resultados"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/thyssenkrupp-slips-attributable-loss-fy26-issues-fy27-outlook-stock-drops-11",
-      "published_at": "2026-12-08T11:22:24Z",
-      "fecha_evento": "2026-12-08",
-      "tickers": []
-    },
-    {
-      "id": "alemania-produccion-industrial",
+      "id": "doj-nvidia-chips-china",
       "type": "economia",
-      "title": "La producción industrial de Alemania cayó más de lo esperado en octubre",
-      "summary": "Alemania registró una baja mayor a la prevista en su producción industrial en octubre, aunque las acciones alemanas igualmente subieron ese día por la caída en el precio del petróleo y en los rendimientos de los bonos.",
-      "detail": "Alemania es la mayor economía de Europa y su desempeño industrial es un termómetro del ciclo económico global. Una caída sostenida en su producción puede anticipar menor demanda de materias primas y presión a la baja en los mercados emergentes, incluida América Latina. Que las bolsas hayan subido igual muestra que los mercados no siempre reaccionan de manera directa a los datos económicos, sino que ponderan varios factores a la vez.",
+      "title": "El Departamento de Justicia de EE.UU. acusó a tres personas por contrabandear chips de Nvidia a China",
+      "summary": "La justicia estadounidense imputó a tres personas por haber desviado chips de Nvidia hacia China, violando las restricciones de exportación vigentes.",
+      "detail": "EE.UU. limita la exportación de chips avanzados a China por razones de seguridad nacional y competencia tecnológica. Cuando se descubren casos de contrabando, aumenta la presión para endurecer aún más los controles, lo que puede afectar las ventas globales de Nvidia y otras empresas de semiconductores. Este conflicto tecnológico entre EE.UU. y China es uno de los factores que más mueve a las acciones del sector tech en los últimos años.",
       "tags": [
-        "Alemania",
-        "industria",
-        "economía europea"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/german-stocks-rise-despite-sharp-industrial-production-drop",
-      "published_at": "2026-12-08T10:41:59Z",
-      "fecha_evento": "2026-12-08",
-      "tickers": []
-    },
-    {
-      "id": "trading-23-5-nasdaq-nyse",
-      "type": "mercado",
-      "title": "Nasdaq y NYSE Arca lanzaron sesiones nocturnas: así van las primeras jornadas de trading 23/5",
-      "summary": "El Nasdaq y NYSE Arca pusieron en marcha horarios extendidos de operaciones, permitiendo negociar acciones casi las 24 horas, 5 días a la semana, en lo que representa un cambio importante en el funcionamiento de los mercados de EE.UU.",
-      "detail": "Extender el horario de trading busca dar más acceso a inversores de distintos husos horarios, incluidos los de América Latina, que hasta ahora no podían operar durante el horario habitual de Wall Street. Sin embargo, los mercados fuera de horario suelen tener menor volumen, lo que puede aumentar la volatilidad y los spreads. Es un cambio estructural relevante para cualquiera que esté aprendiendo cómo funcionan las bolsas.",
-      "tags": [
-        "bolsas",
-        "mercado",
-        "horario extendido"
+        "semiconductores",
+        "geopolítica",
+        "exportaciones"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-      "published_at": "2026-12-08T11:46:00Z",
-      "fecha_evento": "2026-12-08",
-      "tickers": []
-    },
-    {
-      "id": "nvidia-sec-filing",
-      "type": "empresa",
-      "title": "Nvidia está apurada para cumplir un plazo de presentación ante la SEC",
-      "summary": "Nvidia está corriendo para entregar un reporte regulatorio a la SEC antes del vencimiento, y un análisis histórico sugiere que las empresas que presentan tarde suelen ver caer sus acciones después.",
-      "detail": "La SEC es el organismo regulador del mercado de valores de EE.UU. y las empresas están obligadas a presentar sus reportes financieros en tiempo y forma. Los retrasos en estas presentaciones suelen generar desconfianza entre los inversores, ya que pueden indicar problemas internos no resueltos. Para quien aprende finanzas, es un ejemplo de cómo el cumplimiento regulatorio influye directamente en la percepción del mercado sobre una empresa.",
-      "tags": [
-        "regulación",
-        "SEC",
-        "Nvidia"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
-      "published_at": "2026-12-08T09:06:00Z",
+      "source_url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "published_at": "2026-12-08T19:56:00Z",
       "fecha_evento": "2026-12-08",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "anthropic-crypto-encriptacion",
+      "id": "sp500-tech-caida-trimestre",
       "type": "mercado",
-      "title": "Un anuncio de Anthropic sobre encriptación generó pánico en el mercado cripto",
-      "summary": "Anthropic publicó una investigación sobre la encriptación que protege a la mayoría de las criptomonedas, lo que desató temores en el mercado cripto sobre la vulnerabilidad de esa tecnología ante la inteligencia artificial avanzada.",
-      "detail": "Las criptomonedas como Bitcoin dependen de algoritmos criptográficos para su seguridad; si la IA pudiera romper esa encriptación, toda la infraestructura cripto estaría en riesgo. Este tipo de noticias muestra cómo los avances tecnológicos pueden generar shocks en mercados que parecen no estar directamente relacionados. Para quien aprende finanzas, es un ejemplo de riesgo tecnológico y de cómo la percepción de vulnerabilidad puede mover precios aunque el riesgo aún no sea real.",
+      "title": "Las acciones tecnológicas caen en el trimestre mientras el resto del S&P 500 aguanta",
+      "summary": "El sector tecnológico del S&P 500 acumula fuertes bajas en el trimestre por el escrutinio sobre Nvidia, el contrabando de chips y dudas sobre el trade de inteligencia artificial, aunque el resto del índice muestra mejor desempeño.",
+      "detail": "La concentración del S&P 500 en unas pocas empresas tecnológicas hace que, cuando ese sector cae, el índice general sufre más que si la caída fuera pareja. Esto es una lección clave de diversificación: un portafolio muy cargado en tech puede perder mucho aunque el resto del mercado esté bien. Además, el debate sobre si la inversión en IA realmente justifica las valuaciones actuales es central para entender los movimientos del mercado en este momento.",
       "tags": [
-        "cripto",
-        "inteligencia artificial",
-        "encriptación"
+        "S&P 500",
+        "tecnología",
+        "inteligencia artificial"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-      "published_at": "2026-12-07T21:51:00Z",
-      "fecha_evento": "2026-12-07",
+      "source_url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+      "published_at": "2026-12-08T21:26:00Z",
+      "fecha_evento": "2026-12-08",
       "tickers": [
-        "BTC"
+        "SPY",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "amazon-kai-cenat-deal",
+      "type": "empresa",
+      "title": "Amazon firmó un acuerdo multianual con el creador de contenido Kai Cenat",
+      "summary": "Amazon cerró un contrato de varios años con Kai Cenat que abarca Twitch, Prime Video, shows originales, transmisiones en vivo y ventas de publicidad.",
+      "detail": "Los acuerdos de este tipo muestran cómo las grandes plataformas compiten por los creadores de contenido más populares como estrategia para retener usuarios y atraer anunciantes. Para Amazon, Twitch y Prime Video compiten en un mercado muy saturado donde el talento exclusivo puede marcar diferencia. Es un ejemplo concreto de cómo las empresas tech monetizan la economía de los creadores, un sector en pleno crecimiento.",
+      "tags": [
+        "Amazon",
+        "streaming",
+        "creadores"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+      "published_at": "2026-12-08T15:48:48Z",
+      "fecha_evento": "2026-12-08",
+      "tickers": [
+        "AMZN"
       ]
     }
   ],
@@ -173,21 +178,21 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.827",
-      "valor_num": 47827.0,
-      "delta_pct": 0.55
+      "valor": "US$ 47.417",
+      "valor_num": 47417.0,
+      "delta_pct": -0.47
     },
     {
       "label": "S&P 500",
-      "valor": "7.223",
-      "valor_num": 7222.54,
-      "delta_pct": -1.66
+      "valor": "7.257",
+      "valor_num": 7257.08,
+      "delta_pct": -1.99
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.808",
-      "valor_num": 3807.6,
-      "delta_pct": 0.97
+      "valor": "US$ 3.782",
+      "valor_num": 3781.7,
+      "delta_pct": 0.29
     }
   ]
 }
