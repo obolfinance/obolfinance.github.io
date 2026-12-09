@@ -1,16 +1,50 @@
 {
-  "generated_at": "2026-12-08T22:01:02.693433+00:00",
+  "generated_at": "2026-12-09T12:01:12.754481+00:00",
   "items": [
     {
-      "id": "fed-rate-hike-inflation-survey",
-      "type": "economia",
-      "title": "La Fed subiría tasas en diciembre y posiblemente de nuevo en primavera",
-      "summary": "Una encuesta indica que la mayoría de los analistas espera que la Fed suba las tasas en diciembre y anticipa otra suba para la primavera de 2027, ya que el problema inflacionario se percibe como más amplio que solo los precios de energía.",
-      "detail": "Cuando la Fed sube las tasas de interés, el crédito se encarece en todo el mundo: impacta en los mercados emergentes, el dólar se fortalece y los activos de riesgo suelen caer. Para Argentina, un dólar más fuerte y tasas altas en EE.UU. implican mayores costos de financiamiento y presión sobre las monedas de la región. Entender qué factores mira la Fed para decidir sus movimientos es clave para anticipar tendencias globales.",
+      "id": "fed-rate-hike-trump-pressure",
+      "type": "reunion",
+      "title": "Trump presiona a la Fed antes de su decisión de tasas",
+      "summary": "Trump exigió públicamente que la Fed aplique las tasas más bajas 'de cualquier país', justo antes de que el banco central anuncie una probable suba de 25 puntos básicos, llevando las tasas al rango de 4%-4,25%.",
+      "detail": "Cuando un banco central sube las tasas, el crédito se encarece y eso suele enfriar la inflación, pero también frena el crecimiento económico. La presión pública de Trump sobre la Fed es relevante porque pone en tensión la independencia del banco central, un principio clave para que los mercados confíen en que las decisiones monetarias no son políticas. Para Argentina, que históricamente sufrió la falta de independencia del BCRA, este debate entre política y banco central es muy ilustrativo.",
+      "tags": [
+        "tasas de interés",
+        "Fed",
+        "política monetaria"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "published_at": "2026-12-09T03:15:59Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
+    },
+    {
+      "id": "trump-emails-fed-board",
+      "type": "discurso",
+      "title": "Trump le escribió emails directamente a los miembros de la Fed",
+      "summary": "Trump adoptó una táctica inédita al enviarle correos electrónicos a los miembros de la junta de la Reserva Federal para intentar influir en la política de tasas de interés.",
+      "detail": "La independencia de los bancos centrales es un pilar del sistema financiero moderno: se supone que sus decisiones deben basarse en datos económicos, no en presiones políticas. Que el presidente contacte directamente a los directores de la Fed es una señal de alarma para los mercados, porque puede generar dudas sobre si la política monetaria será técnica o política. Este tipo de interferencia históricamente debilita la credibilidad de un banco central y puede impactar en el valor de la moneda y en las expectativas de inflación.",
       "tags": [
         "Fed",
+        "independencia",
+        "política"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab",
+      "published_at": "2026-12-09T09:19:00Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
+    },
+    {
+      "id": "fed-survey-inflation-spring",
+      "type": "economia",
+      "title": "Encuesta: tras la suba de diciembre, la Fed podría volver a subir tasas en la primavera",
+      "summary": "La mayoría de los encuestados por CNBC cree que el problema inflacionario que enfrenta el presidente de la Fed, Kevin Warsh, es más amplio que solo la energía, lo que apunta a otra suba de tasas para la primavera de 2027.",
+      "detail": "Cuando la inflación es generalizada —no solo en un sector como energía— los bancos centrales suelen necesitar más subas de tasas para controlarla, porque el problema es más difícil de resolver. Esto implica que el dinero seguirá siendo caro por más tiempo, lo que afecta a las bolsas, al crédito y a los mercados emergentes como Argentina, que dependen del flujo de capitales globales. Para quien aprende finanzas, es clave entender que las expectativas de tasas futuras mueven los mercados tanto como las decisiones actuales.",
+      "tags": [
+        "inflación",
         "tasas",
-        "inflación"
+        "Fed"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
@@ -19,51 +53,53 @@
       "tickers": []
     },
     {
-      "id": "fed-warsh-comunicacion",
-      "type": "discurso",
-      "title": "El nuevo presidente de la Fed quiere cambiar cómo el banco central debate y comunica sus decisiones",
-      "summary": "Kevin Warsh, el nuevo titular de la Reserva Federal, busca transformar la forma en que la Fed discute y comunica su política monetaria, aunque enfrenta una fuerte resistencia interna.",
-      "detail": "La comunicación de un banco central es en sí misma una herramienta de política monetaria: lo que dice (o deja de decir) mueve mercados antes de que haya cualquier decisión concreta. Si Warsh cambia el tono o el formato con que la Fed se expresa, puede generar incertidumbre en los inversores hasta que se adapten al nuevo estilo. Para alguien que aprende finanzas, es importante entender que los mercados no solo reaccionan a lo que los bancos centrales hacen, sino también a lo que anticipan que harán.",
+      "id": "volkswagen-recorte-empleos",
+      "type": "empresa",
+      "title": "Volkswagen recorta 7.500 empleos y revisa sus proyecciones para 2026",
+      "summary": "Volkswagen anunció la eliminación de unos 7.500 puestos de trabajo en el corto plazo como parte de su plan de reestructuración 'Future Plan 2030', en respuesta a la creciente competencia y la presión del mercado.",
+      "detail": "Cuando una empresa grande como Volkswagen recorta empleos y revisa sus proyecciones, suele ser una señal de que enfrenta presión en sus márgenes de ganancia o pérdida de competitividad. En el sector automotriz esto se da en parte por la competencia de fabricantes de autos eléctricos, especialmente chinos. Para un inversor, estos anuncios pueden mover el precio de la acción y también impactan en el índice DAX alemán, que hoy subía gracias en parte a las noticias del sector auto.",
       "tags": [
-        "Fed",
-        "política monetaria",
-        "Warsh"
+        "automotriz",
+        "reestructuración",
+        "Europa"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "published_at": "2026-12-08T16:05:05Z",
-      "fecha_evento": "2026-12-08",
-      "tickers": []
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/volkswagen-plans-cut-7500-jobs-revises-fy26-view",
+      "published_at": "2026-12-09T10:11:01Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": [
+        "VWAGY"
+      ]
     },
     {
-      "id": "lululemon-footwear-ventas",
+      "id": "lululemon-sale-calzado",
       "type": "empresa",
-      "title": "Lululemon abandona el calzado y anuncia despidos tras caída en ventas",
-      "summary": "Lululemon anunció que sale del segmento de calzado y despide empleados de esa área, en un contexto de ventas en declive.",
-      "detail": "Cuando una empresa abandona una categoría de productos, suele ser señal de que no pudo competir de forma rentable en ese mercado. Las caídas de ventas de una empresa grande como Lululemon pueden indicar cambios en el consumo o presión sobre el gasto discrecional en EE.UU. Para un inversor, estas decisiones estratégicas afectan la valuación de la compañía y pueden impactar en ETFs o fondos que la tengan en cartera.",
+      "title": "Lululemon abandona el rubro de calzado y reporta caída en ventas",
+      "summary": "Lululemon anunció que sale del segmento de calzado y despide empleados de esa área, en medio de un reporte de ventas en declive.",
+      "detail": "Cuando una empresa decide salir de un segmento de negocio, generalmente es porque no logró la rentabilidad esperada o el mercado no respondió. En finanzas, esto se llama 'desinversión' y puede ser una señal tanto de disciplina estratégica como de dificultades. La caída en ventas también puede reflejar un consumidor más ajustado, algo relevante para entender el ciclo económico. Los resultados trimestrales como este mueven el precio de las acciones de forma significativa.",
       "tags": [
         "consumo",
-        "empresa",
-        "despidos"
+        "resultados",
+        "empresas"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "published_at": "2026-12-08T21:36:51Z",
+      "published_at": "2026-12-08T23:19:51Z",
       "fecha_evento": "2026-12-08",
       "tickers": [
         "LULU"
       ]
     },
     {
-      "id": "eli-lilly-retatrutida",
+      "id": "eli-lilly-nuevo-farmaco-obesidad",
       "type": "empresa",
-      "title": "Eli Lilly presentaría un nuevo fármaco para la obesidad que supera a Zepbound en ensayos clínicos",
-      "summary": "El nuevo medicamento de Eli Lilly para la obesidad, retatrutida, superó a Zepbound en pérdida de peso en un ensayo clínico de última etapa, y la empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
-      "detail": "El mercado de medicamentos para la obesidad es uno de los más observados por inversores en el sector salud, dado su enorme potencial de ingresos. Que un fármaco supere a otro ya aprobado en un ensayo de fase tardía es una señal muy positiva para la empresa, ya que aumenta las probabilidades de aprobación regulatoria y de capturar mercado. Este tipo de anuncios suele mover fuerte las acciones de las compañías involucradas y de sus competidores.",
+      "title": "Eli Lilly presentará un nuevo fármaco para la obesidad que supera a Zepbound en ensayos clínicos",
+      "summary": "El nuevo medicamento de Eli Lilly para la obesidad fue el primero en superar a Zepbound en pérdida de peso en un ensayo clínico de última etapa, y la empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
+      "detail": "El mercado de medicamentos para la obesidad es uno de los de mayor crecimiento en el mundo, con gigantes como Eli Lilly y Novo Nordisk compitiendo por el liderazgo. Un nuevo fármaco que supera al anterior en eficacia puede cambiar la participación de mercado y disparar el valor de la acción. Para quien aprende finanzas, este caso ilustra cómo la innovación y los resultados de ensayos clínicos son catalizadores clave del precio de las acciones en el sector farmacéutico.",
       "tags": [
         "farmacéutica",
-        "salud",
-        "FDA"
+        "innovación",
+        "salud"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
@@ -74,81 +110,57 @@
       ]
     },
     {
-      "id": "nyt-letterboxd-adquisicion",
+      "id": "nvidia-10q-deadline",
       "type": "empresa",
-      "title": "The New York Times compra Letterboxd por 330 millones de dólares",
-      "summary": "The New York Times anunció la adquisición de Letterboxd, la plataforma social de reseñas de cine, por 330 millones de dólares; el acuerdo se cerraría a principios de 2027.",
-      "detail": "Las adquisiciones son una estrategia habitual de las empresas para crecer rápido en nuevos mercados o audiencias, en lugar de construir desde cero. Para el NYT, sumar una plataforma con comunidad propia es una forma de diversificar sus ingresos más allá del periodismo tradicional. Para un inversor, es importante analizar si el precio pagado tiene sentido respecto al valor actual y futuro del activo adquirido.",
+      "title": "Nvidia tiene plazo hoy para presentar su informe financiero atrasado",
+      "summary": "Nvidia debe entregar hoy su informe financiero trimestral (10-Q) ante la SEC; si no lo hace, quedará en incumplimiento regulatorio, según expertos.",
+      "detail": "El 10-Q es el reporte financiero trimestral obligatorio que las empresas que cotizan en bolsa deben presentar ante la SEC, el regulador bursátil de EE.UU. No presentarlo a tiempo puede derivar en sanciones y genera incertidumbre entre los inversores sobre la transparencia de la empresa. Para quienes están aprendiendo finanzas, este caso muestra la importancia de la regulación y la transparencia en los mercados de capitales: el cumplimiento normativo es parte del precio de cotizar en bolsa.",
       "tags": [
-        "adquisición",
-        "medios",
-        "empresa"
+        "regulación",
+        "bolsa",
+        "tecnología"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-      "published_at": "2026-12-07T17:15:51Z",
-      "fecha_evento": "2026-12-07",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323",
+      "published_at": "2026-12-09T11:00:00Z",
+      "fecha_evento": "2026-12-09",
       "tickers": [
-        "NYT"
+        "NVDA"
       ]
     },
     {
-      "id": "doj-nvidia-chips-china",
+      "id": "pentagon-spacex-satelites",
+      "type": "empresa",
+      "title": "El Pentágono licitará u$s 13.000 millones en servicios satelitales y SpaceX podría quedarse con el 96%",
+      "summary": "La Fuerza Espacial de EE.UU. reabrirá la licitación del programa de satélites en órbita baja por u$s 13.000 millones, y SpaceX sería la candidata a llevarse casi la totalidad del contrato.",
+      "detail": "Los contratos gubernamentales de defensa y tecnología son una fuente de ingresos muy estable para las empresas que los obtienen, ya que el Estado suele ser un cliente confiable a largo plazo. Que SpaceX pueda capturar el 96% de un contrato de esta magnitud ilustra el nivel de concentración que puede existir en mercados tecnológicos de punta. Para un inversor, este tipo de noticias es relevante porque impacta en las valuaciones de empresas del sector espacial y de defensa.",
+      "tags": [
+        "defensa",
+        "espacio",
+        "contratos"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/pentagon-buy-13-billion-worth-satellite-services-and-spacex-could-take-96-it",
+      "published_at": "2026-12-09T10:50:02Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
+    },
+    {
+      "id": "us-china-tech-industrial-policy",
       "type": "economia",
-      "title": "El Departamento de Justicia de EE.UU. acusó a tres personas por contrabandear chips de Nvidia a China",
-      "summary": "La justicia estadounidense imputó a tres personas por haber desviado chips de Nvidia hacia China, violando las restricciones de exportación vigentes.",
-      "detail": "EE.UU. limita la exportación de chips avanzados a China por razones de seguridad nacional y competencia tecnológica. Cuando se descubren casos de contrabando, aumenta la presión para endurecer aún más los controles, lo que puede afectar las ventas globales de Nvidia y otras empresas de semiconductores. Este conflicto tecnológico entre EE.UU. y China es uno de los factores que más mueve a las acciones del sector tech en los últimos años.",
+      "title": "China gastó más de u$s 5 billones en política industrial tecnológica entre 2019 y 2024",
+      "summary": "Según el CSIS, China destinó más de u$s 5 billones a política industrial entre 2019 y 2024, más de cinco veces lo que invirtió Estados Unidos en el mismo período.",
+      "detail": "La política industrial —cuando el Estado financia o subsidia sectores estratégicos— es una herramienta clave en la competencia tecnológica global entre EE.UU. y China. Esta diferencia de escala en inversión explica en parte por qué China avanzó tan rápido en semiconductores, inteligencia artificial y energía renovable. Para quienes aprenden finanzas, entender esta competencia es fundamental porque define qué empresas y sectores van a dominar la economía global en los próximos años y, por ende, qué inversiones pueden ser más rentables.",
       "tags": [
-        "semiconductores",
-        "geopolítica",
-        "exportaciones"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "published_at": "2026-12-08T19:56:00Z",
-      "fecha_evento": "2026-12-08",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "sp500-tech-caida-trimestre",
-      "type": "mercado",
-      "title": "Las acciones tecnológicas caen en el trimestre mientras el resto del S&P 500 aguanta",
-      "summary": "El sector tecnológico del S&P 500 acumula fuertes bajas en el trimestre por el escrutinio sobre Nvidia, el contrabando de chips y dudas sobre el trade de inteligencia artificial, aunque el resto del índice muestra mejor desempeño.",
-      "detail": "La concentración del S&P 500 en unas pocas empresas tecnológicas hace que, cuando ese sector cae, el índice general sufre más que si la caída fuera pareja. Esto es una lección clave de diversificación: un portafolio muy cargado en tech puede perder mucho aunque el resto del mercado esté bien. Además, el debate sobre si la inversión en IA realmente justifica las valuaciones actuales es central para entender los movimientos del mercado en este momento.",
-      "tags": [
-        "S&P 500",
+        "China",
         "tecnología",
-        "inteligencia artificial"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "published_at": "2026-12-08T21:26:00Z",
-      "fecha_evento": "2026-12-08",
-      "tickers": [
-        "SPY",
-        "NVDA"
-      ]
-    },
-    {
-      "id": "amazon-kai-cenat-deal",
-      "type": "empresa",
-      "title": "Amazon firmó un acuerdo multianual con el creador de contenido Kai Cenat",
-      "summary": "Amazon cerró un contrato de varios años con Kai Cenat que abarca Twitch, Prime Video, shows originales, transmisiones en vivo y ventas de publicidad.",
-      "detail": "Los acuerdos de este tipo muestran cómo las grandes plataformas compiten por los creadores de contenido más populares como estrategia para retener usuarios y atraer anunciantes. Para Amazon, Twitch y Prime Video compiten en un mercado muy saturado donde el talento exclusivo puede marcar diferencia. Es un ejemplo concreto de cómo las empresas tech monetizan la economía de los creadores, un sector en pleno crecimiento.",
-      "tags": [
-        "Amazon",
-        "streaming",
-        "creadores"
+        "política industrial"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-      "published_at": "2026-12-08T15:48:48Z",
-      "fecha_evento": "2026-12-08",
-      "tickers": [
-        "AMZN"
-      ]
+      "source_url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "published_at": "2026-12-09T02:19:47Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -168,7 +180,7 @@
       "label": "MEP",
       "valor": "$1.663",
       "valor_num": 1662.9,
-      "delta_pct": 0.21
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
@@ -178,9 +190,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.417",
-      "valor_num": 47417.0,
-      "delta_pct": -0.47
+      "valor": "US$ 48.577",
+      "valor_num": 48577.0,
+      "delta_pct": 1.7
     },
     {
       "label": "S&P 500",
@@ -190,9 +202,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.782",
-      "valor_num": 3781.7,
-      "delta_pct": 0.29
+      "valor": "US$ 3.801",
+      "valor_num": 3801.3,
+      "delta_pct": 0.48
     }
   ]
 }
