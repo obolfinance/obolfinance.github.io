@@ -1,16 +1,33 @@
 {
-  "generated_at": "2026-12-09T12:01:12.754481+00:00",
+  "generated_at": "2026-12-09T22:01:15.343173+00:00",
   "items": [
     {
-      "id": "fed-rate-hike-trump-pressure",
-      "type": "reunion",
-      "title": "Trump presiona a la Fed antes de su decisión de tasas",
-      "summary": "Trump exigió públicamente que la Fed aplique las tasas más bajas 'de cualquier país', justo antes de que el banco central anuncie una probable suba de 25 puntos básicos, llevando las tasas al rango de 4%-4,25%.",
-      "detail": "Cuando un banco central sube las tasas, el crédito se encarece y eso suele enfriar la inflación, pero también frena el crecimiento económico. La presión pública de Trump sobre la Fed es relevante porque pone en tensión la independencia del banco central, un principio clave para que los mercados confíen en que las decisiones monetarias no son políticas. Para Argentina, que históricamente sufrió la falta de independencia del BCRA, este debate entre política y banco central es muy ilustrativo.",
+      "id": "fed-rate-hike-dec-2026",
+      "type": "mercado",
+      "title": "La Fed subió las tasas y anticipa más aumentos en 2027",
+      "summary": "La Reserva Federal subió las tasas de interés y dejó en claro que está dispuesta a seguir haciéndolo para controlar la inflación, que sigue por encima de su objetivo. El mercado recibió la noticia con volatilidad pero las acciones cerraron sin grandes cambios.",
+      "detail": "Cuando la Fed sube las tasas, el crédito se encarece para empresas y personas, lo que enfría la economía y la inflación. Que anticipe hasta tres subas más en 2027 es una señal de que la inflación en EE.UU. sigue siendo un problema serio. Para Argentina, esto importa porque tasas más altas en EE.UU. suelen fortalecer al dólar y encarecer el financiamiento global, afectando a economías emergentes.",
       "tags": [
-        "tasas de interés",
         "Fed",
-        "política monetaria"
+        "tasas de interés",
+        "inflación"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "published_at": "2026-12-09T21:23:00Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
+    },
+    {
+      "id": "trump-fed-presion-dic-2026",
+      "type": "discurso",
+      "title": "Trump presionó a la Fed para que baje las tasas antes de la decisión",
+      "summary": "Trump exigió públicamente que EE.UU. tenga las tasas más bajas 'de cualquier país', justo antes de que la Fed anunciara una suba de 25 puntos básicos para llevar las tasas al rango de 4%-4,25%.",
+      "detail": "La independencia del banco central respecto al poder político es un principio clave de la economía moderna: si los gobiernos pudieran imponer tasas bajas a su gusto, la inflación podría descontrolarse. Que Trump presione públicamente y la Fed igualmente suba las tasas muestra esa tensión en acción. Para quien aprende finanzas, es un ejemplo claro de por qué la credibilidad de un banco central importa tanto para controlar expectativas de inflación.",
+      "tags": [
+        "Fed",
+        "política monetaria",
+        "independencia"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
@@ -19,192 +36,175 @@
       "tickers": []
     },
     {
-      "id": "trump-emails-fed-board",
+      "id": "warsh-independencia-fed",
       "type": "discurso",
-      "title": "Trump le escribió emails directamente a los miembros de la Fed",
-      "summary": "Trump adoptó una táctica inédita al enviarle correos electrónicos a los miembros de la junta de la Reserva Federal para intentar influir en la política de tasas de interés.",
-      "detail": "La independencia de los bancos centrales es un pilar del sistema financiero moderno: se supone que sus decisiones deben basarse en datos económicos, no en presiones políticas. Que el presidente contacte directamente a los directores de la Fed es una señal de alarma para los mercados, porque puede generar dudas sobre si la política monetaria será técnica o política. Este tipo de interferencia históricamente debilita la credibilidad de un banco central y puede impactar en el valor de la moneda y en las expectativas de inflación.",
+      "title": "El presidente de la Fed desafía a Trump y defiende su independencia",
+      "summary": "Kevin Warsh, titular de la Reserva Federal, vuelve a subir tasas pese a la presión de Trump, ganando puntos en independencia aunque los encuestados del CNBC Fed Survey le dan apenas un C+ en política monetaria.",
+      "detail": "La independencia del banco central respecto al poder ejecutivo es fundamental para que los mercados confíen en que las decisiones se toman en base a datos económicos y no por conveniencia política. Un banco central que cede a presiones políticas pierde credibilidad y puede desanclar las expectativas de inflación. Este caso es un ejemplo didáctico de esa tensión, especialmente relevante para Argentina, donde la independencia del BCRA ha sido históricamente un tema de debate.",
       "tags": [
         "Fed",
         "independencia",
-        "política"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab",
-      "published_at": "2026-12-09T09:19:00Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
-    },
-    {
-      "id": "fed-survey-inflation-spring",
-      "type": "economia",
-      "title": "Encuesta: tras la suba de diciembre, la Fed podría volver a subir tasas en la primavera",
-      "summary": "La mayoría de los encuestados por CNBC cree que el problema inflacionario que enfrenta el presidente de la Fed, Kevin Warsh, es más amplio que solo la energía, lo que apunta a otra suba de tasas para la primavera de 2027.",
-      "detail": "Cuando la inflación es generalizada —no solo en un sector como energía— los bancos centrales suelen necesitar más subas de tasas para controlarla, porque el problema es más difícil de resolver. Esto implica que el dinero seguirá siendo caro por más tiempo, lo que afecta a las bolsas, al crédito y a los mercados emergentes como Argentina, que dependen del flujo de capitales globales. Para quien aprende finanzas, es clave entender que las expectativas de tasas futuras mueven los mercados tanto como las decisiones actuales.",
-      "tags": [
-        "inflación",
-        "tasas",
-        "Fed"
+        "Warsh"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "published_at": "2026-12-08T14:32:57Z",
-      "fecha_evento": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "published_at": "2026-12-09T17:41:15Z",
+      "fecha_evento": "2026-12-09",
       "tickers": []
     },
     {
-      "id": "volkswagen-recorte-empleos",
+      "id": "broadcom-revenue-forecast",
       "type": "empresa",
-      "title": "Volkswagen recorta 7.500 empleos y revisa sus proyecciones para 2026",
-      "summary": "Volkswagen anunció la eliminación de unos 7.500 puestos de trabajo en el corto plazo como parte de su plan de reestructuración 'Future Plan 2030', en respuesta a la creciente competencia y la presión del mercado.",
-      "detail": "Cuando una empresa grande como Volkswagen recorta empleos y revisa sus proyecciones, suele ser una señal de que enfrenta presión en sus márgenes de ganancia o pérdida de competitividad. En el sector automotriz esto se da en parte por la competencia de fabricantes de autos eléctricos, especialmente chinos. Para un inversor, estos anuncios pueden mover el precio de la acción y también impactan en el índice DAX alemán, que hoy subía gracias en parte a las noticias del sector auto.",
+      "title": "Broadcom dispara tras prever que sus ingresos se duplicarán",
+      "summary": "Las acciones de Broadcom subieron después de que la empresa publicó un pronóstico optimista, impulsado por un crecimiento del 245% en sus ingresos de chips de inteligencia artificial en el último trimestre.",
+      "detail": "Broadcom es uno de los principales fabricantes de chips para centros de datos de IA, compitiendo en un sector que está atrayendo inversiones masivas. Un crecimiento del 245% en ingresos de IA en un solo trimestre muestra la velocidad a la que se está expandiendo esa industria. Para quien aprende finanzas, es un ejemplo de cómo las expectativas de crecimiento futuro (el 'forecast') impactan el precio de una acción tanto o más que los resultados actuales.",
       "tags": [
-        "automotriz",
-        "reestructuración",
-        "Europa"
+        "chips",
+        "inteligencia artificial",
+        "tecnología"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/volkswagen-plans-cut-7500-jobs-revises-fy26-view",
-      "published_at": "2026-12-09T10:11:01Z",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "published_at": "2026-12-09T21:48:00Z",
       "fecha_evento": "2026-12-09",
       "tickers": [
-        "VWAGY"
+        "AVGO"
       ]
+    },
+    {
+      "id": "banco-canada-suba-tasas",
+      "type": "mercado",
+      "title": "Canadá también subió tasas y los mercados lo analizaron junto con la decisión de la Fed",
+      "summary": "Las bolsas canadienses avanzaron el miércoles mientras los inversores procesaban las subas de tasas decididas tanto por el Banco de Canadá como por la Reserva Federal de EE.UU. en la misma jornada.",
+      "detail": "Cuando dos grandes bancos centrales suben tasas el mismo día, los mercados deben evaluar el impacto simultáneo en costos de crédito, tipo de cambio y flujos de capital. Que los mercados canadienses hayan subido igualmente sugiere que las decisiones estaban en línea con lo esperado, lo que muestra cómo el mercado reacciona más a las sorpresas que a los hechos en sí. Seguir estas decisiones en simultáneo ayuda a entender cómo se coordinan —o no— las políticas monetarias globales.",
+      "tags": [
+        "Banco de Canadá",
+        "tasas",
+        "mercados"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/canadian-stocks-advance-traders-parse-boc-fed-rate-hike-decisions",
+      "published_at": "2026-12-09T21:27:35Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
+    },
+    {
+      "id": "rivian-robotaxi-uber",
+      "type": "empresa",
+      "title": "Rivian presentó su tecnología de conducción autónoma y un robotaxi para Uber",
+      "summary": "Rivian mostró su nueva tecnología de manejo punto a punto y reveló el diseño de un vehículo robotaxi que planea desplegar con Uber en 2028, además de anunciar una integración con la IA de Anthropic Claude.",
+      "detail": "La carrera por la conducción autónoma involucra a gigantes como Tesla, Waymo y ahora Rivian, y es uno de los sectores con mayor inversión en tecnología a nivel global. Que Rivian se asocie con Uber y use modelos de IA de Anthropic muestra cómo las empresas de autos eléctricos buscan diferenciarse más allá del vehículo en sí. Para quien aprende finanzas, es un ejemplo de cómo los anuncios de producto y alianzas estratégicas pueden mover el precio de una acción.",
+      "tags": [
+        "vehículos eléctricos",
+        "autonomía",
+        "tecnología"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "published_at": "2026-12-09T19:38:02Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": [
+        "RIVN"
+      ]
+    },
+    {
+      "id": "house-ban-chinese-vehicles",
+      "type": "economia",
+      "title": "La Cámara de Representantes aprobó una ley para prohibir autos chinos en EE.UU. hasta 2042",
+      "summary": "La Cámara baja de EE.UU. aprobó una ley que prohíbe los vehículos chinos en el mercado estadounidense por razones de seguridad nacional y para proteger a la industria automotriz local de prácticas comerciales consideradas desleales.",
+      "detail": "Las restricciones al comercio de autos chinos son parte de una disputa tecnológica y comercial más amplia entre EE.UU. y China. Este tipo de legislación afecta a toda la cadena de valor automotriz global y puede beneficiar a fabricantes locales como GM y Ford al reducir la competencia. Para quien aprende finanzas, es un ejemplo de cómo las decisiones políticas y de seguridad nacional pueden cambiar las reglas de juego de industrias enteras.",
+      "tags": [
+        "China",
+        "comercio",
+        "autos"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "published_at": "2026-12-09T21:54:43Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
     },
     {
       "id": "lululemon-sale-calzado",
       "type": "empresa",
-      "title": "Lululemon abandona el rubro de calzado y reporta caída en ventas",
-      "summary": "Lululemon anunció que sale del segmento de calzado y despide empleados de esa área, en medio de un reporte de ventas en declive.",
-      "detail": "Cuando una empresa decide salir de un segmento de negocio, generalmente es porque no logró la rentabilidad esperada o el mercado no respondió. En finanzas, esto se llama 'desinversión' y puede ser una señal tanto de disciplina estratégica como de dificultades. La caída en ventas también puede reflejar un consumidor más ajustado, algo relevante para entender el ciclo económico. Los resultados trimestrales como este mueven el precio de las acciones de forma significativa.",
+      "title": "Lululemon abandona el calzado y anuncia despidos en ese segmento",
+      "summary": "Lululemon anunció que sale del negocio de zapatillas y dejará ir a los empleados de esa área, en medio de una caída en sus ventas generales.",
+      "detail": "Cuando una empresa abandona una categoría de producto, suele ser una señal de que no logró diferenciarse o generar ganancias suficientes frente a competidores más establecidos. Para quien aprende finanzas, es un ejemplo de cómo las empresas reasignan capital hacia lo que les es más rentable, una decisión que el mercado puede interpretar positiva o negativamente según el contexto general de resultados.",
       "tags": [
-        "consumo",
-        "resultados",
-        "empresas"
+        "retail",
+        "estrategia",
+        "despidos"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "published_at": "2026-12-08T23:19:51Z",
-      "fecha_evento": "2026-12-08",
+      "published_at": "2026-12-09T12:51:21Z",
+      "fecha_evento": "2026-12-09",
       "tickers": [
         "LULU"
       ]
     },
     {
-      "id": "eli-lilly-nuevo-farmaco-obesidad",
+      "id": "pepsico-reestructuracion-liderazgo",
       "type": "empresa",
-      "title": "Eli Lilly presentará un nuevo fármaco para la obesidad que supera a Zepbound en ensayos clínicos",
-      "summary": "El nuevo medicamento de Eli Lilly para la obesidad fue el primero en superar a Zepbound en pérdida de peso en un ensayo clínico de última etapa, y la empresa planea pedir aprobación a la FDA en el primer trimestre de 2027.",
-      "detail": "El mercado de medicamentos para la obesidad es uno de los de mayor crecimiento en el mundo, con gigantes como Eli Lilly y Novo Nordisk compitiendo por el liderazgo. Un nuevo fármaco que supera al anterior en eficacia puede cambiar la participación de mercado y disparar el valor de la acción. Para quien aprende finanzas, este caso ilustra cómo la innovación y los resultados de ensayos clínicos son catalizadores clave del precio de las acciones en el sector farmacéutico.",
+      "title": "PepsiCo cambia su cúpula en EE.UU. y frena la integración de su cadena de suministro",
+      "summary": "PepsiCo anunció cambios en su equipo directivo en Norteamérica y decidió dar marcha atrás en sus planes de unificar las cadenas de suministro de sus divisiones de alimentos y bebidas.",
+      "detail": "Revertir una integración de cadena de suministro que ya estaba en marcha implica costos y señala que la estrategia no estaba dando los resultados esperados. Los cambios de liderazgo en empresas grandes suelen ir acompañados de un giro estratégico para recuperar eficiencia o rentabilidad. Para quien aprende finanzas, es un ejemplo de cómo las decisiones operativas internas de una compañía pueden afectar la confianza de los inversores y el precio de la acción.",
       "tags": [
-        "farmacéutica",
-        "innovación",
-        "salud"
+        "consumo masivo",
+        "reestructuración",
+        "management"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-      "published_at": "2026-12-07T11:30:01Z",
-      "fecha_evento": "2026-12-07",
-      "tickers": [
-        "LLY"
-      ]
-    },
-    {
-      "id": "nvidia-10q-deadline",
-      "type": "empresa",
-      "title": "Nvidia tiene plazo hoy para presentar su informe financiero atrasado",
-      "summary": "Nvidia debe entregar hoy su informe financiero trimestral (10-Q) ante la SEC; si no lo hace, quedará en incumplimiento regulatorio, según expertos.",
-      "detail": "El 10-Q es el reporte financiero trimestral obligatorio que las empresas que cotizan en bolsa deben presentar ante la SEC, el regulador bursátil de EE.UU. No presentarlo a tiempo puede derivar en sanciones y genera incertidumbre entre los inversores sobre la transparencia de la empresa. Para quienes están aprendiendo finanzas, este caso muestra la importancia de la regulación y la transparencia en los mercados de capitales: el cumplimiento normativo es parte del precio de cotizar en bolsa.",
-      "tags": [
-        "regulación",
-        "bolsa",
-        "tecnología"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323",
-      "published_at": "2026-12-09T11:00:00Z",
+      "source_url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+      "published_at": "2026-12-09T19:05:14Z",
       "fecha_evento": "2026-12-09",
       "tickers": [
-        "NVDA"
+        "PEP"
       ]
-    },
-    {
-      "id": "pentagon-spacex-satelites",
-      "type": "empresa",
-      "title": "El Pentágono licitará u$s 13.000 millones en servicios satelitales y SpaceX podría quedarse con el 96%",
-      "summary": "La Fuerza Espacial de EE.UU. reabrirá la licitación del programa de satélites en órbita baja por u$s 13.000 millones, y SpaceX sería la candidata a llevarse casi la totalidad del contrato.",
-      "detail": "Los contratos gubernamentales de defensa y tecnología son una fuente de ingresos muy estable para las empresas que los obtienen, ya que el Estado suele ser un cliente confiable a largo plazo. Que SpaceX pueda capturar el 96% de un contrato de esta magnitud ilustra el nivel de concentración que puede existir en mercados tecnológicos de punta. Para un inversor, este tipo de noticias es relevante porque impacta en las valuaciones de empresas del sector espacial y de defensa.",
-      "tags": [
-        "defensa",
-        "espacio",
-        "contratos"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/pentagon-buy-13-billion-worth-satellite-services-and-spacex-could-take-96-it",
-      "published_at": "2026-12-09T10:50:02Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
-    },
-    {
-      "id": "us-china-tech-industrial-policy",
-      "type": "economia",
-      "title": "China gastó más de u$s 5 billones en política industrial tecnológica entre 2019 y 2024",
-      "summary": "Según el CSIS, China destinó más de u$s 5 billones a política industrial entre 2019 y 2024, más de cinco veces lo que invirtió Estados Unidos en el mismo período.",
-      "detail": "La política industrial —cuando el Estado financia o subsidia sectores estratégicos— es una herramienta clave en la competencia tecnológica global entre EE.UU. y China. Esta diferencia de escala en inversión explica en parte por qué China avanzó tan rápido en semiconductores, inteligencia artificial y energía renovable. Para quienes aprenden finanzas, entender esta competencia es fundamental porque define qué empresas y sectores van a dominar la economía global en los próximos años y, por ende, qué inversiones pueden ser más rentables.",
-      "tags": [
-        "China",
-        "tecnología",
-        "política industrial"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "published_at": "2026-12-09T02:19:47Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
     }
   ],
   "ticker": [
     {
       "label": "DÓLAR OFICIAL",
-      "valor": "$1.645",
-      "valor_num": 1645.0,
-      "delta_pct": 0.0
+      "valor": "$1.650",
+      "valor_num": 1650.0,
+      "delta_pct": 0.3
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.660",
-      "valor_num": 1660.0,
-      "delta_pct": 0.0
+      "valor": "$1.675",
+      "valor_num": 1675.0,
+      "delta_pct": 0.9
     },
     {
       "label": "MEP",
-      "valor": "$1.663",
-      "valor_num": 1662.9,
-      "delta_pct": 0.0
+      "valor": "$1.674",
+      "valor_num": 1674.4,
+      "delta_pct": 0.69
     },
     {
       "label": "CCL",
-      "valor": "$1.749",
-      "valor_num": 1749.1,
-      "delta_pct": 0.0
+      "valor": "$1.755",
+      "valor_num": 1755.2,
+      "delta_pct": 0.35
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.577",
-      "valor_num": 48577.0,
-      "delta_pct": 1.7
+      "valor": "US$ 49.985",
+      "valor_num": 49985.0,
+      "delta_pct": 5.42
     },
     {
       "label": "S&P 500",
-      "valor": "7.257",
-      "valor_num": 7257.08,
-      "delta_pct": -1.99
+      "valor": "7.258",
+      "valor_num": 7258.07,
+      "delta_pct": -1.93
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.801",
-      "valor_num": 3801.3,
-      "delta_pct": 0.48
+      "valor": "US$ 3.863",
+      "valor_num": 3862.7,
+      "delta_pct": 2.1
     }
   ]
 }
