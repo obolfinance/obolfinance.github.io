@@ -1,33 +1,16 @@
 {
-  "generated_at": "2026-12-09T22:01:15.343173+00:00",
+  "generated_at": "2026-12-10T12:01:21.979333+00:00",
   "items": [
     {
-      "id": "fed-rate-hike-dec-2026",
+      "id": "fed-rate-hike-diciembre-2026",
       "type": "mercado",
-      "title": "La Fed subió las tasas y anticipa más aumentos en 2027",
-      "summary": "La Reserva Federal subió las tasas de interés y dejó en claro que está dispuesta a seguir haciéndolo para controlar la inflación, que sigue por encima de su objetivo. El mercado recibió la noticia con volatilidad pero las acciones cerraron sin grandes cambios.",
-      "detail": "Cuando la Fed sube las tasas, el crédito se encarece para empresas y personas, lo que enfría la economía y la inflación. Que anticipe hasta tres subas más en 2027 es una señal de que la inflación en EE.UU. sigue siendo un problema serio. Para Argentina, esto importa porque tasas más altas en EE.UU. suelen fortalecer al dólar y encarecer el financiamiento global, afectando a economías emergentes.",
+      "title": "La Fed volvió a subir tasas y anticipa más aumentos en 2027",
+      "summary": "La Reserva Federal de EE.UU. subió la tasa de interés 25 puntos básicos, llevándola al rango de 4%-4,25%, y señaló que podrían venir dos aumentos más el año que viene. Los mercados globales, incluyendo acciones francesas e indianas, cayeron ante la noticia.",
+      "detail": "Cuando la Fed sube tasas, el crédito se encarece en todo el mundo y los inversores suelen mover su dinero hacia activos más seguros en dólares. Esto presiona a las monedas emergentes y puede encarecer la deuda de países como Argentina. Que la Fed anticipe más subas en 2027 implica que este escenario de tasas altas podría extenderse, algo clave para entender el contexto financiero global.",
       "tags": [
-        "Fed",
         "tasas de interés",
-        "inflación"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-      "published_at": "2026-12-09T21:23:00Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
-    },
-    {
-      "id": "trump-fed-presion-dic-2026",
-      "type": "discurso",
-      "title": "Trump presionó a la Fed para que baje las tasas antes de la decisión",
-      "summary": "Trump exigió públicamente que EE.UU. tenga las tasas más bajas 'de cualquier país', justo antes de que la Fed anunciara una suba de 25 puntos básicos para llevar las tasas al rango de 4%-4,25%.",
-      "detail": "La independencia del banco central respecto al poder político es un principio clave de la economía moderna: si los gobiernos pudieran imponer tasas bajas a su gusto, la inflación podría descontrolarse. Que Trump presione públicamente y la Fed igualmente suba las tasas muestra esa tensión en acción. Para quien aprende finanzas, es un ejemplo claro de por qué la credibilidad de un banco central importa tanto para controlar expectativas de inflación.",
-      "tags": [
         "Fed",
-        "política monetaria",
-        "independencia"
+        "política monetaria"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
@@ -36,15 +19,15 @@
       "tickers": []
     },
     {
-      "id": "warsh-independencia-fed",
+      "id": "warsh-trump-tension-fed",
       "type": "discurso",
-      "title": "El presidente de la Fed desafía a Trump y defiende su independencia",
-      "summary": "Kevin Warsh, titular de la Reserva Federal, vuelve a subir tasas pese a la presión de Trump, ganando puntos en independencia aunque los encuestados del CNBC Fed Survey le dan apenas un C+ en política monetaria.",
-      "detail": "La independencia del banco central respecto al poder ejecutivo es fundamental para que los mercados confíen en que las decisiones se toman en base a datos económicos y no por conveniencia política. Un banco central que cede a presiones políticas pierde credibilidad y puede desanclar las expectativas de inflación. Este caso es un ejemplo didáctico de esa tensión, especialmente relevante para Argentina, donde la independencia del BCRA ha sido históricamente un tema de debate.",
+      "title": "Warsh desafía a Trump y defiende la independencia de la Fed",
+      "summary": "El presidente de la Fed, Kevin Warsh, resistió las presiones de Donald Trump —quien pedía las tasas más bajas 'de cualquier país'— y siguió adelante con la suba de tasas. Economistas de Wall Street quedaron divididos sobre cuántos aumentos más vendrán.",
+      "detail": "La independencia del banco central es un principio fundamental: si un presidente puede presionar al banco para bajar tasas artificialmente, se arriesga a generar más inflación. Este conflicto entre Trump y Warsh es un ejemplo concreto de cómo la política puede chocar con la política monetaria, y por qué los mercados miran de cerca la autonomía de los bancos centrales.",
       "tags": [
         "Fed",
         "independencia",
-        "Warsh"
+        "Trump"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
@@ -53,11 +36,28 @@
       "tickers": []
     },
     {
-      "id": "broadcom-revenue-forecast",
+      "id": "cpi-noviembre-2026",
+      "type": "economia",
+      "title": "Este jueves se publica el dato de inflación de EE.UU. de noviembre",
+      "summary": "Se espera que el índice de precios al consumidor (CPI) de noviembre muestre una caída del 0,1% respecto al mes anterior. El dato es muy esperado para evaluar el camino que seguirá la Fed con las tasas en 2027.",
+      "detail": "El CPI es uno de los indicadores más importantes para los mercados globales porque la Fed lo usa para decidir si sube, baja o mantiene las tasas de interés. Un dato mejor de lo esperado podría calmar las expectativas de más subas, mientras que uno peor las reforzaría. Aprender a seguir este indicador ayuda a anticipar movimientos en mercados de todo el mundo.",
+      "tags": [
+        "inflación",
+        "CPI",
+        "economía EE.UU."
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "published_at": "2026-12-09T21:38:45Z",
+      "fecha_evento": "2026-12-10",
+      "tickers": []
+    },
+    {
+      "id": "broadcom-revenue-ai-2026",
       "type": "empresa",
-      "title": "Broadcom dispara tras prever que sus ingresos se duplicarán",
-      "summary": "Las acciones de Broadcom subieron después de que la empresa publicó un pronóstico optimista, impulsado por un crecimiento del 245% en sus ingresos de chips de inteligencia artificial en el último trimestre.",
-      "detail": "Broadcom es uno de los principales fabricantes de chips para centros de datos de IA, compitiendo en un sector que está atrayendo inversiones masivas. Un crecimiento del 245% en ingresos de IA en un solo trimestre muestra la velocidad a la que se está expandiendo esa industria. Para quien aprende finanzas, es un ejemplo de cómo las expectativas de crecimiento futuro (el 'forecast') impactan el precio de una acción tanto o más que los resultados actuales.",
+      "title": "Broadcom proyecta duplicar sus ingresos y dispara su acción",
+      "summary": "El fabricante de chips Broadcom publicó un pronóstico muy optimista tras registrar un crecimiento del 245% en sus ingresos de chips de inteligencia artificial en el último trimestre. Un analista sugiere que SpaceX podría ser uno de sus clientes misteriosos.",
+      "detail": "Broadcom es uno de los proveedores clave de chips personalizados para centros de datos de inteligencia artificial. Su crecimiento refleja la enorme demanda de infraestructura para IA que están generando grandes empresas tecnológicas. Para quien aprende finanzas, es un ejemplo de cómo una tendencia tecnológica (el boom de la IA) se traduce directamente en resultados empresariales y movimientos en el precio de las acciones.",
       "tags": [
         "chips",
         "inteligencia artificial",
@@ -65,75 +65,58 @@
       ],
       "source_name": "MarketWatch",
       "source_url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "published_at": "2026-12-09T21:48:00Z",
-      "fecha_evento": "2026-12-09",
+      "published_at": "2026-12-10T09:28:00Z",
+      "fecha_evento": "2026-12-10",
       "tickers": [
         "AVGO"
       ]
     },
     {
-      "id": "banco-canada-suba-tasas",
-      "type": "mercado",
-      "title": "Canadá también subió tasas y los mercados lo analizaron junto con la decisión de la Fed",
-      "summary": "Las bolsas canadienses avanzaron el miércoles mientras los inversores procesaban las subas de tasas decididas tanto por el Banco de Canadá como por la Reserva Federal de EE.UU. en la misma jornada.",
-      "detail": "Cuando dos grandes bancos centrales suben tasas el mismo día, los mercados deben evaluar el impacto simultáneo en costos de crédito, tipo de cambio y flujos de capital. Que los mercados canadienses hayan subido igualmente sugiere que las decisiones estaban en línea con lo esperado, lo que muestra cómo el mercado reacciona más a las sorpresas que a los hechos en sí. Seguir estas decisiones en simultáneo ayuda a entender cómo se coordinan —o no— las políticas monetarias globales.",
-      "tags": [
-        "Banco de Canadá",
-        "tasas",
-        "mercados"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/canadian-stocks-advance-traders-parse-boc-fed-rate-hike-decisions",
-      "published_at": "2026-12-09T21:27:35Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
-    },
-    {
-      "id": "rivian-robotaxi-uber",
+      "id": "nscale-anthropic-data-center",
       "type": "empresa",
-      "title": "Rivian presentó su tecnología de conducción autónoma y un robotaxi para Uber",
-      "summary": "Rivian mostró su nueva tecnología de manejo punto a punto y reveló el diseño de un vehículo robotaxi que planea desplegar con Uber en 2028, además de anunciar una integración con la IA de Anthropic Claude.",
-      "detail": "La carrera por la conducción autónoma involucra a gigantes como Tesla, Waymo y ahora Rivian, y es uno de los sectores con mayor inversión en tecnología a nivel global. Que Rivian se asocie con Uber y use modelos de IA de Anthropic muestra cómo las empresas de autos eléctricos buscan diferenciarse más allá del vehículo en sí. Para quien aprende finanzas, es un ejemplo de cómo los anuncios de producto y alianzas estratégicas pueden mover el precio de una acción.",
+      "title": "Se frena la construcción de un gran centro de datos ligado a Anthropic",
+      "summary": "Nscale, respaldada por Nvidia, anunció que pausó la construcción de un centro de datos en West Virginia, poniendo en riesgo un contrato de 44.600 millones de dólares con la empresa de IA Anthropic.",
+      "detail": "Los centros de datos son la infraestructura física que hace funcionar a los modelos de inteligencia artificial. Cuando se frenan proyectos de esta escala, puede afectar a toda la cadena: desde proveedores de chips hasta empresas de IA. Esta noticia muestra que el boom de la IA también tiene riesgos y obstáculos concretos, algo importante para evaluar inversiones en el sector.",
       "tags": [
-        "vehículos eléctricos",
-        "autonomía",
-        "tecnología"
+        "inteligencia artificial",
+        "Nvidia",
+        "infraestructura"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "published_at": "2026-12-09T19:38:02Z",
-      "fecha_evento": "2026-12-09",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+      "published_at": "2026-12-10T11:50:00Z",
+      "fecha_evento": "2026-12-10",
       "tickers": [
-        "RIVN"
+        "NVDA"
       ]
     },
     {
-      "id": "house-ban-chinese-vehicles",
-      "type": "economia",
-      "title": "La Cámara de Representantes aprobó una ley para prohibir autos chinos en EE.UU. hasta 2042",
-      "summary": "La Cámara baja de EE.UU. aprobó una ley que prohíbe los vehículos chinos en el mercado estadounidense por razones de seguridad nacional y para proteger a la industria automotriz local de prácticas comerciales consideradas desleales.",
-      "detail": "Las restricciones al comercio de autos chinos son parte de una disputa tecnológica y comercial más amplia entre EE.UU. y China. Este tipo de legislación afecta a toda la cadena de valor automotriz global y puede beneficiar a fabricantes locales como GM y Ford al reducir la competencia. Para quien aprende finanzas, es un ejemplo de cómo las decisiones políticas y de seguridad nacional pueden cambiar las reglas de juego de industrias enteras.",
+      "id": "oro-caida-morgan-stanley",
+      "type": "mercado",
+      "title": "El oro cayó un tercio desde su máximo histórico, pero Morgan Stanley ve rebote posible",
+      "summary": "El precio del oro acumula una baja del 33% desde su récord, pero estrategas de Morgan Stanley y el World Gold Council señalan que la compra de bancos centrales, el endeudamiento de los gobiernos y el reposicionamiento de inversores podrían favorecer una recuperación.",
+      "detail": "El oro suele funcionar como refugio cuando hay incertidumbre económica o se desconfía del valor de las monedas. Su caída reciente puede estar vinculada a la suba de tasas de la Fed, que hace más atractivos los activos en dólares. Para un inversor argentino, entender los factores que mueven al oro —bancos centrales, deuda soberana, inflación— es especialmente relevante dado el historial del país con estas variables.",
       "tags": [
-        "China",
-        "comercio",
-        "autos"
+        "oro",
+        "commodities",
+        "inversión"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-      "published_at": "2026-12-09T21:54:43Z",
-      "fecha_evento": "2026-12-09",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+      "published_at": "2026-12-10T10:42:00Z",
+      "fecha_evento": "2026-12-10",
       "tickers": []
     },
     {
       "id": "lululemon-sale-calzado",
       "type": "empresa",
-      "title": "Lululemon abandona el calzado y anuncia despidos en ese segmento",
-      "summary": "Lululemon anunció que sale del negocio de zapatillas y dejará ir a los empleados de esa área, en medio de una caída en sus ventas generales.",
-      "detail": "Cuando una empresa abandona una categoría de producto, suele ser una señal de que no logró diferenciarse o generar ganancias suficientes frente a competidores más establecidos. Para quien aprende finanzas, es un ejemplo de cómo las empresas reasignan capital hacia lo que les es más rentable, una decisión que el mercado puede interpretar positiva o negativamente según el contexto general de resultados.",
+      "title": "Lululemon abandona el rubro del calzado y anuncia despidos",
+      "summary": "La marca de ropa deportiva Lululemon anunció que se retira de la categoría de calzado y despedirá empleados del área, en medio de una caída en sus ventas.",
+      "detail": "Cuando una empresa abandona una línea de negocios, generalmente es porque no logró escala suficiente o no pudo competir de forma rentable. En el caso de Lululemon, la salida del calzado muestra cómo incluso marcas exitosas pueden equivocarse al expandirse. Es un buen ejemplo para aprender sobre foco estratégico y cómo las decisiones de negocios impactan en los resultados financieros y el precio de la acción.",
       "tags": [
         "retail",
         "estrategia",
-        "despidos"
+        "acciones"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
@@ -146,13 +129,13 @@
     {
       "id": "pepsico-reestructuracion-liderazgo",
       "type": "empresa",
-      "title": "PepsiCo cambia su cúpula en EE.UU. y frena la integración de su cadena de suministro",
-      "summary": "PepsiCo anunció cambios en su equipo directivo en Norteamérica y decidió dar marcha atrás en sus planes de unificar las cadenas de suministro de sus divisiones de alimentos y bebidas.",
-      "detail": "Revertir una integración de cadena de suministro que ya estaba en marcha implica costos y señala que la estrategia no estaba dando los resultados esperados. Los cambios de liderazgo en empresas grandes suelen ir acompañados de un giro estratégico para recuperar eficiencia o rentabilidad. Para quien aprende finanzas, es un ejemplo de cómo las decisiones operativas internas de una compañía pueden afectar la confianza de los inversores y el precio de la acción.",
+      "title": "PepsiCo cambia su cúpula en EE.UU. y da marcha atrás en su cadena de suministro",
+      "summary": "PepsiCo anunció cambios en su equipo directivo en Estados Unidos y revirtió planes para integrar las cadenas de suministro de sus divisiones de alimentos y bebidas en América del Norte.",
+      "detail": "Las reestructuraciones internas de grandes empresas como PepsiCo suelen ser señales de que algo no estaba funcionando bien operativamente. Revertir una integración de cadena de suministro implica costos adicionales y puede afectar los márgenes de ganancia. Para quienes aprenden finanzas, este tipo de noticias muestran cómo las decisiones operativas se reflejan en la salud financiera y el valor de una compañía.",
       "tags": [
         "consumo masivo",
         "reestructuración",
-        "management"
+        "empresas"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
@@ -161,6 +144,43 @@
       "tickers": [
         "PEP"
       ]
+    },
+    {
+      "id": "china-autos-ban-eeuu",
+      "type": "economia",
+      "title": "La Cámara de Representantes de EE.UU. aprobó una ley para prohibir vehículos chinos hasta 2042",
+      "summary": "El proyecto de ley, que ya pasó por la Cámara baja, busca prohibir los autos conectados de origen chino en el mercado estadounidense por razones de seguridad nacional y protección de la industria local.",
+      "detail": "La rivalidad tecnológica y comercial entre EE.UU. y China no se limita a chips o software: ahora alcanza a los vehículos eléctricos conectados. Este tipo de medidas proteccionistas pueden reconfigurar cadenas de suministro globales y afectar a empresas automotrices de todo el mundo. Para un inversor, es importante entender cómo las decisiones geopolíticas generan riesgos y oportunidades en distintos sectores.",
+      "tags": [
+        "geopolítica",
+        "autos eléctricos",
+        "proteccionismo"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "published_at": "2026-12-09T23:24:09Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
+    },
+    {
+      "id": "rivian-ai-autonomia",
+      "type": "empresa",
+      "title": "Rivian presentó su integración con IA de Anthropic y un vehículo autónomo para 2028",
+      "summary": "La automotriz eléctrica Rivian mostró su integración con el modelo de IA Claude de Anthropic y el diseño de un auto sin conductor para servicio de rideshare con Uber, que espera lanzar en 2028.",
+      "detail": "Rivian apuesta a diferenciarse integrando inteligencia artificial avanzada en sus vehículos, compitiendo directamente con Tesla en el segmento de conducción autónoma. La alianza con Uber para el rideshare autónomo representa un modelo de negocio nuevo que podría generar ingresos recurrentes más allá de la venta de autos. Este tipo de anuncios suelen mover el precio de las acciones y son un ejemplo de cómo la tecnología transforma industrias tradicionales.",
+      "tags": [
+        "vehículos eléctricos",
+        "inteligencia artificial",
+        "autonomía"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "published_at": "2026-12-09T22:35:23Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": [
+        "RIVN",
+        "UBER"
+      ]
     }
   ],
   "ticker": [
@@ -168,31 +188,31 @@
       "label": "DÓLAR OFICIAL",
       "valor": "$1.650",
       "valor_num": 1650.0,
-      "delta_pct": 0.3
+      "delta_pct": 0.0
     },
     {
       "label": "DÓLAR BLUE",
       "valor": "$1.675",
       "valor_num": 1675.0,
-      "delta_pct": 0.9
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.674",
       "valor_num": 1674.4,
-      "delta_pct": 0.69
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.755",
       "valor_num": 1755.2,
-      "delta_pct": 0.35
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 49.985",
-      "valor_num": 49985.0,
-      "delta_pct": 5.42
+      "valor": "US$ 48.242",
+      "valor_num": 48242.0,
+      "delta_pct": -0.66
     },
     {
       "label": "S&P 500",
@@ -202,9 +222,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.863",
-      "valor_num": 3862.7,
-      "delta_pct": 2.1
+      "valor": "US$ 3.800",
+      "valor_num": 3799.9,
+      "delta_pct": 0.4
     }
   ]
 }
