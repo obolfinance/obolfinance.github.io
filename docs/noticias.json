@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T12:01:21.979333+00:00",
+  "generated_at": "2026-12-11T12:01:22.532503+00:00",
   "items": [
     {
       "id": "fed-rate-hike-diciembre-2026",
       "type": "mercado",
-      "title": "La Fed volvió a subir tasas y anticipa más aumentos en 2027",
-      "summary": "La Reserva Federal de EE.UU. subió la tasa de interés 25 puntos básicos, llevándola al rango de 4%-4,25%, y señaló que podrían venir dos aumentos más el año que viene. Los mercados globales, incluyendo acciones francesas e indianas, cayeron ante la noticia.",
-      "detail": "Cuando la Fed sube tasas, el crédito se encarece en todo el mundo y los inversores suelen mover su dinero hacia activos más seguros en dólares. Esto presiona a las monedas emergentes y puede encarecer la deuda de países como Argentina. Que la Fed anticipe más subas en 2027 implica que este escenario de tasas altas podría extenderse, algo clave para entender el contexto financiero global.",
+      "title": "La Fed volvió a subir las tasas ignorando la presión de Trump",
+      "summary": "El presidente de la Reserva Federal, Kevin Warsh, subió la tasa de interés otros 25 puntos básicos, llevándola al rango de 4%-4,25%, a pesar de los reclamos públicos de Trump para que las bajen. La decisión busca seguir combatiendo una inflación que sigue por encima del objetivo.",
+      "detail": "Cuando la Fed sube las tasas, el crédito se encarece para empresas y consumidores, lo que enfría la economía y la inflación. Que el presidente de la Fed desafíe públicamente al presidente de los EE.UU. muestra la importancia de la independencia del banco central: si los gobiernos controlaran las tasas, podrían bajarlas por motivos políticos y desatar espirales inflacionarias. Esta tensión es un ejemplo clave de cómo la política y la economía se cruzan.",
       "tags": [
-        "tasas de interés",
         "Fed",
-        "política monetaria"
+        "tasas",
+        "inflación"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
@@ -19,123 +19,119 @@
       "tickers": []
     },
     {
-      "id": "warsh-trump-tension-fed",
-      "type": "discurso",
-      "title": "Warsh desafía a Trump y defiende la independencia de la Fed",
-      "summary": "El presidente de la Fed, Kevin Warsh, resistió las presiones de Donald Trump —quien pedía las tasas más bajas 'de cualquier país'— y siguió adelante con la suba de tasas. Economistas de Wall Street quedaron divididos sobre cuántos aumentos más vendrán.",
-      "detail": "La independencia del banco central es un principio fundamental: si un presidente puede presionar al banco para bajar tasas artificialmente, se arriesga a generar más inflación. Este conflicto entre Trump y Warsh es un ejemplo concreto de cómo la política puede chocar con la política monetaria, y por qué los mercados miran de cerca la autonomía de los bancos centrales.",
-      "tags": [
-        "Fed",
-        "independencia",
-        "Trump"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "published_at": "2026-12-09T17:41:15Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
-    },
-    {
       "id": "cpi-noviembre-2026",
       "type": "economia",
-      "title": "Este jueves se publica el dato de inflación de EE.UU. de noviembre",
-      "summary": "Se espera que el índice de precios al consumidor (CPI) de noviembre muestre una caída del 0,1% respecto al mes anterior. El dato es muy esperado para evaluar el camino que seguirá la Fed con las tasas en 2027.",
-      "detail": "El CPI es uno de los indicadores más importantes para los mercados globales porque la Fed lo usa para decidir si sube, baja o mantiene las tasas de interés. Un dato mejor de lo esperado podría calmar las expectativas de más subas, mientras que uno peor las reforzaría. Aprender a seguir este indicador ayuda a anticipar movimientos en mercados de todo el mundo.",
+      "title": "La inflación en EE.UU. bajó levemente en noviembre pero sigue en 3,7% anual",
+      "summary": "Los precios al consumidor en EE.UU. cayeron 0,1% en noviembre, aunque la tasa anual se mantiene en 3,7%, según el índice CPI. La baja mensual no alcanza para que la Fed cambie su postura restrictiva.",
+      "detail": "El CPI (Índice de Precios al Consumidor) es el termómetro de inflación más seguido por los mercados globales. Cuando la inflación no cede lo suficiente, la Fed mantiene o sube las tasas, lo que afecta los costos de financiamiento en todo el mundo, incluyendo el precio del dólar y los bonos. Para Argentina, que depende del contexto financiero internacional, la inflación en EE.UU. es una señal clave sobre el rumbo de las tasas y del dólar global.",
       "tags": [
         "inflación",
         "CPI",
         "economía EE.UU."
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "published_at": "2026-12-09T21:38:45Z",
+      "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "published_at": "2026-12-10T22:57:36Z",
       "fecha_evento": "2026-12-10",
       "tickers": []
     },
     {
-      "id": "broadcom-revenue-ai-2026",
-      "type": "empresa",
-      "title": "Broadcom proyecta duplicar sus ingresos y dispara su acción",
-      "summary": "El fabricante de chips Broadcom publicó un pronóstico muy optimista tras registrar un crecimiento del 245% en sus ingresos de chips de inteligencia artificial en el último trimestre. Un analista sugiere que SpaceX podría ser uno de sus clientes misteriosos.",
-      "detail": "Broadcom es uno de los proveedores clave de chips personalizados para centros de datos de inteligencia artificial. Su crecimiento refleja la enorme demanda de infraestructura para IA que están generando grandes empresas tecnológicas. Para quien aprende finanzas, es un ejemplo de cómo una tendencia tecnológica (el boom de la IA) se traduce directamente en resultados empresariales y movimientos en el precio de las acciones.",
+      "id": "deficit-eeuu-noviembre-2026",
+      "type": "economia",
+      "title": "El déficit fiscal de EE.UU. creció 28% y ya supera medio billón de dólares en solo dos meses",
+      "summary": "En los primeros dos meses del año fiscal en EE.UU., el déficit presupuestario ya superó los 500.000 millones de dólares, un 28% más que el mismo período del año anterior. El aumento se explica principalmente por el mayor costo de financiar la deuda.",
+      "detail": "Cuando el Estado gasta más de lo que recauda, debe endeudarse emitiendo bonos. Si la deuda crece y las tasas de interés son altas, el costo de pagar esa deuda también sube, generando un círculo que dificulta el ajuste fiscal. Este mecanismo es muy conocido en Argentina: más deuda con tasas altas significa más presión sobre las finanzas públicas. Seguir el déficit de EE.UU. también importa porque influye en la cantidad de bonos del Tesoro que inundan el mercado global, afectando las tasas de largo plazo.",
       "tags": [
-        "chips",
-        "inteligencia artificial",
-        "tecnología"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "published_at": "2026-12-10T09:28:00Z",
-      "fecha_evento": "2026-12-10",
-      "tickers": [
-        "AVGO"
-      ]
-    },
-    {
-      "id": "nscale-anthropic-data-center",
-      "type": "empresa",
-      "title": "Se frena la construcción de un gran centro de datos ligado a Anthropic",
-      "summary": "Nscale, respaldada por Nvidia, anunció que pausó la construcción de un centro de datos en West Virginia, poniendo en riesgo un contrato de 44.600 millones de dólares con la empresa de IA Anthropic.",
-      "detail": "Los centros de datos son la infraestructura física que hace funcionar a los modelos de inteligencia artificial. Cuando se frenan proyectos de esta escala, puede afectar a toda la cadena: desde proveedores de chips hasta empresas de IA. Esta noticia muestra que el boom de la IA también tiene riesgos y obstáculos concretos, algo importante para evaluar inversiones en el sector.",
-      "tags": [
-        "inteligencia artificial",
-        "Nvidia",
-        "infraestructura"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-      "published_at": "2026-12-10T11:50:00Z",
-      "fecha_evento": "2026-12-10",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "oro-caida-morgan-stanley",
-      "type": "mercado",
-      "title": "El oro cayó un tercio desde su máximo histórico, pero Morgan Stanley ve rebote posible",
-      "summary": "El precio del oro acumula una baja del 33% desde su récord, pero estrategas de Morgan Stanley y el World Gold Council señalan que la compra de bancos centrales, el endeudamiento de los gobiernos y el reposicionamiento de inversores podrían favorecer una recuperación.",
-      "detail": "El oro suele funcionar como refugio cuando hay incertidumbre económica o se desconfía del valor de las monedas. Su caída reciente puede estar vinculada a la suba de tasas de la Fed, que hace más atractivos los activos en dólares. Para un inversor argentino, entender los factores que mueven al oro —bancos centrales, deuda soberana, inflación— es especialmente relevante dado el historial del país con estas variables.",
-      "tags": [
-        "oro",
-        "commodities",
-        "inversión"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-      "published_at": "2026-12-10T10:42:00Z",
-      "fecha_evento": "2026-12-10",
-      "tickers": []
-    },
-    {
-      "id": "lululemon-sale-calzado",
-      "type": "empresa",
-      "title": "Lululemon abandona el rubro del calzado y anuncia despidos",
-      "summary": "La marca de ropa deportiva Lululemon anunció que se retira de la categoría de calzado y despedirá empleados del área, en medio de una caída en sus ventas.",
-      "detail": "Cuando una empresa abandona una línea de negocios, generalmente es porque no logró escala suficiente o no pudo competir de forma rentable. En el caso de Lululemon, la salida del calzado muestra cómo incluso marcas exitosas pueden equivocarse al expandirse. Es un buen ejemplo para aprender sobre foco estratégico y cómo las decisiones de negocios impactan en los resultados financieros y el precio de la acción.",
-      "tags": [
-        "retail",
-        "estrategia",
-        "acciones"
+        "déficit fiscal",
+        "deuda",
+        "EE.UU."
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "published_at": "2026-12-09T12:51:21Z",
-      "fecha_evento": "2026-12-09",
+      "source_url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "published_at": "2026-12-10T19:51:51Z",
+      "fecha_evento": "2026-12-10",
+      "tickers": []
+    },
+    {
+      "id": "fed-hawkish-credito-ai",
+      "type": "mercado",
+      "title": "Wall Street tuvo su peor jornada en más de un mes tras la suba de tasas de la Fed",
+      "summary": "Los mercados registraron una fuerte caída luego de que la Fed subiera las tasas, con señales de estrés en el crédito vinculado a empresas de inteligencia artificial y activos de mayor riesgo. Analistas debaten si la Fed fue demasiado lejos con el ajuste.",
+      "detail": "Cuando la Fed endurece su política monetaria, los activos más riesgosos —como bonos de empresas muy endeudadas o acciones tecnológicas— son los primeros en sufrir, porque el dinero barato que los sostenía se encarece. Las caídas en Wall Street afectan la percepción de riesgo global y pueden generar salidas de capital de mercados emergentes como el argentino. Entender esta cadena de transmisión es fundamental para cualquier inversor.",
+      "tags": [
+        "Wall Street",
+        "mercados",
+        "riesgo"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "published_at": "2026-12-11T11:51:00Z",
+      "fecha_evento": "2026-12-11",
+      "tickers": []
+    },
+    {
+      "id": "ventas-minoristas-noviembre-2026",
+      "type": "economia",
+      "title": "Las ventas minoristas en EE.UU. crecieron al ritmo más lento en 18 meses",
+      "summary": "El consumo minorista en EE.UU. subió solo 0,2% en noviembre y 3,4% interanual, el crecimiento más bajo en año y medio, según el monitor CNBC/NRF. Aun así, el gasto en las fiestas arrancó con movimiento.",
+      "detail": "Las ventas minoristas son un indicador clave de la salud del consumo, que representa casi dos tercios de la economía estadounidense. Una desaceleración puede ser señal de que las subas de tasas están surtiendo efecto al enfriar el gasto de los hogares. Para quien aprende finanzas, este dato ayuda a entender cómo la política monetaria se transmite a la economía real: tasas más altas → crédito más caro → menos consumo.",
+      "tags": [
+        "consumo",
+        "ventas minoristas",
+        "economía EE.UU."
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "published_at": "2026-12-10T12:52:50Z",
+      "fecha_evento": "2026-12-10",
+      "tickers": []
+    },
+    {
+      "id": "ai-empleos-perdidos-pib",
+      "type": "economia",
+      "title": "La IA podría costarle a EE.UU. hasta 11.000 millones de dólares anuales por la caída del empleo inicial",
+      "summary": "Un informe de Implan estima que la reducción de contrataciones en puestos de entrada por el avance de la inteligencia artificial podría restarle unos 11.000 millones de dólares por año al PBI de EE.UU.",
+      "detail": "La inteligencia artificial automatiza tareas que antes hacían empleados nuevos, lo que reduce la masa salarial y, en consecuencia, el consumo y los ingresos fiscales. Este impacto en el PBI muestra que la tecnología no solo crea valor: también puede destruir empleos y flujos de ingresos antes de que surjan nuevos puestos. Es un tema central en el debate global sobre el futuro del trabajo y la distribución de la riqueza.",
+      "tags": [
+        "inteligencia artificial",
+        "empleo",
+        "PBI"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "published_at": "2026-12-10T16:51:27Z",
+      "fecha_evento": "2026-12-10",
+      "tickers": []
+    },
+    {
+      "id": "nissan-inversion-eeuu-2026",
+      "type": "empresa",
+      "title": "Nissan invertirá 1.400 millones de dólares en plantas de EE.UU. para SUVs y pickups híbridos",
+      "summary": "La automotriz japonesa anunció una inversión de 1.400 millones de dólares repartida entre plantas en Tennessee y Mississippi para producir SUVs y camionetas híbridas en el mercado estadounidense.",
+      "detail": "Las grandes automotrices están invirtiendo fuertemente en producción local en EE.UU. para evitar aranceles y adaptarse a la demanda de vehículos híbridos. Esta tendencia refleja cómo las políticas comerciales y los incentivos fiscales moldean las decisiones de inversión de empresas globales. Para un inversor, entender por qué una empresa elige fabricar en un país y no en otro es clave para analizar su rentabilidad futura.",
+      "tags": [
+        "automotriz",
+        "inversión",
+        "híbridos"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "published_at": "2026-12-11T09:00:01Z",
+      "fecha_evento": "2026-12-11",
       "tickers": [
-        "LULU"
+        "NSANY"
       ]
     },
     {
-      "id": "pepsico-reestructuracion-liderazgo",
+      "id": "pepsico-reestructuracion-2026",
       "type": "empresa",
-      "title": "PepsiCo cambia su cúpula en EE.UU. y da marcha atrás en su cadena de suministro",
-      "summary": "PepsiCo anunció cambios en su equipo directivo en Estados Unidos y revirtió planes para integrar las cadenas de suministro de sus divisiones de alimentos y bebidas en América del Norte.",
-      "detail": "Las reestructuraciones internas de grandes empresas como PepsiCo suelen ser señales de que algo no estaba funcionando bien operativamente. Revertir una integración de cadena de suministro implica costos adicionales y puede afectar los márgenes de ganancia. Para quienes aprenden finanzas, este tipo de noticias muestran cómo las decisiones operativas se reflejan en la salud financiera y el valor de una compañía.",
+      "title": "PepsiCo cambió su liderazgo en EE.UU. y frenó la integración de su cadena de suministro",
+      "summary": "PepsiCo anunció una reorganización de su equipo directivo en Norteamérica y decidió abandonar los planes de unificar las cadenas de suministro de sus divisiones de alimentos y bebidas. La empresa busca revertir una caída en ventas.",
+      "detail": "Cuando una empresa grande como PepsiCo da marcha atrás en una reestructuración y cambia líderes, suele ser señal de que los resultados no fueron los esperados. Para inversores, estos movimientos son indicios de que la dirección admite errores y busca corregir el rumbo, lo que puede afectar la confianza del mercado en el corto plazo. Es un ejemplo práctico de cómo las decisiones operativas impactan en el valor de una acción.",
       "tags": [
-        "consumo masivo",
+        "PepsiCo",
         "reestructuración",
-        "empresas"
+        "consumo"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
@@ -146,85 +142,88 @@
       ]
     },
     {
-      "id": "china-autos-ban-eeuu",
-      "type": "economia",
-      "title": "La Cámara de Representantes de EE.UU. aprobó una ley para prohibir vehículos chinos hasta 2042",
-      "summary": "El proyecto de ley, que ya pasó por la Cámara baja, busca prohibir los autos conectados de origen chino en el mercado estadounidense por razones de seguridad nacional y protección de la industria local.",
-      "detail": "La rivalidad tecnológica y comercial entre EE.UU. y China no se limita a chips o software: ahora alcanza a los vehículos eléctricos conectados. Este tipo de medidas proteccionistas pueden reconfigurar cadenas de suministro globales y afectar a empresas automotrices de todo el mundo. Para un inversor, es importante entender cómo las decisiones geopolíticas generan riesgos y oportunidades en distintos sectores.",
+      "id": "banca-america-recesion-trampa-2026",
+      "type": "mercado",
+      "title": "Bank of America advierte que refugiarse en Walmart, Apple y Costco puede ser una trampa",
+      "summary": "Estrategas de Bank of America alertaron que el riesgo de recesión sigue subestimado por el mercado, y que las acciones defensivas más buscadas —como Walmart, Apple y Costco— podrían caer si la economía se deteriora.",
+      "detail": "En momentos de incertidumbre, los inversores suelen refugiarse en empresas que consideran 'seguras' porque venden productos de consumo básico o tienen marcas muy sólidas. Sin embargo, si esas acciones ya subieron mucho y la recesión llega de verdad, pueden caer igual que el resto. Este concepto —la diferencia entre una empresa buena y una acción barata— es fundamental en el análisis de inversiones.",
       "tags": [
-        "geopolítica",
-        "autos eléctricos",
-        "proteccionismo"
+        "recesión",
+        "acciones defensivas",
+        "Wall Street"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-      "published_at": "2026-12-09T23:24:09Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+      "published_at": "2026-12-11T11:47:00Z",
+      "fecha_evento": "2026-12-11",
+      "tickers": [
+        "WMT",
+        "AAPL",
+        "COST"
+      ]
     },
     {
-      "id": "rivian-ai-autonomia",
+      "id": "principal-financial-ciberataque-401k",
       "type": "empresa",
-      "title": "Rivian presentó su integración con IA de Anthropic y un vehículo autónomo para 2028",
-      "summary": "La automotriz eléctrica Rivian mostró su integración con el modelo de IA Claude de Anthropic y el diseño de un auto sin conductor para servicio de rideshare con Uber, que espera lanzar en 2028.",
-      "detail": "Rivian apuesta a diferenciarse integrando inteligencia artificial avanzada en sus vehículos, compitiendo directamente con Tesla en el segmento de conducción autónoma. La alianza con Uber para el rideshare autónomo representa un modelo de negocio nuevo que podría generar ingresos recurrentes más allá de la venta de autos. Este tipo de anuncios suelen mover el precio de las acciones y son un ejemplo de cómo la tecnología transforma industrias tradicionales.",
+      "title": "Un ciberataque a Principal Financial bloquea el acceso a los fondos de jubilación de miles de empleados",
+      "summary": "La empresa financiera Principal Financial sufrió un incidente de seguridad que dejó a miles de trabajadores sin poder acceder a sus planes de jubilación 401(k). La acción de la compañía cayó con fuerza tras conocerse la noticia.",
+      "detail": "Los fondos 401(k) son el principal vehículo de ahorro para el retiro en EE.UU., por lo que un ataque que bloquea su acceso genera un impacto directo en la vida financiera de las personas. Este caso ilustra el riesgo operativo y reputacional que enfrentan las empresas financieras ante ciberataques, y cómo esos eventos se traducen de inmediato en caídas bursátiles. Para un inversor, el riesgo cibernético es hoy tan importante como los fundamentales financieros.",
       "tags": [
-        "vehículos eléctricos",
-        "inteligencia artificial",
-        "autonomía"
+        "ciberseguridad",
+        "finanzas personales",
+        "riesgo operativo"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "published_at": "2026-12-09T22:35:23Z",
-      "fecha_evento": "2026-12-09",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "published_at": "2026-12-11T11:28:00Z",
+      "fecha_evento": "2026-12-11",
       "tickers": [
-        "RIVN",
-        "UBER"
+        "PFG"
       ]
     }
   ],
   "ticker": [
     {
       "label": "DÓLAR OFICIAL",
-      "valor": "$1.650",
-      "valor_num": 1650.0,
-      "delta_pct": 0.0
+      "valor": "$1.655",
+      "valor_num": 1655.0,
+      "delta_pct": null
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.675",
-      "valor_num": 1675.0,
-      "delta_pct": 0.0
+      "valor": "$1.670",
+      "valor_num": 1670.0,
+      "delta_pct": -0.3
     },
     {
       "label": "MEP",
-      "valor": "$1.674",
-      "valor_num": 1674.4,
-      "delta_pct": 0.0
+      "valor": "$1.659",
+      "valor_num": 1659.1,
+      "delta_pct": -0.91
     },
     {
       "label": "CCL",
-      "valor": "$1.755",
-      "valor_num": 1755.2,
-      "delta_pct": 0.0
+      "valor": "$1.756",
+      "valor_num": 1756.3,
+      "delta_pct": 0.06
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.242",
-      "valor_num": 48242.0,
-      "delta_pct": -0.66
+      "valor": "US$ 46.886",
+      "valor_num": 46886.0,
+      "delta_pct": -2.75
     },
     {
       "label": "S&P 500",
-      "valor": "7.258",
-      "valor_num": 7258.07,
-      "delta_pct": -1.93
+      "valor": "7.047",
+      "valor_num": 7046.57,
+      "delta_pct": -4.85
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.800",
-      "valor_num": 3799.9,
-      "delta_pct": 0.4
+      "valor": "US$ 3.760",
+      "valor_num": 3760.5,
+      "delta_pct": -0.64
     }
   ]
 }
