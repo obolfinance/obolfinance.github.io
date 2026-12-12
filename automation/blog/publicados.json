@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "pago-minimo-tarjeta-trampa-matematica",
+      "titulo": "El pago mínimo: por qué una deuda chica tarda años en morir",
+      "bajada": "El pago mínimo no es una cuota chica: es la cantidad justa para que la deuda siga viva. Te explicamos el mecanismo con números.",
+      "categoria": "Deuda y Crédito",
+      "mundo": "deuda",
+      "fecha": "2026-12-12"
+    },
+    {
       "slug": "diversificacion-correlacion-riesgo-cartera",
       "titulo": "Diversificar no es tener muchas cosas, es tener cosas distintas",
       "bajada": "Tener seis inversiones que suben y bajan juntas no es diversificar: es la misma apuesta repetida seis veces. Cómo funciona la correlación.",
