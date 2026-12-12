@@ -1,48 +1,14 @@
 {
-  "generated_at": "2026-12-12T12:01:12.570313+00:00",
+  "generated_at": "2026-12-12T22:01:13.661070+00:00",
   "items": [
     {
-      "id": "fed-rate-hike-warsh",
-      "type": "mercado",
-      "title": "La Fed volvió a subir tasas pese a la presión de Trump",
-      "summary": "El presidente de la Fed, Kevin Warsh, defendió otra suba de tasas de interés a pesar de la caída de la bolsa y las demandas del presidente Trump de tasas más bajas. Los encuestados por CNBC le dieron una calificación de C+ por su política monetaria.",
-      "detail": "La independencia del banco central es uno de los conceptos clave en finanzas: se supone que la Fed toma decisiones basadas en datos económicos, no en presiones políticas. Cuando la Fed sube las tasas, el crédito se encarece y eso suele enfriar la economía y la bolsa. Que Warsh desafíe al presidente muestra cómo ese principio de independencia se pone a prueba en la práctica. Para Argentina, donde la independencia del banco central históricamente fue mucho más débil, este contraste es muy ilustrativo.",
-      "tags": [
-        "Fed",
-        "tasas de interés",
-        "política monetaria"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "published_at": "2026-12-09T17:41:15Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": []
-    },
-    {
-      "id": "cpi-noviembre-2026",
+      "id": "us-deficit-noviembre-2026",
       "type": "economia",
-      "title": "La inflación anual en EE.UU. se mantiene en 3,7% en noviembre",
-      "summary": "El índice de precios al consumidor (CPI) de EE.UU. mostró una leve baja mensual en noviembre, pero la tasa anual se mantiene en 3,7%, según el consenso de Dow Jones.",
-      "detail": "El CPI es el termómetro de inflación más seguido en el mundo. Que la inflación mensual baje pero la anual siga alta es una señal de que el problema no está del todo resuelto, lo que justifica que la Fed mantenga tasas elevadas. Para inversores globales, estos datos mueven bonos, acciones y el dólar. Argentina también los sigue de cerca porque la política de tasas de la Fed impacta en el flujo de capitales hacia mercados emergentes como el nuestro.",
+      "title": "El déficit fiscal de EE.UU. creció 28% y ya supera medio billón de dólares en solo dos meses",
+      "summary": "El déficit presupuestario de Estados Unidos se disparó en noviembre, acumulando más de medio billón de dólares en apenas los primeros dos meses del año fiscal, un 28% más que el año pasado. El aumento se explica en gran parte por el peso del financiamiento de la deuda pública.",
+      "detail": "Cuando un gobierno gasta más de lo que recauda, financia la diferencia emitiendo deuda. Pero cuanto más deuda acumula, más intereses tiene que pagar, lo que genera un círculo que agranda el déficit aún más. Este dato es importante porque un déficit creciente en la economía más grande del mundo puede presionar al alza las tasas de interés globales, afectando el costo del crédito en todo el planeta, incluida Argentina.",
       "tags": [
-        "inflación",
-        "CPI",
-        "EE.UU."
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published_at": "2026-12-10T22:57:36Z",
-      "fecha_evento": "2026-12-10",
-      "tickers": []
-    },
-    {
-      "id": "deficit-eeuu-noviembre",
-      "type": "economia",
-      "title": "El déficit fiscal de EE.UU. creció 28% frente al año pasado",
-      "summary": "El déficit presupuestario de EE.UU. se profundizó en noviembre y ya supera el medio billón de dólares en solo dos meses del año fiscal, impulsado principalmente por los costos del financiamiento de la deuda.",
-      "detail": "Cuando un gobierno gasta más de lo que recauda, debe endeudarse. EE.UU. viene acumulando una deuda enorme, y el costo de pagar intereses sobre esa deuda es cada vez mayor, lo que retroalimenta el déficit. Un déficit creciente puede presionar al alza las tasas de los bonos del Tesoro americano, que son la referencia global del costo del dinero. Entender este mecanismo ayuda a ver por qué las finanzas de EE.UU. afectan a todo el mundo, incluyendo Argentina.",
-      "tags": [
-        "déficit fiscal",
+        "déficit",
         "deuda",
         "EE.UU."
       ],
@@ -53,114 +19,149 @@
       "tickers": []
     },
     {
-      "id": "ventas-minoristas-noviembre",
+      "id": "cpi-noviembre-2026",
       "type": "economia",
-      "title": "Las ventas minoristas en EE.UU. crecen al ritmo más lento en 18 meses",
-      "summary": "Las ventas minoristas en EE.UU. subieron solo 0,2% en noviembre y 3,4% interanual, el crecimiento más bajo en año y medio, aunque el arranque de las compras navideñas estuvo activo.",
-      "detail": "Las ventas minoristas son un indicador clave del consumo, que representa la mayor parte del PBI de EE.UU. Una desaceleración en este dato puede anticipar que la economía se está enfriando, lo cual es relevante para las decisiones de la Fed sobre tasas. Para quienes aprenden finanzas, ver cómo un dato de consumo impacta en las expectativas del mercado es un ejercicio muy valioso.",
+      "title": "La inflación en EE.UU. bajó levemente en noviembre pero sigue en 3,7% anual",
+      "summary": "El índice de precios al consumidor (CPI) de Estados Unidos mostró una caída mensual de 0,1% en noviembre, aunque la tasa anual se mantuvo en 3,7%, en línea con lo que esperaban los analistas.",
+      "detail": "El CPI es el indicador más seguido para medir la inflación en EE.UU. Cuando la inflación no cede lo suficiente, la Reserva Federal tiene más razones para mantener o subir las tasas de interés. Tasas altas en EE.UU. hacen más atractivo el dólar y pueden complicar a países emergentes como Argentina, que necesitan financiamiento externo o enfrentan fuga de capitales.",
       "tags": [
-        "consumo",
-        "ventas minoristas",
-        "economía EE.UU."
+        "inflación",
+        "CPI",
+        "Fed"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "published_at": "2026-12-10T12:52:50Z",
+      "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "published_at": "2026-12-10T22:57:36Z",
       "fecha_evento": "2026-12-10",
       "tickers": []
     },
     {
-      "id": "nvidia-caida-2026",
-      "type": "mercado",
-      "title": "Nvidia cayó 47% desde su máximo: ¿es momento de comprar?",
-      "summary": "Las acciones de Nvidia acumulan una caída de 47% desde su récord histórico, afectadas por escándalos en torno a su CEO Jensen Huang. Una inversión de USD 5.000 a principios de año hoy valdría unos USD 3.500.",
-      "detail": "Nvidia fue la gran estrella del boom de inteligencia artificial, pero su caída muestra que incluso las empresas más populares pueden perder valor rápidamente cuando aparecen problemas reputacionales o de gestión. Este caso ilustra la diferencia entre el valor de una empresa y el precio de su acción en el corto plazo, y la importancia de no concentrar todo en un solo activo. Es un ejemplo clásico de riesgo específico de empresa.",
+      "id": "fed-warsh-sube-tasas",
+      "type": "discurso",
+      "title": "El presidente de la Fed subió las tasas pese a las críticas de Trump y la caída del mercado",
+      "summary": "Kevin Warsh, titular de la Reserva Federal, defendió una nueva suba de tasas de interés a pesar de la turbulencia en los mercados bursátiles y las presiones del presidente Trump para bajarlas.",
+      "detail": "La independencia del banco central respecto al poder político es un principio clave en economía: si el presidente de la Fed cediera a presiones políticas, los mercados perderían confianza en que las decisiones se toman para controlar la inflación y no por conveniencia electoral. Esta tensión entre Trump y Warsh ilustra bien ese debate. Para quien aprende finanzas, es importante entender que las tasas de la Fed impactan en casi todos los activos del mundo.",
       "tags": [
-        "Nvidia",
-        "acciones",
-        "IA"
+        "Fed",
+        "tasas",
+        "política monetaria"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/down-47-its-high-nvidia-must-buy-heading-2027",
-      "published_at": "2026-12-12T10:54:01Z",
-      "fecha_evento": "2026-12-12",
-      "tickers": [
-        "NVDA"
-      ]
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "published_at": "2026-12-09T22:59:12Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": []
     },
     {
-      "id": "netflix-mundial-futbol",
-      "type": "empresa",
-      "title": "Netflix paga al menos USD 3.500 millones por los derechos del Mundial",
-      "summary": "Netflix desembolsará como mínimo USD 3.500 millones para transmitir los próximos torneos masculinos de la Copa del Mundo en EE.UU., una apuesta enorme que genera dudas entre analistas sobre si vale la pena.",
-      "detail": "Esta inversión muestra cómo las plataformas de streaming compiten por contenido deportivo en vivo, que es de los pocos formatos que la gente todavía mira en tiempo real. Para Netflix, significa más suscriptores pero también más gastos, lo que presiona sus márgenes de ganancia. Los inversores prestan atención a si el retorno justifica el costo, un análisis básico de riesgo-retorno que aplica a cualquier decisión financiera.",
+      "id": "guerra-iran-inflacion-familias",
+      "type": "economia",
+      "title": "La guerra con Irán le cuesta a cada familia estadounidense US$2.340 y la Fed podría empeorar las cosas",
+      "summary": "Desde que comenzó el conflicto con Irán, las familias norteamericanas sintieron el impacto en nafta, comida y otros gastos cotidianos, con un costo estimado de US$2.340 por hogar. Las subas de tasas de la Fed podrían agravar aún más la situación.",
+      "detail": "Los conflictos bélicos suelen presionar los precios de la energía y las materias primas, generando inflación. Si la Fed sube tasas para combatir esa inflación, el crédito se encarece para las familias y empresas. Este mecanismo —guerra, suba de precios, respuesta del banco central— es un ejemplo claro de cómo eventos geopolíticos se transmiten a la economía cotidiana, y también puede afectar los precios internacionales de commodities que exporta Argentina.",
       "tags": [
-        "Netflix",
-        "streaming",
-        "deportes"
+        "geopolítica",
+        "inflación",
+        "Fed"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "published_at": "2026-12-12T01:02:00Z",
+      "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "published_at": "2026-12-12T19:50:00Z",
+      "fecha_evento": "2026-12-12",
+      "tickers": []
+    },
+    {
+      "id": "strategy-bitcoin-perdida",
+      "type": "mercado",
+      "title": "Strategy tiene 853.000 bitcoins que hoy valen 37% menos de lo que pagó por ellos",
+      "summary": "La empresa Strategy, conocida por acumular bitcoin de forma masiva, registra una pérdida latente del 37% sobre su tenencia de 853.000 BTC según los precios actuales. Además, gran parte de los fondos obtenidos en su última venta de acciones se usaron para recomprar acciones preferidas.",
+      "detail": "Este caso muestra el riesgo de concentrar una estrategia corporativa en un activo volátil como el bitcoin. Cuando el precio cae, las pérdidas latentes son enormes y pueden afectar la percepción de los inversores sobre la empresa. Es un ejemplo útil para entender la diferencia entre pérdida realizada (cuando vendés) y pérdida no realizada (cuando el precio baja pero todavía no vendiste).",
+      "tags": [
+        "bitcoin",
+        "cripto",
+        "riesgo"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/strategys-853000-bitcoins-are-worth-37-less-what-it-paid-them",
+      "published_at": "2026-12-12T20:54:02Z",
       "fecha_evento": "2026-12-12",
       "tickers": [
-        "NFLX"
+        "MSTR"
       ]
     },
     {
-      "id": "pepsico-reestructuracion",
+      "id": "ibm-quantum-30-billion",
       "type": "empresa",
-      "title": "PepsiCo cambia su cúpula en EE.UU. y frena una reorganización de su cadena de suministro",
-      "summary": "PepsiCo anunció cambios en su equipo directivo en EE.UU. y dio marcha atrás en su plan de integrar las cadenas de suministro de sus divisiones de alimentos y bebidas.",
-      "detail": "Cuando una empresa grande revierte decisiones estratégicas y cambia liderazgos al mismo tiempo, suele ser señal de que los resultados no fueron los esperados. Para inversores, este tipo de noticias puede generar incertidumbre sobre el rumbo del negocio. PepsiCo es una de las empresas de consumo masivo más grandes del mundo, por lo que sus movimientos son seguidos de cerca por quienes invierten en ese sector.",
+      "title": "IBM pone número al negocio cuántico: US$30.000 millones de potencial en una década",
+      "summary": "IBM proyecta que la computación cuántica podría generar unos US$5.000 millones anuales en ingresos para 2030 y alcanzar US$30.000 millones por año dentro de diez años.",
+      "detail": "La computación cuántica es una tecnología emergente que podría resolver problemas que las computadoras actuales no pueden en áreas como finanzas, medicina y logística. Cuando una empresa grande como IBM pone cifras concretas a una oportunidad futura, sirve para que los inversores dimensionen el potencial de mercado. Para quien aprende inversiones, es un ejemplo de cómo analizar el crecimiento esperado de un sector nuevo.",
       "tags": [
-        "PepsiCo",
-        "reestructuración",
-        "consumo masivo"
+        "tecnología",
+        "IBM",
+        "innovación"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/ibm-just-put-30-billion-number-quantum-computing-heres-what-it-means-investors",
+      "published_at": "2026-12-12T19:22:02Z",
+      "fecha_evento": "2026-12-12",
+      "tickers": [
+        "IBM"
+      ]
+    },
+    {
+      "id": "nissan-inversion-eeuu",
+      "type": "empresa",
+      "title": "Nissan invertirá US$1.400 millones en plantas de EE.UU. para fabricar SUVs y camionetas híbridas",
+      "summary": "La automotriz japonesa anunció una inversión de US$1.400 millones distribuida entre plantas en Tennessee y Mississippi para producir nuevos modelos híbridos.",
+      "detail": "Las automotrices globales están acelerando la transición hacia vehículos electrificados e híbridos, en parte por regulaciones ambientales y en parte por la competencia china. Invertir en plantas locales en EE.UU. también puede ser una respuesta estratégica a posibles aranceles. Para el aprendiz de finanzas, este tipo de anuncios muestra cómo las empresas asignan capital a largo plazo y adaptan su producción a cambios del entorno regulatorio y competitivo.",
+      "tags": [
+        "automotriz",
+        "inversión",
+        "híbridos"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-      "published_at": "2026-12-09T19:05:14Z",
-      "fecha_evento": "2026-12-09",
+      "source_url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "published_at": "2026-12-11T09:00:01Z",
+      "fecha_evento": "2026-12-11",
       "tickers": [
-        "PEP"
+        "NSANY"
       ]
     },
     {
-      "id": "lululemon-sale-calzado",
-      "type": "empresa",
-      "title": "Lululemon abandona el calzado y anuncia despidos en ese segmento",
-      "summary": "Lululemon confirmó que sale del negocio de calzado y despedirá a empleados de esa área, en medio de una caída en sus ventas.",
-      "detail": "Cuando una empresa decide salir de un segmento, generalmente es porque no logró diferenciarse de la competencia o porque el costo de seguir no justifica el retorno esperado. Para inversores, este tipo de decisiones puede ser una señal positiva (la empresa se enfoca en lo que sabe hacer) o negativa (reconoce un fracaso). Es un buen ejemplo de cómo evaluar la estrategia de negocios de una compañía antes de invertir en ella.",
-      "tags": [
-        "Lululemon",
-        "empresas",
-        "estrategia"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "published_at": "2026-12-09T12:51:21Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": [
-        "LULU"
-      ]
-    },
-    {
-      "id": "ia-empleos-perdidos",
+      "id": "house-ban-autos-chinos",
       "type": "economia",
-      "title": "La IA podría costarle a EE.UU. USD 11.000 millones al año en empleos de nivel inicial",
-      "summary": "Un informe de Implan estima que la menor contratación de trabajadores de nivel inicial en sectores expuestos a la inteligencia artificial podría reducir el PBI de EE.UU. en unos USD 11.000 millones por año.",
-      "detail": "La inteligencia artificial no solo crea empleos nuevos: también desplaza puestos de entrada, que son los que suelen ocupar los jóvenes que recién empiezan su carrera. Menos empleados formales significa menos consumo, menos recaudación impositiva y potencialmente más desigualdad. Para quien aprende finanzas, entender el impacto económico de la tecnología es clave para anticipar tendencias de largo plazo en mercados e industrias.",
+      "title": "La Cámara de Representantes aprobó una ley para prohibir vehículos chinos en EE.UU. hasta 2042",
+      "summary": "El proyecto busca vedar la importación de autos conectados fabricados en China hasta al menos 2042, argumentando razones de seguridad nacional y protección del mercado local.",
+      "detail": "Prohibir vehículos chinos es parte de una tendencia más amplia de desacoplamiento económico entre EE.UU. y China. Este tipo de medidas proteccionistas afectan las cadenas de suministro globales, los precios de los autos y la competencia en el sector. Para Argentina, que importa bienes de ambas potencias, el resultado de estas tensiones puede influir en los precios internacionales y en las opciones disponibles para el comercio exterior.",
       "tags": [
-        "inteligencia artificial",
-        "empleo",
-        "PBI"
+        "China",
+        "proteccionismo",
+        "automotriz"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-      "published_at": "2026-12-10T16:51:27Z",
-      "fecha_evento": "2026-12-10",
+      "source_url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "published_at": "2026-12-09T23:24:09Z",
+      "fecha_evento": "2026-12-09",
       "tickers": []
+    },
+    {
+      "id": "rivian-autonomia-ai",
+      "type": "empresa",
+      "title": "Rivian presentó su integración con IA de Anthropic y un vehículo autónomo para Uber en 2028",
+      "summary": "La fabricante de vehículos eléctricos mostró su plan de incorporar la IA Claude de Anthropic y anunció un auto sin conductor para servicio de rideshare con Uber, previsto para 2028.",
+      "detail": "La carrera por la autonomía vehicular combina dos de las industrias más candentes: autos eléctricos e inteligencia artificial. Rivian apostar por asociarse con una empresa de IA como Anthropic —en lugar de desarrollar todo internamente— muestra una estrategia de alianzas que reduce costos y acelera el desarrollo. Para el aprendiz de finanzas, es un ejemplo de cómo las empresas compiten en sectores de alta tecnología y cómo los anuncios de producto pueden mover el precio de las acciones.",
+      "tags": [
+        "IA",
+        "vehículos eléctricos",
+        "Rivian"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "published_at": "2026-12-09T22:35:23Z",
+      "fecha_evento": "2026-12-09",
+      "tickers": [
+        "RIVN",
+        "UBER"
+      ]
     }
   ],
   "ticker": [
@@ -190,9 +191,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.666",
-      "valor_num": 47666.0,
-      "delta_pct": 1.62
+      "valor": "US$ 48.012",
+      "valor_num": 48012.0,
+      "delta_pct": 2.8
     },
     {
       "label": "S&P 500",
