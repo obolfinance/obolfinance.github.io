@@ -1,0 +1,69 @@
+# Datos reales para los minijuegos de la app (docs/juegos/datos.json).
+#
+# Precios promedio del INDEC, tasa de plazo fijo del BCRA, rendimiento de los
+# fondos money market y precios de los activos del simulador. La app baja el
+# archivo al abrir un juego; sin esto los precios quedaban fijos en el dia en
+# que alguien los escribio a mano. Que baja y de donde:
+# automation/juegos/actualizar_datos.py.
+#
+# El INDEC publica los precios con el IPC, a mediados de mes; las tasas y los
+# activos se mueven todos los dias pero al juego le alcanza con una vez por
+# semana. El script no reescribe el archivo si no cambio nada, asi que no hay
+# commits vacios.
+name: datos de los juegos
+
+on:
+  schedule:
+    # Lunes 11:00 de Argentina (14:00 UTC), con el mercado ya abierto.
+    - cron: '0 14 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos-juegos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Instalar xlrd
+        run: python3 -m pip install --user xlrd==2.0.2
+
+      - name: Bajar y armar los datos
+        run: python3 automation/juegos/actualizar_datos.py
+
+      - name: Commitear
+        run: |
+          set -euo pipefail
+          git config user.name  "obol-bot"
+          git config user.email "obol.finance2026@gmail.com"
+
+          # Solo el archivo que escribe el script. Nunca "git add -A".
+          git add docs/juegos/datos.json
+
+          if git diff --cached --quiet; then
+            echo "no hay cambios para commitear"
+            exit 0
+          fi
+
+          git commit -m "chore: actualizar datos de los juegos (automatico)"
+
+          # Noticias y blog commitean sobre el mismo repo: si alguno mete un
+          # commit en el medio, el rebase reaplica este arriba (tocan archivos
+          # distintos, no hay conflicto posible).
+          for intento in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              exit 0
+            fi
+            echo "push rechazado, reintento $intento"
+            sleep 5
+          done
+
+          echo "::error::no se pudo pushear despues de 3 intentos"
+          exit 1
