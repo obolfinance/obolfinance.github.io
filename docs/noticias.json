@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T12:01:06.894814+00:00",
+  "generated_at": "2026-12-13T22:01:04.921112+00:00",
   "items": [
     {
-      "id": "us-inflation-noviembre-2026",
+      "id": "cpi-noviembre-2026",
       "type": "economia",
-      "title": "La inflación en EE.UU. llegó al 3,7% anual en noviembre",
-      "summary": "Los precios al consumidor en EE.UU. bajaron levemente en noviembre, pero la inflación anual se mantuvo en 3,7%, según el índice CPI. El dato coincidió con lo que esperaba el mercado.",
-      "detail": "El CPI (Índice de Precios al Consumidor) es uno de los indicadores más seguidos a nivel global porque influye directamente en las decisiones de la Reserva Federal sobre tasas de interés. Si la inflación no baja lo suficiente, la Fed puede mantener las tasas altas por más tiempo, lo que encarece el crédito y puede frenar la economía. Para Argentina, esto importa porque las tasas altas en EE.UU. fortalecen al dólar y pueden reducir el flujo de capital hacia mercados emergentes.",
+      "title": "La inflación en EE.UU. bajó en noviembre pero sigue en 3,7% anual",
+      "summary": "El índice de precios al consumidor (CPI) de EE.UU. mostró una leve baja mensual en noviembre, aunque la tasa anual se mantiene en 3,7%, según el consenso de Dow Jones.",
+      "detail": "El CPI es el termómetro más usado para medir la inflación en EE.UU. Cuando la inflación no cede lo suficiente, la Reserva Federal tiene menos margen para bajar las tasas de interés, lo que afecta a los mercados globales, incluida Argentina. Una inflación persistente en EE.UU. puede mantener el dólar fuerte y encarecer el financiamiento internacional.",
       "tags": [
         "inflación",
         "Fed",
-        "tasas"
+        "EE.UU."
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
@@ -19,62 +19,45 @@
       "tickers": []
     },
     {
-      "id": "us-deficit-noviembre-2026",
-      "type": "economia",
-      "title": "El déficit fiscal de EE.UU. creció 28% respecto al año pasado",
-      "summary": "En noviembre, el déficit presupuestario de EE.UU. se disparó, acumulando más de medio billón de dólares en solo dos meses del año fiscal. El alza se explica principalmente por el mayor costo de financiar la deuda.",
-      "detail": "Cuando un gobierno gasta más de lo que recauda, debe endeudarse emitiendo bonos. Si la deuda es muy grande y las tasas de interés son altas, el costo de pagar esos intereses crece rápidamente, retroalimentando el déficit. Un déficit creciente en EE.UU. puede presionar al alza las tasas de los bonos del Tesoro, que son la referencia de tasa 'libre de riesgo' para todo el mundo, afectando el costo del dinero a nivel global.",
+      "id": "fed-sube-tasas-discurso",
+      "type": "discurso",
+      "title": "La Fed endureció su discurso sobre la inflación y vuelve a hablar de subir tasas",
+      "summary": "Funcionarios de la Reserva Federal cambiaron de tono y comenzaron a hablar con más dureza sobre la inflación, poniendo sobre la mesa la posibilidad de nuevas subas de tasas por los efectos de derrame en la economía.",
+      "detail": "Cuando la Fed habla de subir tasas, los mercados reaccionan: las acciones suelen caer y el dólar se fortalece. Para Argentina, un dólar más fuerte y tasas más altas en EE.UU. encarecen la deuda en moneda extranjera y pueden generar salida de capitales de economías emergentes. Este cambio de tono es una señal clave para seguir de cerca.",
       "tags": [
-        "déficit",
-        "deuda",
-        "economía EE.UU."
+        "Fed",
+        "tasas",
+        "política monetaria"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "published_at": "2026-12-10T19:51:51Z",
-      "fecha_evento": "2026-12-10",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "published_at": "2026-12-13T15:56:00Z",
+      "fecha_evento": "2026-12-13",
       "tickers": []
     },
     {
-      "id": "ventas-minoristas-noviembre-2026",
-      "type": "economia",
-      "title": "Las ventas minoristas en EE.UU. crecieron al ritmo más lento en 18 meses",
-      "summary": "Las ventas al por menor subieron apenas 0,2% en noviembre y 3,4% en comparación con el año anterior, el crecimiento más bajo en año y medio, aunque el arranque de las compras navideñas estuvo activo.",
-      "detail": "Las ventas minoristas son un termómetro del consumo, que representa la mayor parte de la economía estadounidense. Un crecimiento débil puede ser señal de que las familias están ajustando el gasto, ya sea por el impacto de las tasas altas o por menor confianza. Este dato es clave para anticipar si la economía se está enfriando, lo que podría influir en las próximas decisiones de la Fed sobre tasas.",
+      "id": "mercados-temen-fed-economia",
+      "type": "mercado",
+      "title": "Los mercados temen que la política de la Fed ahogue el crecimiento económico",
+      "summary": "Los mercados financieros están mostrando señales de alerta sobre la resistencia de la economía estadounidense ante una política monetaria más restrictiva de la Fed.",
+      "detail": "Cuando la Fed sube tasas para combatir la inflación, el crédito se encarece y el consumo y la inversión pueden frenarse. Estos indicadores de alerta que siguen los mercados —como la curva de rendimientos o los spreads crediticios— son herramientas clave para anticipar recesiones. Para quien aprende finanzas, entender cómo la política monetaria impacta en el crecimiento es fundamental.",
       "tags": [
-        "consumo",
-        "ventas",
-        "economía EE.UU."
+        "mercados",
+        "Fed",
+        "recesión"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "published_at": "2026-12-10T12:52:50Z",
-      "fecha_evento": "2026-12-10",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+      "published_at": "2026-12-13T14:00:00Z",
+      "fecha_evento": "2026-12-13",
       "tickers": []
     },
     {
-      "id": "ia-empleo-entrada-eeuu",
-      "type": "economia",
-      "title": "La IA podría costarle a EE.UU. USD 11.000 millones al año en empleos iniciales",
-      "summary": "Un informe de Implan estima que la reducción de contrataciones de nivel inicial en sectores expuestos a la inteligencia artificial podría restarle unos USD 11.000 millones anuales al PBI de EE.UU.",
-      "detail": "La IA está automatizando tareas que antes hacían empleados nuevos, lo que reduce la cantidad de puestos de entrada al mercado laboral. Esto no solo afecta el empleo directo, sino también el consumo y la formación de habilidades de los trabajadores jóvenes. Para quien aprende finanzas, es importante entender cómo la tecnología puede cambiar la estructura económica y, con ello, los sectores que crecen o decaen en bolsa.",
-      "tags": [
-        "inteligencia artificial",
-        "empleo",
-        "PBI"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-      "published_at": "2026-12-10T16:51:27Z",
-      "fecha_evento": "2026-12-10",
-      "tickers": []
-    },
-    {
-      "id": "nissan-inversion-eeuu-2026",
+      "id": "nissan-inversion-eeuu",
       "type": "empresa",
-      "title": "Nissan invertirá USD 1.400 millones en plantas de EE.UU. para SUVs híbridos",
-      "summary": "La automotriz japonesa anunció una inversión de USD 1.400 millones en sus fábricas de Tennessee y Mississippi para producir nuevos SUVs y camionetas híbridas en el mercado estadounidense.",
-      "detail": "Las grandes automotrices están apostando fuerte a los vehículos híbridos como puente entre los autos a combustión y los eléctricos, ante la incertidumbre regulatoria y la demanda de los consumidores. Inversiones de esta escala en EE.UU. también pueden estar motivadas por incentivos fiscales o por la intención de evitar aranceles. Para inversores, este tipo de anuncios puede impactar en la valuación de la empresa y de sus competidores en el sector automotriz.",
+      "title": "Nissan invertirá u$s 1.400 millones en plantas de EE.UU. para fabricar SUVs y camionetas híbridas",
+      "summary": "El fabricante japonés anunció una inversión de u$s 1.400 millones en plantas de Tennessee y Mississippi para producir nuevos vehículos híbridos en suelo estadounidense.",
+      "detail": "Las inversiones de empresas extranjeras en EE.UU. suelen responder a incentivos fiscales o a la necesidad de evitar aranceles. Este movimiento de Nissan refleja la tendencia global de llevar la producción de autos eléctricos e híbridos más cerca de los mercados de consumo. Para inversores, estos anuncios son señales del rumbo estratégico de una empresa y pueden influir en el precio de sus acciones.",
       "tags": [
         "automotriz",
         "inversión",
@@ -89,32 +72,53 @@
       ]
     },
     {
-      "id": "guerra-iran-inflacion-fed",
-      "type": "economia",
-      "title": "La guerra con Irán le cuesta USD 2.340 a cada familia estadounidense",
-      "summary": "El conflicto bélico con Irán está impulsando la inflación en EE.UU., especialmente en combustibles y alimentos, y las subas de tasas de la Fed podrían agravar la situación económica de las familias.",
-      "detail": "Los conflictos armados suelen disparar el precio del petróleo, lo que encarece el transporte y la producción de bienes, generando inflación. La Fed, al subir tasas para combatir esa inflación, puede terminar frenando la economía y aumentando el desempleo. Este mecanismo —guerra, inflación, respuesta de banco central— es fundamental para entender cómo los eventos geopolíticos se trasladan a la economía cotidiana y a los mercados financieros.",
+      "id": "farmaceuticas-obesidad-2030",
+      "type": "empresa",
+      "title": "Lilly, Novo Nordisk y Pfizer apuestan miles de millones al mercado de medicamentos para bajar de peso",
+      "summary": "Las tres grandes farmacéuticas siguen expandiendo sus líneas de productos para tratar la obesidad, en una carrera que definirá quién domina uno de los mercados más grandes de la industria hacia 2030.",
+      "detail": "El mercado de medicamentos para la obesidad creció explosivamente con drogas como Ozempic y Mounjaro. Cuando varias empresas compiten en un mismo segmento con mucha inversión, el que logra la mejor eficacia o precio suele quedarse con la mayor parte del mercado. Para inversores, seguir esta competencia es clave porque puede definir el valor de estas compañías por años.",
       "tags": [
-        "geopolítica",
-        "inflación",
-        "Fed"
+        "farmacéuticas",
+        "obesidad",
+        "competencia"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "published_at": "2026-12-12T19:50:00Z",
-      "fecha_evento": "2026-12-12",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/boom-or-bubble-lilly-novo-and-pfizer-are-all-betting-billions-weight-loss-heres-who-wins",
+      "published_at": "2026-12-13T20:50:02Z",
+      "fecha_evento": "2026-12-13",
+      "tickers": [
+        "LLY",
+        "NVO",
+        "PFE"
+      ]
+    },
+    {
+      "id": "trading-23-5-bolsa",
+      "type": "mercado",
+      "title": "La bolsa de EE.UU. ahora opera casi las 24 horas: qué significa el trading 23/5",
+      "summary": "NYSE Arca y Nasdaq habilitaron el trading durante 23 horas al día, 5 días a la semana, ampliando significativamente el horario tradicional del mercado estadounidense.",
+      "detail": "El horario extendido de operaciones permite comprar y vender acciones fuera del horario habitual, algo que antes solo estaba disponible para grandes instituciones. Esto puede ser una oportunidad pero también un riesgo: la liquidez suele ser menor fuera del horario central, lo que puede generar movimientos de precios más bruscos. Para inversores minoristas, operar en horarios atípicos sin entender estos riesgos puede costar caro.",
+      "tags": [
+        "bolsa",
+        "horario",
+        "mercado"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/what-does-23-5-stock-trading-mean-your-investments-not-much-unless-youre-using-risky",
+      "published_at": "2026-12-13T20:35:02Z",
+      "fecha_evento": "2026-12-13",
       "tickers": []
     },
     {
       "id": "ban-acciones-funcionarios-eeuu",
       "type": "economia",
-      "title": "El 48% de los votantes en EE.UU. quiere prohibir a funcionarios tener acciones",
-      "summary": "Una encuesta de CNBC revela que casi la mitad de los votantes registrados considera que el próximo Congreso debería prohibir a los funcionarios públicos poseer acciones de empresas.",
-      "detail": "La preocupación por el conflicto de intereses es central en este debate: un funcionario que regula un sector y a la vez tiene acciones de empresas de ese sector puede tomar decisiones que lo beneficien personalmente. Este tema es relevante para entender la relación entre política y mercados, y cómo la transparencia en las instituciones afecta la confianza de los inversores en el sistema.",
+      "title": "El 48% de los votantes en EE.UU. quiere que el Congreso prohíba a los funcionarios tener acciones",
+      "summary": "Una encuesta de CNBC revela que casi la mitad de los votantes registrados considera prioritario que el nuevo Congreso apruebe una ley que impida a los funcionarios públicos poseer acciones de empresas.",
+      "detail": "La prohibición busca evitar conflictos de interés: un legislador que tiene acciones de una empresa puede tomar decisiones que la beneficien. Este debate es relevante para cualquier persona que aprende finanzas porque ilustra cómo la política y los mercados se entrelazan, y por qué la transparencia y la regulación son pilares de un mercado confiable.",
       "tags": [
         "regulación",
         "corrupción",
-        "mercado de acciones"
+        "política"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
@@ -150,9 +154,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.659",
-      "valor_num": 47659.0,
-      "delta_pct": 0.01
+      "valor": "US$ 47.864",
+      "valor_num": 47864.0,
+      "delta_pct": -0.28
     },
     {
       "label": "S&P 500",
