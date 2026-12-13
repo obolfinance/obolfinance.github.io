@@ -1,33 +1,16 @@
 {
-  "generated_at": "2026-12-12T22:01:13.661070+00:00",
+  "generated_at": "2026-12-13T12:01:06.894814+00:00",
   "items": [
     {
-      "id": "us-deficit-noviembre-2026",
+      "id": "us-inflation-noviembre-2026",
       "type": "economia",
-      "title": "El déficit fiscal de EE.UU. creció 28% y ya supera medio billón de dólares en solo dos meses",
-      "summary": "El déficit presupuestario de Estados Unidos se disparó en noviembre, acumulando más de medio billón de dólares en apenas los primeros dos meses del año fiscal, un 28% más que el año pasado. El aumento se explica en gran parte por el peso del financiamiento de la deuda pública.",
-      "detail": "Cuando un gobierno gasta más de lo que recauda, financia la diferencia emitiendo deuda. Pero cuanto más deuda acumula, más intereses tiene que pagar, lo que genera un círculo que agranda el déficit aún más. Este dato es importante porque un déficit creciente en la economía más grande del mundo puede presionar al alza las tasas de interés globales, afectando el costo del crédito en todo el planeta, incluida Argentina.",
-      "tags": [
-        "déficit",
-        "deuda",
-        "EE.UU."
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "published_at": "2026-12-10T19:51:51Z",
-      "fecha_evento": "2026-12-10",
-      "tickers": []
-    },
-    {
-      "id": "cpi-noviembre-2026",
-      "type": "economia",
-      "title": "La inflación en EE.UU. bajó levemente en noviembre pero sigue en 3,7% anual",
-      "summary": "El índice de precios al consumidor (CPI) de Estados Unidos mostró una caída mensual de 0,1% en noviembre, aunque la tasa anual se mantuvo en 3,7%, en línea con lo que esperaban los analistas.",
-      "detail": "El CPI es el indicador más seguido para medir la inflación en EE.UU. Cuando la inflación no cede lo suficiente, la Reserva Federal tiene más razones para mantener o subir las tasas de interés. Tasas altas en EE.UU. hacen más atractivo el dólar y pueden complicar a países emergentes como Argentina, que necesitan financiamiento externo o enfrentan fuga de capitales.",
+      "title": "La inflación en EE.UU. llegó al 3,7% anual en noviembre",
+      "summary": "Los precios al consumidor en EE.UU. bajaron levemente en noviembre, pero la inflación anual se mantuvo en 3,7%, según el índice CPI. El dato coincidió con lo que esperaba el mercado.",
+      "detail": "El CPI (Índice de Precios al Consumidor) es uno de los indicadores más seguidos a nivel global porque influye directamente en las decisiones de la Reserva Federal sobre tasas de interés. Si la inflación no baja lo suficiente, la Fed puede mantener las tasas altas por más tiempo, lo que encarece el crédito y puede frenar la economía. Para Argentina, esto importa porque las tasas altas en EE.UU. fortalecen al dólar y pueden reducir el flujo de capital hacia mercados emergentes.",
       "tags": [
         "inflación",
-        "CPI",
-        "Fed"
+        "Fed",
+        "tasas"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
@@ -36,83 +19,62 @@
       "tickers": []
     },
     {
-      "id": "fed-warsh-sube-tasas",
-      "type": "discurso",
-      "title": "El presidente de la Fed subió las tasas pese a las críticas de Trump y la caída del mercado",
-      "summary": "Kevin Warsh, titular de la Reserva Federal, defendió una nueva suba de tasas de interés a pesar de la turbulencia en los mercados bursátiles y las presiones del presidente Trump para bajarlas.",
-      "detail": "La independencia del banco central respecto al poder político es un principio clave en economía: si el presidente de la Fed cediera a presiones políticas, los mercados perderían confianza en que las decisiones se toman para controlar la inflación y no por conveniencia electoral. Esta tensión entre Trump y Warsh ilustra bien ese debate. Para quien aprende finanzas, es importante entender que las tasas de la Fed impactan en casi todos los activos del mundo.",
+      "id": "us-deficit-noviembre-2026",
+      "type": "economia",
+      "title": "El déficit fiscal de EE.UU. creció 28% respecto al año pasado",
+      "summary": "En noviembre, el déficit presupuestario de EE.UU. se disparó, acumulando más de medio billón de dólares en solo dos meses del año fiscal. El alza se explica principalmente por el mayor costo de financiar la deuda.",
+      "detail": "Cuando un gobierno gasta más de lo que recauda, debe endeudarse emitiendo bonos. Si la deuda es muy grande y las tasas de interés son altas, el costo de pagar esos intereses crece rápidamente, retroalimentando el déficit. Un déficit creciente en EE.UU. puede presionar al alza las tasas de los bonos del Tesoro, que son la referencia de tasa 'libre de riesgo' para todo el mundo, afectando el costo del dinero a nivel global.",
       "tags": [
-        "Fed",
-        "tasas",
-        "política monetaria"
+        "déficit",
+        "deuda",
+        "economía EE.UU."
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "published_at": "2026-12-09T22:59:12Z",
-      "fecha_evento": "2026-12-09",
+      "source_url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "published_at": "2026-12-10T19:51:51Z",
+      "fecha_evento": "2026-12-10",
       "tickers": []
     },
     {
-      "id": "guerra-iran-inflacion-familias",
+      "id": "ventas-minoristas-noviembre-2026",
       "type": "economia",
-      "title": "La guerra con Irán le cuesta a cada familia estadounidense US$2.340 y la Fed podría empeorar las cosas",
-      "summary": "Desde que comenzó el conflicto con Irán, las familias norteamericanas sintieron el impacto en nafta, comida y otros gastos cotidianos, con un costo estimado de US$2.340 por hogar. Las subas de tasas de la Fed podrían agravar aún más la situación.",
-      "detail": "Los conflictos bélicos suelen presionar los precios de la energía y las materias primas, generando inflación. Si la Fed sube tasas para combatir esa inflación, el crédito se encarece para las familias y empresas. Este mecanismo —guerra, suba de precios, respuesta del banco central— es un ejemplo claro de cómo eventos geopolíticos se transmiten a la economía cotidiana, y también puede afectar los precios internacionales de commodities que exporta Argentina.",
+      "title": "Las ventas minoristas en EE.UU. crecieron al ritmo más lento en 18 meses",
+      "summary": "Las ventas al por menor subieron apenas 0,2% en noviembre y 3,4% en comparación con el año anterior, el crecimiento más bajo en año y medio, aunque el arranque de las compras navideñas estuvo activo.",
+      "detail": "Las ventas minoristas son un termómetro del consumo, que representa la mayor parte de la economía estadounidense. Un crecimiento débil puede ser señal de que las familias están ajustando el gasto, ya sea por el impacto de las tasas altas o por menor confianza. Este dato es clave para anticipar si la economía se está enfriando, lo que podría influir en las próximas decisiones de la Fed sobre tasas.",
       "tags": [
-        "geopolítica",
-        "inflación",
-        "Fed"
+        "consumo",
+        "ventas",
+        "economía EE.UU."
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "published_at": "2026-12-12T19:50:00Z",
-      "fecha_evento": "2026-12-12",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "published_at": "2026-12-10T12:52:50Z",
+      "fecha_evento": "2026-12-10",
       "tickers": []
     },
     {
-      "id": "strategy-bitcoin-perdida",
-      "type": "mercado",
-      "title": "Strategy tiene 853.000 bitcoins que hoy valen 37% menos de lo que pagó por ellos",
-      "summary": "La empresa Strategy, conocida por acumular bitcoin de forma masiva, registra una pérdida latente del 37% sobre su tenencia de 853.000 BTC según los precios actuales. Además, gran parte de los fondos obtenidos en su última venta de acciones se usaron para recomprar acciones preferidas.",
-      "detail": "Este caso muestra el riesgo de concentrar una estrategia corporativa en un activo volátil como el bitcoin. Cuando el precio cae, las pérdidas latentes son enormes y pueden afectar la percepción de los inversores sobre la empresa. Es un ejemplo útil para entender la diferencia entre pérdida realizada (cuando vendés) y pérdida no realizada (cuando el precio baja pero todavía no vendiste).",
+      "id": "ia-empleo-entrada-eeuu",
+      "type": "economia",
+      "title": "La IA podría costarle a EE.UU. USD 11.000 millones al año en empleos iniciales",
+      "summary": "Un informe de Implan estima que la reducción de contrataciones de nivel inicial en sectores expuestos a la inteligencia artificial podría restarle unos USD 11.000 millones anuales al PBI de EE.UU.",
+      "detail": "La IA está automatizando tareas que antes hacían empleados nuevos, lo que reduce la cantidad de puestos de entrada al mercado laboral. Esto no solo afecta el empleo directo, sino también el consumo y la formación de habilidades de los trabajadores jóvenes. Para quien aprende finanzas, es importante entender cómo la tecnología puede cambiar la estructura económica y, con ello, los sectores que crecen o decaen en bolsa.",
       "tags": [
-        "bitcoin",
-        "cripto",
-        "riesgo"
+        "inteligencia artificial",
+        "empleo",
+        "PBI"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/strategys-853000-bitcoins-are-worth-37-less-what-it-paid-them",
-      "published_at": "2026-12-12T20:54:02Z",
-      "fecha_evento": "2026-12-12",
-      "tickers": [
-        "MSTR"
-      ]
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "published_at": "2026-12-10T16:51:27Z",
+      "fecha_evento": "2026-12-10",
+      "tickers": []
     },
     {
-      "id": "ibm-quantum-30-billion",
+      "id": "nissan-inversion-eeuu-2026",
       "type": "empresa",
-      "title": "IBM pone número al negocio cuántico: US$30.000 millones de potencial en una década",
-      "summary": "IBM proyecta que la computación cuántica podría generar unos US$5.000 millones anuales en ingresos para 2030 y alcanzar US$30.000 millones por año dentro de diez años.",
-      "detail": "La computación cuántica es una tecnología emergente que podría resolver problemas que las computadoras actuales no pueden en áreas como finanzas, medicina y logística. Cuando una empresa grande como IBM pone cifras concretas a una oportunidad futura, sirve para que los inversores dimensionen el potencial de mercado. Para quien aprende inversiones, es un ejemplo de cómo analizar el crecimiento esperado de un sector nuevo.",
-      "tags": [
-        "tecnología",
-        "IBM",
-        "innovación"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/ibm-just-put-30-billion-number-quantum-computing-heres-what-it-means-investors",
-      "published_at": "2026-12-12T19:22:02Z",
-      "fecha_evento": "2026-12-12",
-      "tickers": [
-        "IBM"
-      ]
-    },
-    {
-      "id": "nissan-inversion-eeuu",
-      "type": "empresa",
-      "title": "Nissan invertirá US$1.400 millones en plantas de EE.UU. para fabricar SUVs y camionetas híbridas",
-      "summary": "La automotriz japonesa anunció una inversión de US$1.400 millones distribuida entre plantas en Tennessee y Mississippi para producir nuevos modelos híbridos.",
-      "detail": "Las automotrices globales están acelerando la transición hacia vehículos electrificados e híbridos, en parte por regulaciones ambientales y en parte por la competencia china. Invertir en plantas locales en EE.UU. también puede ser una respuesta estratégica a posibles aranceles. Para el aprendiz de finanzas, este tipo de anuncios muestra cómo las empresas asignan capital a largo plazo y adaptan su producción a cambios del entorno regulatorio y competitivo.",
+      "title": "Nissan invertirá USD 1.400 millones en plantas de EE.UU. para SUVs híbridos",
+      "summary": "La automotriz japonesa anunció una inversión de USD 1.400 millones en sus fábricas de Tennessee y Mississippi para producir nuevos SUVs y camionetas híbridas en el mercado estadounidense.",
+      "detail": "Las grandes automotrices están apostando fuerte a los vehículos híbridos como puente entre los autos a combustión y los eléctricos, ante la incertidumbre regulatoria y la demanda de los consumidores. Inversiones de esta escala en EE.UU. también pueden estar motivadas por incentivos fiscales o por la intención de evitar aranceles. Para inversores, este tipo de anuncios puede impactar en la valuación de la empresa y de sus competidores en el sector automotriz.",
       "tags": [
         "automotriz",
         "inversión",
@@ -127,41 +89,38 @@
       ]
     },
     {
-      "id": "house-ban-autos-chinos",
+      "id": "guerra-iran-inflacion-fed",
       "type": "economia",
-      "title": "La Cámara de Representantes aprobó una ley para prohibir vehículos chinos en EE.UU. hasta 2042",
-      "summary": "El proyecto busca vedar la importación de autos conectados fabricados en China hasta al menos 2042, argumentando razones de seguridad nacional y protección del mercado local.",
-      "detail": "Prohibir vehículos chinos es parte de una tendencia más amplia de desacoplamiento económico entre EE.UU. y China. Este tipo de medidas proteccionistas afectan las cadenas de suministro globales, los precios de los autos y la competencia en el sector. Para Argentina, que importa bienes de ambas potencias, el resultado de estas tensiones puede influir en los precios internacionales y en las opciones disponibles para el comercio exterior.",
+      "title": "La guerra con Irán le cuesta USD 2.340 a cada familia estadounidense",
+      "summary": "El conflicto bélico con Irán está impulsando la inflación en EE.UU., especialmente en combustibles y alimentos, y las subas de tasas de la Fed podrían agravar la situación económica de las familias.",
+      "detail": "Los conflictos armados suelen disparar el precio del petróleo, lo que encarece el transporte y la producción de bienes, generando inflación. La Fed, al subir tasas para combatir esa inflación, puede terminar frenando la economía y aumentando el desempleo. Este mecanismo —guerra, inflación, respuesta de banco central— es fundamental para entender cómo los eventos geopolíticos se trasladan a la economía cotidiana y a los mercados financieros.",
       "tags": [
-        "China",
-        "proteccionismo",
-        "automotriz"
+        "geopolítica",
+        "inflación",
+        "Fed"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-      "published_at": "2026-12-09T23:24:09Z",
-      "fecha_evento": "2026-12-09",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "published_at": "2026-12-12T19:50:00Z",
+      "fecha_evento": "2026-12-12",
       "tickers": []
     },
     {
-      "id": "rivian-autonomia-ai",
-      "type": "empresa",
-      "title": "Rivian presentó su integración con IA de Anthropic y un vehículo autónomo para Uber en 2028",
-      "summary": "La fabricante de vehículos eléctricos mostró su plan de incorporar la IA Claude de Anthropic y anunció un auto sin conductor para servicio de rideshare con Uber, previsto para 2028.",
-      "detail": "La carrera por la autonomía vehicular combina dos de las industrias más candentes: autos eléctricos e inteligencia artificial. Rivian apostar por asociarse con una empresa de IA como Anthropic —en lugar de desarrollar todo internamente— muestra una estrategia de alianzas que reduce costos y acelera el desarrollo. Para el aprendiz de finanzas, es un ejemplo de cómo las empresas compiten en sectores de alta tecnología y cómo los anuncios de producto pueden mover el precio de las acciones.",
+      "id": "ban-acciones-funcionarios-eeuu",
+      "type": "economia",
+      "title": "El 48% de los votantes en EE.UU. quiere prohibir a funcionarios tener acciones",
+      "summary": "Una encuesta de CNBC revela que casi la mitad de los votantes registrados considera que el próximo Congreso debería prohibir a los funcionarios públicos poseer acciones de empresas.",
+      "detail": "La preocupación por el conflicto de intereses es central en este debate: un funcionario que regula un sector y a la vez tiene acciones de empresas de ese sector puede tomar decisiones que lo beneficien personalmente. Este tema es relevante para entender la relación entre política y mercados, y cómo la transparencia en las instituciones afecta la confianza de los inversores en el sistema.",
       "tags": [
-        "IA",
-        "vehículos eléctricos",
-        "Rivian"
+        "regulación",
+        "corrupción",
+        "mercado de acciones"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "published_at": "2026-12-09T22:35:23Z",
-      "fecha_evento": "2026-12-09",
-      "tickers": [
-        "RIVN",
-        "UBER"
-      ]
+      "source_url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "published_at": "2026-12-11T20:37:45Z",
+      "fecha_evento": "2026-12-11",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -175,25 +134,25 @@
       "label": "DÓLAR BLUE",
       "valor": "$1.680",
       "valor_num": 1680.0,
-      "delta_pct": 0.6
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.665",
       "valor_num": 1665.4,
-      "delta_pct": 0.38
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.761",
       "valor_num": 1761.2,
-      "delta_pct": 0.28
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.012",
-      "valor_num": 48012.0,
-      "delta_pct": 2.8
+      "valor": "US$ 47.659",
+      "valor_num": 47659.0,
+      "delta_pct": 0.01
     },
     {
       "label": "S&P 500",
@@ -205,7 +164,7 @@
       "label": "ORO (ONZA)",
       "valor": "US$ 3.744",
       "valor_num": 3743.7,
-      "delta_pct": -1.09
+      "delta_pct": -1.41
     }
   ]
 }
