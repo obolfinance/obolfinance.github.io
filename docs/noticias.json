@@ -1,129 +1,161 @@
 {
-  "generated_at": "2026-12-13T22:01:04.921112+00:00",
+  "generated_at": "2026-12-14T12:01:18.534268+00:00",
   "items": [
     {
-      "id": "cpi-noviembre-2026",
+      "id": "india-inflation-nov-2026",
       "type": "economia",
-      "title": "La inflación en EE.UU. bajó en noviembre pero sigue en 3,7% anual",
-      "summary": "El índice de precios al consumidor (CPI) de EE.UU. mostró una leve baja mensual en noviembre, aunque la tasa anual se mantiene en 3,7%, según el consenso de Dow Jones.",
-      "detail": "El CPI es el termómetro más usado para medir la inflación en EE.UU. Cuando la inflación no cede lo suficiente, la Reserva Federal tiene menos margen para bajar las tasas de interés, lo que afecta a los mercados globales, incluida Argentina. Una inflación persistente en EE.UU. puede mantener el dólar fuerte y encarecer el financiamiento internacional.",
+      "title": "La inflación de India subió a 6,17% y supera el límite del banco central",
+      "summary": "La inflación minorista de India trepó a 6,17% en noviembre, superando el umbral del 6% fijado por el banco central por tercer trimestre consecutivo, lo que podría derivar en más subas de tasas.",
+      "detail": "Cuando la inflación supera el techo que se fijó el banco central, este se ve presionado a subir las tasas de interés para enfriar la economía. Tasas más altas encarecen el crédito y pueden frenar el crecimiento, pero también atraen capitales extranjeros que buscan mejores rendimientos. Este mecanismo es el mismo que opera en Argentina y en cualquier economía: inflación alta → tasas más altas → impacto en consumo e inversión.",
       "tags": [
         "inflación",
+        "tasas",
+        "India"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "published_at": "2026-12-14T11:07:32Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": []
+    },
+    {
+      "id": "lisa-cook-doj-fed-2026",
+      "type": "discurso",
+      "title": "Sin caso judicial contra Lisa Cook antes de su audiencia en el Senado para la Fed",
+      "summary": "El Departamento de Justicia de EE.UU. confirmó que no tiene ningún caso abierto contra Lisa Cook, nominada para un cargo en la Reserva Federal, justo antes de su audiencia de confirmación.",
+      "detail": "Los miembros de la Reserva Federal (Fed) deben pasar por audiencias de confirmación en el Senado, lo que convierte su designación en un proceso político además de técnico. Quién integra la Fed importa porque sus votos definen la política de tasas de interés de la mayor economía del mundo, y eso afecta directamente al dólar y a los mercados globales, incluida Argentina.",
+      "tags": [
         "Fed",
+        "política monetaria",
         "EE.UU."
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published_at": "2026-12-10T22:57:36Z",
-      "fecha_evento": "2026-12-10",
+      "source_url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "published_at": "2026-12-14T10:25:06Z",
+      "fecha_evento": "2026-12-14",
       "tickers": []
     },
     {
-      "id": "fed-sube-tasas-discurso",
-      "type": "discurso",
-      "title": "La Fed endureció su discurso sobre la inflación y vuelve a hablar de subir tasas",
-      "summary": "Funcionarios de la Reserva Federal cambiaron de tono y comenzaron a hablar con más dureza sobre la inflación, poniendo sobre la mesa la posibilidad de nuevas subas de tasas por los efectos de derrame en la economía.",
-      "detail": "Cuando la Fed habla de subir tasas, los mercados reaccionan: las acciones suelen caer y el dólar se fortalece. Para Argentina, un dólar más fuerte y tasas más altas en EE.UU. encarecen la deuda en moneda extranjera y pueden generar salida de capitales de economías emergentes. Este cambio de tono es una señal clave para seguir de cerca.",
+      "id": "ecb-boe-boj-reuniones-2026",
+      "type": "reunion",
+      "title": "Esta semana se reúnen el BCE, el Banco de Inglaterra y el Banco de Japón",
+      "summary": "Los inversores están atentos a las reuniones de política monetaria del Banco Central Europeo (BCE), el Banco de Inglaterra y el Banco de Japón que se celebran esta semana, además de la cumbre del G20.",
+      "detail": "Cuando varios bancos centrales importantes anuncian decisiones en la misma semana, los mercados globales pueden moverse de forma brusca. Las tasas que fijan el BCE y el Banco de Inglaterra afectan al euro y a la libra, mientras que el Banco de Japón influye sobre el yen, una moneda clave en estrategias de carry trade globales. Para quien aprende finanzas, es una buena oportunidad de ver en vivo cómo los anuncios de tasas mueven acciones, bonos y divisas.",
       "tags": [
-        "Fed",
+        "bancos centrales",
         "tasas",
-        "política monetaria"
+        "Europa"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-      "published_at": "2026-12-13T15:56:00Z",
-      "fecha_evento": "2026-12-13",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/french-stocks-mixed-investors-await-key-economic-events",
+      "published_at": "2026-12-14T11:15:46Z",
+      "fecha_evento": "2026-12-14",
       "tickers": []
     },
     {
-      "id": "mercados-temen-fed-economia",
-      "type": "mercado",
-      "title": "Los mercados temen que la política de la Fed ahogue el crecimiento económico",
-      "summary": "Los mercados financieros están mostrando señales de alerta sobre la resistencia de la economía estadounidense ante una política monetaria más restrictiva de la Fed.",
-      "detail": "Cuando la Fed sube tasas para combatir la inflación, el crédito se encarece y el consumo y la inversión pueden frenarse. Estos indicadores de alerta que siguen los mercados —como la curva de rendimientos o los spreads crediticios— son herramientas clave para anticipar recesiones. Para quien aprende finanzas, entender cómo la política monetaria impacta en el crecimiento es fundamental.",
-      "tags": [
-        "mercados",
-        "Fed",
-        "recesión"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-      "published_at": "2026-12-13T14:00:00Z",
-      "fecha_evento": "2026-12-13",
-      "tickers": []
-    },
-    {
-      "id": "nissan-inversion-eeuu",
+      "id": "tesla-spacex-valuation-2026",
       "type": "empresa",
-      "title": "Nissan invertirá u$s 1.400 millones en plantas de EE.UU. para fabricar SUVs y camionetas híbridas",
-      "summary": "El fabricante japonés anunció una inversión de u$s 1.400 millones en plantas de Tennessee y Mississippi para producir nuevos vehículos híbridos en suelo estadounidense.",
-      "detail": "Las inversiones de empresas extranjeras en EE.UU. suelen responder a incentivos fiscales o a la necesidad de evitar aranceles. Este movimiento de Nissan refleja la tendencia global de llevar la producción de autos eléctricos e híbridos más cerca de los mercados de consumo. Para inversores, estos anuncios son señales del rumbo estratégico de una empresa y pueden influir en el precio de sus acciones.",
+      "title": "Tesla y SpaceX no llegaron a un acuerdo de precio, lo que revela mucho sobre la valuación de cada empresa",
+      "summary": "Los directores independientes de SpaceX no aceptaron el precio que los analistas decían que los accionistas de Tesla necesitaban, lo que pone en duda los argumentos sobre las sinergias de una eventual fusión.",
+      "detail": "Cuando dos empresas no se ponen de acuerdo en un precio de fusión, suele ser porque cada una cree que la otra está sobrevalorada o que las supuestas 'sinergias' no justifican pagar una prima. Este caso muestra cómo la valuación de empresas no cotizantes como SpaceX es más difícil de determinar, y por qué los mercados miran con escepticismo las fusiones que se anuncian con grandes promesas de beneficios conjuntos.",
       "tags": [
-        "automotriz",
+        "Tesla",
+        "SpaceX",
+        "valuación"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/tesla-and-spacex-couldnt-agree-price-heres-what-says-about-each-stocks-valuation",
+      "published_at": "2026-12-14T11:20:02Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "bonos-triple-a-mall-2026",
+      "type": "mercado",
+      "title": "Un bono con calificación AAA resultó no ser tan seguro: el caso del shopping de Syracuse",
+      "summary": "Las cinco clases de bonos respaldados por el shopping Destiny USA en Syracuse, incluyendo la porción con calificación AAA, perdieron todo su valor luego de que el desarrollador no cumpliera sus obligaciones.",
+      "detail": "La calificación AAA se supone que es la máxima garantía de seguridad en un bono, pero este caso recuerda que incluso los instrumentos mejor calificados pueden fallar si el activo que los respalda pierde valor. Los bonos respaldados por propiedades comerciales (CMBS) son un ejemplo de cómo el riesgo real puede estar oculto detrás de una etiqueta de seguridad. Para quienes aprenden finanzas, es una lección sobre por qué no hay que confiar ciegamente en las calificadoras de riesgo.",
+      "tags": [
+        "bonos",
+        "riesgo crediticio",
+        "inmuebles"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+      "published_at": "2026-12-14T11:57:00Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": []
+    },
+    {
+      "id": "opciones-77-trillones-2026",
+      "type": "mercado",
+      "title": "Se acerca un evento récord de vencimiento de opciones por USD 7,7 billones y los grandes fondos reducen exposición",
+      "summary": "Grandes fondos están achicando su posición en acciones estadounidenses justo antes de un vencimiento histórico de opciones por USD 7,7 billones, mientras analistas advierten sobre el debilitamiento de los mercados.",
+      "detail": "Los vencimientos masivos de opciones pueden generar mucha volatilidad porque los operadores tienen que ajustar sus posiciones al mismo tiempo, lo que amplifica los movimientos del mercado. Cuando los fondos grandes empiezan a reducir exposición antes de estos eventos, suele ser una señal de cautela que vale la pena seguir. Para quienes aprenden finanzas, entender qué son las opciones y cómo sus vencimientos afectan al mercado es clave para leer la volatilidad de corto plazo.",
+      "tags": [
+        "opciones",
+        "volatilidad",
+        "Wall Street"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+      "published_at": "2026-12-14T11:22:00Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": []
+    },
+    {
+      "id": "ackman-nvidia-2026",
+      "type": "discurso",
+      "title": "Bill Ackman evita Nvidia y apuesta por tres gigantes tech más predecibles",
+      "summary": "El millonario gestor de fondos Bill Ackman dijo que prefiere alejarse de Nvidia porque predecir su margen bruto en los próximos cinco años será cada vez más difícil, y se inclina por otras tres grandes tecnológicas.",
+      "detail": "Ackman aplica un principio básico de inversión de largo plazo: preferir empresas cuyo negocio es más fácil de entender y proyectar. Nvidia tiene un negocio brillante hoy, pero su margen puede comprimirse si aparecen competidores o si la demanda de chips de IA se desacelera. Esta distinción entre 'empresa buena' y 'empresa predecible' es fundamental para entender por qué inversores experimentados no siempre eligen la acción más popular.",
+      "tags": [
+        "Nvidia",
         "inversión",
-        "híbridos"
+        "tecnología"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-      "published_at": "2026-12-11T09:00:01Z",
-      "fecha_evento": "2026-12-11",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
+      "published_at": "2026-12-14T11:15:00Z",
+      "fecha_evento": "2026-12-14",
       "tickers": [
-        "NSANY"
+        "NVDA"
       ]
     },
     {
-      "id": "farmaceuticas-obesidad-2030",
-      "type": "empresa",
-      "title": "Lilly, Novo Nordisk y Pfizer apuestan miles de millones al mercado de medicamentos para bajar de peso",
-      "summary": "Las tres grandes farmacéuticas siguen expandiendo sus líneas de productos para tratar la obesidad, en una carrera que definirá quién domina uno de los mercados más grandes de la industria hacia 2030.",
-      "detail": "El mercado de medicamentos para la obesidad creció explosivamente con drogas como Ozempic y Mounjaro. Cuando varias empresas compiten en un mismo segmento con mucha inversión, el que logra la mejor eficacia o precio suele quedarse con la mayor parte del mercado. Para inversores, seguir esta competencia es clave porque puede definir el valor de estas compañías por años.",
-      "tags": [
-        "farmacéuticas",
-        "obesidad",
-        "competencia"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/boom-or-bubble-lilly-novo-and-pfizer-are-all-betting-billions-weight-loss-heres-who-wins",
-      "published_at": "2026-12-13T20:50:02Z",
-      "fecha_evento": "2026-12-13",
-      "tickers": [
-        "LLY",
-        "NVO",
-        "PFE"
-      ]
-    },
-    {
-      "id": "trading-23-5-bolsa",
+      "id": "morgan-stanley-hawkishness-2026",
       "type": "mercado",
-      "title": "La bolsa de EE.UU. ahora opera casi las 24 horas: qué significa el trading 23/5",
-      "summary": "NYSE Arca y Nasdaq habilitaron el trading durante 23 horas al día, 5 días a la semana, ampliando significativamente el horario tradicional del mercado estadounidense.",
-      "detail": "El horario extendido de operaciones permite comprar y vender acciones fuera del horario habitual, algo que antes solo estaba disponible para grandes instituciones. Esto puede ser una oportunidad pero también un riesgo: la liquidez suele ser menor fuera del horario central, lo que puede generar movimientos de precios más bruscos. Para inversores minoristas, operar en horarios atípicos sin entender estos riesgos puede costar caro.",
+      "title": "Morgan Stanley dice que el pico de la dureza de la Fed es una oportunidad para las acciones",
+      "summary": "El estratega Mike Wilson de Morgan Stanley sostiene que la expectativa más hawkish (restrictiva) de la Fed ya tocó su techo, lo que podría abrir una nueva oportunidad de compra en acciones.",
+      "detail": "Cuando el mercado cree que la Fed no va a subir más las tasas —o que incluso las va a bajar— los inversores suelen moverse hacia las acciones, porque los bonos se vuelven menos atractivos comparativamente. Wilson usa señales como la caída de los rendimientos de los bonos a 2 años para argumentar que lo peor en términos de política restrictiva ya pasó. Este tipo de análisis es típico de los estrategas de grandes bancos y muestra cómo las expectativas sobre tasas mueven todo el mercado.",
       "tags": [
-        "bolsa",
-        "horario",
-        "mercado"
+        "Fed",
+        "acciones",
+        "estrategia"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/what-does-23-5-stock-trading-mean-your-investments-not-much-unless-youre-using-risky",
-      "published_at": "2026-12-13T20:35:02Z",
-      "fecha_evento": "2026-12-13",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+      "published_at": "2026-12-14T11:04:00Z",
+      "fecha_evento": "2026-12-14",
       "tickers": []
     },
     {
-      "id": "ban-acciones-funcionarios-eeuu",
-      "type": "economia",
-      "title": "El 48% de los votantes en EE.UU. quiere que el Congreso prohíba a los funcionarios tener acciones",
-      "summary": "Una encuesta de CNBC revela que casi la mitad de los votantes registrados considera prioritario que el nuevo Congreso apruebe una ley que impida a los funcionarios públicos poseer acciones de empresas.",
-      "detail": "La prohibición busca evitar conflictos de interés: un legislador que tiene acciones de una empresa puede tomar decisiones que la beneficien. Este debate es relevante para cualquier persona que aprende finanzas porque ilustra cómo la política y los mercados se entrelazan, y por qué la transparencia y la regulación son pilares de un mercado confiable.",
+      "id": "healthcare-stocks-2026",
+      "type": "mercado",
+      "title": "Las acciones de salud le ganaron al sector tech en 25 puntos en los últimos tres meses",
+      "summary": "El sector salud viene superando al tecnológico por unos 25 puntos porcentuales en los últimos tres meses, en lo que parece una rotación de inversores hacia activos más defensivos.",
+      "detail": "La 'rotación sectorial' ocurre cuando los inversores mueven dinero de sectores de alto crecimiento —como tecnología— hacia sectores más estables —como salud o consumo básico—, generalmente cuando hay incertidumbre económica. Las acciones defensivas tienden a caer menos en momentos de turbulencia, aunque también suben menos en los buenos momentos. Seguir estas rotaciones es una herramienta útil para entender el humor del mercado en cada momento.",
       "tags": [
-        "regulación",
-        "corrupción",
-        "política"
+        "salud",
+        "rotación",
+        "acciones"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "published_at": "2026-12-11T20:37:45Z",
-      "fecha_evento": "2026-12-11",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/healthcare-stocks-are-crushing-market-2026-history-says-december-could-bring-more-gains",
+      "published_at": "2026-12-14T10:26:02Z",
+      "fecha_evento": "2026-12-14",
       "tickers": []
     }
   ],
@@ -154,9 +186,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.864",
-      "valor_num": 47864.0,
-      "delta_pct": -0.28
+      "valor": "US$ 46.881",
+      "valor_num": 46881.0,
+      "delta_pct": -1.65
     },
     {
       "label": "S&P 500",
@@ -166,9 +198,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.744",
-      "valor_num": 3743.7,
-      "delta_pct": -1.41
+      "valor": "US$ 3.711",
+      "valor_num": 3710.6,
+      "delta_pct": -2.4
     }
   ]
 }
