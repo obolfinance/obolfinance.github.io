@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T12:01:18.534268+00:00",
+  "generated_at": "2026-12-14T22:01:18.649884+00:00",
   "items": [
     {
       "id": "india-inflation-nov-2026",
       "type": "economia",
-      "title": "La inflación de India subió a 6,17% y supera el límite del banco central",
-      "summary": "La inflación minorista de India trepó a 6,17% en noviembre, superando el umbral del 6% fijado por el banco central por tercer trimestre consecutivo, lo que podría derivar en más subas de tasas.",
-      "detail": "Cuando la inflación supera el techo que se fijó el banco central, este se ve presionado a subir las tasas de interés para enfriar la economía. Tasas más altas encarecen el crédito y pueden frenar el crecimiento, pero también atraen capitales extranjeros que buscan mejores rendimientos. Este mecanismo es el mismo que opera en Argentina y en cualquier economía: inflación alta → tasas más altas → impacto en consumo e inversión.",
+      "title": "La inflación en India superó el 6% y presiona al banco central",
+      "summary": "La inflación minorista de India llegó al 6,17% en noviembre, superando el umbral del 6% fijado por el banco central por tercer trimestre consecutivo. Esto podría llevar a dos nuevas subas de tasas de interés.",
+      "detail": "Cuando la inflación supera el techo que se fijó el banco central, este se ve obligado a subir las tasas de interés para enfriar la economía. Subir tasas encarece el crédito y frena el consumo, lo que a su vez suele apreciar la moneda local y atraer capitales externos. Este mecanismo es clave para entender cómo los bancos centrales del mundo reaccionan ante la inflación, algo muy familiar para cualquier argentino.",
       "tags": [
         "inflación",
-        "tasas",
-        "India"
+        "tasas de interés",
+        "banco central"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
@@ -19,144 +19,138 @@
       "tickers": []
     },
     {
-      "id": "lisa-cook-doj-fed-2026",
-      "type": "discurso",
-      "title": "Sin caso judicial contra Lisa Cook antes de su audiencia en el Senado para la Fed",
-      "summary": "El Departamento de Justicia de EE.UU. confirmó que no tiene ningún caso abierto contra Lisa Cook, nominada para un cargo en la Reserva Federal, justo antes de su audiencia de confirmación.",
-      "detail": "Los miembros de la Reserva Federal (Fed) deben pasar por audiencias de confirmación en el Senado, lo que convierte su designación en un proceso político además de técnico. Quién integra la Fed importa porque sus votos definen la política de tasas de interés de la mayor economía del mundo, y eso afecta directamente al dólar y a los mercados globales, incluida Argentina.",
+      "id": "boeing-cuts-wa-2026",
+      "type": "empresa",
+      "title": "Boeing recorta más de 800 empleos en el estado de Washington",
+      "summary": "Boeing anunció el despido de más de 800 trabajadores en Washington, continuando con el plan de reducir un 5% de su fuerza laboral en aviación comercial que había anunciado en noviembre.",
+      "detail": "Los recortes de personal son una señal de que una empresa está ajustando costos, muchas veces porque enfrenta caídas en ingresos o problemas operativos. Para inversores, esto puede interpretarse de dos formas: como una señal de problemas estructurales o como un intento de mejorar la rentabilidad. Boeing ya atravesó meses difíciles por huelgas y problemas de producción, por lo que seguir de cerca su recuperación es un ejercicio útil para entender cómo se analizan empresas en dificultades.",
       "tags": [
-        "Fed",
-        "política monetaria",
-        "EE.UU."
+        "Boeing",
+        "recorte de empleos",
+        "aviación"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-      "published_at": "2026-12-14T10:25:06Z",
-      "fecha_evento": "2026-12-14",
-      "tickers": []
-    },
-    {
-      "id": "ecb-boe-boj-reuniones-2026",
-      "type": "reunion",
-      "title": "Esta semana se reúnen el BCE, el Banco de Inglaterra y el Banco de Japón",
-      "summary": "Los inversores están atentos a las reuniones de política monetaria del Banco Central Europeo (BCE), el Banco de Inglaterra y el Banco de Japón que se celebran esta semana, además de la cumbre del G20.",
-      "detail": "Cuando varios bancos centrales importantes anuncian decisiones en la misma semana, los mercados globales pueden moverse de forma brusca. Las tasas que fijan el BCE y el Banco de Inglaterra afectan al euro y a la libra, mientras que el Banco de Japón influye sobre el yen, una moneda clave en estrategias de carry trade globales. Para quien aprende finanzas, es una buena oportunidad de ver en vivo cómo los anuncios de tasas mueven acciones, bonos y divisas.",
-      "tags": [
-        "bancos centrales",
-        "tasas",
-        "Europa"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/french-stocks-mixed-investors-await-key-economic-events",
-      "published_at": "2026-12-14T11:15:46Z",
-      "fecha_evento": "2026-12-14",
-      "tickers": []
-    },
-    {
-      "id": "tesla-spacex-valuation-2026",
-      "type": "empresa",
-      "title": "Tesla y SpaceX no llegaron a un acuerdo de precio, lo que revela mucho sobre la valuación de cada empresa",
-      "summary": "Los directores independientes de SpaceX no aceptaron el precio que los analistas decían que los accionistas de Tesla necesitaban, lo que pone en duda los argumentos sobre las sinergias de una eventual fusión.",
-      "detail": "Cuando dos empresas no se ponen de acuerdo en un precio de fusión, suele ser porque cada una cree que la otra está sobrevalorada o que las supuestas 'sinergias' no justifican pagar una prima. Este caso muestra cómo la valuación de empresas no cotizantes como SpaceX es más difícil de determinar, y por qué los mercados miran con escepticismo las fusiones que se anuncian con grandes promesas de beneficios conjuntos.",
-      "tags": [
-        "Tesla",
-        "SpaceX",
-        "valuación"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/tesla-and-spacex-couldnt-agree-price-heres-what-says-about-each-stocks-valuation",
-      "published_at": "2026-12-14T11:20:02Z",
+      "source_url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "published_at": "2026-12-14T19:25:52Z",
       "fecha_evento": "2026-12-14",
       "tickers": [
-        "TSLA"
+        "BA"
       ]
     },
     {
-      "id": "bonos-triple-a-mall-2026",
-      "type": "mercado",
-      "title": "Un bono con calificación AAA resultó no ser tan seguro: el caso del shopping de Syracuse",
-      "summary": "Las cinco clases de bonos respaldados por el shopping Destiny USA en Syracuse, incluyendo la porción con calificación AAA, perdieron todo su valor luego de que el desarrollador no cumpliera sus obligaciones.",
-      "detail": "La calificación AAA se supone que es la máxima garantía de seguridad en un bono, pero este caso recuerda que incluso los instrumentos mejor calificados pueden fallar si el activo que los respalda pierde valor. Los bonos respaldados por propiedades comerciales (CMBS) son un ejemplo de cómo el riesgo real puede estar oculto detrás de una etiqueta de seguridad. Para quienes aprenden finanzas, es una lección sobre por qué no hay que confiar ciegamente en las calificadoras de riesgo.",
+      "id": "stellantis-idle-plants-2026",
+      "type": "empresa",
+      "title": "Stellantis para plantas en Norteamérica para bajar inventarios y costos",
+      "summary": "Stellantis anunció que va a detener sus plantas de ensamblaje en Norteamérica por distintos períodos para reducir el stock de autos acumulado y bajar costos. La acción cayó ante la noticia.",
+      "detail": "Cuando una automotriz tiene demasiados autos sin vender, frenar la producción es una forma de ajustar la oferta a la demanda real. Esto afecta directamente los ingresos del trimestre y puede indicar que las ventas vienen flojas. Para quienes aprenden finanzas, es un ejemplo claro de cómo las decisiones operativas de una empresa impactan en su precio en bolsa casi de inmediato.",
       "tags": [
-        "bonos",
-        "riesgo crediticio",
-        "inmuebles"
+        "Stellantis",
+        "producción",
+        "automotriz"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-      "published_at": "2026-12-14T11:57:00Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "published_at": "2026-12-14T21:18:33Z",
       "fecha_evento": "2026-12-14",
-      "tickers": []
+      "tickers": [
+        "STLA"
+      ]
     },
     {
-      "id": "opciones-77-trillones-2026",
-      "type": "mercado",
-      "title": "Se acerca un evento récord de vencimiento de opciones por USD 7,7 billones y los grandes fondos reducen exposición",
-      "summary": "Grandes fondos están achicando su posición en acciones estadounidenses justo antes de un vencimiento histórico de opciones por USD 7,7 billones, mientras analistas advierten sobre el debilitamiento de los mercados.",
-      "detail": "Los vencimientos masivos de opciones pueden generar mucha volatilidad porque los operadores tienen que ajustar sus posiciones al mismo tiempo, lo que amplifica los movimientos del mercado. Cuando los fondos grandes empiezan a reducir exposición antes de estos eventos, suele ser una señal de cautela que vale la pena seguir. Para quienes aprenden finanzas, entender qué son las opciones y cómo sus vencimientos afectan al mercado es clave para leer la volatilidad de corto plazo.",
-      "tags": [
-        "opciones",
-        "volatilidad",
-        "Wall Street"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-      "published_at": "2026-12-14T11:22:00Z",
-      "fecha_evento": "2026-12-14",
-      "tickers": []
-    },
-    {
-      "id": "ackman-nvidia-2026",
+      "id": "jpmorgan-ai-spending-ceiling-2026",
       "type": "discurso",
-      "title": "Bill Ackman evita Nvidia y apuesta por tres gigantes tech más predecibles",
-      "summary": "El millonario gestor de fondos Bill Ackman dijo que prefiere alejarse de Nvidia porque predecir su margen bruto en los próximos cinco años será cada vez más difícil, y se inclina por otras tres grandes tecnológicas.",
-      "detail": "Ackman aplica un principio básico de inversión de largo plazo: preferir empresas cuyo negocio es más fácil de entender y proyectar. Nvidia tiene un negocio brillante hoy, pero su margen puede comprimirse si aparecen competidores o si la demanda de chips de IA se desacelera. Esta distinción entre 'empresa buena' y 'empresa predecible' es fundamental para entender por qué inversores experimentados no siempre eligen la acción más popular.",
+      "title": "JPMorgan advierte que el gasto en infraestructura de IA podría tocar techo en 2027",
+      "summary": "El jefe global de fusiones y adquisiciones de JPMorgan dijo que el gasto en infraestructura de inteligencia artificial probablemente alcanzará su \"velocidad máxima\" en 2027 antes de estabilizarse por limitaciones del sector.",
+      "detail": "El gasto masivo en infraestructura de IA fue uno de los grandes motores del mercado bursátil en los últimos años, impulsando a empresas como Nvidia, Microsoft y otros proveedores de chips y nube. Si ese gasto empieza a desacelerarse, podría afectar las valuaciones de muchas tecnológicas. Escuchar las perspectivas de un banco grande como JPMorgan ayuda a entender cómo los analistas anticipan ciclos de inversión antes de que se reflejen en los balances.",
       "tags": [
-        "Nvidia",
+        "inteligencia artificial",
         "inversión",
         "tecnología"
       ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "published_at": "2026-12-14T14:35:08Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "id": "stock-market-selloff-dec-2026",
+      "type": "mercado",
+      "title": "La caída en Wall Street se acerca a un punto crítico según analistas",
+      "summary": "La baja del mercado accionario en EE.UU. este lunes llevó al S&P 500 y al Nasdaq a cruzar umbrales técnicos clave, y los analistas ven pocas señales de rebote inmediato.",
+      "detail": "Los niveles técnicos como medias móviles o soportes son referencias que usan muchos inversores para decidir si comprar o vender. Cuando un índice importante los rompe a la baja, puede generar ventas adicionales por parte de inversores que operan con algoritmos o con estrategias automáticas. Para alguien que está aprendiendo finanzas, esta noticia es una buena introducción al análisis técnico y a cómo la psicología del mercado amplifica los movimientos de precios.",
+      "tags": [
+        "Wall Street",
+        "S&P 500",
+        "mercado bajista"
+      ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
-      "published_at": "2026-12-14T11:15:00Z",
+      "source_url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52",
+      "published_at": "2026-12-14T21:52:00Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ]
+    },
+    {
+      "id": "oracle-earnings-cloud-deals-2026",
+      "type": "empresa",
+      "title": "Oracle sube en bolsa tras superar expectativas y cerrar contratos con Google y Meta",
+      "summary": "Las acciones de Oracle rebotaron después de que la empresa reportó resultados mejores a lo esperado y anunció nuevos contratos de nube con Google y Meta, lo que refuerza su apuesta por la inteligencia artificial.",
+      "detail": "Cuando una empresa supera las estimaciones de los analistas y además anuncia nuevos contratos importantes, el mercado suele recompensar eso con una suba en el precio de la acción. Los contratos con gigantes como Google y Meta son una señal de que Oracle está ganando terreno en el negocio de la infraestructura de IA. Este tipo de noticias muestra cómo los resultados trimestrales y los anuncios estratégicos mueven a las acciones tecnológicas.",
+      "tags": [
+        "Oracle",
+        "nube",
+        "resultados"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981",
+      "published_at": "2026-12-14T21:30:00Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": [
+        "ORCL"
+      ]
+    },
+    {
+      "id": "nvidia-neoclouds-risk-2026",
+      "type": "empresa",
+      "title": "Un analista advierte que Nvidia enfrenta mayor riesgo porque sus clientes neocloud tienen problemas de financiamiento",
+      "summary": "Un analista recortó sus estimaciones de ingresos futuros para Nvidia porque los llamados \"neoclouds\", empresas que alquilan su infraestructura de IA, tienen dificultades para conseguir financiamiento.",
+      "detail": "Nvidia depende en parte de que empresas de nube especializadas compren sus chips para revender capacidad de cómputo. Si esas empresas no consiguen crédito o inversores, compran menos chips, lo que impacta directamente en los ingresos de Nvidia. Esto ilustra cómo el análisis de una empresa no puede hacerse de forma aislada: hay que entender toda la cadena de valor y quiénes son sus clientes principales.",
+      "tags": [
+        "Nvidia",
+        "chips",
+        "riesgo financiero"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd",
+      "published_at": "2026-12-14T21:25:00Z",
       "fecha_evento": "2026-12-14",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "id": "morgan-stanley-hawkishness-2026",
-      "type": "mercado",
-      "title": "Morgan Stanley dice que el pico de la dureza de la Fed es una oportunidad para las acciones",
-      "summary": "El estratega Mike Wilson de Morgan Stanley sostiene que la expectativa más hawkish (restrictiva) de la Fed ya tocó su techo, lo que podría abrir una nueva oportunidad de compra en acciones.",
-      "detail": "Cuando el mercado cree que la Fed no va a subir más las tasas —o que incluso las va a bajar— los inversores suelen moverse hacia las acciones, porque los bonos se vuelven menos atractivos comparativamente. Wilson usa señales como la caída de los rendimientos de los bonos a 2 años para argumentar que lo peor en términos de política restrictiva ya pasó. Este tipo de análisis es típico de los estrategas de grandes bancos y muestra cómo las expectativas sobre tasas mueven todo el mercado.",
+      "id": "nvidia-chips-china-senators-2026",
+      "type": "economia",
+      "title": "Senadores de EE.UU. piden frenar de inmediato las ventas de chips de IA de Nvidia a China y el sudeste asiático",
+      "summary": "Un grupo bipartidario de cuatro senadores pidió cancelar las licencias de exportación que le permiten a Nvidia vender chips de IA y sistemas de servidores en China y el sudeste asiático.",
+      "detail": "Las restricciones de exportación de tecnología son una herramienta geopolítica que afecta directamente los ingresos de empresas como Nvidia. Si estas licencias se cancelan, Nvidia perdería una porción relevante de sus ventas internacionales, lo que podría presionar su cotización. Para quienes aprenden finanzas, este caso muestra cómo las decisiones políticas pueden tener consecuencias inmediatas y concretas en el valor de una empresa.",
       "tags": [
-        "Fed",
-        "acciones",
-        "estrategia"
+        "Nvidia",
+        "exportaciones",
+        "geopolítica"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
-      "published_at": "2026-12-14T11:04:00Z",
+      "source_url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36",
+      "published_at": "2026-12-14T21:23:00Z",
       "fecha_evento": "2026-12-14",
-      "tickers": []
-    },
-    {
-      "id": "healthcare-stocks-2026",
-      "type": "mercado",
-      "title": "Las acciones de salud le ganaron al sector tech en 25 puntos en los últimos tres meses",
-      "summary": "El sector salud viene superando al tecnológico por unos 25 puntos porcentuales en los últimos tres meses, en lo que parece una rotación de inversores hacia activos más defensivos.",
-      "detail": "La 'rotación sectorial' ocurre cuando los inversores mueven dinero de sectores de alto crecimiento —como tecnología— hacia sectores más estables —como salud o consumo básico—, generalmente cuando hay incertidumbre económica. Las acciones defensivas tienden a caer menos en momentos de turbulencia, aunque también suben menos en los buenos momentos. Seguir estas rotaciones es una herramienta útil para entender el humor del mercado en cada momento.",
-      "tags": [
-        "salud",
-        "rotación",
-        "acciones"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/healthcare-stocks-are-crushing-market-2026-history-says-december-could-bring-more-gains",
-      "published_at": "2026-12-14T10:26:02Z",
-      "fecha_evento": "2026-12-14",
-      "tickers": []
+      "tickers": [
+        "NVDA"
+      ]
     }
   ],
   "ticker": [
@@ -168,39 +162,39 @@
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.680",
-      "valor_num": 1680.0,
-      "delta_pct": 0.0
+      "valor": "$1.700",
+      "valor_num": 1700.0,
+      "delta_pct": 1.19
     },
     {
       "label": "MEP",
-      "valor": "$1.665",
-      "valor_num": 1665.4,
-      "delta_pct": 0.0
+      "valor": "$1.672",
+      "valor_num": 1672.0,
+      "delta_pct": 0.4
     },
     {
       "label": "CCL",
-      "valor": "$1.761",
-      "valor_num": 1761.2,
-      "delta_pct": 0.0
+      "valor": "$1.764",
+      "valor_num": 1764.0,
+      "delta_pct": 0.16
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 46.881",
-      "valor_num": 46881.0,
-      "delta_pct": -1.65
+      "valor": "US$ 46.347",
+      "valor_num": 46347.0,
+      "delta_pct": -3.25
     },
     {
       "label": "S&P 500",
-      "valor": "7.066",
-      "valor_num": 7066.17,
-      "delta_pct": -3.16
+      "valor": "6.985",
+      "valor_num": 6984.58,
+      "delta_pct": -3.29
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.711",
-      "valor_num": 3710.6,
-      "delta_pct": -2.4
+      "valor": "US$ 3.686",
+      "valor_num": 3686.1,
+      "delta_pct": -3.04
     }
   ]
 }
