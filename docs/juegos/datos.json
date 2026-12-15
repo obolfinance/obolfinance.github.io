@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-12",
+ "generado": "2026-12-15",
  "precios": {
   "mes": "2026-10",
   "region": "GBA",
@@ -48,17 +48,17 @@
   }
  },
  "tasas": {
-  "fecha": "2026-12-10",
-  "plazoFijoTNA": 21.3,
+  "fecha": "2026-12-11",
+  "plazoFijoTNA": 21.7,
   "billeteraMensual": 1.6,
-  "billeteraFecha": "2026-12-11"
+  "billeteraFecha": "2026-12-14"
  },
  "activos": {
-  "ypf": 5805.0,
-  "galb": 4935.0,
-  "teco": 3705.0,
-  "meli": 21200.0,
-  "al30": 84250.0,
-  "fecha": "2026-12-12"
+  "ypf": 6050.0,
+  "galb": 4980.0,
+  "teco": 3827.5,
+  "meli": 20950.0,
+  "al30": 83880.0,
+  "fecha": "2026-12-15"
  }
 }
