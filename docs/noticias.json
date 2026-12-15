@@ -1,16 +1,33 @@
 {
-  "generated_at": "2026-12-14T22:01:18.649884+00:00",
+  "generated_at": "2026-12-15T12:01:01.209622+00:00",
   "items": [
     {
-      "id": "india-inflation-nov-2026",
+      "id": "china-economia-noviembre-2026",
       "type": "economia",
-      "title": "La inflación en India superó el 6% y presiona al banco central",
-      "summary": "La inflación minorista de India llegó al 6,17% en noviembre, superando el umbral del 6% fijado por el banco central por tercer trimestre consecutivo. Esto podría llevar a dos nuevas subas de tasas de interés.",
-      "detail": "Cuando la inflación supera el techo que se fijó el banco central, este se ve obligado a subir las tasas de interés para enfriar la economía. Subir tasas encarece el crédito y frena el consumo, lo que a su vez suele apreciar la moneda local y atraer capitales externos. Este mecanismo es clave para entender cómo los bancos centrales del mundo reaccionan ante la inflación, algo muy familiar para cualquier argentino.",
+      "title": "La economía china sigue débil: los datos de noviembre decepcionan",
+      "summary": "Los principales indicadores económicos de China en noviembre resultaron peores de lo esperado, con la inversión mostrando una caída continua en la segunda economía del mundo.",
+      "detail": "China es el principal socio comercial de muchos países emergentes, incluyendo Argentina. Cuando su economía se debilita, cae la demanda de materias primas como la soja y el cobre, lo que puede afectar las exportaciones y el precio de los commodities. Para alguien que aprende finanzas, esto muestra cómo los datos macroeconómicos de un país grande impactan en cadena sobre el resto del mundo.",
+      "tags": [
+        "China",
+        "commodities",
+        "economía global"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "published_at": "2026-12-15T03:30:00Z",
+      "fecha_evento": "2026-12-15",
+      "tickers": []
+    },
+    {
+      "id": "india-inflacion-noviembre-2026",
+      "type": "economia",
+      "title": "La inflación en India superó el 6% en noviembre y complica al banco central",
+      "summary": "La inflación minorista de India trepó a 6,17% en noviembre, por encima del umbral del 6% que fija el banco central, lo que podría derivar en dos subas más de tasas de interés.",
+      "detail": "Cuando la inflación supera el límite que un banco central se fijó como meta, ese banco suele subir las tasas de interés para enfriar la economía. Las subas de tasas encarecen el crédito y pueden desacelerar el crecimiento. Este caso de India es un ejemplo clásico del dilema entre controlar la inflación y no frenar demasiado la economía, algo muy familiar para quienes siguen la situación argentina.",
       "tags": [
         "inflación",
         "tasas de interés",
-        "banco central"
+        "India"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
@@ -19,15 +36,15 @@
       "tickers": []
     },
     {
-      "id": "boeing-cuts-wa-2026",
+      "id": "boeing-despidos-washington-2026",
       "type": "empresa",
       "title": "Boeing recorta más de 800 empleos en el estado de Washington",
-      "summary": "Boeing anunció el despido de más de 800 trabajadores en Washington, continuando con el plan de reducir un 5% de su fuerza laboral en aviación comercial que había anunciado en noviembre.",
-      "detail": "Los recortes de personal son una señal de que una empresa está ajustando costos, muchas veces porque enfrenta caídas en ingresos o problemas operativos. Para inversores, esto puede interpretarse de dos formas: como una señal de problemas estructurales o como un intento de mejorar la rentabilidad. Boeing ya atravesó meses difíciles por huelgas y problemas de producción, por lo que seguir de cerca su recuperación es un ejercicio útil para entender cómo se analizan empresas en dificultades.",
+      "summary": "Boeing anunció el despido de más de 800 trabajadores en Washington, en el marco de un plan más amplio para reducir un 5% de su fuerza laboral en aviación comercial.",
+      "detail": "Los recortes de personal suelen ser una señal de que una empresa está atravesando dificultades financieras o quiere mejorar su rentabilidad reduciendo costos. Para los inversores, esto puede ser una señal ambigua: a veces el mercado lo recibe bien porque mejora los márgenes, y otras veces refleja problemas estructurales más profundos. Boeing es una empresa que cotiza en bolsa y sus decisiones impactan directamente en su acción.",
       "tags": [
         "Boeing",
-        "recorte de empleos",
-        "aviación"
+        "despidos",
+        "aeronáutica"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
@@ -38,15 +55,15 @@
       ]
     },
     {
-      "id": "stellantis-idle-plants-2026",
+      "id": "stellantis-plantas-norteamerica-2026",
       "type": "empresa",
       "title": "Stellantis para plantas en Norteamérica para bajar inventarios y costos",
-      "summary": "Stellantis anunció que va a detener sus plantas de ensamblaje en Norteamérica por distintos períodos para reducir el stock de autos acumulado y bajar costos. La acción cayó ante la noticia.",
-      "detail": "Cuando una automotriz tiene demasiados autos sin vender, frenar la producción es una forma de ajustar la oferta a la demanda real. Esto afecta directamente los ingresos del trimestre y puede indicar que las ventas vienen flojas. Para quienes aprenden finanzas, es un ejemplo claro de cómo las decisiones operativas de una empresa impactan en su precio en bolsa casi de inmediato.",
+      "summary": "Stellantis anunció que paralizará temporalmente varias fábricas en Norteamérica para reducir el stock acumulado de autos y bajar sus costos operativos, lo que golpeó la cotización de sus acciones.",
+      "detail": "Cuando una automotriz frena su producción, generalmente es señal de que las ventas no están al ritmo esperado y los inventarios se acumularon. Esto afecta tanto a la empresa como a sus proveedores y empleados. Para un inversor, ver que una empresa reduce producción puede anticipar resultados financieros más débiles en los próximos trimestres.",
       "tags": [
         "Stellantis",
-        "producción",
-        "automotriz"
+        "automotriz",
+        "producción"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
@@ -57,99 +74,79 @@
       ]
     },
     {
-      "id": "jpmorgan-ai-spending-ceiling-2026",
-      "type": "discurso",
-      "title": "JPMorgan advierte que el gasto en infraestructura de IA podría tocar techo en 2027",
-      "summary": "El jefe global de fusiones y adquisiciones de JPMorgan dijo que el gasto en infraestructura de inteligencia artificial probablemente alcanzará su \"velocidad máxima\" en 2027 antes de estabilizarse por limitaciones del sector.",
-      "detail": "El gasto masivo en infraestructura de IA fue uno de los grandes motores del mercado bursátil en los últimos años, impulsando a empresas como Nvidia, Microsoft y otros proveedores de chips y nube. Si ese gasto empieza a desacelerarse, podría afectar las valuaciones de muchas tecnológicas. Escuchar las perspectivas de un banco grande como JPMorgan ayuda a entender cómo los analistas anticipan ciclos de inversión antes de que se reflejen en los balances.",
-      "tags": [
-        "inteligencia artificial",
-        "inversión",
-        "tecnología"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "published_at": "2026-12-14T14:35:08Z",
-      "fecha_evento": "2026-12-14",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "id": "stock-market-selloff-dec-2026",
+      "id": "jpmorgan-sp500-target-2027",
       "type": "mercado",
-      "title": "La caída en Wall Street se acerca a un punto crítico según analistas",
-      "summary": "La baja del mercado accionario en EE.UU. este lunes llevó al S&P 500 y al Nasdaq a cruzar umbrales técnicos clave, y los analistas ven pocas señales de rebote inmediato.",
-      "detail": "Los niveles técnicos como medias móviles o soportes son referencias que usan muchos inversores para decidir si comprar o vender. Cuando un índice importante los rompe a la baja, puede generar ventas adicionales por parte de inversores que operan con algoritmos o con estrategias automáticas. Para alguien que está aprendiendo finanzas, esta noticia es una buena introducción al análisis técnico y a cómo la psicología del mercado amplifica los movimientos de precios.",
+      "title": "JPMorgan y Jefferies bajan sus proyecciones para el S&P 500 en 2027",
+      "summary": "Dos grandes bancos de Wall Street, JPMorgan y Jefferies, recortaron sus objetivos de precio para el S&P 500 en 2027, citando la incertidumbre que genera la nueva conducción de la Reserva Federal bajo Kevin Warsh.",
+      "detail": "Las proyecciones de los grandes bancos sobre índices bursátiles influyen en cómo los inversores institucionales posicionan sus carteras. La mención a Kevin Warsh como nueva cara en la Fed introduce incertidumbre sobre la política monetaria futura: si se esperan tasas más altas por más tiempo, las acciones tienden a valer menos. Para alguien que aprende finanzas, esto muestra la conexión directa entre política monetaria y mercados de acciones.",
       "tags": [
-        "Wall Street",
         "S&P 500",
-        "mercado bajista"
+        "Fed",
+        "Wall Street"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52",
-      "published_at": "2026-12-14T21:52:00Z",
-      "fecha_evento": "2026-12-14",
+      "source_url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+      "published_at": "2026-12-15T10:16:00Z",
+      "fecha_evento": "2026-12-15",
       "tickers": [
-        "SPY",
-        "QQQ"
+        "SPY"
       ]
     },
     {
-      "id": "oracle-earnings-cloud-deals-2026",
+      "id": "tesla-conduccion-asistida-europa-2026",
       "type": "empresa",
-      "title": "Oracle sube en bolsa tras superar expectativas y cerrar contratos con Google y Meta",
-      "summary": "Las acciones de Oracle rebotaron después de que la empresa reportó resultados mejores a lo esperado y anunció nuevos contratos de nube con Google y Meta, lo que refuerza su apuesta por la inteligencia artificial.",
-      "detail": "Cuando una empresa supera las estimaciones de los analistas y además anuncia nuevos contratos importantes, el mercado suele recompensar eso con una suba en el precio de la acción. Los contratos con gigantes como Google y Meta son una señal de que Oracle está ganando terreno en el negocio de la infraestructura de IA. Este tipo de noticias muestra cómo los resultados trimestrales y los anuncios estratégicos mueven a las acciones tecnológicas.",
+      "title": "Europa aprobó el software de conducción asistida de Tesla",
+      "summary": "La Unión Europea votó a favor de permitir el uso del software de conducción asistida de Tesla en el continente, lo que impulsó las acciones de la empresa en el premercado.",
+      "detail": "Las aprobaciones regulatorias son hitos clave para empresas tecnológicas porque abren nuevos mercados y validan sus productos. En el caso de Tesla, poder ofrecer su tecnología de conducción asistida en Europa amplía significativamente su base de clientes potenciales. Este tipo de noticias muestra cómo las decisiones de reguladores gubernamentales pueden mover el precio de una acción de forma inmediata.",
+      "tags": [
+        "Tesla",
+        "regulación",
+        "tecnología"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+      "published_at": "2026-12-15T11:17:00Z",
+      "fecha_evento": "2026-12-15",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "id": "oracle-resultados-ia-2026",
+      "type": "empresa",
+      "title": "Oracle superó las expectativas y da señales positivas para el negocio de IA",
+      "summary": "Los resultados del segundo trimestre de Oracle mostraron avances rápidos en la construcción y puesta en marcha de centros de datos, lo que el mercado recibió como una buena señal para el sector de inteligencia artificial.",
+      "detail": "Oracle es un jugador clave en infraestructura de nube e IA, y sus resultados funcionan como un termómetro del estado del sector tecnológico. Cuando una empresa \"supera las expectativas\", significa que ganó más de lo que los analistas proyectaban, lo que suele impulsar su acción. Para quienes aprenden finanzas, esto ilustra cómo los earnings reports mueven los mercados y qué rol juegan las expectativas en la valuación de empresas.",
       "tags": [
         "Oracle",
-        "nube",
+        "inteligencia artificial",
         "resultados"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981",
-      "published_at": "2026-12-14T21:30:00Z",
-      "fecha_evento": "2026-12-14",
+      "source_url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "published_at": "2026-12-15T09:34:00Z",
+      "fecha_evento": "2026-12-15",
       "tickers": [
         "ORCL"
       ]
     },
     {
-      "id": "nvidia-neoclouds-risk-2026",
+      "id": "meta-multa-francia-2026",
       "type": "empresa",
-      "title": "Un analista advierte que Nvidia enfrenta mayor riesgo porque sus clientes neocloud tienen problemas de financiamiento",
-      "summary": "Un analista recortó sus estimaciones de ingresos futuros para Nvidia porque los llamados \"neoclouds\", empresas que alquilan su infraestructura de IA, tienen dificultades para conseguir financiamiento.",
-      "detail": "Nvidia depende en parte de que empresas de nube especializadas compren sus chips para revender capacidad de cómputo. Si esas empresas no consiguen crédito o inversores, compran menos chips, lo que impacta directamente en los ingresos de Nvidia. Esto ilustra cómo el análisis de una empresa no puede hacerse de forma aislada: hay que entender toda la cadena de valor y quiénes son sus clientes principales.",
+      "title": "Francia multó a Meta con 275 millones de euros por abuso en publicidad online",
+      "summary": "La autoridad de competencia francesa le impuso una multa de 275 millones de euros a Meta por abusar de su posición dominante en el mercado de publicidad digital en Francia.",
+      "detail": "Las multas antimonopolio en Europa son cada vez más frecuentes contra las grandes tecnológicas y pueden representar costos significativos para estas empresas. Aunque 275 millones de euros es una suma manejable para Meta dado su tamaño, estas sanciones acumuladas generan presión regulatoria que puede afectar su modelo de negocio a largo plazo. Para un inversor, seguir el riesgo regulatorio es tan importante como analizar los balances de una empresa.",
       "tags": [
-        "Nvidia",
-        "chips",
-        "riesgo financiero"
+        "Meta",
+        "regulación",
+        "publicidad"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd",
-      "published_at": "2026-12-14T21:25:00Z",
-      "fecha_evento": "2026-12-14",
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/frances-autorite-de-la-concurrence-fines-meta-eu275-million-over-advertising",
+      "published_at": "2026-12-15T11:33:44Z",
+      "fecha_evento": "2026-12-15",
       "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "nvidia-chips-china-senators-2026",
-      "type": "economia",
-      "title": "Senadores de EE.UU. piden frenar de inmediato las ventas de chips de IA de Nvidia a China y el sudeste asiático",
-      "summary": "Un grupo bipartidario de cuatro senadores pidió cancelar las licencias de exportación que le permiten a Nvidia vender chips de IA y sistemas de servidores en China y el sudeste asiático.",
-      "detail": "Las restricciones de exportación de tecnología son una herramienta geopolítica que afecta directamente los ingresos de empresas como Nvidia. Si estas licencias se cancelan, Nvidia perdería una porción relevante de sus ventas internacionales, lo que podría presionar su cotización. Para quienes aprenden finanzas, este caso muestra cómo las decisiones políticas pueden tener consecuencias inmediatas y concretas en el valor de una empresa.",
-      "tags": [
-        "Nvidia",
-        "exportaciones",
-        "geopolítica"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36",
-      "published_at": "2026-12-14T21:23:00Z",
-      "fecha_evento": "2026-12-14",
-      "tickers": [
-        "NVDA"
+        "META"
       ]
     }
   ],
@@ -180,9 +177,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 46.347",
-      "valor_num": 46347.0,
-      "delta_pct": -3.25
+      "valor": "US$ 45.321",
+      "valor_num": 45321.0,
+      "delta_pct": -3.22
     },
     {
       "label": "S&P 500",
@@ -192,9 +189,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.686",
-      "valor_num": 3686.1,
-      "delta_pct": -3.04
+      "valor": "US$ 3.718",
+      "valor_num": 3718.3,
+      "delta_pct": -0.73
     }
   ]
 }
