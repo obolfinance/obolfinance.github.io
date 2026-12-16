@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T12:00:55.459449+00:00",
+  "generated_at": "2026-12-16T22:01:06.193024+00:00",
   "items": [
     {
       "id": "japan-exports-nov-2026",
       "type": "economia",
-      "title": "Las exportaciones de Japón crecieron menos de lo esperado en noviembre",
-      "summary": "Las exportaciones de Japón crecieron un 11,5% en noviembre, el ritmo más lento desde febrero, quedando por debajo de lo que esperaba el mercado. Las importaciones, en cambio, superaron las estimaciones.",
-      "detail": "El comercio exterior de Japón es un termómetro clave de la economía global: si Japón exporta menos, puede significar que la demanda mundial (especialmente de Asia) está bajando. Cuando las exportaciones decepcionan y las importaciones suben, la balanza comercial se deteriora, lo que puede presionar al yen y afectar las decisiones del Banco de Japón sobre tasas de interés.",
+      "title": "Japón exportó menos de lo esperado en noviembre",
+      "summary": "Las exportaciones de Japón crecieron un 11,5% en noviembre, el ritmo más lento desde febrero, quedando por debajo de lo que esperaba el mercado. Las importaciones, en cambio, superaron las expectativas.",
+      "detail": "Las exportaciones japonesas son un termómetro clave de la demanda global: si Japón vende menos al exterior, puede ser señal de que sus socios comerciales (como China y EE.UU.) están comprando menos. Cuando los datos de comercio exterior decepcionan, suelen generar presión sobre la moneda local y sobre los mercados de acciones del país exportador. Para alguien que aprende finanzas, este tipo de dato muestra cómo la economía de un país depende del resto del mundo.",
       "tags": [
-        "exportaciones",
-        "Japón",
-        "comercio"
+        "comercio exterior",
+        "economía global",
+        "Japón"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
@@ -21,13 +21,13 @@
     {
       "id": "us-wholesale-prices-nov-2026",
       "type": "economia",
-      "title": "Los precios mayoristas de EE.UU. bajaron levemente en noviembre, pero el núcleo subió más de lo esperado",
-      "summary": "Los precios mayoristas en EE.UU. cayeron un 0,1% en noviembre, aunque el índice núcleo (sin alimentos ni energía) subió un 0,4%, mostrando que la presión inflacionaria de fondo sigue presente.",
-      "detail": "Los precios mayoristas (PPI) anticipan lo que después pagan los consumidores: si los productores reciben menos por sus bienes, eventualmente eso puede bajar los precios en las góndolas. Sin embargo, que el núcleo suba fuerte sugiere que la inflación no está del todo controlada, y eso influye en las decisiones de la Reserva Federal sobre tasas de interés.",
+      "title": "Los precios mayoristas en EE.UU. bajaron levemente en noviembre",
+      "summary": "La inflación mayorista en EE.UU. cayó un 0,1% en noviembre, pero el índice núcleo (que excluye alimentos y energía) subió un 0,4%, mostrando que las presiones de fondo persisten.",
+      "detail": "Los precios mayoristas (PPI) anticipan lo que luego pagan los consumidores: si las empresas pagan menos por sus insumos, con el tiempo eso puede bajar los precios en las góndolas. Sin embargo, el dato núcleo más alto indica que la inflación no está del todo controlada. La Fed sigue de cerca estos indicadores para decidir si sube, baja o mantiene las tasas de interés, lo que afecta a economías de todo el mundo, incluida la Argentina.",
       "tags": [
         "inflación",
-        "EE.UU.",
-        "Fed"
+        "Fed",
+        "EE.UU."
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
@@ -38,13 +38,13 @@
     {
       "id": "china-economy-nov-2026",
       "type": "economia",
-      "title": "La economía de China siguió mostrando debilidad en noviembre",
-      "summary": "Los principales indicadores económicos de China decepcionaron en noviembre, con la inversión y otros datos clave por debajo de lo esperado en la segunda economía del mundo.",
-      "detail": "China es el principal socio comercial de muchos países emergentes y un motor clave del crecimiento global. Cuando su economía flaquea, cae la demanda de materias primas como la soja, el cobre y el petróleo, lo que impacta directamente en países exportadores como Argentina. Seguir los datos chinos es fundamental para entender el precio de los commodities.",
+      "title": "China mostró más debilidad económica en noviembre",
+      "summary": "Los principales indicadores económicos de China en noviembre decepcionaron al mercado, con la inversión en caída y los datos peores de lo esperado para la segunda economía del mundo.",
+      "detail": "China es uno de los mayores socios comerciales del mundo y un comprador clave de materias primas como la soja y el cobre, productos centrales para economías latinoamericanas como la argentina. Cuando China crece menos de lo esperado, la demanda de commodities cae y eso puede presionar los precios a la baja, afectando los ingresos por exportaciones de la región. Seguir los datos chinos es esencial para entender los ciclos económicos globales.",
       "tags": [
         "China",
-        "economía",
-        "commodities"
+        "commodities",
+        "economía global"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
@@ -53,15 +53,70 @@
       "tickers": []
     },
     {
+      "id": "nvidia-worst-quarter-2026",
+      "type": "mercado",
+      "title": "Nvidia atraviesa uno de sus peores trimestres desde que salió a bolsa",
+      "summary": "Las acciones de Nvidia cayeron un 46% entre el 30 de septiembre y el 14 de diciembre, colocándose en camino a su quinto peor trimestre desde su salida a bolsa en 1999.",
+      "detail": "Nvidia es la empresa más representativa del boom de la inteligencia artificial: su caída refleja dudas del mercado sobre si el crecimiento del gasto en IA puede sostenerse. Cuando una acción líder cae tan fuerte, arrastra al resto del sector tecnológico y genera un efecto de \"risk-off\" donde los inversores buscan activos más seguros. Este tipo de movimiento brusco es un ejemplo claro de cómo el sentimiento del mercado puede cambiar rápidamente, algo fundamental para entender el riesgo de invertir en acciones.",
+      "tags": [
+        "acciones",
+        "inteligencia artificial",
+        "tecnología"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/nvidia-stock-having-one-worst-quarters-its-history-heres-my-take-stock-now",
+      "published_at": "2026-12-16T21:39:01Z",
+      "fecha_evento": "2026-12-14",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "us-stocks-rebound-dec16-2026",
+      "type": "mercado",
+      "title": "Wall Street rebotó con fuerza tras varios días de caídas",
+      "summary": "Las acciones en EE.UU. subieron con fuerza este miércoles, recuperando parte del terreno perdido durante las últimas sesiones bajistas.",
+      "detail": "Los rebotes después de caídas sostenidas son comunes en los mercados: cuando los precios bajan mucho, algunos inversores ven oportunidades de compra y eso impulsa la recuperación. Este fenómeno se llama \"rebote técnico\" y no siempre indica que la tendencia bajista terminó. Para alguien que aprende finanzas, es importante entender que la volatilidad de corto plazo no siempre refleja cambios en los fundamentos de la economía.",
+      "tags": [
+        "Wall Street",
+        "bolsa",
+        "volatilidad"
+      ],
+      "source_name": "Nasdaq",
+      "source_url": "https://www.nasdaq.com/articles/us-stocks-show-strong-move-upside-following-recent-weakness",
+      "published_at": "2026-12-16T21:17:57Z",
+      "fecha_evento": "2026-12-16",
+      "tickers": []
+    },
+    {
+      "id": "micron-earnings-dec2026",
+      "type": "empresa",
+      "title": "Micron presentará resultados con expectativas de crecimiento, pero Wall Street está nervioso",
+      "summary": "Se esperan resultados sólidos de Micron para este trimestre, pero los inversores buscan señales de que el crecimiento pueda sostenerse más allá del corto plazo.",
+      "detail": "Micron fabrica chips de memoria y es una empresa clave en la cadena de suministro de tecnología e inteligencia artificial. Sus resultados trimestrales son vistos como un indicador del estado del sector tecnológico en general. Cuando el mercado está nervioso a pesar de buenos números esperados, suele ser porque los inversores descuentan el futuro: si el crecimiento no puede mantenerse, el precio de la acción puede caer aunque los resultados sean buenos. Este concepto de \"expectativas vs. realidad\" es central en el análisis bursátil.",
+      "tags": [
+        "semiconductores",
+        "resultados",
+        "tecnología"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707",
+      "published_at": "2026-12-16T21:54:00Z",
+      "fecha_evento": "2026-12-16",
+      "tickers": [
+        "MU"
+      ]
+    },
+    {
       "id": "pfizer-2027-guidance",
       "type": "empresa",
-      "title": "Pfizer proyecta un golpe de USD 5.000 millones en 2027 por vencimiento de patentes",
-      "summary": "Pfizer presentó un pronóstico moderado para 2027, anticipando una caída de USD 5.000 millones en ingresos por el vencimiento de la exclusividad de algunos de sus productos más antiguos.",
-      "detail": "Cuando una empresa farmacéutica pierde la patente de un medicamento, los competidores pueden lanzar versiones genéricas más baratas, lo que destruye rápidamente los ingresos del original. Este efecto, llamado 'acantilado de patentes', es un riesgo estructural clave en el sector salud y explica por qué las farmacéuticas invierten tanto en I+D para renovar su portafolio.",
+      "title": "Pfizer prevé un golpe de u$s5.000 millones en 2027 por vencimiento de patentes",
+      "summary": "Pfizer lanzó una guía de resultados blanda para 2027, esperando un impacto de u$s5.000 millones en ingresos por la pérdida de exclusividad de algunos de sus productos más antiguos.",
+      "detail": "Cuando vence la patente de un medicamento, otras empresas pueden fabricar versiones genéricas mucho más baratas, lo que reduce drásticamente las ventas del producto original. Este \"riesgo de patente\" es uno de los factores más importantes a analizar al invertir en farmacéuticas. La guía de Pfizer muestra cómo las empresas anticipan estos impactos y los comunican al mercado para gestionar las expectativas de los inversores.",
       "tags": [
-        "Pfizer",
+        "farmacéutica",
         "patentes",
-        "farmacéutica"
+        "resultados"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
@@ -72,69 +127,14 @@
       ]
     },
     {
-      "id": "gm-presidente-anderson-2026",
-      "type": "empresa",
-      "title": "GM nombró a Sterling Anderson como nuevo presidente, con cambios efectivos en enero",
-      "summary": "General Motors designó a Sterling Anderson para reemplazar a Mark Reuss como presidente de la compañía, con efectividad a partir del 11 de enero. Reuss pasará a ser vicepresidente.",
-      "detail": "Los cambios en la cúpula directiva de empresas grandes suelen generar movimientos en sus acciones, ya que el mercado evalúa si la nueva conducción puede ejecutar mejor la estrategia. En el caso de GM, que está en plena transición hacia autos eléctricos, el liderazgo en producto es especialmente sensible para los inversores.",
-      "tags": [
-        "GM",
-        "management",
-        "autos"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-      "published_at": "2026-12-15T16:54:45Z",
-      "fecha_evento": "2026-12-15",
-      "tickers": [
-        "GM"
-      ]
-    },
-    {
-      "id": "nvidia-caida-50-2026",
-      "type": "mercado",
-      "title": "Nvidia perdió el 50% de su valor en menos de 50 ruedas bursátiles",
-      "summary": "Las acciones de Nvidia acumularon una caída del 50% en menos de 50 jornadas bursátiles, en medio de un tira y afloja entre los riesgos del sector y los fundamentos del negocio. Los analistas recomiendan paciencia.",
-      "detail": "Una caída tan rápida en una acción tan influyente como Nvidia arrastra al mercado tecnológico en general, ya que muchos fondos indexados la tienen en cartera. Para alguien que aprende finanzas, este caso ilustra cómo incluso empresas con negocios sólidos pueden sufrir correcciones fuertes cuando las valuaciones previas eran muy altas o cuando el sentimiento del mercado cambia abruptamente.",
-      "tags": [
-        "Nvidia",
-        "tecnología",
-        "mercado"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-      "published_at": "2026-12-16T01:35:00Z",
-      "fecha_evento": "2026-12-16",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "fed-williams-goldman-2026",
+      "id": "ai-spending-ceiling-jpmorgan",
       "type": "discurso",
-      "title": "El presidente de la Fed de Nueva York dio señales sobre las tasas, y Goldman Sachs las interpretó",
-      "summary": "John Williams, presidente de la Reserva Federal de Nueva York, hizo declaraciones que Goldman Sachs interpretó como una señal de que la Fed subiría las tasas solo una vez más el año que viene, menos de lo que proyectan otros miembros del banco central.",
-      "detail": "Los mercados prestan mucha atención a lo que dicen los presidentes de los bancos de la Fed regionales, porque sus palabras pueden anticipar el rumbo de la política monetaria. Goldman Sachs, al diferenciarse del consenso y apostar por menos subas de tasas, está jugando una posición que, si acierta, puede generar ganancias importantes para sus clientes. Las tasas de la Fed impactan en todo: bonos, acciones, el dólar y los mercados emergentes como Argentina.",
-      "tags": [
-        "Fed",
-        "tasas",
-        "Goldman Sachs"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-      "published_at": "2026-12-16T09:23:00Z",
-      "fecha_evento": "2026-12-16",
-      "tickers": []
-    },
-    {
-      "id": "ai-infraestructura-jpmorgan-2026",
-      "type": "economia",
-      "title": "JPMorgan advierte que el gasto en infraestructura de IA podría tocar un techo en 2027",
-      "summary": "El jefe de fusiones y adquisiciones de JPMorgan dijo que el gasto en infraestructura de inteligencia artificial probablemente alcanzará su 'velocidad máxima' en 2027 antes de estabilizarse, cuando comiencen a aparecer restricciones.",
-      "detail": "El auge del gasto en IA fue uno de los grandes motores del mercado de acciones tecnológicas en los últimos años. Si ese gasto empieza a desacelerarse, empresas como Nvidia, los fabricantes de chips y los proveedores de servidores podrían ver caer sus ingresos, lo que explica parte de la presión que ya están sufriendo algunas acciones del sector.",
+      "title": "El jefe de M&A de JPMorgan dice que el gasto en IA podría llegar a su techo en 2027",
+      "summary": "Charlie Bouckaert, responsable global de fusiones y adquisiciones de JPMorgan, afirmó que el gasto en infraestructura de inteligencia artificial probablemente alcance su \"velocidad máxima\" en 2027 antes de estabilizarse.",
+      "detail": "Las declaraciones de ejecutivos de grandes bancos como JPMorgan son seguidas de cerca porque tienen acceso a información privilegiada sobre tendencias de inversión a nivel global. Si el gasto en IA se frena, podrían verse afectadas empresas de chips, centros de datos y energía eléctrica que hoy se benefician del boom. Este tipo de análisis anticipatorio es clave para entender cómo los mercados intentan descontar el futuro en el precio de las acciones.",
       "tags": [
         "inteligencia artificial",
-        "JPMorgan",
+        "inversión",
         "tecnología"
       ],
       "source_name": "CNBC",
@@ -144,50 +144,69 @@
       "tickers": [
         "JPM"
       ]
+    },
+    {
+      "id": "airbus-expansion-nc-2026",
+      "type": "empresa",
+      "title": "Airbus expande su producción en EE.UU. con una nueva planta en Carolina del Norte",
+      "summary": "Airbus anunció que ampliará su fábrica en Carolina del Norte para aumentar la producción de fuselajes de sus aviones A350 de largo alcance.",
+      "detail": "La decisión de Airbus de expandirse en EE.UU. responde en parte a la presión política y comercial de producir localmente en el mercado norteamericano, el más grande del mundo para la aviación. Esta estrategia de \"localización\" es cada vez más común entre las multinacionales para reducir riesgos de aranceles y tensiones geopolíticas. Para alguien que aprende finanzas, es un ejemplo de cómo las decisiones de inversión de las empresas están influenciadas por el entorno regulatorio y político.",
+      "tags": [
+        "industria",
+        "inversión",
+        "aviación"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "published_at": "2026-12-15T16:13:49Z",
+      "fecha_evento": "2026-12-15",
+      "tickers": [
+        "EADSY"
+      ]
     }
   ],
   "ticker": [
     {
       "label": "DÓLAR OFICIAL",
-      "valor": "$1.650",
-      "valor_num": 1650.0,
-      "delta_pct": -0.3
+      "valor": "$1.645",
+      "valor_num": 1645.0,
+      "delta_pct": -0.6
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.705",
-      "valor_num": 1705.0,
-      "delta_pct": 0.0
+      "valor": "$1.700",
+      "valor_num": 1700.0,
+      "delta_pct": -0.29
     },
     {
       "label": "MEP",
-      "valor": "$1.673",
-      "valor_num": 1672.6,
-      "delta_pct": 0.45
+      "valor": "$1.654",
+      "valor_num": 1653.6,
+      "delta_pct": -0.69
     },
     {
       "label": "CCL",
-      "valor": "$1.760",
-      "valor_num": 1759.9,
-      "delta_pct": -0.11
+      "valor": "$1.746",
+      "valor_num": 1746.3,
+      "delta_pct": -0.88
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 43.946",
-      "valor_num": 43946.0,
-      "delta_pct": -3.02
+      "valor": "US$ 43.947",
+      "valor_num": 43947.0,
+      "delta_pct": -2.75
     },
     {
       "label": "S&P 500",
-      "valor": "6.893",
-      "valor_num": 6893.46,
-      "delta_pct": -5.01
+      "valor": "6.974",
+      "valor_num": 6974.08,
+      "delta_pct": -3.91
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.677",
-      "valor_num": 3676.7,
-      "delta_pct": -1.79
+      "valor": "US$ 3.678",
+      "valor_num": 3678.2,
+      "delta_pct": -1.75
     }
   ]
 }
