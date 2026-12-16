@@ -1,16 +1,67 @@
 {
-  "generated_at": "2026-12-15T22:01:03.834793+00:00",
+  "generated_at": "2026-12-16T12:00:55.459449+00:00",
   "items": [
     {
-      "id": "pfizer-guidance-2027",
+      "id": "japan-exports-nov-2026",
+      "type": "economia",
+      "title": "Las exportaciones de Japón crecieron menos de lo esperado en noviembre",
+      "summary": "Las exportaciones de Japón crecieron un 11,5% en noviembre, el ritmo más lento desde febrero, quedando por debajo de lo que esperaba el mercado. Las importaciones, en cambio, superaron las estimaciones.",
+      "detail": "El comercio exterior de Japón es un termómetro clave de la economía global: si Japón exporta menos, puede significar que la demanda mundial (especialmente de Asia) está bajando. Cuando las exportaciones decepcionan y las importaciones suben, la balanza comercial se deteriora, lo que puede presionar al yen y afectar las decisiones del Banco de Japón sobre tasas de interés.",
+      "tags": [
+        "exportaciones",
+        "Japón",
+        "comercio"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "published_at": "2026-12-16T01:30:39Z",
+      "fecha_evento": "2026-12-16",
+      "tickers": []
+    },
+    {
+      "id": "us-wholesale-prices-nov-2026",
+      "type": "economia",
+      "title": "Los precios mayoristas de EE.UU. bajaron levemente en noviembre, pero el núcleo subió más de lo esperado",
+      "summary": "Los precios mayoristas en EE.UU. cayeron un 0,1% en noviembre, aunque el índice núcleo (sin alimentos ni energía) subió un 0,4%, mostrando que la presión inflacionaria de fondo sigue presente.",
+      "detail": "Los precios mayoristas (PPI) anticipan lo que después pagan los consumidores: si los productores reciben menos por sus bienes, eventualmente eso puede bajar los precios en las góndolas. Sin embargo, que el núcleo suba fuerte sugiere que la inflación no está del todo controlada, y eso influye en las decisiones de la Reserva Federal sobre tasas de interés.",
+      "tags": [
+        "inflación",
+        "EE.UU.",
+        "Fed"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "published_at": "2026-12-15T15:45:12Z",
+      "fecha_evento": "2026-12-15",
+      "tickers": []
+    },
+    {
+      "id": "china-economy-nov-2026",
+      "type": "economia",
+      "title": "La economía de China siguió mostrando debilidad en noviembre",
+      "summary": "Los principales indicadores económicos de China decepcionaron en noviembre, con la inversión y otros datos clave por debajo de lo esperado en la segunda economía del mundo.",
+      "detail": "China es el principal socio comercial de muchos países emergentes y un motor clave del crecimiento global. Cuando su economía flaquea, cae la demanda de materias primas como la soja, el cobre y el petróleo, lo que impacta directamente en países exportadores como Argentina. Seguir los datos chinos es fundamental para entender el precio de los commodities.",
+      "tags": [
+        "China",
+        "economía",
+        "commodities"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "published_at": "2026-12-15T03:30:00Z",
+      "fecha_evento": "2026-12-15",
+      "tickers": []
+    },
+    {
+      "id": "pfizer-2027-guidance",
       "type": "empresa",
-      "title": "Pfizer proyecta un golpe de u$s5.000 millones en 2027 por vencimiento de patentes",
-      "summary": "Pfizer presentó un pronóstico débil para 2027, anticipando una caída de ingresos de 5.000 millones de dólares por la pérdida de exclusividad de varios de sus productos más veteranos.",
-      "detail": "Cuando vence la patente de un medicamento, los laboratorios genéricos pueden copiar la fórmula y venderla mucho más barato, lo que destruye el mercado del original. Este es uno de los riesgos más concretos que enfrentan las farmacéuticas y explica por qué invierten tanto en desarrollar nuevos fármacos. Para inversores, el vencimiento de patentes es una señal de alerta sobre los ingresos futuros de una empresa.",
+      "title": "Pfizer proyecta un golpe de USD 5.000 millones en 2027 por vencimiento de patentes",
+      "summary": "Pfizer presentó un pronóstico moderado para 2027, anticipando una caída de USD 5.000 millones en ingresos por el vencimiento de la exclusividad de algunos de sus productos más antiguos.",
+      "detail": "Cuando una empresa farmacéutica pierde la patente de un medicamento, los competidores pueden lanzar versiones genéricas más baratas, lo que destruye rápidamente los ingresos del original. Este efecto, llamado 'acantilado de patentes', es un riesgo estructural clave en el sector salud y explica por qué las farmacéuticas invierten tanto en I+D para renovar su portafolio.",
       "tags": [
         "Pfizer",
-        "farmacéuticas",
-        "patentes"
+        "patentes",
+        "farmacéutica"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
@@ -21,15 +72,15 @@
       ]
     },
     {
-      "id": "gm-cambio-presidente-2026",
+      "id": "gm-presidente-anderson-2026",
       "type": "empresa",
-      "title": "General Motors nombra nuevo presidente en medio de especulaciones sobre la sucesión de Barra",
-      "summary": "GM anunció que Sterling Anderson reemplazará a Mark Reuss como presidente de la compañía a partir del 11 de enero, mientras Reuss pasará a ser vice chairman.",
-      "detail": "Los cambios en la cúpula directiva de una empresa grande suelen ser señales que el mercado interpreta en función de qué rumbo se espera que tome la compañía. En el caso de GM, la especulación sobre quién sucederá a la CEO Mary Barra añade un elemento extra de incertidumbre. Estos movimientos internos afectan la confianza de los inversores y pueden mover el precio de la acción.",
+      "title": "GM nombró a Sterling Anderson como nuevo presidente, con cambios efectivos en enero",
+      "summary": "General Motors designó a Sterling Anderson para reemplazar a Mark Reuss como presidente de la compañía, con efectividad a partir del 11 de enero. Reuss pasará a ser vicepresidente.",
+      "detail": "Los cambios en la cúpula directiva de empresas grandes suelen generar movimientos en sus acciones, ya que el mercado evalúa si la nueva conducción puede ejecutar mejor la estrategia. En el caso de GM, que está en plena transición hacia autos eléctricos, el liderazgo en producto es especialmente sensible para los inversores.",
       "tags": [
-        "General Motors",
+        "GM",
         "management",
-        "automotriz"
+        "autos"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
@@ -40,53 +91,50 @@
       ]
     },
     {
-      "id": "nasdaq-death-cross-2026",
+      "id": "nvidia-caida-50-2026",
       "type": "mercado",
-      "title": "El Nasdaq-100 formó una 'cruz de la muerte', señal técnica bajista para las acciones tech",
-      "summary": "El índice tecnológico Nasdaq-100 registró su primera 'cruz de la muerte' desde la crisis arancelaria de abril de 2025, mientras la caída del mercado se intensifica y el índice entra en terreno negativo para 2026.",
-      "detail": "La 'cruz de la muerte' ocurre cuando el promedio móvil de corto plazo cae por debajo del de largo plazo, y muchos analistas técnicos la leen como una señal de que la tendencia bajista puede profundizarse. No es infalible, pero genera atención porque refuerza la narrativa vendedora. Que el Nasdaq-100 esté negativo en el año es relevante para cualquier inversor con exposición a fondos de acciones tecnológicas globales.",
+      "title": "Nvidia perdió el 50% de su valor en menos de 50 ruedas bursátiles",
+      "summary": "Las acciones de Nvidia acumularon una caída del 50% en menos de 50 jornadas bursátiles, en medio de un tira y afloja entre los riesgos del sector y los fundamentos del negocio. Los analistas recomiendan paciencia.",
+      "detail": "Una caída tan rápida en una acción tan influyente como Nvidia arrastra al mercado tecnológico en general, ya que muchos fondos indexados la tienen en cartera. Para alguien que aprende finanzas, este caso ilustra cómo incluso empresas con negocios sólidos pueden sufrir correcciones fuertes cuando las valuaciones previas eran muy altas o cuando el sentimiento del mercado cambia abruptamente.",
       "tags": [
-        "Nasdaq",
-        "mercado bajista",
-        "análisis técnico"
+        "Nvidia",
+        "tecnología",
+        "mercado"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
-      "published_at": "2026-12-15T20:23:00Z",
-      "fecha_evento": "2026-12-15",
+      "source_url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "published_at": "2026-12-16T01:35:00Z",
+      "fecha_evento": "2026-12-16",
       "tickers": [
-        "QQQ"
+        "NVDA"
       ]
     },
     {
-      "id": "dow-nasdaq-negativo-2026",
-      "type": "mercado",
-      "title": "El Dow y el Nasdaq entran en terreno negativo en lo que va de 2026",
-      "summary": "Las principales bolsas estadounidenses acumulan pérdidas en el año, con vendedores dominando el mercado según analistas de Interactive Brokers.",
-      "detail": "Que los índices principales de EE.UU. estén en negativo para el año es una señal de que el contexto global de inversión se deterioró. Para alguien en Argentina con ahorros en CEDEARs o fondos de acciones globales, esto impacta directamente en el valor de su cartera. Entender cuándo un mercado está en tendencia bajista ayuda a tomar decisiones más informadas sobre cuándo comprar, mantener o vender.",
+      "id": "fed-williams-goldman-2026",
+      "type": "discurso",
+      "title": "El presidente de la Fed de Nueva York dio señales sobre las tasas, y Goldman Sachs las interpretó",
+      "summary": "John Williams, presidente de la Reserva Federal de Nueva York, hizo declaraciones que Goldman Sachs interpretó como una señal de que la Fed subiría las tasas solo una vez más el año que viene, menos de lo que proyectan otros miembros del banco central.",
+      "detail": "Los mercados prestan mucha atención a lo que dicen los presidentes de los bancos de la Fed regionales, porque sus palabras pueden anticipar el rumbo de la política monetaria. Goldman Sachs, al diferenciarse del consenso y apostar por menos subas de tasas, está jugando una posición que, si acierta, puede generar ganancias importantes para sus clientes. Las tasas de la Fed impactan en todo: bonos, acciones, el dólar y los mercados emergentes como Argentina.",
       "tags": [
-        "bolsa EE.UU.",
-        "mercados",
-        "renta variable"
+        "Fed",
+        "tasas",
+        "Goldman Sachs"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
-      "published_at": "2026-12-15T21:04:00Z",
-      "fecha_evento": "2026-12-15",
-      "tickers": [
-        "DIA",
-        "QQQ"
-      ]
+      "source_url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+      "published_at": "2026-12-16T09:23:00Z",
+      "fecha_evento": "2026-12-16",
+      "tickers": []
     },
     {
-      "id": "ai-infraestructura-techo-2027",
+      "id": "ai-infraestructura-jpmorgan-2026",
       "type": "economia",
       "title": "JPMorgan advierte que el gasto en infraestructura de IA podría tocar un techo en 2027",
-      "summary": "El jefe global de fusiones y adquisiciones de JPMorgan Chase dijo que el gasto en infraestructura de inteligencia artificial probablemente alcanzará su 'velocidad máxima' en 2027 antes de estabilizarse.",
-      "detail": "El boom de inversión en IA fue uno de los motores del mercado bursátil en los últimos años. Si ese gasto empieza a desacelerarse, las empresas que más se beneficiaron —semiconductores, servidores, nube— podrían ver caer sus valuaciones. Para quien invierte en tecnología o sigue los mercados globales, entender los ciclos de inversión en sectores emergentes es clave para anticipar cambios de tendencia.",
+      "summary": "El jefe de fusiones y adquisiciones de JPMorgan dijo que el gasto en infraestructura de inteligencia artificial probablemente alcanzará su 'velocidad máxima' en 2027 antes de estabilizarse, cuando comiencen a aparecer restricciones.",
+      "detail": "El auge del gasto en IA fue uno de los grandes motores del mercado de acciones tecnológicas en los últimos años. Si ese gasto empieza a desacelerarse, empresas como Nvidia, los fabricantes de chips y los proveedores de servidores podrían ver caer sus ingresos, lo que explica parte de la presión que ya están sufriendo algunas acciones del sector.",
       "tags": [
         "inteligencia artificial",
-        "inversión",
+        "JPMorgan",
         "tecnología"
       ],
       "source_name": "CNBC",
@@ -109,25 +157,25 @@
       "label": "DÓLAR BLUE",
       "valor": "$1.705",
       "valor_num": 1705.0,
-      "delta_pct": 1.49
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.673",
       "valor_num": 1672.6,
-      "delta_pct": 0.43
+      "delta_pct": 0.45
     },
     {
       "label": "CCL",
       "valor": "$1.760",
       "valor_num": 1759.9,
-      "delta_pct": -0.07
+      "delta_pct": -0.11
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 45.177",
-      "valor_num": 45177.0,
-      "delta_pct": -2.57
+      "valor": "US$ 43.946",
+      "valor_num": 43946.0,
+      "delta_pct": -3.02
     },
     {
       "label": "S&P 500",
@@ -137,9 +185,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.727",
-      "valor_num": 3727.4,
-      "delta_pct": -0.49
+      "valor": "US$ 3.677",
+      "valor_num": 3676.7,
+      "delta_pct": -1.79
     }
   ]
 }
