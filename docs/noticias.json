@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-17T12:01:03.937107+00:00",
+  "generated_at": "2026-12-17T22:02:48.407626+00:00",
   "items": [
     {
-      "id": "ecb-boe-rate-hikes-dec2026",
-      "type": "reunion",
-      "title": "BCE y Banco de Inglaterra subirían tasas antes de fin de año",
-      "summary": "Se espera que el Banco de Inglaterra y el BCE aumenten sus tasas de interés en un cuarto de punto el jueves, llevándolas a 4,25% y 2,75% respectivamente, siguiendo los pasos de la Fed.",
-      "detail": "Cuando los bancos centrales de economías grandes suben tasas, el dinero tiende a moverse hacia esos países en busca de mayor rendimiento, lo que puede presionar las monedas emergentes y encarecer la deuda externa. Para alguien aprendiendo finanzas, es clave entender que las decisiones del BCE y el Banco de Inglaterra afectan el costo del crédito global y el humor de los mercados internacionales, impactando indirectamente en países como Argentina.",
+      "id": "ecb-rate-hike-dec2026",
+      "type": "mercado",
+      "title": "El BCE subió tasas y no prevé volver al 2% de inflación hasta 2029",
+      "summary": "El Banco Central Europeo subió su tasa de interés siguiendo al Fed, y sus nuevas proyecciones indican que la inflación en Europa promediará 3,1% en 2026 y 2027, sin volver al objetivo del 2% hasta 2029.",
+      "detail": "Cuando un banco central sube tasas, encarece el crédito para frenar la inflación, pero también puede desacelerar la economía. Que el BCE proyecte no alcanzar su meta de inflación hasta 2029 muestra cuánto cuesta domar la suba de precios una vez que se instala. Para quien aprende finanzas, esto ilustra el dilema clásico entre controlar inflación y sostener crecimiento, un tema central en cualquier economía, incluyendo la argentina.",
       "tags": [
         "tasas de interés",
-        "bancos centrales",
+        "inflación",
         "Europa"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "published_at": "2026-12-17T00:01:01Z",
-      "fecha_evento": "2026-12-18",
+      "source_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "published_at": "2026-12-17T15:09:51Z",
+      "fecha_evento": "2026-12-17",
       "tickers": []
     },
     {
       "id": "india-trade-deals-exports",
       "type": "economia",
-      "title": "India apuesta fuerte a las exportaciones con acuerdos comerciales masivos",
-      "summary": "El gobierno de Modi está impulsando un giro de la economía india hacia las exportaciones, buscando diversificarla de su histórica dependencia del consumo interno.",
-      "detail": "India busca convertirse en una potencia exportadora global, lo que podría reconfigurar las cadenas de suministro mundiales y crear competencia o complementariedad con otros países emergentes. Para quien aprende finanzas, esto muestra cómo los acuerdos de libre comercio pueden transformar la estructura de una economía y afectar los flujos de inversión extranjera directa a nivel global.",
+      "title": "India apuesta a convertirse en una potencia exportadora con mega acuerdos comerciales",
+      "summary": "El gobierno de Modi está impulsando acuerdos comerciales agresivos para transformar la economía india hacia las exportaciones, buscando diversificarla de su histórica dependencia del consumo interno.",
+      "detail": "India está intentando replicar el modelo de países como Corea del Sur o China, que crecieron exportando al mundo. Diversificar una economía del consumo interno hacia las exportaciones puede generar empleos y divisas, pero requiere acuerdos con socios clave como EE.UU. y la UE. Para quien aprende finanzas, es un ejemplo de cómo la política comercial puede cambiar la estructura de una economía a largo plazo.",
       "tags": [
         "comercio",
         "India",
-        "economía emergente"
+        "exportaciones"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
@@ -36,14 +36,14 @@
       "tickers": []
     },
     {
-      "id": "china-economy-weakness-november",
+      "id": "china-economia-noviembre",
       "type": "economia",
-      "title": "China sigue dando señales de debilidad económica en noviembre",
-      "summary": "Los principales indicadores económicos de China en noviembre decepcionaron, con la inversión y otros datos clave por debajo de lo esperado.",
-      "detail": "China es el principal socio comercial de muchos países latinoamericanos, incluyendo Argentina, por lo que su desaceleración económica puede reducir la demanda de materias primas como la soja y el petróleo, afectando los precios internacionales. Seguir los datos de la segunda economía del mundo es fundamental para entender cómo se mueven los mercados de commodities globales.",
+      "title": "China decepciona con sus indicadores económicos de noviembre",
+      "summary": "Los principales indicadores económicos de China en noviembre resultaron peores de lo esperado, mostrando que la debilidad de la segunda economía del mundo continúa.",
+      "detail": "China es el principal motor del crecimiento global y un comprador clave de materias primas que exporta Argentina. Cuando su economía flaquea, baja la demanda de commodities como la soja y el petróleo, lo que puede afectar directamente los ingresos de países latinoamericanos. Este dato refuerza la importancia de seguir de cerca la salud económica china para entender los mercados globales.",
       "tags": [
         "China",
-        "economía",
+        "economía global",
         "commodities"
       ],
       "source_name": "CNBC",
@@ -53,32 +53,88 @@
       "tickers": []
     },
     {
-      "id": "senate-ban-chinese-automakers",
+      "id": "congress-ban-chinese-vehicles",
       "type": "economia",
-      "title": "El Senado de EE.UU. aprobó una ley que prohíbe autos chinos hasta 2042",
-      "summary": "El Senado estadounidense aprobó una ley que restringe los vehículos conectados y tecnología vinculada a China y otros países considerados adversarios, bloqueándolos del mercado hasta al menos 2042.",
-      "detail": "Esta ley es un ejemplo concreto de cómo las tensiones geopolíticas entre EE.UU. y China se traducen en barreras comerciales que pueden reshapear industrias enteras. Para alguien aprendiendo finanzas, ilustra cómo las decisiones políticas afectan directamente a empresas, sectores y flujos de inversión, más allá de los fundamentos económicos.",
+      "title": "El Congreso de EE.UU. aprobó una ley que prohíbe vehículos chinos conectados hasta 2042",
+      "summary": "El Congreso estadounidense aprobó de forma bipartidista la Ley de Seguridad de Vehículos Conectados de 2026, que restringe vehículos y tecnología automotriz vinculada a China y otros adversarios extranjeros, enviándola a la firma de Trump.",
+      "detail": "Esta ley es una medida proteccionista concreta que muestra cómo la geopolítica impacta directamente en los mercados industriales. Al vetar vehículos chinos, EE.UU. busca proteger su industria automotriz local y su seguridad tecnológica, pero también genera represalias comerciales potenciales. Para quien aprende finanzas, es un ejemplo de cómo las decisiones políticas pueden mover acciones de empresas automotrices y crear oportunidades o riesgos en sectores enteros.",
       "tags": [
+        "proteccionismo",
         "geopolítica",
-        "comercio",
-        "autos"
+        "automotriz"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "published_at": "2026-12-17T00:52:38Z",
-      "fecha_evento": "2026-12-16",
+      "source_url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "published_at": "2026-12-17T19:58:18Z",
+      "fecha_evento": "2026-12-17",
       "tickers": []
     },
     {
-      "id": "pfizer-2027-forecast-patents",
-      "type": "empresa",
-      "title": "Pfizer advirtió un golpe de USD 5.000 millones en 2027 por vencimiento de patentes",
-      "summary": "Pfizer presentó una proyección conservadora para 2027, anticipando una caída de USD 5.000 millones en ingresos por el vencimiento de patentes de productos clave.",
-      "detail": "El vencimiento de patentes es uno de los riesgos estructurales más importantes para las farmacéuticas: cuando una patente expira, los competidores pueden lanzar versiones genéricas más baratas, reduciendo drásticamente los ingresos del producto original. Este caso es un buen ejemplo de cómo los inversores deben analizar no solo las ganancias actuales de una empresa, sino también los riesgos futuros que pueden erosionar su negocio.",
+      "id": "nvidia-stock-gain-anthropic",
+      "type": "mercado",
+      "title": "Nvidia tuvo su mayor suba en bolsa desde el regreso de Jensen Huang como CEO",
+      "summary": "Las acciones de Nvidia subieron fuertemente tras reportes de un nuevo acuerdo de chips con Anthropic y un entusiasmo general en el sector de semiconductores.",
+      "detail": "Nvidia es hoy una de las empresas más importantes del mundo gracias a su dominio en chips para inteligencia artificial. Cuando aparece un nuevo acuerdo con una empresa líder en IA como Anthropic, el mercado lo interpreta como señal de demanda sostenida y el precio de la acción sube. Seguir a Nvidia sirve para entender cómo las expectativas de negocios futuros —no solo los resultados actuales— mueven los precios en bolsa.",
       "tags": [
-        "Pfizer",
+        "semiconductores",
+        "inteligencia artificial",
+        "acciones"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "published_at": "2026-12-17T21:44:00Z",
+      "fecha_evento": "2026-12-17",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "moderna-merck-cancer-vaccine",
+      "type": "empresa",
+      "title": "Moderna y Merck suben en bolsa tras resultados alentadores de su vacuna contra el cáncer",
+      "summary": "Las acciones de Moderna y Merck saltaron luego de que ambas empresas anunciaron resultados \"alentadores\" en un ensayo clínico de Fase 2 de su vacuna experimental contra un tipo de cáncer de vejiga.",
+      "detail": "Los ensayos clínicos son el proceso por el que un medicamento debe pasar antes de ser aprobado y comercializado. Cuando una Fase 2 muestra resultados positivos, el mercado anticipa potenciales ingresos futuros y las acciones suben. Este caso es un buen ejemplo de cómo los anuncios científicos pueden tener impacto inmediato en el precio de las acciones de empresas farmacéuticas.",
+      "tags": [
+        "farmacéutica",
+        "acciones",
+        "biotecnología"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "published_at": "2026-12-17T21:28:00Z",
+      "fecha_evento": "2026-12-17",
+      "tickers": [
+        "MRNA",
+        "MRK"
+      ]
+    },
+    {
+      "id": "ai-boom-inflacion-importaciones-eeuu",
+      "type": "economia",
+      "title": "El boom de la IA está acelerando la inflación de importaciones en EE.UU. a ritmo récord",
+      "summary": "La histórica inversión en inteligencia artificial está encareciendo importaciones clave en EE.UU. al ritmo más rápido registrado, sumándose al efecto de los aranceles de 2025 y la suba del petróleo.",
+      "detail": "Cuando hay una inversión masiva en un sector como la IA, se dispara la demanda de componentes y bienes importados, lo que sube sus precios. Esto alimenta la inflación, que a su vez lleva a los bancos centrales a mantener o subir las tasas de interés. Para quien aprende finanzas, es un ejemplo de cómo fenómenos tecnológicos pueden tener efectos macro inesperados sobre precios y política monetaria.",
+      "tags": [
+        "inflación",
+        "inteligencia artificial",
+        "importaciones"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+      "published_at": "2026-12-17T20:34:00Z",
+      "fecha_evento": "2026-12-17",
+      "tickers": []
+    },
+    {
+      "id": "pfizer-forecast-2027",
+      "type": "empresa",
+      "title": "Pfizer proyecta un golpe de 5.000 millones de dólares en 2027 por vencimiento de patentes",
+      "summary": "Pfizer lanzó un pronóstico conservador para 2027, anticipando una caída de 5.000 millones de dólares en ingresos por el vencimiento de las patentes de algunos de sus productos más viejos.",
+      "detail": "Cuando vence la patente de un medicamento, otras empresas pueden fabricar versiones genéricas más baratas, quitándole ventas al laboratorio original. Este riesgo se llama \"patent cliff\" y es uno de los factores más importantes a analizar cuando se invierte en farmacéuticas. El caso de Pfizer muestra cómo una empresa puede tener resultados presentes sólidos pero enfrentar desafíos futuros concretos que el mercado ya empieza a descontar.",
+      "tags": [
+        "farmacéutica",
         "patentes",
-        "farmacéuticas"
+        "acciones"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
@@ -89,57 +145,42 @@
       ]
     },
     {
-      "id": "amazon-aws-trillion-jassy",
+      "id": "jpmorgan-ai-agents-wealth",
       "type": "empresa",
-      "title": "El CEO de Amazon dice que AWS puede llegar al billón de dólares, pero necesita invertir USD 220.000 millones primero",
-      "summary": "Andy Jassy, CEO de Amazon, afirmó que tanto AWS como el negocio de retail de la compañía podrían generar ingresos anuales de un billón de dólares en los próximos 10 a 20 años.",
-      "detail": "La lógica detrás de esto es que para crecer a escala masiva, las grandes tecnológicas deben hacer inversiones gigantes en infraestructura hoy, con la expectativa de retornos futuros. Este trade-off entre gasto de capital presente y rentabilidad futura es central en el análisis de empresas de tecnología, y explica por qué los inversores miran con lupa los planes de capex de empresas como Amazon.",
+      "title": "JPMorgan equipa a sus asesores de patrimonio con más de 25 agentes de IA cada uno",
+      "summary": "JPMorgan está dando a cada uno de sus casi 11.000 asesores de riqueza un sistema de más de 25 agentes de inteligencia artificial diseñados para imitar el comportamiento de los mejores banqueros.",
+      "detail": "La adopción masiva de IA en banca de inversión y gestión de patrimonios cambia cómo se toman decisiones financieras y quién puede acceder a servicios de alto nivel. Para quien aprende finanzas, esto muestra que la tecnología está transformando la industria financiera desde adentro, lo que puede afectar el empleo en el sector y la forma en que se gestionan inversiones en el futuro próximo.",
       "tags": [
-        "Amazon",
-        "tecnología",
-        "inversión"
+        "inteligencia artificial",
+        "banca",
+        "tecnología"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
-      "published_at": "2026-12-17T11:26:00Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "published_at": "2026-12-17T14:30:01Z",
       "fecha_evento": "2026-12-17",
       "tickers": [
-        "AMZN"
+        "JPM"
       ]
     },
     {
-      "id": "mercado-riesgo-recesion-jpmorgan",
-      "type": "mercado",
-      "title": "El mercado de acciones estaría descontando casi el doble de riesgo de recesión que los economistas",
-      "summary": "Estrategas de JPMorgan señalan que la caída en acciones de bancos y sectores cíclicos sugiere que el mercado está incorporando un riesgo de recesión mucho mayor al que ven los economistas de Wall Street.",
-      "detail": "Existe una diferencia importante entre lo que los economistas pronostican y lo que los precios del mercado descuentan: los mercados reaccionan a expectativas y miedos en tiempo real, mientras que los modelos económicos tardan más en ajustarse. Esta divergencia es una señal de alerta que los inversores suelen monitorear para anticipar posibles correcciones o recuperaciones en los mercados de acciones.",
+      "id": "volkswagen-audi-scout-eeuu",
+      "type": "empresa",
+      "title": "Volkswagen producirá un Audi en la planta de Scout Motors en EE.UU.",
+      "summary": "Volkswagen anunció que fabricará un nuevo vehículo de la marca Audi en la planta estadounidense de su startup de autos eléctricos Scout Motors, como parte de su plan de expansión en el mercado norteamericano.",
+      "detail": "Producir localmente en EE.UU. permite a las automotrices europeas evitar aranceles de importación y acceder mejor al mercado más grande del mundo. Esta decisión de Volkswagen muestra cómo las barreras comerciales y la presión geopolítica empujan a las empresas globales a relocalizar producción. Es un ejemplo práctico de cómo la política arancelaria afecta las decisiones de inversión de las grandes corporaciones.",
       "tags": [
-        "recesión",
-        "acciones",
-        "Wall Street"
+        "automotriz",
+        "inversión",
+        "aranceles"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-      "published_at": "2026-12-17T09:51:00Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+      "published_at": "2026-12-17T18:10:00Z",
       "fecha_evento": "2026-12-17",
-      "tickers": []
-    },
-    {
-      "id": "bonos-deficit-hedge-fund-warning",
-      "type": "mercado",
-      "title": "Fundador de hedge fund advierte que los bonos no pagan suficiente por el riesgo de déficit",
-      "summary": "El fundador de un hedge fund de USD 21.000 millones advirtió que los inversores en bonos están recibiendo una compensación insuficiente dado el crecimiento del déficit fiscal y la inflación persistente.",
-      "detail": "Los bonos ofrecen un rendimiento fijo, pero ese rendimiento tiene que compensar la inflación y el riesgo de que el emisor no pague. Cuando los déficits fiscales crecen, el riesgo de que los gobiernos tengan dificultades para honrar su deuda aumenta, y si los rendimientos no suben acordemente, los inversores están esencialmente asumiendo más riesgo del que les pagan. Este concepto es clave para entender cómo se valúa la deuda soberana.",
-      "tags": [
-        "bonos",
-        "déficit",
-        "riesgo"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-      "published_at": "2026-12-17T11:26:00Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": []
+      "tickers": [
+        "VWAGY"
+      ]
     }
   ],
   "ticker": [
@@ -151,39 +192,39 @@
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.700",
-      "valor_num": 1700.0,
-      "delta_pct": 0.0
+      "valor": "$1.695",
+      "valor_num": 1695.0,
+      "delta_pct": -0.29
     },
     {
       "label": "MEP",
-      "valor": "$1.654",
-      "valor_num": 1653.6,
-      "delta_pct": 0.0
+      "valor": "$1.678",
+      "valor_num": 1678.5,
+      "delta_pct": 1.51
     },
     {
       "label": "CCL",
-      "valor": "$1.746",
-      "valor_num": 1746.3,
-      "delta_pct": 0.0
+      "valor": "$1.747",
+      "valor_num": 1746.7,
+      "delta_pct": 0.02
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 45.738",
-      "valor_num": 45738.0,
-      "delta_pct": 4.12
+      "valor": "US$ 45.934",
+      "valor_num": 45934.0,
+      "delta_pct": 4.48
     },
     {
       "label": "S&P 500",
-      "valor": "6.974",
-      "valor_num": 6974.08,
-      "delta_pct": -3.91
+      "valor": "7.197",
+      "valor_num": 7196.6,
+      "delta_pct": 2.13
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.700",
-      "valor_num": 3700.1,
-      "delta_pct": 0.28
+      "valor": "US$ 3.716",
+      "valor_num": 3715.6,
+      "delta_pct": 0.7
     }
   ]
 }
