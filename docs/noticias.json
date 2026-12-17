@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-16T22:01:06.193024+00:00",
+  "generated_at": "2026-12-17T12:01:03.937107+00:00",
   "items": [
     {
-      "id": "japan-exports-nov-2026",
-      "type": "economia",
-      "title": "Japón exportó menos de lo esperado en noviembre",
-      "summary": "Las exportaciones de Japón crecieron un 11,5% en noviembre, el ritmo más lento desde febrero, quedando por debajo de lo que esperaba el mercado. Las importaciones, en cambio, superaron las expectativas.",
-      "detail": "Las exportaciones japonesas son un termómetro clave de la demanda global: si Japón vende menos al exterior, puede ser señal de que sus socios comerciales (como China y EE.UU.) están comprando menos. Cuando los datos de comercio exterior decepcionan, suelen generar presión sobre la moneda local y sobre los mercados de acciones del país exportador. Para alguien que aprende finanzas, este tipo de dato muestra cómo la economía de un país depende del resto del mundo.",
+      "id": "ecb-boe-rate-hikes-dec2026",
+      "type": "reunion",
+      "title": "BCE y Banco de Inglaterra subirían tasas antes de fin de año",
+      "summary": "Se espera que el Banco de Inglaterra y el BCE aumenten sus tasas de interés en un cuarto de punto el jueves, llevándolas a 4,25% y 2,75% respectivamente, siguiendo los pasos de la Fed.",
+      "detail": "Cuando los bancos centrales de economías grandes suben tasas, el dinero tiende a moverse hacia esos países en busca de mayor rendimiento, lo que puede presionar las monedas emergentes y encarecer la deuda externa. Para alguien aprendiendo finanzas, es clave entender que las decisiones del BCE y el Banco de Inglaterra afectan el costo del crédito global y el humor de los mercados internacionales, impactando indirectamente en países como Argentina.",
       "tags": [
-        "comercio exterior",
-        "economía global",
-        "Japón"
+        "tasas de interés",
+        "bancos centrales",
+        "Europa"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "published_at": "2026-12-16T01:30:39Z",
-      "fecha_evento": "2026-12-16",
+      "source_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "published_at": "2026-12-17T00:01:01Z",
+      "fecha_evento": "2026-12-18",
       "tickers": []
     },
     {
-      "id": "us-wholesale-prices-nov-2026",
+      "id": "india-trade-deals-exports",
       "type": "economia",
-      "title": "Los precios mayoristas en EE.UU. bajaron levemente en noviembre",
-      "summary": "La inflación mayorista en EE.UU. cayó un 0,1% en noviembre, pero el índice núcleo (que excluye alimentos y energía) subió un 0,4%, mostrando que las presiones de fondo persisten.",
-      "detail": "Los precios mayoristas (PPI) anticipan lo que luego pagan los consumidores: si las empresas pagan menos por sus insumos, con el tiempo eso puede bajar los precios en las góndolas. Sin embargo, el dato núcleo más alto indica que la inflación no está del todo controlada. La Fed sigue de cerca estos indicadores para decidir si sube, baja o mantiene las tasas de interés, lo que afecta a economías de todo el mundo, incluida la Argentina.",
+      "title": "India apuesta fuerte a las exportaciones con acuerdos comerciales masivos",
+      "summary": "El gobierno de Modi está impulsando un giro de la economía india hacia las exportaciones, buscando diversificarla de su histórica dependencia del consumo interno.",
+      "detail": "India busca convertirse en una potencia exportadora global, lo que podría reconfigurar las cadenas de suministro mundiales y crear competencia o complementariedad con otros países emergentes. Para quien aprende finanzas, esto muestra cómo los acuerdos de libre comercio pueden transformar la estructura de una economía y afectar los flujos de inversión extranjera directa a nivel global.",
       "tags": [
-        "inflación",
-        "Fed",
-        "EE.UU."
+        "comercio",
+        "India",
+        "economía emergente"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "published_at": "2026-12-15T15:45:12Z",
-      "fecha_evento": "2026-12-15",
+      "source_url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "published_at": "2026-12-17T08:56:23Z",
+      "fecha_evento": "2026-12-17",
       "tickers": []
     },
     {
-      "id": "china-economy-nov-2026",
+      "id": "china-economy-weakness-november",
       "type": "economia",
-      "title": "China mostró más debilidad económica en noviembre",
-      "summary": "Los principales indicadores económicos de China en noviembre decepcionaron al mercado, con la inversión en caída y los datos peores de lo esperado para la segunda economía del mundo.",
-      "detail": "China es uno de los mayores socios comerciales del mundo y un comprador clave de materias primas como la soja y el cobre, productos centrales para economías latinoamericanas como la argentina. Cuando China crece menos de lo esperado, la demanda de commodities cae y eso puede presionar los precios a la baja, afectando los ingresos por exportaciones de la región. Seguir los datos chinos es esencial para entender los ciclos económicos globales.",
+      "title": "China sigue dando señales de debilidad económica en noviembre",
+      "summary": "Los principales indicadores económicos de China en noviembre decepcionaron, con la inversión y otros datos clave por debajo de lo esperado.",
+      "detail": "China es el principal socio comercial de muchos países latinoamericanos, incluyendo Argentina, por lo que su desaceleración económica puede reducir la demanda de materias primas como la soja y el petróleo, afectando los precios internacionales. Seguir los datos de la segunda economía del mundo es fundamental para entender cómo se mueven los mercados de commodities globales.",
       "tags": [
         "China",
-        "commodities",
-        "economía global"
+        "economía",
+        "commodities"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
@@ -53,70 +53,32 @@
       "tickers": []
     },
     {
-      "id": "nvidia-worst-quarter-2026",
-      "type": "mercado",
-      "title": "Nvidia atraviesa uno de sus peores trimestres desde que salió a bolsa",
-      "summary": "Las acciones de Nvidia cayeron un 46% entre el 30 de septiembre y el 14 de diciembre, colocándose en camino a su quinto peor trimestre desde su salida a bolsa en 1999.",
-      "detail": "Nvidia es la empresa más representativa del boom de la inteligencia artificial: su caída refleja dudas del mercado sobre si el crecimiento del gasto en IA puede sostenerse. Cuando una acción líder cae tan fuerte, arrastra al resto del sector tecnológico y genera un efecto de \"risk-off\" donde los inversores buscan activos más seguros. Este tipo de movimiento brusco es un ejemplo claro de cómo el sentimiento del mercado puede cambiar rápidamente, algo fundamental para entender el riesgo de invertir en acciones.",
+      "id": "senate-ban-chinese-automakers",
+      "type": "economia",
+      "title": "El Senado de EE.UU. aprobó una ley que prohíbe autos chinos hasta 2042",
+      "summary": "El Senado estadounidense aprobó una ley que restringe los vehículos conectados y tecnología vinculada a China y otros países considerados adversarios, bloqueándolos del mercado hasta al menos 2042.",
+      "detail": "Esta ley es un ejemplo concreto de cómo las tensiones geopolíticas entre EE.UU. y China se traducen en barreras comerciales que pueden reshapear industrias enteras. Para alguien aprendiendo finanzas, ilustra cómo las decisiones políticas afectan directamente a empresas, sectores y flujos de inversión, más allá de los fundamentos económicos.",
       "tags": [
-        "acciones",
-        "inteligencia artificial",
-        "tecnología"
+        "geopolítica",
+        "comercio",
+        "autos"
       ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/nvidia-stock-having-one-worst-quarters-its-history-heres-my-take-stock-now",
-      "published_at": "2026-12-16T21:39:01Z",
-      "fecha_evento": "2026-12-14",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "us-stocks-rebound-dec16-2026",
-      "type": "mercado",
-      "title": "Wall Street rebotó con fuerza tras varios días de caídas",
-      "summary": "Las acciones en EE.UU. subieron con fuerza este miércoles, recuperando parte del terreno perdido durante las últimas sesiones bajistas.",
-      "detail": "Los rebotes después de caídas sostenidas son comunes en los mercados: cuando los precios bajan mucho, algunos inversores ven oportunidades de compra y eso impulsa la recuperación. Este fenómeno se llama \"rebote técnico\" y no siempre indica que la tendencia bajista terminó. Para alguien que aprende finanzas, es importante entender que la volatilidad de corto plazo no siempre refleja cambios en los fundamentos de la economía.",
-      "tags": [
-        "Wall Street",
-        "bolsa",
-        "volatilidad"
-      ],
-      "source_name": "Nasdaq",
-      "source_url": "https://www.nasdaq.com/articles/us-stocks-show-strong-move-upside-following-recent-weakness",
-      "published_at": "2026-12-16T21:17:57Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "published_at": "2026-12-17T00:52:38Z",
       "fecha_evento": "2026-12-16",
       "tickers": []
     },
     {
-      "id": "micron-earnings-dec2026",
+      "id": "pfizer-2027-forecast-patents",
       "type": "empresa",
-      "title": "Micron presentará resultados con expectativas de crecimiento, pero Wall Street está nervioso",
-      "summary": "Se esperan resultados sólidos de Micron para este trimestre, pero los inversores buscan señales de que el crecimiento pueda sostenerse más allá del corto plazo.",
-      "detail": "Micron fabrica chips de memoria y es una empresa clave en la cadena de suministro de tecnología e inteligencia artificial. Sus resultados trimestrales son vistos como un indicador del estado del sector tecnológico en general. Cuando el mercado está nervioso a pesar de buenos números esperados, suele ser porque los inversores descuentan el futuro: si el crecimiento no puede mantenerse, el precio de la acción puede caer aunque los resultados sean buenos. Este concepto de \"expectativas vs. realidad\" es central en el análisis bursátil.",
+      "title": "Pfizer advirtió un golpe de USD 5.000 millones en 2027 por vencimiento de patentes",
+      "summary": "Pfizer presentó una proyección conservadora para 2027, anticipando una caída de USD 5.000 millones en ingresos por el vencimiento de patentes de productos clave.",
+      "detail": "El vencimiento de patentes es uno de los riesgos estructurales más importantes para las farmacéuticas: cuando una patente expira, los competidores pueden lanzar versiones genéricas más baratas, reduciendo drásticamente los ingresos del producto original. Este caso es un buen ejemplo de cómo los inversores deben analizar no solo las ganancias actuales de una empresa, sino también los riesgos futuros que pueden erosionar su negocio.",
       "tags": [
-        "semiconductores",
-        "resultados",
-        "tecnología"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707",
-      "published_at": "2026-12-16T21:54:00Z",
-      "fecha_evento": "2026-12-16",
-      "tickers": [
-        "MU"
-      ]
-    },
-    {
-      "id": "pfizer-2027-guidance",
-      "type": "empresa",
-      "title": "Pfizer prevé un golpe de u$s5.000 millones en 2027 por vencimiento de patentes",
-      "summary": "Pfizer lanzó una guía de resultados blanda para 2027, esperando un impacto de u$s5.000 millones en ingresos por la pérdida de exclusividad de algunos de sus productos más antiguos.",
-      "detail": "Cuando vence la patente de un medicamento, otras empresas pueden fabricar versiones genéricas mucho más baratas, lo que reduce drásticamente las ventas del producto original. Este \"riesgo de patente\" es uno de los factores más importantes a analizar al invertir en farmacéuticas. La guía de Pfizer muestra cómo las empresas anticipan estos impactos y los comunican al mercado para gestionar las expectativas de los inversores.",
-      "tags": [
-        "farmacéutica",
+        "Pfizer",
         "patentes",
-        "resultados"
+        "farmacéuticas"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
@@ -127,42 +89,57 @@
       ]
     },
     {
-      "id": "ai-spending-ceiling-jpmorgan",
-      "type": "discurso",
-      "title": "El jefe de M&A de JPMorgan dice que el gasto en IA podría llegar a su techo en 2027",
-      "summary": "Charlie Bouckaert, responsable global de fusiones y adquisiciones de JPMorgan, afirmó que el gasto en infraestructura de inteligencia artificial probablemente alcance su \"velocidad máxima\" en 2027 antes de estabilizarse.",
-      "detail": "Las declaraciones de ejecutivos de grandes bancos como JPMorgan son seguidas de cerca porque tienen acceso a información privilegiada sobre tendencias de inversión a nivel global. Si el gasto en IA se frena, podrían verse afectadas empresas de chips, centros de datos y energía eléctrica que hoy se benefician del boom. Este tipo de análisis anticipatorio es clave para entender cómo los mercados intentan descontar el futuro en el precio de las acciones.",
+      "id": "amazon-aws-trillion-jassy",
+      "type": "empresa",
+      "title": "El CEO de Amazon dice que AWS puede llegar al billón de dólares, pero necesita invertir USD 220.000 millones primero",
+      "summary": "Andy Jassy, CEO de Amazon, afirmó que tanto AWS como el negocio de retail de la compañía podrían generar ingresos anuales de un billón de dólares en los próximos 10 a 20 años.",
+      "detail": "La lógica detrás de esto es que para crecer a escala masiva, las grandes tecnológicas deben hacer inversiones gigantes en infraestructura hoy, con la expectativa de retornos futuros. Este trade-off entre gasto de capital presente y rentabilidad futura es central en el análisis de empresas de tecnología, y explica por qué los inversores miran con lupa los planes de capex de empresas como Amazon.",
       "tags": [
-        "inteligencia artificial",
-        "inversión",
-        "tecnología"
+        "Amazon",
+        "tecnología",
+        "inversión"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "published_at": "2026-12-14T14:35:08Z",
-      "fecha_evento": "2026-12-14",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+      "published_at": "2026-12-17T11:26:00Z",
+      "fecha_evento": "2026-12-17",
       "tickers": [
-        "JPM"
+        "AMZN"
       ]
     },
     {
-      "id": "airbus-expansion-nc-2026",
-      "type": "empresa",
-      "title": "Airbus expande su producción en EE.UU. con una nueva planta en Carolina del Norte",
-      "summary": "Airbus anunció que ampliará su fábrica en Carolina del Norte para aumentar la producción de fuselajes de sus aviones A350 de largo alcance.",
-      "detail": "La decisión de Airbus de expandirse en EE.UU. responde en parte a la presión política y comercial de producir localmente en el mercado norteamericano, el más grande del mundo para la aviación. Esta estrategia de \"localización\" es cada vez más común entre las multinacionales para reducir riesgos de aranceles y tensiones geopolíticas. Para alguien que aprende finanzas, es un ejemplo de cómo las decisiones de inversión de las empresas están influenciadas por el entorno regulatorio y político.",
+      "id": "mercado-riesgo-recesion-jpmorgan",
+      "type": "mercado",
+      "title": "El mercado de acciones estaría descontando casi el doble de riesgo de recesión que los economistas",
+      "summary": "Estrategas de JPMorgan señalan que la caída en acciones de bancos y sectores cíclicos sugiere que el mercado está incorporando un riesgo de recesión mucho mayor al que ven los economistas de Wall Street.",
+      "detail": "Existe una diferencia importante entre lo que los economistas pronostican y lo que los precios del mercado descuentan: los mercados reaccionan a expectativas y miedos en tiempo real, mientras que los modelos económicos tardan más en ajustarse. Esta divergencia es una señal de alerta que los inversores suelen monitorear para anticipar posibles correcciones o recuperaciones en los mercados de acciones.",
       "tags": [
-        "industria",
-        "inversión",
-        "aviación"
+        "recesión",
+        "acciones",
+        "Wall Street"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-      "published_at": "2026-12-15T16:13:49Z",
-      "fecha_evento": "2026-12-15",
-      "tickers": [
-        "EADSY"
-      ]
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "published_at": "2026-12-17T09:51:00Z",
+      "fecha_evento": "2026-12-17",
+      "tickers": []
+    },
+    {
+      "id": "bonos-deficit-hedge-fund-warning",
+      "type": "mercado",
+      "title": "Fundador de hedge fund advierte que los bonos no pagan suficiente por el riesgo de déficit",
+      "summary": "El fundador de un hedge fund de USD 21.000 millones advirtió que los inversores en bonos están recibiendo una compensación insuficiente dado el crecimiento del déficit fiscal y la inflación persistente.",
+      "detail": "Los bonos ofrecen un rendimiento fijo, pero ese rendimiento tiene que compensar la inflación y el riesgo de que el emisor no pague. Cuando los déficits fiscales crecen, el riesgo de que los gobiernos tengan dificultades para honrar su deuda aumenta, y si los rendimientos no suben acordemente, los inversores están esencialmente asumiendo más riesgo del que les pagan. Este concepto es clave para entender cómo se valúa la deuda soberana.",
+      "tags": [
+        "bonos",
+        "déficit",
+        "riesgo"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+      "published_at": "2026-12-17T11:26:00Z",
+      "fecha_evento": "2026-12-17",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -170,31 +147,31 @@
       "label": "DÓLAR OFICIAL",
       "valor": "$1.645",
       "valor_num": 1645.0,
-      "delta_pct": -0.6
+      "delta_pct": 0.0
     },
     {
       "label": "DÓLAR BLUE",
       "valor": "$1.700",
       "valor_num": 1700.0,
-      "delta_pct": -0.29
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.654",
       "valor_num": 1653.6,
-      "delta_pct": -0.69
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.746",
       "valor_num": 1746.3,
-      "delta_pct": -0.88
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 43.947",
-      "valor_num": 43947.0,
-      "delta_pct": -2.75
+      "valor": "US$ 45.738",
+      "valor_num": 45738.0,
+      "delta_pct": 4.12
     },
     {
       "label": "S&P 500",
@@ -204,9 +181,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.678",
-      "valor_num": 3678.2,
-      "delta_pct": -1.75
+      "valor": "US$ 3.700",
+      "valor_num": 3700.1,
+      "delta_pct": 0.28
     }
   ]
 }
