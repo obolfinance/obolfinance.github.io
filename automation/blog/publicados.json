@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "tasa-real-positiva-que-significa",
+      "titulo": "Plazo fijo al 24% con inflación al 1,5%: el mecanismo de la tasa real",
+      "bajada": "La tasa nominal no te dice nada sola. Te mostramos cómo compararla con la inflación y por qué el resultado cambió tanto en poco tiempo.",
+      "categoria": "Economía",
+      "mundo": "economia",
+      "fecha": "2026-12-18"
+    },
+    {
       "slug": "pago-minimo-tarjeta-trampa-matematica",
       "titulo": "El pago mínimo: por qué una deuda chica tarda años en morir",
       "bajada": "El pago mínimo no es una cuota chica: es la cantidad justa para que la deuda siga viva. Te explicamos el mecanismo con números.",

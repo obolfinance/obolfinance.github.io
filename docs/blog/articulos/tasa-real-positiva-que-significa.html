@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.2; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://obolfinance.app.n8n.cloud https://fhdkferjbwecrkolluab.supabase.co https://dolarapi.com https://api.argentinadatos.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+<script src="../../assets/js/marco.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plazo fijo al 24% con inflación al 1,5%: el mecanismo de la tasa real — Obol Blog</title>
+<meta name="description" content="Por qué un plazo fijo al 24% anual puede rendir más que la inflación, cómo se calcula la tasa real y qué cambia en tus decisiones.">
+<link rel="canonical" href="https://obolfinance.com.ar/blog/articulos/tasa-real-positiva-que-significa.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#12212E">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Obol Finance">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://obolfinance.com.ar/blog/articulos/tasa-real-positiva-que-significa.html">
+<meta property="og:title" content="Plazo fijo al 24% con inflación al 1,5%: el mecanismo de la tasa real">
+<meta property="og:description" content="La tasa nominal no te dice nada sola. Te mostramos cómo compararla con la inflación y por qué el resultado cambió tanto en poco tiempo.">
+<meta property="og:image" content="https://obolfinance.com.ar/assets/og/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-18T09:00:00-03:00">
+<meta property="article:modified_time" content="2026-12-18T09:00:00-03:00">
+<meta property="article:section" content="Economía">
+<meta property="article:author" content="Analista de Datos">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plazo fijo al 24% con inflación al 1,5%: el mecanismo de la tasa real">
+<meta name="twitter:description" content="La tasa nominal no te dice nada sola. Te mostramos cómo compararla con la inflación y por qué el resultado cambió tanto en poco tiempo.">
+<meta name="twitter:image" content="https://obolfinance.com.ar/assets/og/og-default.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Plazo fijo al 24% con inflación al 1,5%: el mecanismo de la tasa real",
+      "description": "La tasa nominal no te dice nada sola. Te mostramos cómo compararla con la inflación y por qué el resultado cambió tanto en poco tiempo.",
+      "url": "https://obolfinance.com.ar/blog/articulos/tasa-real-positiva-que-significa.html",
+      "mainEntityOfPage": "https://obolfinance.com.ar/blog/articulos/tasa-real-positiva-que-significa.html",
+      "image": "https://obolfinance.com.ar/assets/og/og-default.jpg",
+      "datePublished": "2026-12-18T09:00:00-03:00",
+      "dateModified": "2026-12-18T09:00:00-03:00",
+      "articleSection": "Economía",
+      "wordCount": 973,
+      "timeRequired": "PT6M",
+      "inLanguage": "es-AR",
+      "author": { "@type": "Person", "name": "Analista de Datos" },
+      "publisher": { "@id": "https://obolfinance.com.ar/#organizacion" },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Obol", "item": "https://obolfinance.com.ar/index.html" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://obolfinance.com.ar/blog/index.html" },
+        { "@type": "ListItem", "position": 3, "name": "La tasa real, explicada" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/article.css">
+</head>
+<body>
+
+<div style="font-family:'Nunito',system-ui,sans-serif;color:#1b2436;position:relative;--hero:#0f2837;--acc:#3fb6c4;--accDeep:#0f6e7d;--tint:#effbfa;">
+
+  <div style="position:fixed;top:0;left:0;right:0;height:5px;z-index:60;background:rgba(15,40,55,.08);">
+    <div id="progress" style="height:100%;width:0%;background:linear-gradient(90deg,var(--accDeep),var(--acc),#ffb24a);transition:width .08s linear;"></div>
+  </div>
+
+  <div style="position:sticky;top:0;z-index:40;background:#0f1730;padding:16px 34px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 18px rgba(6,10,26,.35);">
+    <a href="../index.html" style="display:flex;align-items:center;color:#fff;">
+      <img src="../../assets/home/obol_wordmark_blog_small.png" alt="Obol Blog" style="height:27px;width:auto;">
+    </a>
+    <div style="display:flex;align-items:center;gap:28px;">
+      <a href="../../index.html" class="nav-text-link" style="color:rgba(255,255,255,.85);font-weight:700;font-size:14px;">Inicio</a>
+      <a href="../../aprende.html" class="nav-text-link" style="color:rgba(255,255,255,.85);font-weight:700;font-size:14px;">Qué enseña la app</a>
+      <a href="../index.html" class="nav-text-link" style="color:rgba(255,255,255,.85);font-weight:700;font-size:14px;">Blog</a>
+      <a href="https://play.google.com/store/apps/details?id=com.obol.app" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:14px;color:#0d1730;background:linear-gradient(90deg,#ffe08a,#ffb24a);padding:9px 20px;border-radius:999px;"><span class="nav-cta-full">Descargá la app</span><span class="nav-cta-short">Descargar</span></a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div style="position:relative;overflow:hidden;background:var(--hero);padding:54px 34px 128px;">
+    <div style="position:absolute;inset:0;background-image:url('../assets/bg_inflation_hero.jpg');background-size:cover;background-position:center 42%;opacity:.35;"></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(100deg,var(--hero) 0%,var(--hero) 40%,rgba(0,0,0,0) 100%);"></div>
+    <div style="position:absolute;right:-30px;top:-30px;width:320px;height:320px;border-radius:999px;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 70%);"></div>
+    <div style="position:relative;max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:36px;">
+      <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:20px;">
+        <div class="obol-rise" style="display:flex;align-items:center;gap:10px;animation-delay:.05s;">
+          <span style="display:inline-flex;align-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;color:var(--hero);background:var(--acc);padding:7px 15px;border-radius:999px;text-transform:uppercase;">Economía</span>
+          <span style="font-weight:800;font-size:13px;color:rgba(255,255,255,.62);">18 dic 2026 · 6 min de lectura</span>
+        </div>
+        <h1 class="obol-rise" style="margin:0;font-family:'Fredoka',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,54px);line-height:1.05;color:#fff;letter-spacing:-.02em;animation-delay:.13s;">Plazo fijo al 24% con inflación al 1,5%: el mecanismo de la tasa real</h1>
+        <p class="obol-rise" style="margin:0;max-width:560px;font-weight:600;font-size:19px;line-height:1.55;color:rgba(255,255,255,.85);animation-delay:.22s;">Durante años la tasa corría atrás de los precios. Ahora pasó lo contrario y conviene entender por qué.</p>
+        <div class="obol-rise" style="display:flex;align-items:center;gap:13px;margin-top:4px;animation-delay:.3s;">
+          <div style="width:52px;height:52px;border-radius:999px;background:rgba(255,255,255,.1);border:2px solid var(--acc);overflow:hidden;display:grid;place-items:center;flex:none;">
+            <img src="../assets/char-analista.png" alt="" style="width:48px;height:48px;object-fit:contain;transform:translateY(3px);">
+          </div>
+          <div style="display:flex;flex-direction:column;">
+            <span style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:16px;color:#fff;">El Analista de Datos</span>
+            <span style="font-weight:700;font-size:13px;color:rgba(255,255,255,.55);">Escribe en Obol</span>
+          </div>
+        </div>
+      </div>
+      <div class="obol-hero-pig" style="position:relative;flex:none;width:360px;display:grid;place-items:center;">
+        <div style="position:absolute;width:220px;height:220px;border-radius:999px;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);"></div>
+        <img src="../assets/char-analista-card.png" alt="El Analista de Datos" style="position:relative;width:348px;height:auto;filter:drop-shadow(0 22px 30px rgba(4,14,20,.55));animation:obolRise .8s cubic-bezier(.22,.61,.36,1) .35s both;">
+      </div>
+    </div>
+    <div style="position:absolute;left:0;right:0;bottom:-1px;height:66px;background:#eef1f7;clip-path:polygon(0 55%,100% 0,100% 100%,0 100%);"></div>
+  </div>
+
+  <!-- BODY -->
+  <div style="display:flex;justify-content:center;padding:0 24px;">
+    <div style="width:100%;max-width:820px;margin-top:-60px;position:relative;z-index:5;">
+      <article class="obol-art" style="background:#fff;border-radius:28px;padding:58px clamp(28px,6vw,74px) 54px;box-shadow:0 30px 70px -30px rgba(15,40,55,.4);">
+
+        <div style="display:flex;align-items:center;gap:10px;padding-bottom:24px;margin-bottom:8px;border-bottom:2px dashed #e2e7f0;">
+          <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;color:#8a92a8;letter-spacing:.04em;">COMPARTIR</span>
+          <div style="display:flex;gap:9px;">
+            <a href="#" class="obol-btn" aria-label="Compartir en X" style="width:38px;height:38px;border-radius:11px;background:#f1f4fa;display:grid;place-items:center;color:#0f2837;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;">𝕏</a>
+            <a href="#" class="obol-btn" aria-label="Compartir en WhatsApp" style="width:38px;height:38px;border-radius:11px;background:#f1f4fa;display:grid;place-items:center;color:#0f2837;font-weight:800;font-size:14px;">Wa</a>
+            <a href="#" class="obol-btn" aria-label="Copiar enlace" style="width:38px;height:38px;border-radius:11px;background:#f1f4fa;display:grid;place-items:center;font-size:15px;">🔗</a>
+          </div>
+        </div>
+
+        <p class="lead"><span style="float:left;font-family:'Fredoka',sans-serif;font-weight:700;font-size:74px;line-height:.72;padding:8px 12px 0 0;color:var(--accDeep);">D</span>urante años en Argentina la cuenta daba siempre para el mismo lado: la tasa del plazo fijo perdía contra la inflación. Era casi un chiste. Hoy los números cambiaron de orden y mucha gente sigue mirando el porcentaje con la misma desconfianza de antes. El problema es que el porcentaje solo, sin con qué compararlo, no dice absolutamente nada.</p>
+
+        <h2><span style="font-family:'Space Grotesk',sans-serif;color:var(--accDeep);font-size:20px;margin-right:10px;">01</span>Una tasa nunca se mira sola</h2>
+        <p>Si te digo que algo rinde 24% anual, no sabés nada todavía. En Suiza eso sería una locura. En la Argentina de hace dos años era una estafa disfrazada. El número de la tasa es nominal: cuántos pesos más vas a tener. Lo que te importa es otra cosa: <strong>cuántas cosas más vas a poder comprar</strong>.</p>
+        <p>Esa segunda pregunta es la tasa real. Y se responde con una resta mental sencilla: tasa menos inflación del mismo período. Si la tasa gana, la tasa real es positiva. Si pierde, es negativa y estás pagando por el privilegio de tener la plata guardada.</p>
+        <p>El detalle que casi todos pasan por alto es el <em>mismo período</em>. Una TNA es anual. La inflación que publica el INDEC todos los meses es mensual. Comparar una con otra directamente es comparar la distancia de Buenos Aires a Rosario con la velocidad de un auto.</p>
+
+        <h2><span style="font-family:'Space Grotesk',sans-serif;color:var(--accDeep);font-size:20px;margin-right:10px;">02</span>Cómo se arma la comparación sin romperse la cabeza</h2>
+        <p>Hay dos caminos y los dos llegan al mismo lugar. El primero: llevás la tasa anual a mensual. Las mejores TNA de plazo fijo hoy andan en el 24% anual. Dividido doce, eso es un 2% mensual aproximado, antes de contar el efecto de reinvertir.</p>
+        <p>El segundo camino: llevás la inflación mensual a anual. Noviembre de 2026 dio 1,5%. Si ese ritmo se mantuviera doce meses seguidos, la inflación anualizada quedaría cerca del 19,5%, porque los porcentajes se multiplican entre sí en vez de sumarse.</p>
+        <p>Elegí el camino que quieras, pero elegí uno y quedate ahí. El error más común no es calcular mal, es mezclar: comparar el 24% anual del banco contra el 31,9% interanual de noviembre y concluir que perdés. Ese 31,9% mide lo que ya pasó, arrastra meses viejos con inflación más alta. La tasa que te ofrecen hoy mira para adelante.</p>
+
+        <h2><span style="font-family:'Space Grotesk',sans-serif;color:var(--accDeep);font-size:20px;margin-right:10px;">03</span>Pasado contra futuro: la trampa del espejo retrovisor</h2>
+        <p>Esta es la parte incómoda. La inflación interanual es un dato cerrado, histórico, confiable. La inflación de los próximos doce meses no existe todavía: es una apuesta.</p>
+        <p>Cuando comparás una tasa con la inflación pasada, estás usando el espejo retrovisor para decidir hacia dónde doblás. Si los precios venían subiendo rápido y empezaron a frenar, el retrovisor te va a hacer ver todo peor de lo que está. Si venían tranquilos y se aceleran, te va a hacer ver todo mejor. En los dos casos te engaña, nada más que para lados distintos.</p>
+        <p>Mirá la serie de los últimos meses de 2026: junio 1,9%, julio 2,1%, agosto 1,7%, septiembre 1,9%, octubre 2,2%, noviembre 1,5%. No hay una línea recta ahí. Hay un rango que se mueve, con meses mejores y meses peores. <span class="obol-mark">Cualquier cálculo de tasa real hacia adelante es un escenario, no una certeza.</span></p>
+        <div class="obol-reveal" style="display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin:36px 0;padding:30px 34px;border-radius:22px;background:linear-gradient(120deg,var(--hero),var(--accDeep));box-shadow:0 22px 44px -22px rgba(15,40,55,.55);">
+          <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(50px,8vw,80px);line-height:.9;color:var(--acc);letter-spacing:-.03em;">1,5% vs 2,2%</span>
+          <span style="font-weight:700;font-size:16px;line-height:1.5;color:rgba(255,255,255,.9);max-width:340px;">La diferencia entre noviembre y octubre de 2026. Siete décimas de un mes al otro cambian por completo la cuenta anualizada.</span>
+        </div>
+
+        <h2><span style="font-family:'Space Grotesk',sans-serif;color:var(--accDeep);font-size:20px;margin-right:10px;">04</span>Por qué las tasas se mueven antes que todo lo demás</h2>
+        <p>Una tasa no es un número que alguien elige por generosidad. Es un precio: el precio de tener plata hoy en vez de tenerla en noventa días. Y como todo precio, sale de una negociación.</p>
+        <p>El banco necesita pesos y te los pide prestados a vos. Vos se los prestás solo si el premio te compensa dos cosas: lo que los precios van a subir mientras tanto, y el riesgo de que algo salga mal. Si esperás inflación alta, vas a exigir más. Si el Banco Central mueve su tasa de referencia, todo el sistema se acomoda alrededor.</p>
+        <p>Por eso las tasas suelen reaccionar antes que los precios de la calle. No porque los banqueros sean adivinos, sino porque están obligados a apostar sobre el futuro todos los días. Cuando ves que las tasas bajan, lo que estás viendo es un montón de gente poniendo plata sobre la mesa a que la inflación va a seguir cediendo. Pueden equivocarse. Pero están pagando por esa opinión.</p>
+
+        <h2><span style="font-family:'Space Grotesk',sans-serif;color:var(--accDeep);font-size:20px;margin-right:10px;">05</span>Qué hace una tasa real positiva con tus decisiones</h2>
+        <p>Cuando la tasa real es negativa, guardar pesos quema. Todo el mundo corre a gastarlos, a comprar dólares, a adelantar compras, a stockear fideos. No es irracionalidad argentina: es la respuesta lógica a que el peso pierda valor más rápido de lo que cualquier instrumento lo compensa.</p>
+        <p>Cuando se da vuelta, el cálculo cambia. Esperar deja de tener castigo. Y ahí aparecen efectos de segundo orden que nadie anuncia: las cuotas sin interés se vuelven menos regalo para el comercio, los vendedores empiezan a ofrecer descuentos por pago contado, y la gente que vendía algo con urgencia puede darse el lujo de esperar.</p>
+        <p>Nada de esto te dice qué hacer con tu plata. Te dice algo más útil: que el terreno sobre el que tomás decisiones se movió. Las reglas que aprendiste en un régimen de tasa real negativa pueden estar mandándote al lugar equivocado.</p>
+        <div class="obol-reveal" style="margin:28px 0;padding:24px 26px;border-radius:20px;background:#f7f9fc;border:1px solid #e6ebf4;">
+          <span style="display:block;font-family:'Fredoka',sans-serif;font-weight:700;font-size:15px;color:var(--accDeep);margin-bottom:12px;">Errores comunes al mirar una tasa</span>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div style="display:flex;gap:12px;align-items:flex-start;">
+              <span style="width:8px;height:8px;border-radius:999px;background:var(--acc);margin-top:9px;flex:none;"></span>
+              <span style="font-weight:700;font-size:16px;line-height:1.55;color:#33404f;">Comparar una TNA anual contra una inflación mensual, sin pasarlas al mismo período.</span>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start;">
+              <span style="width:8px;height:8px;border-radius:999px;background:var(--acc);margin-top:9px;flex:none;"></span>
+              <span style="font-weight:700;font-size:16px;line-height:1.55;color:#33404f;">Usar la inflación interanual (que mira para atrás) para juzgar una tasa que mira para adelante.</span>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start;">
+              <span style="width:8px;height:8px;border-radius:999px;background:var(--acc);margin-top:9px;flex:none;"></span>
+              <span style="font-weight:700;font-size:16px;line-height:1.55;color:#33404f;">Sumar porcentajes en vez de multiplicarlos cuando anualizás varios meses.</span>
+            </div>
+            <div style="display:flex;gap:12px;align-items:flex-start;">
+              <span style="width:8px;height:8px;border-radius:999px;background:var(--acc);margin-top:9px;flex:none;"></span>
+              <span style="font-weight:700;font-size:16px;line-height:1.55;color:#33404f;">Olvidarte de que si el plazo fijo paga en 30 días, el riesgo que te interesa es el de esos 30 días, no el de un año.</span>
+            </div>
+          </div>
+        </div>
+
+        <h2><span style="font-family:'Space Grotesk',sans-serif;color:var(--accDeep);font-size:20px;margin-right:10px;">06</span>El número que importa no está publicado en ningún lado</h2>
+        <p>No existe una pizarra que diga &quot;tasa real de hoy: tanto&quot;. Existe una tasa nominal, que es un dato duro, y una inflación esperada, que es una opinión tuya. La tasa real es el resultado de cruzarlas.</p>
+        <p>Eso significa que dos personas mirando exactamente la misma tasa pueden llegar a conclusiones opuestas, y las dos pueden estar razonando bien. La diferencia no está en la matemática. Está en qué creen que va a pasar con los precios.</p>
+        <p>Lo que sí podés hacer es ser honesto con tu propio supuesto. Antes de decidir cualquier cosa, escribí el número de inflación mensual que estás asumiendo para los próximos meses. Si no te animás a escribirlo, no estás comparando: estás adivinando con pasos extra.</p>
+
+        <p>La próxima vez que alguien te tire un porcentaje, hacé una sola pregunta: ¿contra qué? Un 24% puede ser excelente o miserable según el mundo en el que viva. Y el mundo en el que vivimos cambia bastante más rápido que nuestras costumbres para medirlo.</p>
+
+        <p style="margin-top:26px;font-size:13.5px;line-height:1.6;color:#8a92a8;">Esta nota tiene fines educativos. No es asesoramiento financiero, de inversión, legal ni fiscal. Fue redactada con ayuda de inteligencia artificial y puede contener errores.</p>
+
+        <div class="obol-reveal" style="position:relative;overflow:hidden;margin:44px 0 4px;border-radius:24px;background:linear-gradient(120deg,var(--hero),var(--accDeep));padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+          <div style="position:absolute;right:-30px;bottom:-30px;width:190px;height:190px;border-radius:999px;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%);"></div>
+          <div style="position:relative;max-width:440px;display:flex;flex-direction:column;gap:8px;">
+            <span style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--acc);text-transform:uppercase;">Seguí aprendiendo</span>
+            <h3 style="margin:0;font-family:'Fredoka',sans-serif;font-weight:700;font-size:24px;color:#fff;line-height:1.2;">¿Querés practicar esto paso a paso?</h3>
+            <p style="margin:0;font-weight:600;font-size:15px;color:rgba(255,255,255,.85);line-height:1.5;">En Obol, el mundo de Economía explica inflación, precios e indicadores con ejemplos argentinos.</p>
+          </div>
+          <a href="../../index.html" class="obol-btn" style="position:relative;display:inline-flex;align-items:center;gap:8px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:16px;color:#0f2837;background:linear-gradient(90deg,#ffe08a,#ffb24a);padding:16px 30px;border-radius:999px;white-space:nowrap;box-shadow:0 14px 30px -12px rgba(255,178,74,.6);">Conocé la app 🐷</a>
+        </div>
+      </article>
+
+      <div style="margin:56px 0 20px;">
+        <h2 style="margin:0 0 22px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:26px;color:#0f2837;text-align:center;">Seguí leyendo</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;">
+
+          <a href="./pago-minimo-tarjeta-trampa-matematica.html" style="border:none;padding:0;background:none;cursor:pointer;text-align:left;display:block;position:relative;">
+            <div class="obol-card" style="position:relative;border-radius:22px;overflow:hidden;height:210px;box-shadow:0 16px 32px -18px rgba(15,40,55,.5);">
+              <div style="position:absolute;inset:0;background-image:url('../assets/bg_deuda_credito.jpg');background-size:cover;background-position:center 45%;"></div>
+              <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,40,55,.05) 0%,rgba(15,40,55,.55) 48%,rgba(9,27,37,.94) 100%);"></div>
+              <div style="position:relative;height:100%;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;">
+                <span style="display:inline-flex;align-self:flex-start;font-family:'Fredoka',sans-serif;font-weight:600;font-size:10px;letter-spacing:.1em;color:#0f2837;background:rgba(255,255,255,.92);padding:4px 10px;border-radius:999px;text-transform:uppercase;">Deuda y Crédito</span>
+                <h3 style="margin:0;font-family:'Fredoka',sans-serif;font-weight:700;font-size:17px;line-height:1.2;color:#fff;">El pago mínimo: por qué una deuda chica tarda años en morir</h3>
+              </div>
+            </div>
+            <img src="../assets/char-ciudadano-card.png" alt="" style="position:absolute;right:-6px;bottom:-10px;width:72px;height:auto;pointer-events:none;z-index:3;filter:drop-shadow(0 12px 14px rgba(15,40,55,.4));" loading="lazy">
+          </a>
+
+          <a href="./diversificacion-correlacion-riesgo-cartera.html" style="border:none;padding:0;background:none;cursor:pointer;text-align:left;display:block;position:relative;">
+            <div class="obol-card" style="position:relative;border-radius:22px;overflow:hidden;height:210px;box-shadow:0 16px 32px -18px rgba(15,40,55,.5);">
+              <div style="position:absolute;inset:0;background-image:url('../assets/bg_inversiones_base.jpg');background-size:cover;background-position:center 45%;"></div>
+              <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,40,55,.05) 0%,rgba(15,40,55,.55) 48%,rgba(9,27,37,.94) 100%);"></div>
+              <div style="position:relative;height:100%;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;">
+                <span style="display:inline-flex;align-self:flex-start;font-family:'Fredoka',sans-serif;font-weight:600;font-size:10px;letter-spacing:.1em;color:#0f2837;background:rgba(255,255,255,.92);padding:4px 10px;border-radius:999px;text-transform:uppercase;">Inversión</span>
+                <h3 style="margin:0;font-family:'Fredoka',sans-serif;font-weight:700;font-size:17px;line-height:1.2;color:#fff;">Diversificar no es tener muchas cosas, es tener cosas distintas</h3>
+              </div>
+            </div>
+            <img src="../assets/char-inversor-pro-card.png" alt="" style="position:absolute;right:-6px;bottom:-10px;width:84px;height:auto;pointer-events:none;z-index:3;filter:drop-shadow(0 12px 14px rgba(15,40,55,.4));" loading="lazy">
+          </a>
+
+          <a href="./inflacion-baja-precios-siguen-subiendo.html" style="border:none;padding:0;background:none;cursor:pointer;text-align:left;display:block;position:relative;">
+            <div class="obol-card" style="position:relative;border-radius:22px;overflow:hidden;height:210px;box-shadow:0 16px 32px -18px rgba(15,40,55,.5);">
+              <div style="position:absolute;inset:0;background-image:url('../assets/bg_historia.jpg');background-size:cover;background-position:center 45%;"></div>
+              <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,40,55,.05) 0%,rgba(15,40,55,.55) 48%,rgba(9,27,37,.94) 100%);"></div>
+              <div style="position:relative;height:100%;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;">
+                <span style="display:inline-flex;align-self:flex-start;font-family:'Fredoka',sans-serif;font-weight:600;font-size:10px;letter-spacing:.1em;color:#0f2837;background:rgba(255,255,255,.92);padding:4px 10px;border-radius:999px;text-transform:uppercase;">Historia</span>
+                <h3 style="margin:0;font-family:'Fredoka',sans-serif;font-weight:700;font-size:17px;line-height:1.2;color:#fff;">La inflación baja y todo sigue caro: el mecanismo del nivel de precios</h3>
+              </div>
+            </div>
+            <img src="../assets/char-griego-card.png" alt="" style="position:absolute;right:-6px;bottom:-10px;width:61px;height:auto;pointer-events:none;z-index:3;filter:drop-shadow(0 12px 14px rgba(15,40,55,.4));" loading="lazy">
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#0f1730;margin-top:40px;padding:34px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <img src="../assets/icon.png" alt="Obol" style="width:26px;height:26px;border-radius:7px;">
+      <span style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:14px;color:rgba(255,255,255,.7);">Obol Blog</span>
+    </div>
+    <div style="display:flex;gap:24px;flex-wrap:wrap;">
+      <a href="../../index.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Inicio</a>
+      <a href="../../aprende.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Qué enseña la app</a>
+      <a href="../index.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Blog</a>
+      <a href="../../privacy.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Privacidad</a>
+      <a href="../../terms.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Términos</a>
+    </div>
+  </div>
+
+</div>
+
+<script src="../assets/articulo.js"></script>
+
+</body>
+</html>
