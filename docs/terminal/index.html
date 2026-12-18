@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.2; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://fhdkferjbwecrkolluab.supabase.co https://ignacio-tejero-07--obol-datos-api.us-east.modal.run https://ignacio-tejero-07--obol-asistente-api.us-east.modal.run https://dolarapi.com https://api.argentinadatos.com https://data912.com https://api.binance.com wss://stream.binance.com:9443 https://api.hyperliquid.xyz; object-src 'none'; base-uri 'self'; form-action 'self';">
+<script src="../assets/js/marco.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminal Obol</title>
+<meta name="description" content="Terminal de mercado de Obol: acciones, bonos, letras, dólar, cripto y una IA que explica y prueba estrategias. Gratis.">
+<link rel="canonical" href="https://obolfinance.com.ar/terminal/">
+<meta name="theme-color" content="#0c0d20">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="terminal.css">
+<link rel="stylesheet" href="../assets/cuenta.css">
+<link rel="stylesheet" href="cuenta-terminal.css">
+</head>
+<body>
+
+<header class="barra">
+  <div class="marca">
+    <img src="../assets/icon.png" alt="" width="28" height="28">
+    <span class="marca-nombre">Obol <b>Terminal</b></span>
+    <span class="etiqueta-proto">beta</span>
+  </div>
+  <div class="cinta" id="cinta" aria-label="Cotizaciones principales">
+    <span class="cinta-cargando">Cargando cotizaciones…</span>
+  </div>
+  <button class="b-explorar" id="abrir-mercado" type="button">
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v5h-8zM3 13h5v8H3zm7 0h11v8H10zm3-3h8v1h-8z"/></svg>
+    Mercado
+  </button>
+  <div class="reloj" id="reloj"></div>
+  <div class="cuenta-term" id="cuenta-term"></div>
+</header>
+
+<main class="tablero">
+
+  <!-- Lista de instrumentos -->
+  <section class="panel lista" aria-label="Instrumentos">
+    <div class="pestanas pestanas-lista" role="tablist" id="pestanas">
+      <button role="tab" data-tipo="favs" title="Favoritos">★</button>
+      <button role="tab" data-tipo="stocks" aria-selected="true">Acciones</button>
+      <button role="tab" data-tipo="bonds">Bonos</button>
+      <button role="tab" data-tipo="letras">Letras</button>
+      <button role="tab" data-tipo="ons">ONs</button>
+      <button role="tab" data-tipo="cedears">CEDEARs</button>
+      <button role="tab" data-tipo="eeuu">EEUU</button>
+      <button role="tab" data-tipo="mundo" title="Índices, materias primas y monedas del mundo">Mundo</button>
+      <button role="tab" data-tipo="indices">Índices</button>
+      <button role="tab" data-tipo="cripto">Cripto</button>
+    </div>
+    <label class="buscador">
+      <span class="sr">Buscar</span>
+      <input id="buscar" type="search" placeholder="Buscar ticker (GGAL, AL30, S29E7…)" autocomplete="off">
+    </label>
+    <div class="lista-cabecera"><span>Ticker</span><span>Último</span><span>Var.</span></div>
+    <div class="lista-filas" id="filas" role="listbox" aria-label="Lista de instrumentos"></div>
+    <p class="lista-pie" id="lista-pie"></p>
+  </section>
+
+  <!-- Grafico -->
+  <section class="panel grafico" aria-label="Gráfico">
+    <div class="grafico-cabecera">
+      <div class="instrumento">
+        <h1 id="inst-nombre">—</h1>
+        <button class="b-fav" id="b-fav" type="button" aria-label="Agregar a favoritos">☆</button>
+        <span class="inst-precio" id="inst-precio"></span>
+        <span class="inst-var" id="inst-var"></span>
+        <span class="inst-fuente" id="inst-fuente"></span>
+      </div>
+    </div>
+    <div class="barra-herr">
+      <div class="grupo" id="intervalos" aria-label="Intervalo"></div>
+      <div class="grupo" id="rangos" aria-label="Rango">
+        <button data-rango="90">3M</button>
+        <button data-rango="180">6M</button>
+        <button data-rango="365" class="activo">1A</button>
+        <button data-rango="1825">5A</button>
+        <button data-rango="0">Todo</button>
+      </div>
+      <button class="boton-herr" id="abrir-ind">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M3 17l5-6 4 4 7-9 2 1.5-8.8 11.4-4-4L4.6 18.2z"/></svg>
+        Indicadores
+      </button>
+      <button class="boton-herr" id="abrir-comp" title="Superponer otro instrumento o ver un ratio">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 17l5-5 4 3 8-9M3 20l6-3 4 1 8-5"/></svg>
+        Comparar
+      </button>
+      <button class="boton-herr" id="abrir-replay" title="Replay: volver a una fecha y avanzar vela por vela">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg>
+        Replay
+      </button>
+      <label class="selector">
+        <span class="sr">Tipo de gráfico</span>
+        <select id="tipo-grafico">
+          <option value="velas">Velas</option>
+          <option value="heikin">Heikin Ashi</option>
+          <option value="barras">Barras</option>
+          <option value="linea">Línea</option>
+          <option value="area">Área</option>
+        </select>
+      </label>
+      <div class="grupo" aria-label="Escala y moneda">
+        <button id="b-log" title="Escala logarítmica">Log</button>
+        <button id="b-ars" class="activo" title="Precio en pesos">ARS</button>
+        <button id="b-usd" title="Precio en dólares CCL">USD CCL</button>
+      </div>
+      <div class="grupo dibujo" id="dibujo" aria-label="Herramientas de dibujo">
+        <button data-herr="linea" title="Línea de tendencia (2 clics)">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 19L20 5"/><circle cx="4" cy="19" r="2" fill="currentColor"/><circle cx="20" cy="5" r="2" fill="currentColor"/></svg>
+        </button>
+        <button data-herr="horizontal" title="Línea horizontal (1 clic)">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 12h18"/></svg>
+        </button>
+        <button data-herr="fibo" title="Retroceso de Fibonacci (2 clics)">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 5h18M3 10h18M3 14h18M3 19h18"/></svg>
+        </button>
+        <button data-herr="canal" title="Canal paralelo (3 clics)">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 15L17 5M7 19L21 9"/></svg>
+        </button>
+        <button data-herr="rect" title="Rectángulo: marca una zona y muestra cuánto varió (2 clics)">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button data-herr="posicion" title="Posición: clic en la entrada y después en el stop; el objetivo queda a 2 veces el riesgo">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="4" y="4" width="16" height="8" fill="currentColor" opacity=".45"/><rect x="4" y="12" width="16" height="6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        </button>
+        <button data-herr="texto" title="Texto (1 clic)">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M5 6h14M12 6v13"/></svg>
+        </button>
+        <button data-herr="medir" title="Medir un período: mantené apretado y arrastrá (atajo: Shift + arrastrar)">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2"/></svg>
+        </button>
+        <button data-herr="borrar" title="Borrar todos los dibujos">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M9 3h6l1 2h4v2H4V5h4zm-3 6h12l-1 12H7z"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="lienzo" id="lienzo">
+      <canvas class="perfil" id="perfil" hidden></canvas>
+      <canvas class="trazos" id="trazos" aria-hidden="true"></canvas>
+      <div class="aviso-herr" id="aviso-herr" hidden></div>
+      <div class="medicion" id="medicion" hidden>
+        <div class="med-borde" id="med-borde-1"></div>
+        <div class="med-borde" id="med-borde-2"></div>
+        <div class="med-caja" id="med-caja"></div>
+        <div class="med-tarjeta" id="med-tarjeta" role="status" aria-live="polite"></div>
+      </div>
+      <div class="replay" id="replay" hidden>
+        <span class="replay-et">Replay</span>
+        <b id="replay-fecha"></b>
+        <button id="replay-play" type="button" aria-label="Reproducir">▶</button>
+        <button id="replay-mas" type="button" title="Avanzar una vela (→)">+1</button>
+        <button id="replay-mas10" type="button" title="Avanzar diez velas (Shift + →)">+10</button>
+        <label class="sr" for="replay-vel">Velocidad</label>
+        <select id="replay-vel"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option></select>
+        <small id="replay-resto"></small>
+        <button id="replay-salir" type="button" class="replay-salir">Salir</button>
+      </div>
+    </div>
+    <div class="paneles" id="paneles"></div>
+    <div class="leyenda" id="leyenda"></div>
+  </section>
+
+  <!-- Asistente y laboratorio -->
+  <section class="panel lateral" aria-label="Asistente y estrategias">
+    <div class="pestanas pestanas-3" role="tablist" id="pestanas-lat">
+      <button role="tab" data-lat="asistente" aria-selected="true">Asistente</button>
+      <button role="tab" data-lat="lab">Estrategias</button>
+      <button role="tab" data-lat="scripts">Scripts</button>
+    </div>
+
+    <div class="vista" id="vista-asistente">
+      <div class="ia-barra">
+        <div class="ia-nivel" role="group" aria-label="Cómo te explico">
+          <button type="button" data-nivel="principiante" aria-pressed="true">Principiante</button>
+          <button type="button" data-nivel="profesional" aria-pressed="false">Profesional</button>
+        </div>
+        <span class="ia-estado" id="ia-estado" title="Estado de la IA de Obol"></span>
+        <button type="button" class="ia-nueva" id="ia-nueva" title="Empezar una conversación nueva">Nueva charla</button>
+      </div>
+      <div class="asis-chat" id="chat" aria-live="polite"></div>
+      <div class="asis-sugerencias" id="sugerencias"></div>
+      <form class="asis-entrada" id="form-asis">
+        <button type="button" class="mic" id="mic" aria-label="Hablar">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+        </button>
+        <input id="pedido" type="text" placeholder="Preguntale a Obol o pedile algo" autocomplete="off" maxlength="2000">
+        <button type="submit" class="enviar">Pedir</button>
+      </form>
+    </div>
+
+    <div class="vista" id="vista-lab" hidden>
+      <div class="lab">
+        <label class="campo">
+          <span>Estrategia armada</span>
+          <select id="lab-preset"></select>
+        </label>
+        <p class="lab-que" id="lab-que"></p>
+        <div class="lab-bloque">
+          <h3>Comprar cuando <small>(se tienen que cumplir todas)</small></h3>
+          <div id="lab-entrada"></div>
+          <button class="lab-agregar" data-lado="entrada" type="button">+ Agregar condición</button>
+        </div>
+        <div class="lab-bloque">
+          <h3>Vender cuando <small>(alcanza con una)</small></h3>
+          <div id="lab-salida"></div>
+          <button class="lab-agregar" data-lado="salida" type="button">+ Agregar condición</button>
+        </div>
+        <div class="lab-riesgo">
+          <label class="campo"><span>Stop loss %</span><input id="lab-stop" type="number" min="0" step="0.5" placeholder="sin stop"></label>
+          <label class="campo"><span>Take profit %</span><input id="lab-tp" type="number" min="0" step="0.5" placeholder="sin objetivo"></label>
+          <label class="campo"><span>Comisión %</span><input id="lab-com" type="number" min="0" step="0.05"></label>
+        </div>
+        <button class="lab-probar" id="lab-probar" type="button">Probar en el período visible</button>
+        <div class="lab-res" id="lab-res"></div>
+      </div>
+    </div>
+
+    <div class="vista" id="vista-scripts" hidden>
+      <div class="lab gs">
+        <div class="gs-arriba">
+          <label class="campo"><span>Mis scripts</span><select id="gs-lista"></select></label>
+          <label class="campo"><span>Empezar de un ejemplo</span><select id="gs-ejemplo"></select></label>
+        </div>
+        <div class="gs-editor">
+          <pre class="gs-lineas" id="gs-lineas" aria-hidden="true"></pre>
+          <textarea id="gs-codigo" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Código del script"></textarea>
+        </div>
+        <div class="gs-botones">
+          <button class="lab-probar" id="gs-aplicar" type="button" title="Ctrl + Enter">Aplicar al gráfico</button>
+          <button class="boton-herr" id="gs-quitar" type="button" title="Sacarlo del gráfico sin borrarlo">Quitar</button>
+          <button class="boton-herr" id="gs-borrar" type="button">Borrar</button>
+          <button class="boton-herr" id="gs-exportar" type="button">Exportar</button>
+          <button class="boton-herr" id="gs-importar" type="button">Importar</button>
+          <input type="file" id="gs-archivo" accept=".txt,.obol,text/plain" hidden>
+        </div>
+        <div class="gs-consola" id="gs-consola" role="status"></div>
+        <div class="lab-res" id="gs-res"></div>
+        <details class="gs-ayuda">
+          <summary>Referencia rápida de Obol Script</summary>
+          <div id="gs-ref"></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mercado hoy -->
+  <section class="panel mercado" aria-label="Mercado hoy">
+    <div class="tarjeta">
+      <h3>Dólares <small>y brecha con el oficial</small></h3>
+      <div class="dolares" id="dolares"></div>
+    </div>
+    <div class="tarjeta">
+      <h3>Macro</h3>
+      <div class="macro" id="macro"></div>
+    </div>
+    <div class="tarjeta">
+      <h3>Acciones <small>las que más se movieron</small></h3>
+      <div class="movers" id="movers"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Espacio Monitor: paneles conectados (lo arma monitor.js) -->
+<main class="monitor" id="monitor" hidden></main>
+
+<!-- Espacios de trabajo y buscador -->
+<nav class="espacios" id="espacios" aria-label="Espacios de trabajo">
+  <div role="tablist">
+    <button role="tab" data-espacio="terminal" aria-selected="true">Terminal</button>
+    <button role="tab" data-espacio="monitor" aria-selected="false">Monitor</button>
+  </div>
+  <button class="espacios-buscar" id="abrir-paleta" type="button">Buscar instrumento o herramienta <kbd>Ctrl</kbd><kbd>K</kbd></button>
+</nav>
+
+<!-- Buscador de comandos -->
+<div class="paleta" id="paleta" hidden>
+  <div class="paleta-caja" role="dialog" aria-modal="true" aria-label="Buscar">
+    <input id="paleta-q" placeholder="Ticker, empresa o herramienta: GGAL, Galicia, bonos, AL30/AL30D…" autocomplete="off" aria-label="Buscar" aria-controls="paleta-lista">
+    <ul id="paleta-lista" role="listbox"></ul>
+    <p class="paleta-ayuda"><kbd>↑</kbd><kbd>↓</kbd> elegir · <kbd>Enter</kbd> abrir · <kbd>Esc</kbd> cerrar · también con la tecla <kbd>`</kbd></p>
+  </div>
+</div>
+
+<!-- Menu de indicadores -->
+<div class="modal" id="modal-ind" hidden>
+  <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-ind-titulo">
+    <div class="modal-cab">
+      <h2 id="modal-ind-titulo">Indicadores</h2>
+      <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <input id="ind-buscar" class="modal-buscar" type="search" placeholder="Buscar (RSI, Ichimoku, volumen…)" autocomplete="off">
+    <div class="ind-activos" id="ind-activos"></div>
+    <div class="ind-lista" id="ind-lista"></div>
+  </div>
+</div>
+
+<!-- Comparar y ratios -->
+<div class="modal" id="modal-comp" hidden>
+  <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-comp-titulo">
+    <div class="modal-cab">
+      <h2 id="modal-comp-titulo">Comparar y ratios</h2>
+      <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <input id="comp-buscar" class="modal-buscar" type="search" placeholder="Instrumento para comparar (GGAL, AL30D, SPY, BTC, MERVAL…)" autocomplete="off">
+    <div id="comp-resultado"></div>
+    <div class="ind-activos" id="comp-activas"></div>
+    <div class="ind-lista">
+      <h3>Ratios clásicos</h3>
+      <div id="comp-presets"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Parametros de un indicador -->
+<div class="modal" id="modal-param" hidden>
+  <form class="modal-caja chica" id="form-param" role="dialog" aria-modal="true" aria-labelledby="param-titulo">
+    <div class="modal-cab">
+      <h2 id="param-titulo">Parámetros</h2>
+      <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <div class="param-campos" id="param-campos"></div>
+    <div class="param-botones">
+      <button type="button" class="quitar" id="param-quitar">Quitar</button>
+      <button type="submit" class="enviar">Aplicar</button>
+    </div>
+  </form>
+</div>
+
+<!-- Espacio "Mercado": herramientas sobre muchos instrumentos -->
+<div class="esp" id="esp" hidden>
+  <div class="esp-caja" role="dialog" aria-modal="true" aria-labelledby="esp-titulo">
+    <div class="esp-cab">
+      <h2 id="esp-titulo">Mercado</h2>
+      <nav class="esp-tabs" id="esp-tabs" role="tablist" aria-label="Herramientas"></nav>
+      <button class="cerrar" id="esp-cerrar" aria-label="Cerrar">×</button>
+    </div>
+    <div class="esp-cuerpo" id="esp-cuerpo"></div>
+  </div>
+</div>
+
+<footer class="pie">
+  Datos: DolarApi, ArgentinaDatos, data912 (mercado argentino y EEUU, con demora), BYMA (S&P Merval e históricos de letras y ONs), Binance (cripto en vivo) y Hyperliquid (índices, materias primas y monedas del mundo, contratos perpetuos). Gráficos: TradingView Lightweight Charts.
+  Herramienta educativa: nada de lo que se muestra es una recomendación de inversión.
+</footer>
+
+<script src="vendor/lightweight-charts-4.2.0.js"></script>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.2" integrity="sha384-B2duOBIryCXbX4eDE4BdJwtNkQMRQde3o6IsjfPW28E6aH1CYE96hHeZRG3zY56O" crossorigin="anonymous"></script>
+<script src="../assets/js/cuenta.js"></script>
+<script src="../assets/js/skins.js"></script>
+<script src="datos.js"></script>
+<script src="analisis.js"></script>
+<script src="indicadores.js"></script>
+<script src="guion.js"></script>
+<script src="patrones.js"></script>
+<script src="estrategias.js"></script>
+<script src="app.js"></script>
+<script src="renta-fija.js"></script>
+<script src="pesos.js"></script>
+<script src="ahorro.js"></script>
+<script src="agenda_fija.js"></script>
+<script src="agenda.js"></script>
+<script src="liquidez.js"></script>
+<script src="sp500.js"></script>
+<script src="clasificacion.js"></script>
+<script src="mercado.js"></script>
+<script src="laboratorio.js"></script>
+<script src="guion_ui.js"></script>
+<script src="asistente.js"></script>
+<script src="ia.js"></script>
+<script src="monitor.js"></script>
+<script src="cuenta-terminal.js"></script>
+</body>
+</html>

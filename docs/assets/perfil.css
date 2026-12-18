@@ -1,0 +1,160 @@
+/* Página de perfil (perfil.html). Paleta del sitio: azul noche #0f1730/#16213e,
+   oro #ffe08a→#ffb24a, verde #6ddbaa, fondo #eef1f7, texto #1b2436. */
+.pf { --pf-noche: #0f1730; --pf-tinta: #1b2436; --pf-gris: #66728a; --pf-borde: #dfe5f0; }
+
+/* Estados: cargando / anonimo / sesion */
+.pf .pf-si-sesion, .pf .pf-si-anonimo, .pf .pf-si-cargando { display: none; }
+.pf[data-estado="sesion"] .pf-si-sesion { display: revert; }
+.pf[data-estado="sesion"] .pf-datos.pf-si-sesion { display: grid; }
+.pf[data-estado="sesion"] .pf-cuerpo.pf-si-sesion { display: grid; }
+.pf[data-estado="anonimo"] .pf-si-anonimo { display: flex; }
+.pf[data-estado="cargando"] .pf-si-cargando { display: flex; }
+.pf[data-estado="sesion"] .pf-quien.pf-si-sesion { display: flex; }
+
+.pf-hero {
+  position: relative; overflow: hidden;
+  background: linear-gradient(175deg, #16213e 0%, #0d1730 72%);
+  padding: 56px 40px 110px;
+}
+.pf[data-estado="anonimo"] .pf-hero { padding-bottom: 72px; }
+.pf-hero-luz {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(circle at 78% 30%, rgba(94,196,160,.2), transparent 52%),
+                    radial-gradient(circle at 16% 10%, rgba(74,124,224,.22), transparent 55%);
+}
+.pf-hero-in {
+  position: relative; max-width: 1060px; margin: 0 auto;
+  display: flex; align-items: center; gap: 44px;
+}
+.pf-avatar {
+  flex: none; margin: 0; width: 220px; height: 220px; border-radius: 36px; overflow: hidden;
+  background: #fff; border: 4px solid rgba(255,255,255,.16);
+  box-shadow: 0 28px 60px -24px rgba(0,0,0,.65);
+  transform: rotate(-2deg);
+}
+.pf-avatar img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .2s ease; }
+.pf-avatar.es-cambiando img { opacity: .55; }
+.pf-quien { flex-direction: column; gap: 8px; min-width: 0; }
+.pf-saludo { margin: 0; font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 16px; color: #ffe08a; letter-spacing: .02em; }
+.pf-nombre {
+  margin: 0; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: clamp(30px, 4.4vw, 48px);
+  line-height: 1.05; color: #fff; text-wrap: balance; overflow-wrap: anywhere;
+}
+.pf-mail { margin: 0; font-weight: 700; font-size: 14px; color: rgba(255,255,255,.55); overflow-wrap: anywhere; }
+.pf-texto { margin: 4px 0 0; max-width: 520px; font-weight: 600; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,.75); }
+.pf-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+
+.pf-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 0; border-radius: 999px; padding: 11px 22px; cursor: pointer; text-decoration: none;
+  font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 15px;
+  transition: transform .16s ease, filter .16s ease, background .16s ease;
+}
+.pf-btn:hover { transform: translateY(-2px); }
+.pf-btn:focus-visible { outline: 2px solid #ffe08a; outline-offset: 3px; }
+.pf-btn-oro { color: #0d1730; background: linear-gradient(90deg, #ffe08a, #ffb24a); }
+.pf-btn-oro:hover { color: #0d1730; filter: brightness(1.05); }
+.pf-btn-borde { color: #fff; background: transparent; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.35); }
+.pf-btn-borde:hover { color: #fff; background: rgba(255,255,255,.08); }
+.pf-btn-oscuro { color: #ffe08a; background: var(--pf-noche); }
+.pf-btn-oscuro:hover { color: #ffe08a; }
+.pf-btn-oscuro:focus-visible { outline-color: #4a7ce0; }
+.pf-btn:disabled { opacity: .45; cursor: default; transform: none; }
+
+/* Chip de la liga: cada división con su metal */
+.pf-liga {
+  display: inline-flex; align-items: center; gap: 7px; padding: 8px 15px; border-radius: 999px;
+  font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 14px; color: #0d1730;
+  background: #d9a06a;
+}
+.pf-liga::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: rgba(13,23,48,.55); }
+.pf-liga[data-div="1"] { background: #c4ccd8; }
+.pf-liga[data-div="2"] { background: #f2c94c; }
+.pf-liga[data-div="3"] { background: #8fdcf5; }
+
+/* Números */
+.pf-datos {
+  position: relative; max-width: 1060px; margin: -66px auto 0; padding: 0 40px;
+  grid-template-columns: repeat(4, 1fr); gap: 14px;
+}
+.pf-dato {
+  display: flex; flex-direction: column; gap: 4px; padding: 20px 22px;
+  background: #fff; border-radius: 20px; box-shadow: 0 18px 40px -26px rgba(20,30,60,.5);
+}
+.pf-dato-n {
+  font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 34px; line-height: 1;
+  color: var(--pf-noche); font-variant-numeric: tabular-nums;
+}
+.pf-dato-l { font-weight: 800; font-size: 13px; color: var(--pf-gris); }
+.pf-nota { grid-column: 1 / -1; margin: 2px 4px 0; font-weight: 700; font-size: 13px; color: #8892a6; }
+
+/* Tarjetas */
+.pf-cuerpo {
+  max-width: 1060px; margin: 26px auto 60px; padding: 0 40px;
+  grid-template-columns: 1.55fr 1fr; gap: 18px; align-items: start;
+}
+.pf-tarjeta {
+  display: flex; flex-direction: column; gap: 18px; padding: 26px 28px;
+  background: #fff; border-radius: 22px; border: 1px solid var(--pf-borde);
+}
+.pf-tarjeta-cab h2 { margin: 0; font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 23px; color: var(--pf-noche); }
+.pf-tarjeta-cab p { margin: 4px 0 0; font-weight: 600; font-size: 14.5px; line-height: 1.55; color: var(--pf-gris); }
+
+.pf-grupo h3 {
+  margin: 0 0 8px; font-weight: 800; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #8892a6;
+}
+.pf-opciones { display: flex; flex-wrap: wrap; gap: 8px; }
+.pf-op {
+  display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; cursor: pointer;
+  border: 1.5px solid var(--pf-borde); border-radius: 999px; background: #fbfcfe;
+  font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 14px; color: var(--pf-tinta);
+  transition: border-color .15s ease, background .15s ease, transform .15s ease;
+}
+.pf-op:hover { border-color: #b9c6de; }
+.pf-op:focus-visible { outline: 2px solid #4a7ce0; outline-offset: 2px; }
+.pf-op[aria-pressed="true"] { border-color: var(--pf-noche); background: var(--pf-noche); color: #fff; }
+.pf-op .pf-muestra { width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid rgba(13,23,48,.2); }
+.pf-op .pf-emoji { font-size: 16px; line-height: 1; }
+
+.pf-guardar { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; padding-top: 4px; }
+.pf-estado { margin: 0; font-weight: 700; font-size: 13.5px; color: var(--pf-gris); }
+.pf-estado.es-bien { color: #1f8a5b; }
+.pf-estado.es-mal { color: #c2412d; }
+
+.pf-ia { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px; border-radius: 16px; background: #f3f6fb; }
+.pf-ia-fila { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-weight: 800; font-size: 14px; color: var(--pf-tinta); }
+.pf-ia-fila strong { font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 17px; font-variant-numeric: tabular-nums; }
+.pf-barra { height: 8px; border-radius: 99px; background: #dfe5f0; overflow: hidden; }
+.pf-barra span { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, #6ddbaa, #4a7ce0); transition: width .4s ease; }
+.pf-ia-nota { margin: 0; font-weight: 700; font-size: 12.5px; color: #8892a6; }
+.pf-terminal .pf-btn { align-self: flex-start; }
+
+.pf-error {
+  max-width: 980px; margin: 0 auto 40px; padding: 14px 18px; border-radius: 14px;
+  background: #fdecea; color: #8c2a1c; font-weight: 700; font-size: 14px;
+}
+
+.pf-sk {
+  display: block; border-radius: 10px;
+  background: linear-gradient(90deg, rgba(255,255,255,.08) 8%, rgba(255,255,255,.16) 20%, rgba(255,255,255,.08) 32%);
+  background-size: 620px 100%; animation: obolShimmer 1.3s linear infinite;
+}
+
+@media (max-width: 860px) {
+  .pf-cuerpo { grid-template-columns: 1fr; }
+  .pf-datos { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .pf-hero { padding: 36px 20px 96px; }
+  .pf-hero-in { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .pf-avatar { width: 150px; height: 150px; border-radius: 28px; }
+  .pf-datos, .pf-cuerpo { padding: 0 20px; }
+  .pf-tarjeta { padding: 22px 20px; }
+  .pf-dato { padding: 16px 18px; }
+  .pf-dato-n { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf-btn, .pf-op, .pf-avatar img, .pf-barra span { transition: none; }
+  .pf-btn:hover { transform: none; }
+  .pf-sk { animation: none; }
+}

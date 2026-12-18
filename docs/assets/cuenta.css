@@ -1,0 +1,68 @@
+/* Ventana de ingreso de la cuenta de Obol (assets/js/cuenta.js). */
+.oc-fondo {
+  position: fixed; inset: 0; z-index: 1000;
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+  background: rgba(8, 13, 30, .62); backdrop-filter: blur(3px);
+  animation: ocAparece .18s ease-out;
+}
+@keyframes ocAparece { from { opacity: 0; } to { opacity: 1; } }
+.oc-caja {
+  position: relative; width: 100%; max-width: 400px;
+  background: #fff; color: #1b2436; border-radius: 22px;
+  padding: 30px 28px 24px; box-shadow: 0 30px 70px -20px rgba(6, 10, 26, .6);
+  font-family: 'Nunito', system-ui, sans-serif;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.oc-cerrar {
+  position: absolute; top: 12px; right: 14px; width: 34px; height: 34px;
+  border: 0; border-radius: 50%; background: transparent; color: #66728a;
+  font-size: 24px; line-height: 1; cursor: pointer;
+}
+.oc-cerrar:hover { background: #eef1f7; color: #1b2436; }
+.oc-titulo { margin: 0; font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 25px; color: #0f1730; text-wrap: balance; }
+.oc-bajada { margin: -8px 0 0; font-size: 14px; font-weight: 600; color: #66728a; }
+.oc-pestanas { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: #eef1f7; border-radius: 12px; }
+.oc-pestanas button {
+  border: 0; border-radius: 9px; padding: 9px 8px; cursor: pointer; background: transparent;
+  font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 14px; color: #66728a;
+}
+.oc-pestanas button.es-activo { background: #fff; color: #0f1730; box-shadow: 0 2px 8px -3px rgba(20, 30, 60, .3); }
+.oc-caja[data-modo="link"] .oc-pestanas { display: none; }
+.oc-form { display: flex; flex-direction: column; gap: 11px; }
+.oc-campo { display: flex; flex-direction: column; gap: 5px; }
+.oc-campo span { font-size: 12.5px; font-weight: 800; letter-spacing: .02em; color: #47526a; }
+.oc-campo input {
+  font: inherit; font-weight: 700; font-size: 15px; color: #1b2436;
+  padding: 11px 13px; border: 1.5px solid #d5dcea; border-radius: 11px; background: #fbfcfe;
+}
+.oc-campo input:focus { outline: none; border-color: #4a7ce0; box-shadow: 0 0 0 3px rgba(74, 124, 224, .18); }
+.oc-solo-crear { display: none; }
+.oc-caja[data-modo="crear"] .oc-solo-crear { display: flex; }
+.oc-caja[data-modo="link"] .oc-sin-link { display: none; }
+.oc-msj { margin: 0; min-height: 1.2em; font-size: 13.5px; font-weight: 700; color: #66728a; }
+.oc-msj.es-mal { color: #c2412d; }
+.oc-msj.es-bien { color: #1f8a5b; }
+.oc-principal {
+  border: 0; border-radius: 999px; padding: 12px 18px; cursor: pointer;
+  font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 16px; color: #0d1730;
+  background: linear-gradient(90deg, #ffe08a, #ffb24a);
+  transition: transform .16s ease, filter .16s ease;
+}
+.oc-principal:hover { transform: translateY(-1px); filter: brightness(1.04); }
+.oc-principal:disabled { opacity: .6; cursor: progress; transform: none; }
+.oc-separador { display: flex; align-items: center; gap: 10px; color: #8a94a8; font-size: 12.5px; font-weight: 700; }
+.oc-separador::before, .oc-separador::after { content: ''; flex: 1; height: 1px; background: #e1e6f0; }
+.oc-google {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  border: 1.5px solid #d5dcea; border-radius: 999px; padding: 10px 16px; cursor: pointer; background: #fff;
+  font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 14.5px; color: #1b2436;
+}
+.oc-google:hover { background: #f4f6fb; }
+.oc-google svg { width: 19px; height: 19px; }
+.oc-enlace {
+  border: 0; background: none; cursor: pointer; padding: 2px;
+  font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 13px; color: #4a6fc0; text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.oc-caja button:focus-visible, .oc-caja input:focus-visible { outline: 2px solid #4a7ce0; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .oc-fondo { animation: none; } .oc-principal { transition: none; } }

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.2; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://ignacio-tejero-07--obol-asistente-api.us-east.modal.run https://obolfinance.app.n8n.cloud https://fhdkferjbwecrkolluab.supabase.co https://dolarapi.com https://api.argentinadatos.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+<script src="assets/js/marco.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi perfil | Obol Finance</title>
+<meta name="description" content="Tu cuenta de Obol en la web: tu chanchito, tu XP, tu racha y tu liga, los mismos que en la app.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="./assets/icon.png">
+<link rel="canonical" href="https://obolfinance.com.ar/perfil.html">
+<meta name="theme-color" content="#12212E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #eef1f7; font-family:'Nunito',system-ui,sans-serif; color:#1b2436; }
+  a { color: #ffb24a; text-decoration: none; }
+  a:hover { color: #ffd68f; }
+  .obol-card { transition: transform .22s cubic-bezier(.22,.61,.36,1), box-shadow .22s ease, border-color .22s ease; }
+  .obol-card:hover { transform: translateY(-6px); box-shadow: 0 26px 46px -22px rgba(20,30,60,.45); }
+  .obol-btn { transition: transform .18s ease, filter .18s ease; }
+  .obol-btn:hover { transform: translateY(-2px); filter: brightness(1.05); }
+  .obol-seg { transition: background .18s ease, color .18s ease; }
+  .obol-seg:hover { background: #f1f4fa; }
+  .obol-chip { transition: background .16s ease, color .16s ease, border-color .16s ease; }
+  .obol-chip:hover { border-color: #b9c6de; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .obol-chev { transform: rotate(45deg); }
+  .obol-chev { transition: transform .25s cubic-bezier(.22,.61,.36,1); display: inline-block; }
+  @keyframes obolRise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+  .obol-rise { opacity: 0; animation: obolRise .7s cubic-bezier(.22,.61,.36,1) forwards; }
+  .obol-reveal { animation: obolRise linear both; animation-timeline: view(); animation-range: entry 2% cover 18%; }
+  @keyframes obolFloat { 0%, 100% { transform: translate3d(0,-9px,0); } 50% { transform: translate3d(0,9px,0); } }
+  @keyframes obolPulse { 0%, 100% { opacity: .35; } 50% { opacity: .9; } }
+  @keyframes obolSpin { to { transform: rotate(360deg); } }
+  @keyframes obolShimmer { 0% { background-position: -420px 0; } 100% { background-position: 420px 0; } }
+  .obol-sk { background: linear-gradient(90deg,#eaeef6 8%,#f4f7fc 20%,#eaeef6 32%); background-size: 620px 100%; animation: obolShimmer 1.3s linear infinite; border-radius: 10px; }
+  .obol-live { animation: obolPulse 1.8s ease-in-out infinite; }
+  .obol-analista { animation: obolFloat 7.5s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .obol-rise, .obol-reveal, .obol-analista, .obol-live, .obol-sk { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+  @media (max-width: 680px) {
+    .obol-calc-grid { grid-template-columns: 1fr !important; }
+  }
+  .nav-cta-short { display: none; }
+  @media (max-width: 480px) {
+    .nav-cta-full { display: none; }
+    .nav-cta-short { display: inline; }
+  }
+  @media (max-width: 640px) {
+    .obol-faq-grid { grid-template-columns: 1fr !important; }
+    .obol-wl-section { padding: 32px 20px 0 !important; }
+    .obol-wl-card { padding: 28px 24px !important; }
+    .obol-wl-form { min-width: 0 !important; width: 100%; }
+    .obol-wl-row { flex-direction: column; }
+    .obol-wl-row input, .obol-wl-row button { width: 100%; }
+    .site-header { padding-left: 20px !important; padding-right: 20px !important; }
+    .site-header-actions { gap: 10px !important; }
+  }
+
+  /* ---------- Pill nav (efecto tipo React Bits PillNav, sin dependencias) ---------- */
+  .pill-nav { display: inline-flex; align-items: center; gap: 4px; }
+  .pill-nav .pill {
+    position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center;
+    height: 38px; padding: 0 20px; border-radius: 999px; color: rgba(255,255,255,.85);
+    font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 14px; text-decoration: none;
+  }
+  @media (max-width: 640px) {
+    /* En vez de esconder las pestañas, dejamos la nav con scroll horizontal
+       para que las cuatro sigan alcanzables sin bajar hasta el footer. */
+    .pill-nav {
+      display: flex !important;
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      mask-image: linear-gradient(to right, transparent, black 14px, black calc(100% - 14px), transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, black 14px, black calc(100% - 14px), transparent);
+    }
+    .pill-nav::-webkit-scrollbar { display: none; }
+    .pill-nav .pill { flex: none; padding: 0 14px; font-size: 13px; white-space: nowrap; }
+  }
+  .pill-nav .pill-circle {
+    position: absolute; left: 50%; bottom: 0; width: 100%; aspect-ratio: 1; border-radius: 50%;
+    background: linear-gradient(90deg,#ffe08a,#ffb24a);
+    transform: translate(-50%,38%) scale(0);
+    transition: transform .45s cubic-bezier(.22,.61,.36,1);
+    pointer-events: none; z-index: 0;
+  }
+  .pill-nav .pill:hover .pill-circle, .pill-nav .pill.is-active .pill-circle { transform: translate(-50%,38%) scale(1.35); }
+  .pill-nav .pill-stack { position: relative; display: inline-block; overflow: hidden; height: 1.2em; z-index: 1; }
+  .pill-nav .pill-label, .pill-nav .pill-label-hover { display: block; transition: transform .35s cubic-bezier(.22,.61,.36,1); }
+  .pill-nav .pill-label-hover { position: absolute; left: 0; top: 100%; color: #16213e; }
+  .pill-nav .pill:hover .pill-label, .pill-nav .pill.is-active .pill-label { transform: translateY(-100%); }
+  .pill-nav .pill:hover .pill-label-hover, .pill-nav .pill.is-active .pill-label-hover { transform: translateY(-100%); }
+  @media (prefers-reduced-motion: reduce) {
+    .pill-nav .pill-circle, .pill-nav .pill-label, .pill-nav .pill-label-hover { transition: none !important; }
+  }
+</style>
+<link rel="stylesheet" href="./assets/cuenta.css">
+<link rel="stylesheet" href="./assets/perfil.css">
+</head>
+<body>
+
+<div class="site-header" style="position:sticky;top:0;z-index:20;background:#0f1730;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 18px rgba(6,10,26,.35);">
+  <a href="./index.html" aria-label="Obol Finance" style="display:flex;align-items:center;color:#fff;flex:none;">
+    <img src="./assets/home/obol_wordmark_small.png" alt="Obol Finance" style="height:27px;width:auto;">
+  </a>
+  <div class="site-header-actions" style="display:flex;align-items:center;gap:14px;min-width:0;">
+    <nav class="pill-nav" aria-label="Principal">
+      <a href="./index.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Inicio</span><span class="pill-label-hover" aria-hidden="true">Inicio</span></span></a>
+      <a href="./aprende.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Qué enseña la app</span><span class="pill-label-hover" aria-hidden="true">Qué enseña la app</span></span></a>
+      <a href="./dolar.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Dólar hoy</span><span class="pill-label-hover" aria-hidden="true">Dólar hoy</span></span></a>
+      <a href="./noticias.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Noticias</span><span class="pill-label-hover" aria-hidden="true">Noticias</span></span></a>
+      <a href="./blog/index.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Blog</span><span class="pill-label-hover" aria-hidden="true">Blog</span></span></a>
+      <a href="./terminal/" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Terminal</span><span class="pill-label-hover" aria-hidden="true">Terminal</span></span></a>
+      <a href="./perfil.html" class="pill nav-text-link is-active"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Mi cuenta</span><span class="pill-label-hover" aria-hidden="true">Mi cuenta</span></span></a>
+    </nav>
+    <a href="https://play.google.com/store/apps/details?id=com.obol.app" target="_blank" rel="noopener" class="obol-btn" style="display:inline-flex;align-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:14px;color:#0d1730;background:linear-gradient(90deg,#ffe08a,#ffb24a);padding:9px 20px;border-radius:999px;"><span class="nav-cta-full">Descargá la app</span><span class="nav-cta-short">Descargar</span></a>
+  </div>
+</div>
+
+<main id="pf" class="pf" data-estado="cargando">
+  <section class="pf-hero">
+    <div class="pf-hero-luz" aria-hidden="true"></div>
+    <div class="pf-hero-in">
+      <figure class="pf-avatar" id="pf-avatar">
+        <img id="pf-skin" src="./assets/skins/none_x_x_none.jpg" alt="Tu chanchito de Obol" width="480" height="480">
+      </figure>
+
+      <div class="pf-quien pf-si-sesion">
+        <p class="pf-saludo">Hola,</p>
+        <h1 class="pf-nombre" id="pf-nombre">…</h1>
+        <p class="pf-mail" id="pf-mail"></p>
+        <div class="pf-acciones">
+          <span class="pf-liga" id="pf-liga" data-div="0">Liga Bronce</span>
+          <a class="pf-btn pf-btn-oro" href="./terminal/">Abrir la terminal</a>
+          <button type="button" class="pf-btn pf-btn-borde" id="pf-salir">Salir</button>
+        </div>
+      </div>
+
+      <div class="pf-quien pf-si-anonimo">
+        <p class="pf-saludo">Tu cuenta de Obol</p>
+        <h1 class="pf-nombre">Tu chanchito también vive en la web</h1>
+        <p class="pf-texto">Entrá con la misma cuenta que usás en la app para ver tu XP, tu racha y tu liga, cambiarle la skin a tu chanchito y usar la IA de la terminal.</p>
+        <div class="pf-acciones">
+          <button type="button" class="pf-btn pf-btn-oro" id="pf-ingresar">Ingresar</button>
+          <button type="button" class="pf-btn pf-btn-borde" id="pf-crear">Crear cuenta</button>
+        </div>
+      </div>
+
+      <div class="pf-quien pf-si-cargando" aria-hidden="true">
+        <span class="pf-sk" style="width:90px;height:16px"></span>
+        <span class="pf-sk" style="width:260px;height:40px"></span>
+        <span class="pf-sk" style="width:180px;height:14px"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="pf-datos pf-si-sesion" aria-label="Tu progreso">
+    <div class="pf-dato"><span class="pf-dato-n" id="pf-xp">0</span><span class="pf-dato-l">XP en total</span></div>
+    <div class="pf-dato"><span class="pf-dato-n" id="pf-nivel">1</span><span class="pf-dato-l">Nivel</span></div>
+    <div class="pf-dato"><span class="pf-dato-n" id="pf-racha">0</span><span class="pf-dato-l" id="pf-racha-l">días de racha</span></div>
+    <div class="pf-dato"><span class="pf-dato-n" id="pf-semana">0</span><span class="pf-dato-l">XP esta semana</span></div>
+    <p class="pf-nota">El XP, la racha y la liga se ganan jugando en la app.</p>
+  </section>
+
+  <div class="pf-cuerpo pf-si-sesion">
+    <section class="pf-tarjeta pf-skin-editor" aria-labelledby="pf-t-skin">
+      <div class="pf-tarjeta-cab">
+        <h2 id="pf-t-skin">Tu chanchito</h2>
+        <p>Lo que elijas acá aparece también en la app y en la liga.</p>
+      </div>
+      <div class="pf-grupo"><h3>Sombrero</h3><div class="pf-opciones" data-campo="hat"></div></div>
+      <div class="pf-grupo"><h3>Anteojos</h3><div class="pf-opciones" data-campo="glasses"></div></div>
+      <div class="pf-grupo"><h3>Extra</h3><div class="pf-opciones" data-campo="extra"></div></div>
+      <div class="pf-grupo"><h3>Fondo</h3><div class="pf-opciones" data-campo="bg_color"></div></div>
+      <div class="pf-guardar">
+        <button type="button" class="pf-btn pf-btn-oscuro" id="pf-guardar" disabled>Guardar cambios</button>
+        <p class="pf-estado" id="pf-estado" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="pf-tarjeta pf-terminal" aria-labelledby="pf-t-term">
+      <div class="pf-tarjeta-cab">
+        <h2 id="pf-t-term">Tu terminal</h2>
+        <p>Gráficos, bonos, dólar y la IA de Obol, que te explica el mercado o prueba estrategias por vos.</p>
+      </div>
+      <div class="pf-ia">
+        <div class="pf-ia-fila"><span>Preguntas a la IA hoy</span><strong id="pf-ia-uso">— de 20</strong></div>
+        <div class="pf-barra" aria-hidden="true"><span id="pf-ia-barra"></span></div>
+        <p class="pf-ia-nota">Se renuevan todos los días a la medianoche.</p>
+      </div>
+      <a class="pf-btn pf-btn-oscuro" href="./terminal/">Abrir la terminal</a>
+    </section>
+  </div>
+
+  <p class="pf-error" id="pf-error" role="alert" hidden></p>
+</main>
+
+
+<div style="background:#0f1730;padding:36px 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <img src="./assets/icon.png" alt="Obol" style="width:26px;height:26px;border-radius:7px;" loading="lazy">
+    <span style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:14px;color:rgba(255,255,255,.7);">Obol Finance</span>
+  </div>
+  <div style="display:flex;gap:26px;flex-wrap:wrap;">
+    <a href="./index.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Inicio</a>
+    <a href="./aprende.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Qué enseña la app</a>
+    <a href="./blog/index.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Blog</a>
+    <a href="./privacy.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Privacidad</a>
+    <a href="./terms.html" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Términos</a>
+  </div>
+  <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+    <span style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:13px;color:rgba(255,255,255,.38);">Seguínos</span>
+    <a href="https://www.instagram.com/obolfinance/" target="_blank" rel="noopener" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">Instagram</a>
+    <a href="https://www.tiktok.com/@obolfinance" target="_blank" rel="noopener" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">TikTok</a>
+    <a href="https://www.youtube.com/@ObolFinance" target="_blank" rel="noopener" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">YouTube</a>
+    <a href="https://x.com/obolfinance" target="_blank" rel="noopener" style="color:rgba(255,255,255,.6);font-weight:700;font-size:13px;">X</a>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.2" integrity="sha384-B2duOBIryCXbX4eDE4BdJwtNkQMRQde3o6IsjfPW28E6aH1CYE96hHeZRG3zY56O" crossorigin="anonymous"></script>
+<script src="assets/js/cuenta.js"></script>
+<script src="assets/js/skins.js"></script>
+<script src="assets/js/perfil.js"></script>
+</body>
+</html>

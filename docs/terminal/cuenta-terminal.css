@@ -1,0 +1,20 @@
+/* Cuenta en el encabezado de la terminal web (tema oscuro de terminal.css). */
+.cuenta-term { display: flex; align-items: center; flex-shrink: 0; }
+.ct-ingresar {
+  border: 0; border-radius: 999px; padding: 7px 16px; cursor: pointer;
+  font-family: var(--ui); font-weight: 800; font-size: 13px; color: #0d1730;
+  background: linear-gradient(90deg, #ffe08a, #ffb24a);
+}
+.ct-ingresar:hover { filter: brightness(1.06); }
+.ct-perfil {
+  display: inline-flex; align-items: center; gap: 8px; max-width: 180px;
+  padding: 3px 12px 3px 3px; border-radius: 999px; text-decoration: none;
+  background: var(--panel-2); border: 1px solid var(--linea); color: var(--texto);
+  font-weight: 800; font-size: 13px;
+}
+.ct-perfil:hover { border-color: var(--acento); }
+.ct-perfil img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: #fff; flex-shrink: 0; }
+.ct-perfil span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ct-ingresar:focus-visible, .ct-perfil:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+/* La ventana de ingreso es clara: se le devuelve el esquema claro dentro de la terminal oscura. */
+.oc-caja { color-scheme: light; }
