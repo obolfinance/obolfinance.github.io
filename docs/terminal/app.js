@@ -1340,12 +1340,16 @@ const App = (() => {
         <span class="s">${nombreSym(tipo, f.sym)}</span>
         <span class="p">${fmt(f.precio, decimales(f.precio))}</span>
         <span class="c ${claseVar(f.var)}">${pct(f.var)}</span>
-      </button>`).join('') || `<p class="lista-pie">${todas.length ? 'Sin resultados.' : 'Cargando…'}</p>`;
+      </button>`).join('') || `<p class="lista-pie">${todas.length ? 'Sin resultados.'
+        : estado.sinPaneles && tipo !== 'cripto' && tipo !== 'mundo'
+          ? 'No pude traer los precios del mercado argentino (data912). Suele pasar con un bloqueador de anuncios, un antivirus o la red de una oficina: probá desactivarlo para obolfinance.com.ar o recargá en un rato.'
+          : 'Cargando…'}</p>`;
     const n = (x) => x.toLocaleString('es-AR');
     $('lista-pie').textContent = tipo === 'cripto' ? 'Precios en vivo de Binance. Variación de las últimas 24 h.'
       : tipo === 'indices' ? 'Datos de BYMA, actualizados cada 5 minutos.'
       : tipo === 'mundo' ? 'Contratos perpetuos de Hyperliquid que siguen a cada índice, materia prima o moneda. Operan 24/7: no son la cotización oficial.'
       : q ? `${n(coinciden.length)} de ${n(todas.length)} coinciden${coinciden.length > MAX_FILAS ? `; se ven los ${MAX_FILAS} más operados` : ''}.`
+      : !todas.length ? ''
       : todas.length > MAX_FILAS ? `Los ${MAX_FILAS} más operados de ${n(todas.length)}. Buscá para ver el resto.`
       : `${n(todas.length)} instrumentos, de más a menos operado.`;
   }
@@ -1456,6 +1460,8 @@ const App = (() => {
     const tipos = TIPOS_AR;
     const res = await Promise.allSettled(tipos.map((t) => t === 'indices' ? Datos.panelIndices() : Datos.panel(t)));
     res.forEach((r, i) => { if (r.status === 'fulfilled' && r.value.length) estado.paneles[tipos[i]] = r.value; });
+    // Sin ninguna lista de data912: suele ser un bloqueador, un antivirus o la red.
+    estado.sinPaneles = !tipos.some((t) => t !== 'indices' && t !== 'mundo' && (estado.paneles[t] || []).length);
     pintarLista(); pintarMovers(); pintarCinta();
     if (estado.tipo !== 'cripto') actualizarCabecera();
     document.dispatchEvent(new CustomEvent('paneles'));
@@ -1526,10 +1532,13 @@ const App = (() => {
     if (estado.log) setLog(true);
     document.querySelectorAll('#rangos button').forEach((x) => x.classList.toggle('activo', +x.dataset.rango === estado.rango));
     if (Array.isArray(guardado.comparar)) estado.comparar = guardado.comparar.slice(0, 4).map((c, i) => ({ ...c, color: COLORES_COMP[i] }));
-    await cargarPaneles();
+    // El grafico no espera a las listas: si data912 tarda o esta bloqueado,
+    // el historico igual puede llegar por BYMA.
+    const listas = cargarPaneles();
     const u = guardado.ultimo;
     if (u && u.tipo && u.sym) cargar(u.tipo, u.sym, u.intervalo);
     else cargar('stocks', 'GGAL');
+    await listas;
     setInterval(cargarPaneles, 60000);
     setInterval(cargarMercado, 5 * 60000);
   })();
