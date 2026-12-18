@@ -1,16 +1,33 @@
 {
-  "generated_at": "2026-12-17T22:02:48.407626+00:00",
+  "generated_at": "2026-12-18T12:02:58.492293+00:00",
   "items": [
     {
-      "id": "ecb-rate-hike-dec2026",
-      "type": "mercado",
-      "title": "El BCE subió tasas y no prevé volver al 2% de inflación hasta 2029",
-      "summary": "El Banco Central Europeo subió su tasa de interés siguiendo al Fed, y sus nuevas proyecciones indican que la inflación en Europa promediará 3,1% en 2026 y 2027, sin volver al objetivo del 2% hasta 2029.",
-      "detail": "Cuando un banco central sube tasas, encarece el crédito para frenar la inflación, pero también puede desacelerar la economía. Que el BCE proyecte no alcanzar su meta de inflación hasta 2029 muestra cuánto cuesta domar la suba de precios una vez que se instala. Para quien aprende finanzas, esto ilustra el dilema clásico entre controlar inflación y sostener crecimiento, un tema central en cualquier economía, incluyendo la argentina.",
+      "id": "japan-inflation-rates-dec26",
+      "type": "economia",
+      "title": "Japón sube tasas al nivel más alto en 31 años tras un salto en la inflación",
+      "summary": "Japón registró una inflación del 2,5% (subió desde 2,3%) y su banco central respondió con una nueva suba de tasas, llegando al nivel más alto desde 1995. La inflación 'núcleo duro', que excluye alimentos frescos y energía, se mantuvo en 2,2%.",
+      "detail": "Cuando la inflación sube de forma sostenida, los bancos centrales suben las tasas de interés para enfriarla: el crédito se encarece, la gente gasta menos y los precios se estabilizan. Que Japón, históricamente conocido por deflación y tasas en cero, esté en máximos de 31 años es una señal de un cambio de ciclo global importante. Para quien aprende finanzas, esto muestra cómo los datos de inflación impactan directamente en las decisiones de política monetaria.",
       "tags": [
         "tasas de interés",
         "inflación",
-        "Europa"
+        "Japón"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "published_at": "2026-12-18T03:58:03Z",
+      "fecha_evento": "2026-12-18",
+      "tickers": []
+    },
+    {
+      "id": "ecb-boe-rate-hike-dec26",
+      "type": "economia",
+      "title": "El BCE subió tasas siguiendo al Fed; el Banco de Inglaterra sorprendió con una pausa",
+      "summary": "El Banco Central Europeo subió su tasa clave a 2,75% siguiendo al camino de la Reserva Federal de EE.UU., mientras que el Banco de Inglaterra optó por no mover sus tasas, sorprendiendo a los mercados. El BCE proyecta que la inflación no volverá al 2% hasta 2029.",
+      "detail": "La sincronía (o falta de ella) entre los grandes bancos centrales del mundo afecta los flujos de capital globales: cuando un banco sube tasas y otro no, la moneda del primero tiende a fortalecerse. Que el BCE proyecte inflación por encima del 2% hasta 2029 sugiere que las tasas altas van a durar más de lo esperado, lo que encarece el crédito en toda Europa. Para un inversor argentino, esto importa porque influye en el valor del dólar, el euro y las condiciones financieras globales.",
+      "tags": [
+        "BCE",
+        "tasas de interés",
+        "política monetaria"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -19,48 +36,33 @@
       "tickers": []
     },
     {
-      "id": "india-trade-deals-exports",
-      "type": "economia",
-      "title": "India apuesta a convertirse en una potencia exportadora con mega acuerdos comerciales",
-      "summary": "El gobierno de Modi está impulsando acuerdos comerciales agresivos para transformar la economía india hacia las exportaciones, buscando diversificarla de su histórica dependencia del consumo interno.",
-      "detail": "India está intentando replicar el modelo de países como Corea del Sur o China, que crecieron exportando al mundo. Diversificar una economía del consumo interno hacia las exportaciones puede generar empleos y divisas, pero requiere acuerdos con socios clave como EE.UU. y la UE. Para quien aprende finanzas, es un ejemplo de cómo la política comercial puede cambiar la estructura de una economía a largo plazo.",
+      "id": "micron-stock-drop-dec26",
+      "type": "empresa",
+      "title": "Las acciones de Micron caen tras sus resultados y arrastran al sector de chips de IA",
+      "summary": "Micron presentó sus ganancias pero no logró calmar los temores de Wall Street sobre si el boom de la memoria para inteligencia artificial está llegando a su techo. La acción cayó y arrastró al resto del sector.",
+      "detail": "Micron fabrica chips de memoria que se usan masivamente en servidores de IA. Cuando una empresa líder de un sector publica resultados que decepcionan —aunque sea levemente— los inversores suelen vender todas las acciones del sector por miedo a que el ciclo positivo esté terminando. Este fenómeno se llama 'contagio de sentimiento' y es clave para entender por qué a veces bajan acciones de empresas que no reportaron nada malo.",
       "tags": [
-        "comercio",
-        "India",
-        "exportaciones"
+        "semiconductores",
+        "IA",
+        "resultados"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "published_at": "2026-12-17T08:56:23Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": []
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "published_at": "2026-12-18T09:07:00Z",
+      "fecha_evento": "2026-12-18",
+      "tickers": [
+        "MU"
+      ]
     },
     {
-      "id": "china-economia-noviembre",
+      "id": "congress-ban-chinese-vehicles-dec26",
       "type": "economia",
-      "title": "China decepciona con sus indicadores económicos de noviembre",
-      "summary": "Los principales indicadores económicos de China en noviembre resultaron peores de lo esperado, mostrando que la debilidad de la segunda economía del mundo continúa.",
-      "detail": "China es el principal motor del crecimiento global y un comprador clave de materias primas que exporta Argentina. Cuando su economía flaquea, baja la demanda de commodities como la soja y el petróleo, lo que puede afectar directamente los ingresos de países latinoamericanos. Este dato refuerza la importancia de seguir de cerca la salud económica china para entender los mercados globales.",
-      "tags": [
-        "China",
-        "economía global",
-        "commodities"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "published_at": "2026-12-15T03:30:00Z",
-      "fecha_evento": "2026-12-15",
-      "tickers": []
-    },
-    {
-      "id": "congress-ban-chinese-vehicles",
-      "type": "economia",
-      "title": "El Congreso de EE.UU. aprobó una ley que prohíbe vehículos chinos conectados hasta 2042",
-      "summary": "El Congreso estadounidense aprobó de forma bipartidista la Ley de Seguridad de Vehículos Conectados de 2026, que restringe vehículos y tecnología automotriz vinculada a China y otros adversarios extranjeros, enviándola a la firma de Trump.",
-      "detail": "Esta ley es una medida proteccionista concreta que muestra cómo la geopolítica impacta directamente en los mercados industriales. Al vetar vehículos chinos, EE.UU. busca proteger su industria automotriz local y su seguridad tecnológica, pero también genera represalias comerciales potenciales. Para quien aprende finanzas, es un ejemplo de cómo las decisiones políticas pueden mover acciones de empresas automotrices y crear oportunidades o riesgos en sectores enteros.",
+      "title": "El Congreso de EE.UU. aprobó una ley que prohíbe vehículos conectados chinos",
+      "summary": "El Congreso estadounidense aprobó de forma bipartidista la 'Ley de Seguridad de Vehículos Conectados de 2026', que prohíbe autos con tecnología vinculada a China y otros adversarios extranjeros, y la envió a Trump para su firma.",
+      "detail": "Esta ley es una nueva escalada en la guerra comercial y tecnológica entre EE.UU. y China, que va más allá de los aranceles y apunta a restringir directamente qué productos pueden venderse en el mercado americano. Para aprender finanzas, es un ejemplo claro de cómo las decisiones políticas crean riesgos y oportunidades para industrias enteras: los fabricantes chinos de autos quedan fuera del mercado más grande del mundo, mientras que los locales y europeos podrían beneficiarse.",
       "tags": [
         "proteccionismo",
-        "geopolítica",
+        "China",
         "automotriz"
       ],
       "source_name": "CNBC",
@@ -70,71 +72,15 @@
       "tickers": []
     },
     {
-      "id": "nvidia-stock-gain-anthropic",
-      "type": "mercado",
-      "title": "Nvidia tuvo su mayor suba en bolsa desde el regreso de Jensen Huang como CEO",
-      "summary": "Las acciones de Nvidia subieron fuertemente tras reportes de un nuevo acuerdo de chips con Anthropic y un entusiasmo general en el sector de semiconductores.",
-      "detail": "Nvidia es hoy una de las empresas más importantes del mundo gracias a su dominio en chips para inteligencia artificial. Cuando aparece un nuevo acuerdo con una empresa líder en IA como Anthropic, el mercado lo interpreta como señal de demanda sostenida y el precio de la acción sube. Seguir a Nvidia sirve para entender cómo las expectativas de negocios futuros —no solo los resultados actuales— mueven los precios en bolsa.",
-      "tags": [
-        "semiconductores",
-        "inteligencia artificial",
-        "acciones"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-      "published_at": "2026-12-17T21:44:00Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "moderna-merck-cancer-vaccine",
+      "id": "pfizer-2027-guidance-dec26",
       "type": "empresa",
-      "title": "Moderna y Merck suben en bolsa tras resultados alentadores de su vacuna contra el cáncer",
-      "summary": "Las acciones de Moderna y Merck saltaron luego de que ambas empresas anunciaron resultados \"alentadores\" en un ensayo clínico de Fase 2 de su vacuna experimental contra un tipo de cáncer de vejiga.",
-      "detail": "Los ensayos clínicos son el proceso por el que un medicamento debe pasar antes de ser aprobado y comercializado. Cuando una Fase 2 muestra resultados positivos, el mercado anticipa potenciales ingresos futuros y las acciones suben. Este caso es un buen ejemplo de cómo los anuncios científicos pueden tener impacto inmediato en el precio de las acciones de empresas farmacéuticas.",
+      "title": "Pfizer anticipó un golpe de USD 5.000 millones en 2027 por vencimiento de patentes",
+      "summary": "Pfizer presentó su proyección para 2027 con un tono cauteloso, advirtiendo que perderá exclusividad sobre varios productos, lo que le costará unos USD 5.000 millones en ingresos respecto a 2026.",
+      "detail": "Cuando vence la patente de un medicamento, otros laboratorios pueden producir versiones genéricas más baratas, y la empresa original pierde gran parte de sus ventas de ese producto. Esto se llama 'riesgo de acantilado de patente' y es uno de los factores más importantes que los analistas miran al valuar empresas farmacéuticas. El mercado suele castigar anticipadamente a las acciones cuando una empresa advierte este tipo de caída en sus ingresos futuros.",
       "tags": [
-        "farmacéutica",
-        "acciones",
-        "biotecnología"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "published_at": "2026-12-17T21:28:00Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": [
-        "MRNA",
-        "MRK"
-      ]
-    },
-    {
-      "id": "ai-boom-inflacion-importaciones-eeuu",
-      "type": "economia",
-      "title": "El boom de la IA está acelerando la inflación de importaciones en EE.UU. a ritmo récord",
-      "summary": "La histórica inversión en inteligencia artificial está encareciendo importaciones clave en EE.UU. al ritmo más rápido registrado, sumándose al efecto de los aranceles de 2025 y la suba del petróleo.",
-      "detail": "Cuando hay una inversión masiva en un sector como la IA, se dispara la demanda de componentes y bienes importados, lo que sube sus precios. Esto alimenta la inflación, que a su vez lleva a los bancos centrales a mantener o subir las tasas de interés. Para quien aprende finanzas, es un ejemplo de cómo fenómenos tecnológicos pueden tener efectos macro inesperados sobre precios y política monetaria.",
-      "tags": [
-        "inflación",
-        "inteligencia artificial",
-        "importaciones"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-      "published_at": "2026-12-17T20:34:00Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": []
-    },
-    {
-      "id": "pfizer-forecast-2027",
-      "type": "empresa",
-      "title": "Pfizer proyecta un golpe de 5.000 millones de dólares en 2027 por vencimiento de patentes",
-      "summary": "Pfizer lanzó un pronóstico conservador para 2027, anticipando una caída de 5.000 millones de dólares en ingresos por el vencimiento de las patentes de algunos de sus productos más viejos.",
-      "detail": "Cuando vence la patente de un medicamento, otras empresas pueden fabricar versiones genéricas más baratas, quitándole ventas al laboratorio original. Este riesgo se llama \"patent cliff\" y es uno de los factores más importantes a analizar cuando se invierte en farmacéuticas. El caso de Pfizer muestra cómo una empresa puede tener resultados presentes sólidos pero enfrentar desafíos futuros concretos que el mercado ya empieza a descontar.",
-      "tags": [
-        "farmacéutica",
+        "farmacéuticas",
         "patentes",
-        "acciones"
+        "proyecciones"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
@@ -145,13 +91,13 @@
       ]
     },
     {
-      "id": "jpmorgan-ai-agents-wealth",
+      "id": "jpmorgan-ai-agents-wealth-dec26",
       "type": "empresa",
-      "title": "JPMorgan equipa a sus asesores de patrimonio con más de 25 agentes de IA cada uno",
-      "summary": "JPMorgan está dando a cada uno de sus casi 11.000 asesores de riqueza un sistema de más de 25 agentes de inteligencia artificial diseñados para imitar el comportamiento de los mejores banqueros.",
-      "detail": "La adopción masiva de IA en banca de inversión y gestión de patrimonios cambia cómo se toman decisiones financieras y quién puede acceder a servicios de alto nivel. Para quien aprende finanzas, esto muestra que la tecnología está transformando la industria financiera desde adentro, lo que puede afectar el empleo en el sector y la forma en que se gestionan inversiones en el futuro próximo.",
+      "title": "JPMorgan va a darle más de 25 agentes de IA a cada uno de sus asesores de riqueza",
+      "summary": "JPMorgan anunció que equipará a sus casi 11.000 asesores de patrimonio con un sistema de más de 25 agentes de inteligencia artificial, diseñado para imitar los comportamientos de los mejores banqueros del banco.",
+      "detail": "Los grandes bancos están apostando fuerte a la IA no solo para ahorrar costos sino para escalar servicios que antes eran exclusivos de los clientes más ricos. Que JPMorgan, el banco más grande de EE.UU., haga este anuncio es una señal de hacia dónde va el sector financiero global. Para quien aprende finanzas, este tipo de noticias muestran cómo la tecnología está cambiando los modelos de negocio bancarios y qué empresas podrían beneficiarse de esta tendencia.",
       "tags": [
-        "inteligencia artificial",
+        "IA",
         "banca",
         "tecnología"
       ],
@@ -164,15 +110,32 @@
       ]
     },
     {
-      "id": "volkswagen-audi-scout-eeuu",
+      "id": "ai-bubble-chanos-dec26",
+      "type": "discurso",
+      "title": "El famoso 'short seller' Jim Chanos advirtió que la IA está siguiendo el camino de la burbuja puntocom",
+      "summary": "Jim Chanos, conocido por anticipar quiebras importantes, dijo que las ganancias ligadas a la inteligencia artificial están 'en esteroides' y que la forma en que se financia el sector hoy se parece mucho a cómo se financiaba internet en la burbuja de 2000.",
+      "detail": "Chanos es un inversor que gana dinero apostando a la baja ('short selling'), por lo que su opinión hay que tomarlo con contexto, pero su historial le da peso. La comparación con la burbuja puntocom es relevante porque en ese ciclo hubo enormes ganancias corporativas y luego un colapso violento cuando el financiamiento se secó. Para quien aprende finanzas, es un ejemplo de cómo analizar si un sector cotiza a precios racionales o si el optimismo ya descontó demasiado.",
+      "tags": [
+        "IA",
+        "burbuja",
+        "mercado"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+      "published_at": "2026-12-18T11:40:00Z",
+      "fecha_evento": "2026-12-18",
+      "tickers": []
+    },
+    {
+      "id": "volkswagen-audi-scout-us-plant-dec26",
       "type": "empresa",
-      "title": "Volkswagen producirá un Audi en la planta de Scout Motors en EE.UU.",
-      "summary": "Volkswagen anunció que fabricará un nuevo vehículo de la marca Audi en la planta estadounidense de su startup de autos eléctricos Scout Motors, como parte de su plan de expansión en el mercado norteamericano.",
-      "detail": "Producir localmente en EE.UU. permite a las automotrices europeas evitar aranceles de importación y acceder mejor al mercado más grande del mundo. Esta decisión de Volkswagen muestra cómo las barreras comerciales y la presión geopolítica empujan a las empresas globales a relocalizar producción. Es un ejemplo práctico de cómo la política arancelaria afecta las decisiones de inversión de las grandes corporaciones.",
+      "title": "Volkswagen fabricará un vehículo Audi en la planta estadounidense de Scout Motors",
+      "summary": "Volkswagen anunció que producirá un vehículo de su marca Audi en la planta de Scout Motors en Carolina del Sur, como parte de su plan para expandir su presencia en EE.UU. y relanzar el grupo.",
+      "detail": "Producir localmente en EE.UU. es una estrategia que usan las automotrices europeas para evitar aranceles y estar más cerca del consumidor americano. Para Volkswagen, que atraviesa un plan de reestructuración, anunciar producción local es una señal a los mercados de que apuesta por el mercado americano en el largo plazo. Es un buen ejemplo de cómo las decisiones de localización de producción impactan en la competitividad y en la percepción de los inversores sobre una empresa.",
       "tags": [
         "automotriz",
-        "inversión",
-        "aranceles"
+        "producción",
+        "EE.UU."
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
@@ -194,25 +157,25 @@
       "label": "DÓLAR BLUE",
       "valor": "$1.695",
       "valor_num": 1695.0,
-      "delta_pct": -0.29
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.678",
       "valor_num": 1678.5,
-      "delta_pct": 1.51
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.747",
       "valor_num": 1746.7,
-      "delta_pct": 0.02
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 45.934",
-      "valor_num": 45934.0,
-      "delta_pct": 4.48
+      "valor": "US$ 44.483",
+      "valor_num": 44483.0,
+      "delta_pct": -2.66
     },
     {
       "label": "S&P 500",
@@ -222,9 +185,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.716",
-      "valor_num": 3715.6,
-      "delta_pct": 0.7
+      "valor": "US$ 3.666",
+      "valor_num": 3666.1,
+      "delta_pct": -0.64
     }
   ]
 }
