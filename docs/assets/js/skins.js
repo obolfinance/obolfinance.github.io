@@ -2,6 +2,9 @@
 // assets/skins/). Misma lógica que resolveSkinSource() en constants/skins.ts de
 // la app: si falta el arte de una combinación, se van sacando accesorios
 // (fondo, extra, anteojos) hasta encontrar una que exista. Expone window.ObolSkins.
+// Las skins de edición limitada (skin_especial) son una ilustración entera y
+// ganan sobre la combinación; mismo catálogo que SPECIAL_SKINS en la app y que
+// supabase-skins-especiales.sql.
 (function () {
   'use strict';
   var HATS = ['none', 'tophat', 'cap', 'crown', 'graduation'];
@@ -9,7 +12,20 @@
   var COD_LENTES = { none: 'x', sunglasses: 'g', reading: 'r', monocle: 'm' };
   var COD_EXTRA = { none: 'x', moneybag: 'e', coffee: 'c', phone: 'p', briefcase: 'b', chart: 'x' };
   var COD_FONDO = { white: 'none', indigo: 'indigo', green: 'green', amber: 'amber', rose: 'rose', sky: 'sky' };
+  var ESPECIALES = [
+    { id: 'navidad', edicion: 'Navidad 2026', label: 'Fondo blanco', hasta: '2027-01-07T03:00:00Z', hastaTexto: '6 de enero' },
+    { id: 'navidad_fondo', edicion: 'Navidad 2026', label: 'Fondo navideño', hasta: '2027-01-07T03:00:00Z', hastaTexto: '6 de enero' }
+  ];
+  function especial(id) {
+    for (var i = 0; i < ESPECIALES.length; i++) if (ESPECIALES[i].id === id) return ESPECIALES[i];
+    return null;
+  }
+  function disponible(id) {
+    var e = especial(id);
+    return !!e && Date.now() < Date.parse(e.hasta);
+  }
   function archivoSkin(s) {
+    if (s && especial(s.skin_especial)) return 'especial_' + s.skin_especial;
     var g = COD_LENTES[s.glasses] || 'x', e = COD_EXTRA[s.extra] || 'x', b = COD_FONDO[s.bg_color] || 'none';
     var h = HATS.indexOf(s.hat) >= 0 ? s.hat : 'none';
     var candidatos = [
@@ -23,5 +39,5 @@
     return 'none_x_x_none';
   }
 
-  window.ObolSkins = { archivo: archivoSkin };
+  window.ObolSkins = { archivo: archivoSkin, especiales: ESPECIALES, especial: especial, disponible: disponible };
 })();

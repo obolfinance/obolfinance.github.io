@@ -38,7 +38,8 @@
     caja.textContent = '';
     caja.appendChild(a);
 
-    C.cliente.from('profiles').select('display_name, hat, glasses, extra, bg_color').eq('id', sesion.user.id).maybeSingle()
+    // '*' (perfil propio): incluye la skin de edición limitada si la columna existe.
+    C.cliente.from('profiles').select('*').eq('id', sesion.user.id).maybeSingle()
       .then(function (r) {
         if (r.error || !r.data) return;
         if (r.data.display_name) nombre.textContent = r.data.display_name;

@@ -28,7 +28,12 @@
   };
   var LIGAS = ['Liga Bronce', 'Liga Plata', 'Liga Oro', 'Liga Diamante'];
 
-  var archivoSkin = window.ObolSkins.archivo;
+  var Skins = window.ObolSkins;
+  var archivoSkin = Skins.archivo;
+  // Si todavía no se corrió supabase-skins-especiales.sql, la base no tiene las
+  // columnas de edición limitada: no se muestran ni se guardan.
+  var hayEspeciales = false;
+  var conseguidas = [];   // skins_especiales como están en la base
 
   var $ = function (id) { return document.getElementById(id); };
   var nf = new Intl.NumberFormat('es-AR');
@@ -50,7 +55,8 @@
   }
 
   function igual(a, b) {
-    return a && b && a.hat === b.hat && a.glasses === b.glasses && a.extra === b.extra && a.bg_color === b.bg_color;
+    return a && b && a.hat === b.hat && a.glasses === b.glasses && a.extra === b.extra && a.bg_color === b.bg_color &&
+      (a.skin_especial || null) === (b.skin_especial || null);
   }
 
   function pintarOpciones() {
@@ -69,6 +75,7 @@
         b.appendChild(document.createTextNode(op[2]));
         b.addEventListener('click', function () {
           elegida[campo] = op[0];
+          elegida.skin_especial = null; // tocar un accesorio común saca la especial
           marcarOpciones();
           mostrarSkin(elegida);
         });
@@ -77,7 +84,54 @@
     });
   }
 
+  // Edición limitada: se ven las que se pueden conseguir hoy y las que ya son tuyas.
+  function especialesVisibles() {
+    if (!hayEspeciales) return [];
+    return Skins.especiales.filter(function (e) { return conseguidas.indexOf(e.id) >= 0 || Skins.disponible(e.id); });
+  }
+  function pintarEspeciales() {
+    var vis = especialesVisibles(), caja = $('pf-especial'), cont = $('pf-esp-opciones');
+    caja.hidden = !vis.length;
+    cont.textContent = '';
+    if (!vis.length) return;
+    $('pf-esp-edicion').textContent = vis[0].edicion;
+    vis.forEach(function (e) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'pf-esp';
+      b.setAttribute('data-valor', e.id);
+      var img = document.createElement('img');
+      img.src = './assets/skins/especial_' + e.id + '.jpg';
+      img.alt = '';
+      img.width = 120; img.height = 120;
+      img.loading = 'lazy';
+      b.appendChild(img);
+      var t = document.createElement('span');
+      t.textContent = e.label;
+      b.appendChild(t);
+      b.addEventListener('click', function () {
+        // Tocar la que ya está elegida la saca.
+        elegida.skin_especial = elegida.skin_especial === e.id ? null : e.id;
+        marcarOpciones();
+        mostrarSkin(elegida);
+      });
+      cont.appendChild(b);
+    });
+  }
+
   function marcarOpciones() {
+    document.querySelectorAll('.pf-esp').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-valor') === elegida.skin_especial ? 'true' : 'false');
+    });
+    var vis = especialesVisibles();
+    if (vis.length) {
+      var disp = vis.filter(function (e) { return Skins.disponible(e.id); })[0];
+      $('pf-esp-nota').textContent = elegida.skin_especial
+        ? 'La elegiste: tocala de nuevo para volver a tu chanchito de siempre.'
+        : disp
+          ? 'Elegila antes del ' + disp.hastaTexto + ' y es tuya para siempre. Después ya no se consigue.'
+          : 'Es tuya para siempre: la conseguiste mientras estuvo disponible.';
+    }
     document.querySelectorAll('.pf-opciones').forEach(function (cont) {
       var campo = cont.getAttribute('data-campo');
       var actual = campo === 'extra' && elegida.extra === 'chart' ? 'none' : elegida[campo];
@@ -111,7 +165,8 @@
     $('pf-mail').textContent = sesion.user.email || '';
     var sb = C.cliente;
     Promise.all([
-      sb.from('profiles').select('display_name, hat, glasses, extra, bg_color').eq('id', uid).maybeSingle(),
+      // '*' (es el perfil propio) para no fallar si las columnas de edición limitada todavía no existen.
+      sb.from('profiles').select('*').eq('id', uid).maybeSingle(),
       sb.from('user_progress').select('total_xp, level, streak, weekly_xp, week_start, division').eq('user_id', uid).maybeSingle()
     ]).then(function (r) {
       var perfil = r[0].data || {}, prog = r[1].data || {};
@@ -126,8 +181,12 @@
         hat: VALIDOS.hat.indexOf(perfil.hat) >= 0 ? perfil.hat : 'none',
         glasses: VALIDOS.glasses.indexOf(perfil.glasses) >= 0 ? perfil.glasses : 'none',
         extra: VALIDOS.extra.indexOf(perfil.extra) >= 0 ? perfil.extra : 'none',
-        bg_color: VALIDOS.bg_color.indexOf(perfil.bg_color) >= 0 ? perfil.bg_color : 'white'
+        bg_color: VALIDOS.bg_color.indexOf(perfil.bg_color) >= 0 ? perfil.bg_color : 'white',
+        skin_especial: Skins.especial(perfil.skin_especial) ? perfil.skin_especial : null
       };
+      hayEspeciales = Array.isArray(perfil.skins_especiales);
+      conseguidas = hayEspeciales ? perfil.skins_especiales.filter(function (id) { return !!Skins.especial(id); }) : [];
+      pintarEspeciales();
       elegida = Object.assign({}, guardada);
       pintarOpciones();
       marcarOpciones();
@@ -169,6 +228,14 @@
     est.textContent = 'Guardando…';
     est.className = 'pf-estado';
     var cambios = { hat: elegida.hat, glasses: elegida.glasses, extra: elegida.extra, bg_color: elegida.bg_color };
+    var nuevasConseguidas = conseguidas;
+    if (hayEspeciales) {
+      cambios.skin_especial = elegida.skin_especial || null;
+      if (elegida.skin_especial && conseguidas.indexOf(elegida.skin_especial) < 0) {
+        nuevasConseguidas = conseguidas.concat([elegida.skin_especial]);
+      }
+      cambios.skins_especiales = nuevasConseguidas;
+    }
     C.cliente.from('profiles').update(cambios).eq('id', uid).select('id').then(function (r) {
       if (r.error || !r.data || !r.data.length) {
         console.error('[Obol] guardar skin:', r.error);
@@ -178,6 +245,7 @@
         return;
       }
       guardada = Object.assign({}, elegida);
+      conseguidas = nuevasConseguidas;
       est.textContent = 'Guardado. Lo vas a ver en la app la próxima vez que la abras.';
       est.className = 'pf-estado es-bien';
     });

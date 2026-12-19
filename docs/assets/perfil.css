@@ -116,6 +116,30 @@
 .pf-op .pf-muestra { width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid rgba(13,23,48,.2); }
 .pf-op .pf-emoji { font-size: 16px; line-height: 1; }
 
+/* Edición limitada: aparte de las categorías comunes */
+.pf-especial {
+  padding: 14px; border-radius: 18px; border: 2px solid #fbbf24;
+  background: linear-gradient(160deg, #7f1d1d, #991b1b);
+}
+.pf-especial h3 { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; color: #fff; }
+.pf-esp-badge {
+  font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 900;
+  color: #7f1d1d; background: #fbbf24; border-radius: 999px; padding: 2px 9px;
+}
+.pf-esp-opciones { display: flex; flex-wrap: wrap; gap: 10px; }
+.pf-esp {
+  display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px; cursor: pointer;
+  border: 2px solid transparent; border-radius: 16px; background: rgba(255,255,255,.1);
+  font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 13.5px; color: rgba(255,255,255,.88);
+  transition: border-color .15s ease, background .15s ease;
+}
+.pf-esp img { width: 120px; height: 120px; border-radius: 12px; object-fit: cover; display: block; }
+.pf-esp:hover { background: rgba(255,255,255,.16); }
+.pf-esp:focus-visible { outline: 2px solid #fde68a; outline-offset: 2px; }
+.pf-esp[aria-pressed="true"] { border-color: #fbbf24; background: rgba(255,255,255,.2); color: #fde68a; }
+.pf-esp-nota { margin: 10px 0 0; font-weight: 700; font-size: 13.5px; line-height: 1.5; color: rgba(255,255,255,.88); }
+@media (prefers-reduced-motion: reduce) { .pf-esp { transition: none; } }
+
 .pf-guardar { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; padding-top: 4px; }
 .pf-estado { margin: 0; font-weight: 700; font-size: 13.5px; color: var(--pf-gris); }
 .pf-estado.es-bien { color: #1f8a5b; }
