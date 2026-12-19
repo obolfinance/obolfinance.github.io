@@ -18,3 +18,18 @@
 .ct-ingresar:focus-visible, .ct-perfil:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
 /* La ventana de ingreso es clara: se le devuelve el esquema claro dentro de la terminal oscura. */
 .oc-caja { color-scheme: light; }
+
+/* Volver al sitio desde la terminal web. */
+.volver-sitio {
+  display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;
+  padding: 5px 12px; margin-right: 4px; border-radius: 999px; text-decoration: none;
+  background: var(--panel-2); border: 1px solid var(--linea); color: var(--apagado);
+  font-weight: 800; font-size: 13px; white-space: nowrap;
+}
+.volver-sitio:hover { color: var(--texto); border-color: var(--acento); }
+.marca-link { display: flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; border-radius: 8px; }
+.marca-link:hover .marca-nombre { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) {
+  .volver-sitio { padding: 5px 10px; }
+  .vs-texto { display: none; }
+}
