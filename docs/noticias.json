@@ -1,32 +1,15 @@
 {
-  "generated_at": "2026-12-20T12:02:48.841629+00:00",
+  "generated_at": "2026-12-20T22:02:33.885831+00:00",
   "items": [
     {
-      "id": "ecb-rate-hike-dec2026",
-      "type": "mercado",
-      "title": "El BCE subió tasas y no prevé volver al 2% de inflación hasta 2029",
-      "summary": "El Banco Central Europeo subió sus tasas de interés siguiendo al Fed, y proyecta que la inflación promediará 3.1% en 2026 y 2027, sin alcanzar su meta del 2% hasta 2029.",
-      "detail": "Cuando los bancos centrales suben tasas, encarecen el crédito para frenar la inflación, pero también enlentecen la economía. Que el BCE proyecte inflación por encima del 2% hasta 2029 indica que el proceso será largo. Para quienes aprenden finanzas, es clave entender que tasas altas en Europa afectan el valor del euro, el flujo de capitales globales y el costo de endeudarse en todo el mundo.",
-      "tags": [
-        "BCE",
-        "tasas",
-        "inflación"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "published_at": "2026-12-17T15:09:51Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": []
-    },
-    {
-      "id": "japan-inflation-rates-dec2026",
-      "type": "mercado",
+      "id": "japan-rates-inflation-dec2026",
+      "type": "economia",
       "title": "Japón sube tasas al nivel más alto en 31 años mientras la inflación se dispara",
-      "summary": "La inflación general en Japón subió a 2.5% y el Banco de Japón respondió con una suba de tasas, llevándolas al nivel más alto desde hace 31 años.",
-      "detail": "Japón estuvo décadas con tasas en cero o negativas; que ahora las suba es un cambio histórico. Cuando sube las tasas, el yen tiende a fortalecerse y los activos de riesgo globales pueden verse presionados, ya que muchos inversores pedían prestado en yenes baratos para invertir en otros mercados. Este mecanismo, llamado 'carry trade', es importante para entender movimientos en los mercados internacionales.",
+      "summary": "El Banco de Japón subió su tasa de referencia al nivel más alto desde 1995, en respuesta a una inflación que trepó al 2,5% anual. La inflación \"núcleo duro\" (sin alimentos frescos ni energía) se mantuvo en 2,2%.",
+      "detail": "Cuando un banco central sube las tasas, encarece el crédito para frenar la inflación. Que Japón lo haga es especialmente relevante porque fue durante décadas el país de las tasas cero o negativas. Esta decisión puede mover mercados globales: el yen se fortalece, los bonos japoneses suben, y los inversores que pedían prestado en yenes para invertir en otros activos (carry trade) se ven presionados a desarmar posiciones.",
       "tags": [
-        "Japón",
-        "tasas",
+        "banco central",
+        "tasas de interés",
         "inflación"
       ],
       "source_name": "CNBC",
@@ -38,12 +21,12 @@
     {
       "id": "nike-earnings-miss-dec2026",
       "type": "empresa",
-      "title": "Nike cayó por debajo de las expectativas de ganancias y ventas en todos sus mercados",
-      "summary": "Nike reportó resultados del segundo trimestre por debajo de lo esperado, con caída de ventas en todos sus mercados clave, mientras lleva adelante un plan de recuperación bajo su nuevo CEO Elliott Hill.",
-      "detail": "Cuando una empresa grande como Nike 'miss' (no llega) a las estimaciones de Wall Street, el mercado suele castigar su acción. Esto muestra cómo las expectativas importan tanto como los resultados reales: si los inversores esperaban algo mejor, la decepción puede pesar más que los números en sí. También es un ejemplo de cómo un cambio de liderazgo no garantiza resultados inmediatos.",
+      "title": "Nike no alcanza sus propias estimaciones y las ventas caen en todos sus mercados clave",
+      "summary": "Nike reportó resultados del segundo trimestre por debajo de las expectativas tanto en ganancias como en ingresos, con caídas de ventas en todos sus mercados principales. La compañía atraviesa un proceso de reestructuración bajo la conducción de su nuevo CEO, Elliott Hill.",
+      "detail": "Cuando una empresa grande como Nike no cumple las estimaciones de analistas, el mercado suele castigar su acción de forma inmediata. Este caso muestra cómo una marca global puede perder terreno incluso teniendo reconocimiento mundial, y por qué el liderazgo y la estrategia importan tanto como el producto. Para quien aprende finanzas, es un ejemplo clásico de cómo los resultados trimestrales mueven precios.",
       "tags": [
-        "Nike",
-        "resultados",
+        "acciones",
+        "resultados trimestrales",
         "consumo"
       ],
       "source_name": "CNBC",
@@ -55,70 +38,54 @@
       ]
     },
     {
-      "id": "congress-ban-chinese-vehicles-dec2026",
-      "type": "economia",
-      "title": "El Congreso de EE.UU. aprobó una ley que prohíbe vehículos chinos conectados",
-      "summary": "El Congreso estadounidense aprobó la 'Connected Vehicle Security Act of 2026', una ley bipartidista que prohíbe vehículos y tecnología automotriz vinculada a China y otros adversarios, y la envió a Trump para su firma.",
-      "detail": "Esta ley es un ejemplo claro de proteccionismo: el Estado restringe importaciones para proteger su industria local y, en este caso, también por razones de seguridad nacional. Para quien aprende finanzas, es útil ver cómo las decisiones políticas pueden cambiar las reglas del juego para empresas enteras, afectando sus acciones y cadenas de valor globales.",
-      "tags": [
-        "proteccionismo",
-        "China",
-        "automotriz"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "published_at": "2026-12-17T19:58:18Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": []
-    },
-    {
-      "id": "stellantis-capital-raise-denial-dec2026",
+      "id": "darden-uber-eats-dec2026",
       "type": "empresa",
-      "title": "Stellantis desmintió rumores de aumento de capital y sus acciones rebotaron",
-      "summary": "Stellantis desmintió con firmeza los rumores de que planeaba emitir nuevas acciones para recaudar capital, y el mercado respondió con un rebote en su cotización.",
-      "detail": "Un aumento de capital implica emitir más acciones, lo que diluye el valor de las que ya existen: por eso los inversores suelen reaccionar negativamente ante ese rumor. Cuando la empresa lo desmiente, el precio se recupera. Este mecanismo de dilución es fundamental para entender por qué los accionistas prestan atención a cualquier señal de nuevas emisiones.",
+      "title": "Darden Restaurants sube en bolsa tras alianza con Uber Eats y recuperación de Olive Garden",
+      "summary": "La cadena de restaurantes Darden reportó un crecimiento de ventas comparables del 3% en su segundo trimestre fiscal, impulsado por la recuperación de Olive Garden y un nuevo acuerdo con Uber Eats.",
+      "detail": "Las alianzas entre cadenas de comida y plataformas de delivery muestran cómo las empresas tradicionales buscan nuevos canales de venta para crecer. El dato de ventas comparables (mismo local, período distinto) es uno de los indicadores más seguidos en el sector retail y gastronomía porque filtra el efecto de abrir nuevos locales y refleja la salud real del negocio.",
       "tags": [
-        "Stellantis",
         "acciones",
-        "automotriz"
+        "consumo",
+        "resultados trimestrales"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "published_at": "2026-12-17T21:13:23Z",
-      "fecha_evento": "2026-12-17",
+      "source_url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "published_at": "2026-12-18T15:57:44Z",
+      "fecha_evento": "2026-12-18",
       "tickers": [
-        "STLA"
+        "DRI"
       ]
     },
     {
-      "id": "jpmorgan-ai-wealth-dec2026",
+      "id": "micron-profit-sp500-dec2026",
       "type": "empresa",
-      "title": "JPMorgan desplegará más de 25 agentes de IA para cada uno de sus asesores de riqueza",
-      "summary": "JPMorgan dotará a cada uno de sus casi 11.000 asesores patrimoniales con más de 25 agentes de inteligencia artificial diseñados para imitar el comportamiento de los mejores banqueros.",
-      "detail": "La adopción de IA en servicios financieros cambia cómo se gestiona el dinero a gran escala: permite personalizar recomendaciones y procesar información más rápido. Para quienes estudian finanzas, es relevante entender que la tecnología no solo afecta empresas tech, sino que transforma sectores tradicionales como la banca y la gestión de inversiones.",
+      "title": "Micron se convierte en una de las empresas más rentables de EE.UU., segunda solo detrás de Nvidia",
+      "summary": "Según MarketWatch, Micron está proyectada para ser la segunda empresa del S&P 500 con mayor ganancia operativa el año próximo, solo superada por Nvidia. La compañía fabricante de chips de memoria vivió una transformación profunda en su modelo de negocios.",
+      "detail": "Micron fabrica chips de memoria (DRAM y NAND), componentes esenciales para centros de datos de inteligencia artificial. Su ascenso refleja cómo la demanda de IA no solo beneficia a Nvidia sino a toda la cadena de proveedores de semiconductores. Para un inversor en formación, este caso ilustra el concepto de \"plays secundarios\": empresas que se benefician indirectamente de un gran tendencia tecnológica.",
       "tags": [
-        "IA",
-        "banca",
-        "JPMorgan"
+        "semiconductores",
+        "inteligencia artificial",
+        "acciones"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "published_at": "2026-12-17T14:30:01Z",
-      "fecha_evento": "2026-12-17",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "published_at": "2026-12-20T15:01:00Z",
+      "fecha_evento": "2026-12-20",
       "tickers": [
-        "JPM"
+        "MU",
+        "NVDA"
       ]
     },
     {
-      "id": "bofa-cybersecurity-contra-ai-dec2026",
+      "id": "cybersecurity-bofa-dec2026",
       "type": "mercado",
-      "title": "BofA dice que las acciones de ciberseguridad son una apuesta ganadora pase lo que pase con la IA",
-      "summary": "Un analista de Bank of America argumenta que las acciones de ciberseguridad funcionan como una apuesta contraria a la IA: la demanda se sostiene tanto si el gasto en IA crece como si se frena, porque los modelos avanzados también quedan en manos de atacantes.",
-      "detail": "Este análisis muestra una lógica de inversión interesante: buscar sectores que se benefician sin importar el escenario. La idea de que más IA significa más riesgos de seguridad, y por ende más demanda de ciberseguridad, ilustra cómo los inversores piensan en 'coberturas' o activos que rinden bien en múltiples contextos. Es un concepto útil para armar carteras más robustas.",
+      "title": "Bank of America dice que las acciones de ciberseguridad ganan en casi cualquier escenario de IA",
+      "summary": "Analistas de Bank of America argumentan que las acciones de ciberseguridad funcionan como una apuesta contraria a la inteligencia artificial: la demanda de protección crece igual ya sea que el gasto en IA suba, se estanque o caiga, porque los modelos de IA también están en manos de atacantes.",
+      "detail": "La idea de \"contra-trade\" es útil para diversificar: si una tendencia dominante (como la IA) genera riesgos nuevos, las empresas que mitigan esos riesgos tienden a crecer sin importar si la tendencia se frena o acelera. Esto enseña a pensar en sectores que se benefician de forma indirecta o incluso de las consecuencias negativas de otras tendencias, una estrategia de cobertura de portafolio.",
       "tags": [
         "ciberseguridad",
-        "IA",
-        "inversión"
+        "inteligencia artificial",
+        "estrategia"
       ],
       "source_name": "MarketWatch",
       "source_url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
@@ -127,23 +94,21 @@
       "tickers": []
     },
     {
-      "id": "volkswagen-audi-scout-dec2026",
-      "type": "empresa",
-      "title": "Volkswagen producirá un Audi en la planta estadounidense de Scout Motors",
-      "summary": "Volkswagen Group anunció que fabricará un nuevo vehículo Audi en la planta de su startup Scout Motors en EE.UU., como parte de su plan de expansión y recuperación en el mercado norteamericano.",
-      "detail": "Producir localmente en EE.UU. permite a Volkswagen evitar aranceles de importación y posicionarse mejor ante regulaciones proteccionistas. Este movimiento muestra cómo las grandes automotrices adaptan su estrategia de producción a los cambios en política comercial, algo relevante para entender cómo las empresas globales responden a riesgos regulatorios.",
+      "id": "ai-rogue-agents-banks-dec2026",
+      "type": "economia",
+      "title": "La NSA alerta: agentes de IA con capacidad de mejorarse solos podrían superar las defensas de seguridad bancaria",
+      "summary": "La Agencia de Seguridad Nacional de EE.UU. (NSA) advirtió que la capacidad de la IA para perfeccionarse a sí misma podría dejar obsoletas las defensas de ciberseguridad actuales, incluyendo las del sistema financiero.",
+      "detail": "Para alguien que aprende finanzas, esto es relevante porque la digitalización del sistema bancario crea nuevos vectores de riesgo. La advertencia de un organismo como la NSA suele anticipar regulaciones más estrictas para el sector financiero y tecnológico, lo que puede afectar costos operativos de bancos y fintechs. También pone en contexto por qué los inversores prestan atención al sector de ciberseguridad.",
       "tags": [
-        "Volkswagen",
-        "automotriz",
-        "EE.UU."
+        "ciberseguridad",
+        "inteligencia artificial",
+        "regulación"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
-      "published_at": "2026-12-17T18:10:00Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": [
-        "VWAGY"
-      ]
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published_at": "2026-12-20T17:05:00Z",
+      "fecha_evento": "2026-12-20",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -173,9 +138,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 46.474",
-      "valor_num": 46474.0,
-      "delta_pct": -1.41
+      "valor": "US$ 46.396",
+      "valor_num": 46396.0,
+      "delta_pct": -1.53
     },
     {
       "label": "S&P 500",
