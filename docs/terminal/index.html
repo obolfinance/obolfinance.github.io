@@ -28,22 +28,42 @@
     </a>
     <span class="etiqueta-proto">beta</span>
   </div>
-  <div class="cinta" id="cinta" aria-label="Cotizaciones principales">
-    <span class="cinta-cargando">Cargando cotizaciones…</span>
-  </div>
-  <button class="b-explorar" id="abrir-mercado" type="button">
-    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v5h-8zM3 13h5v8H3zm7 0h11v8H10zm3-3h8v1h-8z"/></svg>
-    Mercado
-  </button>
+  <nav class="espacios" id="espacios" aria-label="Secciones de la terminal">
+    <div class="nav-secciones" role="tablist">
+      <button role="tab" data-espacio="terminal" aria-selected="true" title="Gráfico de un instrumento, con indicadores, dibujos y la IA de Obol">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 19h16M7 15V9m0 0V6m5 11v-5m0 0V5m5 10v-3m0 0V8"/></svg>
+        <span>Gráfico</span>
+      </button>
+      <button role="tab" id="abrir-mercado" aria-selected="false" title="Herramientas sobre muchos instrumentos: mapa de calor, bonos, dólar, dónde rinde tu plata…">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 3h8v8H3zm10 0h8v5h-8zM3 13h5v8H3zm7 0h11v8H10z" opacity=".9"/></svg>
+        <span>Mercado</span>
+      </button>
+      <button role="tab" data-espacio="monitor" aria-selected="false" title="Todo de un vistazo: varios paneles conectados">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 4h7v7H3zm11 0h7v4h-7zm0 8h7v8h-7zM3 15h7v5H3z"/></svg>
+        <span>Monitor</span>
+      </button>
+    </div>
+    <button class="buscar-global" id="abrir-paleta" type="button" aria-label="Buscar instrumento o herramienta (Ctrl + K)">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16 16 4.5 4.5"/></svg>
+      <span class="bg-texto">Buscar ticker, empresa o herramienta</span>
+      <kbd>Ctrl K</kbd>
+    </button>
+  </nav>
+  <button class="b-ayuda" id="abrir-ayuda" type="button" title="Cómo se usa la terminal" aria-label="Cómo se usa la terminal">?</button>
   <div class="reloj" id="reloj"></div>
   <div class="cuenta-term" id="cuenta-term"></div>
 </header>
+<div class="cinta" id="cinta" aria-label="Cotizaciones principales">
+  <span class="cinta-cargando">Cargando cotizaciones…</span>
+</div>
 
 <main class="tablero">
 
   <!-- Lista de instrumentos -->
   <section class="panel lista" aria-label="Instrumentos">
-    <div class="pestanas pestanas-lista" role="tablist" id="pestanas">
+    <div class="cats">
+    <button class="cats-flecha izq" id="cats-izq" type="button" tabindex="-1" aria-hidden="true" hidden>‹</button>
+    <div class="pestanas pestanas-lista" role="tablist" id="pestanas" aria-label="Categorías">
       <button role="tab" data-tipo="favs" title="Favoritos">★</button>
       <button role="tab" data-tipo="stocks" aria-selected="true">Acciones</button>
       <button role="tab" data-tipo="bonds">Bonos</button>
@@ -54,6 +74,8 @@
       <button role="tab" data-tipo="mundo" title="Índices, materias primas y monedas del mundo">Mundo</button>
       <button role="tab" data-tipo="indices">Índices</button>
       <button role="tab" data-tipo="cripto">Cripto</button>
+    </div>
+    <button class="cats-flecha der" id="cats-der" type="button" tabindex="-1" aria-hidden="true" hidden>›</button>
     </div>
     <label class="buscador">
       <span class="sr">Buscar</span>
@@ -84,18 +106,20 @@
         <button data-rango="1825">5A</button>
         <button data-rango="0">Todo</button>
       </div>
-      <button class="boton-herr" id="abrir-ind">
+      <span class="sep" aria-hidden="true"></span>
+      <button class="boton-herr" id="abrir-ind" title="Sumar indicadores al gráfico: medias, RSI, MACD, bandas…">
         <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M3 17l5-6 4 4 7-9 2 1.5-8.8 11.4-4-4L4.6 18.2z"/></svg>
-        Indicadores
+        <span class="txt">Indicadores</span>
       </button>
       <button class="boton-herr" id="abrir-comp" title="Superponer otro instrumento o ver un ratio">
         <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 17l5-5 4 3 8-9M3 20l6-3 4 1 8-5"/></svg>
-        Comparar
+        <span class="txt">Comparar</span>
       </button>
       <button class="boton-herr" id="abrir-replay" title="Replay: volver a una fecha y avanzar vela por vela">
         <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg>
-        Replay
+        <span class="txt">Replay</span>
       </button>
+      <span class="sep" aria-hidden="true"></span>
       <label class="selector">
         <span class="sr">Tipo de gráfico</span>
         <select id="tipo-grafico">
@@ -106,42 +130,39 @@
           <option value="area">Área</option>
         </select>
       </label>
-      <div class="grupo" aria-label="Escala y moneda">
-        <button id="b-log" title="Escala logarítmica">Log</button>
-        <button id="b-ars" class="activo" title="Precio en pesos">ARS</button>
-        <button id="b-usd" title="Precio en dólares CCL">USD CCL</button>
-      </div>
-      <div class="grupo dibujo" id="dibujo" aria-label="Herramientas de dibujo">
-        <button data-herr="linea" title="Línea de tendencia (2 clics)">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 19L20 5"/><circle cx="4" cy="19" r="2" fill="currentColor"/><circle cx="20" cy="5" r="2" fill="currentColor"/></svg>
-        </button>
-        <button data-herr="horizontal" title="Línea horizontal (1 clic)">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 12h18"/></svg>
-        </button>
-        <button data-herr="fibo" title="Retroceso de Fibonacci (2 clics)">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 5h18M3 10h18M3 14h18M3 19h18"/></svg>
-        </button>
-        <button data-herr="canal" title="Canal paralelo (3 clics)">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 15L17 5M7 19L21 9"/></svg>
-        </button>
-        <button data-herr="rect" title="Rectángulo: marca una zona y muestra cuánto varió (2 clics)">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-        </button>
-        <button data-herr="posicion" title="Posición: clic en la entrada y después en el stop; el objetivo queda a 2 veces el riesgo">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="4" y="4" width="16" height="8" fill="currentColor" opacity=".45"/><rect x="4" y="12" width="16" height="6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-        </button>
-        <button data-herr="texto" title="Texto (1 clic)">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M5 6h14M12 6v13"/></svg>
-        </button>
-        <button data-herr="medir" title="Medir un período: mantené apretado y arrastrá (atajo: Shift + arrastrar)">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2"/></svg>
-        </button>
-        <button data-herr="borrar" title="Borrar todos los dibujos">
-          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M9 3h6l1 2h4v2H4V5h4zm-3 6h12l-1 12H7z"/></svg>
-        </button>
-      </div>
     </div>
-    <div class="lienzo" id="lienzo">
+    <div class="area-grafico">
+        <div class="riel" id="dibujo" role="toolbar" aria-orientation="vertical" aria-label="Herramientas de dibujo">
+          <button data-herr="linea" title="Línea de tendencia (2 clics)">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 19L20 5"/><circle cx="4" cy="19" r="2" fill="currentColor"/><circle cx="20" cy="5" r="2" fill="currentColor"/></svg>
+          </button>
+          <button data-herr="horizontal" title="Línea horizontal (1 clic)">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 12h18"/></svg>
+          </button>
+          <button data-herr="fibo" title="Retroceso de Fibonacci (2 clics)">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 5h18M3 10h18M3 14h18M3 19h18"/></svg>
+          </button>
+          <button data-herr="canal" title="Canal paralelo (3 clics)">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 15L17 5M7 19L21 9"/></svg>
+          </button>
+          <button data-herr="rect" title="Rectángulo: marca una zona y muestra cuánto varió (2 clics)">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </button>
+          <button data-herr="posicion" title="Posición: clic en la entrada y después en el stop; el objetivo queda a 2 veces el riesgo">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="4" y="4" width="16" height="8" fill="currentColor" opacity=".45"/><rect x="4" y="12" width="16" height="6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </button>
+          <button data-herr="texto" title="Texto (1 clic)">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M5 6h14M12 6v13"/></svg>
+          </button>
+          <button data-herr="medir" title="Medir un período: mantené apretado y arrastrá (atajo: Shift + arrastrar)">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2"/></svg>
+          </button>
+          <span class="riel-sep" aria-hidden="true"></span>
+          <button data-herr="borrar" title="Borrar todos los dibujos">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M9 3h6l1 2h4v2H4V5h4zm-3 6h12l-1 12H7z"/></svg>
+          </button>
+        </div>
+      <div class="lienzo" id="lienzo">
       <canvas class="perfil" id="perfil" hidden></canvas>
       <canvas class="trazos" id="trazos" aria-hidden="true"></canvas>
       <div class="aviso-herr" id="aviso-herr" hidden></div>
@@ -163,14 +184,22 @@
         <button id="replay-salir" type="button" class="replay-salir">Salir</button>
       </div>
     </div>
+    </div>
     <div class="paneles" id="paneles"></div>
-    <div class="leyenda" id="leyenda"></div>
+    <div class="pie-grafico">
+      <div class="leyenda" id="leyenda"></div>
+      <div class="grupo" aria-label="Escala y moneda">
+        <button id="b-log" title="Escala logarítmica">Log</button>
+        <button id="b-ars" class="activo" title="Precio en pesos">ARS</button>
+        <button id="b-usd" title="Precio en dólares CCL">USD CCL</button>
+      </div>
+    </div>
   </section>
 
   <!-- Asistente y laboratorio -->
   <section class="panel lateral" aria-label="Asistente y estrategias">
     <div class="pestanas pestanas-3" role="tablist" id="pestanas-lat">
-      <button role="tab" data-lat="asistente" aria-selected="true">Asistente</button>
+      <button role="tab" data-lat="asistente" aria-selected="true">Obol IA</button>
       <button role="tab" data-lat="lab">Estrategias</button>
       <button role="tab" data-lat="scripts">Scripts</button>
     </div>
@@ -251,7 +280,13 @@
   </section>
 
   <!-- Mercado hoy -->
-  <section class="panel mercado" aria-label="Mercado hoy">
+  <section class="panel mercado" id="resumen" aria-label="Resumen del día">
+    <button class="resumen-cab" id="resumen-toggle" type="button" aria-expanded="true" aria-controls="resumen-cuerpo">
+      <span class="resumen-titulo">Resumen del día</span>
+      <span class="resumen-mini" id="resumen-mini" aria-hidden="true"></span>
+      <svg class="resumen-flecha" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m6 15 6-6 6 6"/></svg>
+    </button>
+    <div class="resumen-cuerpo" id="resumen-cuerpo">
     <div class="tarjeta">
       <h3>Dólares <small>y brecha con el oficial</small></h3>
       <div class="dolares" id="dolares"></div>
@@ -264,20 +299,12 @@
       <h3>Acciones <small>las que más se movieron</small></h3>
       <div class="movers" id="movers"></div>
     </div>
+    </div>
   </section>
 </main>
 
 <!-- Espacio Monitor: paneles conectados (lo arma monitor.js) -->
 <main class="monitor" id="monitor" hidden></main>
-
-<!-- Espacios de trabajo y buscador -->
-<nav class="espacios" id="espacios" aria-label="Espacios de trabajo">
-  <div role="tablist">
-    <button role="tab" data-espacio="terminal" aria-selected="true">Terminal</button>
-    <button role="tab" data-espacio="monitor" aria-selected="false">Monitor</button>
-  </div>
-  <button class="espacios-buscar" id="abrir-paleta" type="button">Buscar instrumento o herramienta <kbd>Ctrl</kbd><kbd>K</kbd></button>
-</nav>
 
 <!-- Buscador de comandos -->
 <div class="paleta" id="paleta" hidden>
@@ -346,8 +373,12 @@
 </div>
 
 <footer class="pie">
-  Datos: DolarApi, ArgentinaDatos, data912 (mercado argentino y EEUU, con demora), BYMA (S&P Merval e históricos de letras y ONs), Binance (cripto en vivo) y Hyperliquid (índices, materias primas y monedas del mundo, contratos perpetuos). Gráficos: TradingView Lightweight Charts.
-  Herramienta educativa: nada de lo que se muestra es una recomendación de inversión.
+  <span class="pie-aviso">Herramienta educativa: nada de lo que se muestra es una recomendación de inversión.</span>
+  <details class="pie-fuentes">
+    <summary>Fuentes de datos</summary>
+    <p>Datos: DolarApi, ArgentinaDatos, data912 (mercado argentino y EEUU, con demora), BYMA (S&P Merval e históricos de letras y ONs), Binance (cripto en vivo) y Hyperliquid (índices, materias primas y monedas del mundo, contratos perpetuos). Gráficos: TradingView Lightweight Charts.</p>
+  </details>
+  <span class="pie-tv">Gráficos: TradingView Lightweight Charts</span>
 </footer>
 
 <script src="vendor/lightweight-charts-4.2.0.js"></script>
@@ -377,5 +408,6 @@
 <script src="ia.js"></script>
 <script src="monitor.js"></script>
 <script src="cuenta-terminal.js"></script>
+<script src="navegacion.js"></script>
 </body>
 </html>

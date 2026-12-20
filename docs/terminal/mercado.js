@@ -17,18 +17,38 @@ const Mercado = (() => {
     ['opciones', 'Opciones'], ['multi', 'Multigráfico'], ['correlacion', 'Correlación'],
     ['estacionalidad', 'Estacionalidad'], ['alertas', 'Alertas'],
   ];
+  // Grupos solo para ordenar la barra de pestañas (el orden de PESTANAS no cambia).
+  const GRUPOS = [
+    ['Acciones', ['mapa', 'screener']],
+    ['Pesos y bonos', ['ahorro', 'pesos', 'bonos', 'dolar']],
+    ['Análisis', ['multi', 'correlacion', 'estacionalidad', 'opciones']],
+    ['Macro', ['liquidez', 'agenda']],
+    ['', ['alertas']],
+  ];
   let actual = 'mapa';
   const cuerpo = () => $('esp-cuerpo');
+
+  function pestanasHtml() {
+    const nombre = Object.fromEntries(PESTANAS);
+    // cada grupo va junto: si no entra, baja entero al renglón siguiente
+    return GRUPOS.map(([g, ids], i) => '<span class="esp-g">' +
+      (i ? '<span class="esp-div" aria-hidden="true"></span>' : '') +
+      (g ? `<span class="esp-grupo" aria-hidden="true">${g}</span>` : '') +
+      ids.map((id) => `<button role="tab" data-esp="${id}" aria-selected="${id === actual}">${nombre[id]}</button>`).join('') +
+      '</span>'
+    ).join('');
+  }
 
   function abrir(pestana = actual) {
     actual = pestana;
     $('esp').hidden = false;
-    $('esp-tabs').innerHTML = PESTANAS.map(([id, n]) => `<button role="tab" data-esp="${id}" aria-selected="${id === actual}">${n}</button>`).join('');
+    $('esp-tabs').innerHTML = pestanasHtml();
+    document.dispatchEvent(new CustomEvent('mercado-abierto', { detail: actual }));
     cerrarMulti();
     cuerpo().scrollTop = 0;
     VISTAS[actual]();
   }
-  function cerrar() { $('esp').hidden = true; cerrarMulti(); }
+  function cerrar() { $('esp').hidden = true; cerrarMulti(); document.dispatchEvent(new CustomEvent('mercado-cerrado')); }
   // abrir un instrumento en el grafico principal desde cualquier herramienta
   function ir(tipo, sym) { cerrar(); App.cargar(tipo, sym); }
 
