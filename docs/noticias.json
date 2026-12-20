@@ -1,33 +1,16 @@
 {
-  "generated_at": "2026-12-19T22:02:48.367959+00:00",
+  "generated_at": "2026-12-20T12:02:48.841629+00:00",
   "items": [
     {
-      "id": "japan-rates-inflation-dec26",
-      "type": "economia",
-      "title": "Japón sube tasas al nivel más alto en 31 años tras un salto en la inflación",
-      "summary": "El Banco de Japón subió su tasa de interés al nivel más alto desde 1995, en respuesta a una inflación general que trepó al 2,5% y una inflación núcleo (sin alimentos frescos ni energía) que se mantiene en 2,2%.",
-      "detail": "Cuando un banco central sube tasas, encarece el crédito para frenar la inflación. Que Japón lo haga es especialmente relevante porque fue el último gran banco central del mundo en mantener tasas negativas o muy bajas: su movimiento marca un cambio de era en la política monetaria global. Para un inversor argentino, esto importa porque afecta el valor del yen, los flujos de capital globales y el costo de financiamiento internacional.",
+      "id": "ecb-rate-hike-dec2026",
+      "type": "mercado",
+      "title": "El BCE subió tasas y no prevé volver al 2% de inflación hasta 2029",
+      "summary": "El Banco Central Europeo subió sus tasas de interés siguiendo al Fed, y proyecta que la inflación promediará 3.1% en 2026 y 2027, sin alcanzar su meta del 2% hasta 2029.",
+      "detail": "Cuando los bancos centrales suben tasas, encarecen el crédito para frenar la inflación, pero también enlentecen la economía. Que el BCE proyecte inflación por encima del 2% hasta 2029 indica que el proceso será largo. Para quienes aprenden finanzas, es clave entender que tasas altas en Europa afectan el valor del euro, el flujo de capitales globales y el costo de endeudarse en todo el mundo.",
       "tags": [
-        "tasas de interés",
-        "inflación",
-        "Japón"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "published_at": "2026-12-18T03:58:03Z",
-      "fecha_evento": "2026-12-18",
-      "tickers": []
-    },
-    {
-      "id": "ecb-boe-rate-hike-dec26",
-      "type": "economia",
-      "title": "El Banco Central Europeo subió tasas siguiendo al Fed, mientras el Banco de Inglaterra sorprendió con una pausa",
-      "summary": "El BCE subió su tasa a 2,75% siguiendo al Fed, mientras que el Banco de Inglaterra sorprendió al no tocar las suyas y mantenerlas en 4,25%. El BCE proyecta que la inflación no volverá al 2% antes de 2029.",
-      "detail": "Cuando los bancos centrales más importantes del mundo suben tasas en simultáneo, el dinero tiende a fluir hacia esas economías en busca de mayor rendimiento, lo que puede presionar a monedas de países emergentes como Argentina. Que el BCE proyecte inflación por encima del 2% hasta 2029 sugiere que las tasas altas en Europa llegaron para quedarse por un tiempo, encareciendo el financiamiento global.",
-      "tags": [
-        "tasas de interés",
         "BCE",
-        "política monetaria"
+        "tasas",
+        "inflación"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -36,32 +19,32 @@
       "tickers": []
     },
     {
-      "id": "india-trade-deals-modi",
-      "type": "economia",
-      "title": "India apuesta fuerte a las exportaciones con mega acuerdos comerciales bajo Modi",
-      "summary": "El gobierno de Narendra Modi está impulsando acuerdos comerciales con Estados Unidos y la Unión Europea para transformar a India en una potencia exportadora de 2 billones de dólares, diversificando su economía del consumo interno.",
-      "detail": "Cuando un país tan grande como India pivota hacia las exportaciones y firma acuerdos comerciales masivos, puede convertirse en un competidor clave en mercados globales que hoy dominan China o Europa. Para quien aprende finanzas, es un ejemplo claro de cómo la política comercial puede redefinir el peso de una economía en el mercado mundial y atraer inversión extranjera directa.",
+      "id": "japan-inflation-rates-dec2026",
+      "type": "mercado",
+      "title": "Japón sube tasas al nivel más alto en 31 años mientras la inflación se dispara",
+      "summary": "La inflación general en Japón subió a 2.5% y el Banco de Japón respondió con una suba de tasas, llevándolas al nivel más alto desde hace 31 años.",
+      "detail": "Japón estuvo décadas con tasas en cero o negativas; que ahora las suba es un cambio histórico. Cuando sube las tasas, el yen tiende a fortalecerse y los activos de riesgo globales pueden verse presionados, ya que muchos inversores pedían prestado en yenes baratos para invertir en otros mercados. Este mecanismo, llamado 'carry trade', es importante para entender movimientos en los mercados internacionales.",
       "tags": [
-        "comercio",
-        "India",
-        "exportaciones"
+        "Japón",
+        "tasas",
+        "inflación"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "published_at": "2026-12-17T08:56:23Z",
-      "fecha_evento": "2026-12-17",
+      "source_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "published_at": "2026-12-18T03:58:03Z",
+      "fecha_evento": "2026-12-18",
       "tickers": []
     },
     {
-      "id": "nike-earnings-miss-dec26",
+      "id": "nike-earnings-miss-dec2026",
       "type": "empresa",
-      "title": "Nike no llegó a las estimaciones: las ventas cayeron en todos sus mercados clave",
-      "summary": "Nike reportó resultados del segundo trimestre por debajo de lo esperado, con caídas de ventas en todas sus regiones principales, mientras avanza en un plan de recuperación bajo el CEO Elliott Hill.",
-      "detail": "Cuando una empresa tan grande como Nike falla en sus estimaciones de ingresos y ganancias, el mercado suele castigar su acción. Esto ilustra un concepto clave: el precio de una acción no solo refleja si a la empresa le va bien, sino si le va mejor o peor de lo que el mercado esperaba. El caso Nike también muestra los riesgos de depender de múltiples mercados globales simultáneamente.",
+      "title": "Nike cayó por debajo de las expectativas de ganancias y ventas en todos sus mercados",
+      "summary": "Nike reportó resultados del segundo trimestre por debajo de lo esperado, con caída de ventas en todos sus mercados clave, mientras lleva adelante un plan de recuperación bajo su nuevo CEO Elliott Hill.",
+      "detail": "Cuando una empresa grande como Nike 'miss' (no llega) a las estimaciones de Wall Street, el mercado suele castigar su acción. Esto muestra cómo las expectativas importan tanto como los resultados reales: si los inversores esperaban algo mejor, la decepción puede pesar más que los números en sí. También es un ejemplo de cómo un cambio de liderazgo no garantiza resultados inmediatos.",
       "tags": [
+        "Nike",
         "resultados",
-        "consumo",
-        "acciones"
+        "consumo"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
@@ -72,11 +55,11 @@
       ]
     },
     {
-      "id": "china-vehicles-ban-congress",
+      "id": "congress-ban-chinese-vehicles-dec2026",
       "type": "economia",
-      "title": "El Congreso de EE.UU. aprobó una ley que prohíbe vehículos conectados chinos",
-      "summary": "El Congreso estadounidense aprobó la Ley de Seguridad de Vehículos Conectados de 2026, una medida bipartidista que prohíbe autos chinos en el mercado norteamericano, y la envió a Trump para su firma.",
-      "detail": "Esta ley es un ejemplo concreto de proteccionismo: el Estado interviene para limitar la competencia extranjera y proteger su industria local. Para quien estudia finanzas, es importante entender cómo las decisiones políticas afectan a sectores enteros —en este caso, la industria automotriz— y pueden crear oportunidades o riesgos para empresas de distintos países.",
+      "title": "El Congreso de EE.UU. aprobó una ley que prohíbe vehículos chinos conectados",
+      "summary": "El Congreso estadounidense aprobó la 'Connected Vehicle Security Act of 2026', una ley bipartidista que prohíbe vehículos y tecnología automotriz vinculada a China y otros adversarios, y la envió a Trump para su firma.",
+      "detail": "Esta ley es un ejemplo claro de proteccionismo: el Estado restringe importaciones para proteger su industria local y, en este caso, también por razones de seguridad nacional. Para quien aprende finanzas, es útil ver cómo las decisiones políticas pueden cambiar las reglas del juego para empresas enteras, afectando sus acciones y cadenas de valor globales.",
       "tags": [
         "proteccionismo",
         "China",
@@ -89,13 +72,32 @@
       "tickers": []
     },
     {
-      "id": "jpmorgan-ai-agents-wealth",
+      "id": "stellantis-capital-raise-denial-dec2026",
       "type": "empresa",
-      "title": "JPMorgan equipa a sus asesores de riqueza con más de 25 agentes de inteligencia artificial",
-      "summary": "JPMorgan está dando a cada uno de sus casi 11.000 asesores de patrimonio un sistema de más de 25 agentes de IA diseñados para imitar los comportamientos de los mejores banqueros del banco.",
-      "detail": "La adopción masiva de IA en la banca de inversión y gestión patrimonial es una tendencia que está redefiniendo el sector financiero. Para quien aprende finanzas, esto muestra cómo la tecnología puede escalar servicios antes reservados a los más ricos y también plantea preguntas sobre el futuro del empleo en la industria financiera.",
+      "title": "Stellantis desmintió rumores de aumento de capital y sus acciones rebotaron",
+      "summary": "Stellantis desmintió con firmeza los rumores de que planeaba emitir nuevas acciones para recaudar capital, y el mercado respondió con un rebote en su cotización.",
+      "detail": "Un aumento de capital implica emitir más acciones, lo que diluye el valor de las que ya existen: por eso los inversores suelen reaccionar negativamente ante ese rumor. Cuando la empresa lo desmiente, el precio se recupera. Este mecanismo de dilución es fundamental para entender por qué los accionistas prestan atención a cualquier señal de nuevas emisiones.",
       "tags": [
-        "inteligencia artificial",
+        "Stellantis",
+        "acciones",
+        "automotriz"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "published_at": "2026-12-17T21:13:23Z",
+      "fecha_evento": "2026-12-17",
+      "tickers": [
+        "STLA"
+      ]
+    },
+    {
+      "id": "jpmorgan-ai-wealth-dec2026",
+      "type": "empresa",
+      "title": "JPMorgan desplegará más de 25 agentes de IA para cada uno de sus asesores de riqueza",
+      "summary": "JPMorgan dotará a cada uno de sus casi 11.000 asesores patrimoniales con más de 25 agentes de inteligencia artificial diseñados para imitar el comportamiento de los mejores banqueros.",
+      "detail": "La adopción de IA en servicios financieros cambia cómo se gestiona el dinero a gran escala: permite personalizar recomendaciones y procesar información más rápido. Para quienes estudian finanzas, es relevante entender que la tecnología no solo afecta empresas tech, sino que transforma sectores tradicionales como la banca y la gestión de inversiones.",
+      "tags": [
+        "IA",
         "banca",
         "JPMorgan"
       ],
@@ -108,33 +110,14 @@
       ]
     },
     {
-      "id": "stellantis-capital-raise-denial",
-      "type": "empresa",
-      "title": "Stellantis rebotó en bolsa tras desmentir con fuerza rumores de una ampliación de capital",
-      "summary": "Las acciones de Stellantis subieron después de que la automotriz negó categóricamente los rumores de que planeaba emitir nuevas acciones para levantar capital.",
-      "detail": "Una ampliación de capital implica emitir nuevas acciones, lo que diluye el valor de las existentes: por eso los rumores de este tipo suelen hundir el precio de una acción. Que la empresa lo desmienta con fuerza puede tranquilizar al mercado y generar un rebote. Este caso es un buen ejemplo de cómo los rumores —incluso sin confirmación— pueden mover fuertemente los precios en bolsa.",
-      "tags": [
-        "acciones",
-        "automotriz",
-        "Stellantis"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "published_at": "2026-12-17T21:13:23Z",
-      "fecha_evento": "2026-12-17",
-      "tickers": [
-        "STLA"
-      ]
-    },
-    {
-      "id": "cybersecurity-contra-ai-bofa",
+      "id": "bofa-cybersecurity-contra-ai-dec2026",
       "type": "mercado",
-      "title": "Bank of America dice que las acciones de ciberseguridad ganan en casi cualquier escenario de IA",
-      "summary": "Según un analista de BofA, las empresas de ciberseguridad son una apuesta ganadora casi independientemente de lo que pase con la IA, porque los modelos avanzados también quedan en manos de atacantes y la demanda de protección no baja.",
-      "detail": "El concepto de 'contra-trade' es útil en finanzas: se trata de apostar por sectores que se benefician de tendencias dominantes pero de forma indirecta o contraria a la narrativa principal. En este caso, aunque todos hablan de invertir en empresas de IA, BofA señala que la ciberseguridad puede ser igual de atractiva porque la IA también amplifica los riesgos de ataques informáticos.",
+      "title": "BofA dice que las acciones de ciberseguridad son una apuesta ganadora pase lo que pase con la IA",
+      "summary": "Un analista de Bank of America argumenta que las acciones de ciberseguridad funcionan como una apuesta contraria a la IA: la demanda se sostiene tanto si el gasto en IA crece como si se frena, porque los modelos avanzados también quedan en manos de atacantes.",
+      "detail": "Este análisis muestra una lógica de inversión interesante: buscar sectores que se benefician sin importar el escenario. La idea de que más IA significa más riesgos de seguridad, y por ende más demanda de ciberseguridad, ilustra cómo los inversores piensan en 'coberturas' o activos que rinden bien en múltiples contextos. Es un concepto útil para armar carteras más robustas.",
       "tags": [
         "ciberseguridad",
-        "inteligencia artificial",
+        "IA",
         "inversión"
       ],
       "source_name": "MarketWatch",
@@ -142,6 +125,25 @@
       "published_at": "2026-12-19T19:31:00Z",
       "fecha_evento": "2026-12-19",
       "tickers": []
+    },
+    {
+      "id": "volkswagen-audi-scout-dec2026",
+      "type": "empresa",
+      "title": "Volkswagen producirá un Audi en la planta estadounidense de Scout Motors",
+      "summary": "Volkswagen Group anunció que fabricará un nuevo vehículo Audi en la planta de su startup Scout Motors en EE.UU., como parte de su plan de expansión y recuperación en el mercado norteamericano.",
+      "detail": "Producir localmente en EE.UU. permite a Volkswagen evitar aranceles de importación y posicionarse mejor ante regulaciones proteccionistas. Este movimiento muestra cómo las grandes automotrices adaptan su estrategia de producción a los cambios en política comercial, algo relevante para entender cómo las empresas globales responden a riesgos regulatorios.",
+      "tags": [
+        "Volkswagen",
+        "automotriz",
+        "EE.UU."
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+      "published_at": "2026-12-17T18:10:00Z",
+      "fecha_evento": "2026-12-17",
+      "tickers": [
+        "VWAGY"
+      ]
     }
   ],
   "ticker": [
@@ -171,9 +173,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.173",
-      "valor_num": 47173.0,
-      "delta_pct": 2.59
+      "valor": "US$ 46.474",
+      "valor_num": 46474.0,
+      "delta_pct": -1.41
     },
     {
       "label": "S&P 500",
@@ -185,7 +187,7 @@
       "label": "ORO (ONZA)",
       "valor": "US$ 3.678",
       "valor_num": 3677.9,
-      "delta_pct": -0.32
+      "delta_pct": -1.61
     }
   ]
 }
