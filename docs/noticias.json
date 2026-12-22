@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T12:02:34.507081+00:00",
+  "generated_at": "2026-12-22T22:02:39.163286+00:00",
   "items": [
     {
-      "id": "china-bonds-stagnation-2026",
+      "id": "china-bonds-stagnation-2026-12-22",
       "type": "economia",
-      "title": "Los rendimientos de los bonos chinos cayeron a mínimos históricos y encienden alarmas de estancamiento",
-      "summary": "Las familias chinas ahorran en vez de gastar y las empresas no quieren pedir préstamos, así que el dinero sobrante fluye hacia los bonos del gobierno, hundiendo sus rendimientos a niveles récord. Muchos comparan la situación con la \"década perdida\" de Japón.",
-      "detail": "Cuando los rendimientos de los bonos caen tanto, es señal de que hay poca demanda de crédito y baja expectativa de crecimiento e inflación. Esto es exactamente lo que le pasó a Japón en los 90: una trampa de liquidez donde bajar las tasas no reactiva la economía. Para quien aprende finanzas, es un ejemplo claro de cómo los rendimientos de los bonos funcionan como termómetro de la salud económica de un país.",
+      "title": "Los rendimientos de los bonos chinos caen a mínimos históricos y encienden alarmas de estancamiento",
+      "summary": "Las familias chinas prefieren ahorrar antes que gastar y las empresas no quieren endeudarse, así que el dinero sobrante se vuelca masivamente a bonos del gobierno, empujando sus rendimientos a mínimos históricos. Muchos analistas comparan la situación con el estancamiento que vivió Japón durante décadas.",
+      "detail": "Cuando los rendimientos de los bonos caen tanto, es señal de que hay mucha demanda de activos 'seguros' y poca confianza en la economía real. Esto puede volverse un círculo vicioso: si todos ahorran y nadie invierte ni consume, la economía se frena aún más. El caso de Japón es el ejemplo clásico de cómo una economía grande puede quedar atrapada en deflación y bajo crecimiento por años. Para Argentina, entender estas dinámicas globales importa porque una China estancada consume menos materias primas, lo que afecta directamente las exportaciones argentinas.",
       "tags": [
-        "bonos",
         "China",
+        "bonos",
         "estancamiento"
       ],
       "source_name": "CNBC",
@@ -19,94 +19,96 @@
       "tickers": []
     },
     {
-      "id": "capital-one-cars-993m-2026",
+      "id": "capital-one-cars-dot-com-2026-12-21",
       "type": "empresa",
-      "title": "Capital One compra Cars.com por casi 1.000 millones de dólares",
-      "summary": "Capital One anunció la adquisición de Cars.com por unos 993 millones de dólares para expandir su negocio de financiamiento automotor más allá de sus herramientas actuales.",
-      "detail": "Una adquisición de este tamaño muestra cómo los bancos buscan crecer comprando plataformas digitales en lugar de solo ofrecer productos financieros tradicionales. Integrar un marketplace de autos a un banco permite cruzar datos de compradores con ofertas de crédito, lo que puede aumentar ingresos y reducir el riesgo crediticio. Es un ejemplo de expansión vertical: controlar más pasos del proceso de venta y financiamiento.",
+      "title": "Capital One compra Cars.com por casi mil millones de dólares",
+      "summary": "Capital One anunció la adquisición de Cars.com por aproximadamente 993 millones de dólares, con el objetivo de ampliar su negocio de financiamiento automotriz más allá de sus herramientas digitales actuales.",
+      "detail": "Las adquisiciones de esta magnitud muestran cómo los bancos buscan expandirse hacia negocios tecnológicos relacionados con sus sectores clave. Al comprar una plataforma de compraventa de autos, Capital One integra verticalmente el proceso: desde que el usuario busca un vehículo hasta que lo financia. Esto es relevante para aprender finanzas porque ilustra cómo las empresas usan el capital para crecer inorgánicamente, es decir, comprando en lugar de construir desde cero.",
       "tags": [
         "adquisición",
         "fintech",
-        "automotriz"
+        "autos"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
       "published_at": "2026-12-21T21:05:55Z",
       "fecha_evento": "2026-12-21",
       "tickers": [
-        "COF"
+        "COF",
+        "CARS"
       ]
     },
     {
-      "id": "nvidia-asml-match-act-2026",
-      "type": "mercado",
-      "title": "Las acciones de Nvidia y ASML caen tras la aprobación de nuevas restricciones de exportación en EE.UU.",
-      "summary": "El Congreso de EE.UU. aprobó la ley Match Act, que impone nuevas restricciones a la exportación de semiconductores, y las acciones de Nvidia y ASML bajaron en el premercado. Los analistas creen que China podría esperar antes de tomar represalias.",
-      "detail": "Las restricciones de exportación de chips son una herramienta clave en la guerra tecnológica entre EE.UU. y China: limitan qué tecnología pueden comprar los rivales, pero también afectan los ingresos de las empresas que los fabrican. Cuando el mercado anticipa que una empresa va a vender menos, sus acciones bajan. Este tipo de noticias geopolíticas mueven cotizaciones de forma inmediata y son un ejemplo de riesgo regulatorio que todo inversor debe entender.",
+      "id": "comcast-versant-blavatnik-2026-12-22",
+      "type": "empresa",
+      "title": "Brian Roberts vende parte de Versant al multimillonario Len Blavatnik",
+      "summary": "Len Blavatnik, a través de su firma AI Media Investments, adquirió una participación en Versant que le dará el 33,3% del poder de voto en la compañía de medios. Roberts, co-CEO de Comcast, es quien le vende esa porción.",
+      "detail": "Cuando un inversor de peso como Blavatnik entra con un tercio del poder de voto en una empresa, puede influir fuertemente en las decisiones estratégicas aunque no sea el dueño mayoritario. Este tipo de movimientos en el mundo de los medios y el entretenimiento muestran cómo el capital se reorganiza en torno a nuevas apuestas, en este caso con foco en inteligencia artificial. Es un ejemplo útil de cómo funciona la estructura de votación en las sociedades y por qué no siempre quien pone más plata es quien manda.",
       "tags": [
-        "semiconductores",
-        "geopolítica",
-        "exportaciones"
+        "medios",
+        "inversión",
+        "IA"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "published_at": "2026-12-22T10:57:00Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "published_at": "2026-12-22T21:19:22Z",
       "fecha_evento": "2026-12-22",
       "tickers": [
-        "NVDA",
-        "ASML"
+        "CMCSA"
       ]
     },
     {
-      "id": "sp500-8500-tom-lee-2026",
-      "type": "mercado",
-      "title": "Tom Lee pronostica que el S&P 500 podría llegar a 8.500 puntos en mayo",
-      "summary": "El analista Tom Lee argumenta que, basándose en patrones históricos, el S&P 500 tiene chances de alcanzar los 8.500 puntos hacia mayo de 2027, aunque advierte que no hay que intentar hacer timing del mercado.",
-      "detail": "Los pronósticos de analistas conocidos mueven la atención del mercado, pero la advertencia de no hacer timing es igual de importante que el número: históricamente, los inversores que intentan entrar y salir del mercado en el momento justo suelen obtener peores resultados que quienes se quedan. Este artículo es útil para entender la diferencia entre análisis técnico/histórico y la realidad de invertir con disciplina de largo plazo.",
+      "id": "nvidia-succession-huang-2026-12-22",
+      "type": "empresa",
+      "title": "Nvidia empieza a planificar la sucesión de Jensen Huang",
+      "summary": "Nvidia está 'poniendo a prueba' su plan de sucesión y armando un 'equipo interino de operaciones' en caso de que Huang no pueda seguir al frente, según declaraciones del propio CEO en su primera aparición pública en podcast desde que estalló su escándalo.",
+      "detail": "La planificación de la sucesión es un tema crítico en empresas que dependen mucho de un líder carismático o técnico clave. Cuando el mercado percibe que una compañía está demasiado concentrada en una sola persona, eso se convierte en un riesgo para los inversores. Que Nvidia lo haga público sugiere que quiere transmitir estabilidad institucional, algo especialmente importante dado el peso que tiene la empresa en los índices bursátiles globales y en el ecosistema de inteligencia artificial.",
       "tags": [
-        "S&P 500",
-        "pronóstico",
-        "mercado"
+        "Nvidia",
+        "liderazgo",
+        "IA"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-      "published_at": "2026-12-22T11:57:00Z",
+      "source_url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T21:18:00Z",
       "fecha_evento": "2026-12-22",
       "tickers": [
-        "SPX"
+        "NVDA"
       ]
     },
     {
-      "id": "citi-stocks-earnings-2026",
-      "type": "mercado",
-      "title": "Citi dice que las acciones tienen margen, pero les falta el catalizador clave",
-      "summary": "Según Citi, las revisiones de ganancias corporativas se frenaron bastante en el último trimestre de 2026, lo que quitó impulso a las bolsas. Los buenos resultados del cuarto trimestre que lleguen en enero podrían volver a empujar las cotizaciones.",
-      "detail": "Las revisiones de ganancias son un indicador adelantado del mercado: cuando los analistas suben sus estimaciones, las acciones suelen subir porque se esperan mejores resultados. Cuando esas revisiones se estancan, el mercado pierde combustible aunque no caiga. Entender este mecanismo ayuda a ver por qué las bolsas no siempre suben aunque la economía esté bien.",
+      "id": "moderna-cancer-vaccine-sp500-2026-12-22",
+      "type": "empresa",
+      "title": "Moderna lidera el S&P 500 este año de cara a la decisión regulatoria sobre su vacuna contra el cáncer",
+      "summary": "Moderna es la acción de mejor desempeño en el S&P 500 en lo que va del año, impulsada por las expectativas sobre su vacuna personalizada contra el cáncer. Se espera que los reguladores estadounidenses decidan sobre su aprobación antes de junio del año próximo.",
+      "detail": "El precio de una acción farmacéutica suele anticipar eventos regulatorios: cuando el mercado cree que una aprobación es probable, el precio sube antes de que se confirme. Esto se llama 'pricing in' o descuento de expectativas. Si la FDA aprueba la vacuna, podría consolidar la suba; si la rechaza, el precio podría caer abruptamente. Es un ejemplo claro de cómo el riesgo regulatorio afecta las valuaciones en el sector salud.",
       "tags": [
-        "acciones",
-        "ganancias",
-        "Wall Street"
+        "farma",
+        "vacuna",
+        "S&P500"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
-      "published_at": "2026-12-22T10:13:00Z",
+      "source_url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T20:19:00Z",
       "fecha_evento": "2026-12-22",
-      "tickers": []
+      "tickers": [
+        "MRNA"
+      ]
     },
     {
-      "id": "goldman-economia-predicciones-2026",
-      "type": "economia",
-      "title": "Goldman Sachs acertó bastante en sus pronósticos económicos, salvo en lo que más te afecta al bolsillo",
-      "summary": "El equipo de economistas de Goldman Sachs tuvo un buen año prediciendo tendencias macroeconómicas en 2026, pero falló en el pronóstico más relevante para el bolsillo de las personas.",
-      "detail": "El seguimiento de los pronósticos de los grandes bancos de inversión es una práctica habitual en finanzas: sirve para ver qué tan confiables son sus modelos. Que hasta los mejores equipos fallen en variables clave como inflación o tasas refuerza la idea de que ningún pronóstico es certero y que la humildad frente a la incertidumbre es fundamental para invertir bien.",
+      "id": "spacex-holy-grail-2026-12-22",
+      "type": "empresa",
+      "title": "SpaceX logra su 'santo grial' en cohetes y Wall Street presta atención",
+      "summary": "SpaceX alcanzó un hito técnico clave en su programa de lanzamientos que, según analistas, habilita una cadencia de misiones mucho más frecuente. Aunque la valuación de la empresa hoy está más impulsada por su negocio de IA, el avance en rocketería no es menor.",
+      "detail": "SpaceX no cotiza en bolsa, pero su valuación privada influye en el mercado porque muchos fondos institucionales tienen exposición a ella y porque marca el ritmo competitivo del sector espacial. Cuando una empresa no listada logra avances así, suele anticipar una posible salida a bolsa o nuevas rondas de inversión a precios más altos. Para quien aprende finanzas, es un buen caso para entender cómo se valúan empresas privadas de alto crecimiento y cómo los hitos tecnológicos mueven expectativas.",
       "tags": [
-        "Goldman Sachs",
-        "macroeconomía",
-        "pronóstico"
+        "SpaceX",
+        "espacio",
+        "valuación"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
-      "published_at": "2026-12-22T10:18:00Z",
+      "source_url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T21:00:00Z",
       "fecha_evento": "2026-12-22",
       "tickers": []
     }
@@ -126,33 +128,33 @@
     },
     {
       "label": "MEP",
-      "valor": "$1.673",
-      "valor_num": 1672.6,
-      "delta_pct": 0.0
+      "valor": "$1.674",
+      "valor_num": 1673.7,
+      "delta_pct": 0.07
     },
     {
       "label": "CCL",
-      "valor": "$1.762",
-      "valor_num": 1762.4,
-      "delta_pct": 0.0
+      "valor": "$1.758",
+      "valor_num": 1757.6,
+      "delta_pct": -0.27
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 45.269",
-      "valor_num": 45269.0,
-      "delta_pct": 0.34
+      "valor": "US$ 47.945",
+      "valor_num": 47945.0,
+      "delta_pct": 6.8
     },
     {
       "label": "S&P 500",
-      "valor": "7.349",
-      "valor_num": 7349.16,
-      "delta_pct": 5.22
+      "valor": "7.318",
+      "valor_num": 7318.07,
+      "delta_pct": 6.16
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.603",
-      "valor_num": 3602.9,
-      "delta_pct": -3.53
+      "valor": "US$ 3.615",
+      "valor_num": 3615.2,
+      "delta_pct": -3.2
     }
   ]
 }
