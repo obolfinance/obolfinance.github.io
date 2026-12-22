@@ -7,7 +7,7 @@
 
 const Ahorro = (() => {
   const AD = 'https://api.argentinadatos.com/v1/finanzas';
-  const pedir = (ruta) => fetch(AD + ruta).then((r) => { if (!r.ok) throw new Error(ruta + ' ' + r.status); return r.json(); });
+  const pedir = (ruta) => pedirConTope(AD + ruta).then((r) => { if (!r.ok) throw new Error(ruta + ' ' + r.status); return r.json(); });
 
   let cache = null;
   function traer() {

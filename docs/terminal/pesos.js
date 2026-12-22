@@ -76,7 +76,7 @@ const Pesos = (() => {
   const valorAl = (serie, fecha) => { let v = null; for (const x of serie) { if (x.fecha <= fecha) v = x; else break; } return v; };
 
   async function serieBCRA(id) {
-    const r = await fetch(rutaDatos(`/bcra/serie?id=${id}`));
+    const r = await pedirConTope(rutaDatos(`/bcra/serie?id=${id}`), {}, 30000);
     if (!r.ok) throw new Error('BCRA ' + r.status);
     const filas = await r.json();
     if (!Array.isArray(filas) || !filas.length) throw new Error('BCRA vacio');

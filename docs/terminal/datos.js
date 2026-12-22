@@ -11,13 +11,23 @@
 // endpoint de Modal cuando la terminal corre en la web (window.OBOL_WEB).
 window.rutaDatos = (p) => ((window.OBOL_WEB && window.OBOL_WEB.datos) || '/api') + p;
 
+// Todo pedido de datos tiene un tope de espera: si una fuente se queda sin
+// responder (sin fallar), el pedido se corta y la pantalla muestra el error
+// o el dato alternativo, en vez de quedar en "Cargando…" para siempre.
+window.pedirConTope = (url, opciones = {}, ms = 15000) => {
+  if (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) return fetch(url, { ...opciones, signal: AbortSignal.timeout(ms) });
+  const c = new AbortController();
+  const t = setTimeout(() => c.abort(), ms);
+  return fetch(url, { ...opciones, signal: c.signal }).finally(() => clearTimeout(t));
+};
+
 const Datos = (() => {
   const D912 = 'https://data912.com';
   const BINANCE = 'https://api.binance.com/api/v3';
   const BINANCE_WS = 'wss://stream.binance.com:9443';
 
   async function json(url) {
-    const r = await fetch(url);
+    const r = await pedirConTope(url);
     if (!r.ok) throw Object.assign(new Error(`${r.status} en ${url}`), { estado: r.status });
     return r.json();
   }
@@ -31,7 +41,9 @@ const Datos = (() => {
   const pedidos912 = new Map();
   const turno912 = () => new Promise((r) => { if (activos912 < 3) { activos912++; r(); } else cola912.push(r); });
   const libera912 = () => { const s = cola912.shift(); if (s) s(); else activos912--; };
-  const reintentable = (e) => !e.estado || e.estado === 429 || e.estado >= 500;
+  // Un pedido cortado por el tope de espera no se reintenta: los reintentos son
+  // para cuando data912 rechaza por exceso de pedidos, no para cuando no responde.
+  const reintentable = (e) => e.name !== 'TimeoutError' && e.name !== 'AbortError' && (!e.estado || e.estado === 429 || e.estado >= 500);
 
   function d912(ruta, vida = 15000) {
     const url = D912 + ruta;
@@ -118,7 +130,7 @@ const Datos = (() => {
     ['KRE', 'KRE Bancos', 'ETFs'], ['XBI', 'XBI Biotech', 'ETFs'], ['URNM', 'URNM Uranio', 'ETFs'],
   ];
   const NOMBRE_MUNDO = Object.fromEntries(MUNDO.map(([s, n]) => [s, n]));
-  const hlPost = (cuerpo) => fetch(HL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) })
+  const hlPost = (cuerpo) => pedirConTope(HL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) })
     .then((r) => { if (!r.ok) throw new Error('Hyperliquid ' + r.status); return r.json(); });
   async function panelMundo() {
     const [meta, ctxs] = await hlPost({ type: 'metaAndAssetCtxs', dex: 'xyz' });

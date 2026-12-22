@@ -17,7 +17,7 @@
 
 const Liquidez = (() => {
   const traer = async (url) => {
-    const r = await fetch(url);
+    const r = await pedirConTope(url, {}, 30000);
     if (!r.ok) throw new Error(`${url}: ${r.status}`);
     return r.json();
   };

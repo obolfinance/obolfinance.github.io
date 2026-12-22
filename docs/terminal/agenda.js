@@ -18,7 +18,7 @@ const Agenda = (() => {
   function feriados() {
     if (!ferCache) {
       const a = new Date().getFullYear();
-      ferCache = Promise.allSettled([a, a + 1].map((y) => fetch(`https://api.argentinadatos.com/v1/feriados/${y}`).then((r) => (r.ok ? r.json() : []))))
+      ferCache = Promise.allSettled([a, a + 1].map((y) => pedirConTope(`https://api.argentinadatos.com/v1/feriados/${y}`).then((r) => (r.ok ? r.json() : []))))
         .then((rs) => rs.flatMap((r) => (r.status === 'fulfilled' && Array.isArray(r.value) ? r.value : [])));
     }
     return ferCache;

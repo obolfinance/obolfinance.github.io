@@ -384,6 +384,9 @@ const Monitor = (() => {
     ['Monedas', [['Euro (EUR/USD)', null, 'EUR'], ['Dólar/yen (USD/JPY)', null, 'JPY']]],
   ];
   let mundoCache = null;
+  // Cada dato del panel espera como mucho unos segundos: si una fuente tarda,
+  // esa celda queda en "—" y el resto se muestra igual.
+  const conLimite = (p, ms, siNo) => Promise.race([p, new Promise((r) => setTimeout(() => r(siNo), ms))]);
   async function pintarMundo() {
     if (mundoCache && Date.now() - mundoCache.t < 600000) { $('mw-cuerpo').innerHTML = mundoCache.html; return; }
     try {
@@ -395,7 +398,7 @@ const Monitor = (() => {
       async function filaCedear(sym, nombre) {
         const c = cotiz('cedears', sym);
         let v = [];
-        try { v = await Datos.historico('cedears', sym, null); } catch (_) { /* sin historia */ }
+        try { v = await conLimite(Datos.historico('cedears', sym, null), 12000, []); } catch (_) { /* sin historia */ }
         const ref = [...v].reverse().find((x) => x.time < enero);
         const dia = c.var != null ? ((1 + c.var / 100) / (1 + vCCL) - 1) * 100 : null;
         const anio = ref && c.precio ? ((c.precio / ccl.hoy) / (ref.close / cclAl(ref.time)) - 1) * 100 : null;
@@ -408,12 +411,12 @@ const Monitor = (() => {
         const anio = ref && actual != null ? (puntos ? actual - valor(ref) : (actual / valor(ref) - 1) * 100) : null;
         return { clave, nombre, sub, dia: varDia, anio, sp: v.slice(-63).map(valor), invertido, puntos };
       }
-      const hl = await Datos.panelMundo().catch(() => []);
+      const hl = await conLimite(Datos.panelMundo().catch(() => []), 12000, []);
       async function filaMundo(nombre, ced, coin) {
         const base = ced ? await filaCedear(ced, nombre) : null;
         const vivo = coin && hl.find((f) => f.sym === coin);
         if (!vivo) return base;
-        const v = await Datos.historico('mundo', coin).catch(() => []);
+        const v = await conLimite(Datos.historico('mundo', coin).catch(() => []), 12000, []);
         const ref = [...v].reverse().find((x) => x.time < enero);
         const anio = ref ? (vivo.precio / ref.close - 1) * 100 : base ? base.anio : null;
         const viaCedear = !ref && base && base.anio != null;
@@ -429,12 +432,12 @@ const Monitor = (() => {
       const [hM, hBTC, hETH, rp] = await Promise.all([
         Datos.historico('indices', 'M', null).catch(() => []), Datos.historico('cripto', 'BTCUSDT', '1d').catch(() => []),
         Datos.historico('cripto', 'ETHUSDT', '1d').catch(() => []), Datos.serieArgDatos('finanzas/indices/riesgo-pais').catch(() => []),
-      ]);
+      ].map((p) => conLimite(p, 12000, [])));
       const mervalUSD = hM.map((x) => ({ time: x.time, close: x.close / (cclAl(x.time) || ccl.hoy) }));
       const btc = cotiz('cripto', 'BTCUSDT'), eth = cotiz('cripto', 'ETHUSDT');
       const rpUlt = rp[rp.length - 1], rpPrev = rp[rp.length - 2];
       const arg = [
-        await filaSerie('indices:M', 'S&P Merval', `${fmt(merval.precio || 0, 0)} pts${App.cierreViejo(merval) ? ' · al ' + App.cierreViejo(merval) : ''}`, mervalUSD,
+        await filaSerie('indices:M', 'S&P Merval', merval.precio ? `${fmt(merval.precio, 0)} pts${App.cierreViejo(merval) ? ' · al ' + App.cierreViejo(merval) : ''}` : 'sin dato', mervalUSD,
           merval.precio ? merval.precio / ccl.hoy : null, merval.var != null ? ((1 + merval.var / 100) / (1 + vCCL) - 1) * 100 : null),
         await filaSerie('', 'Dólar CCL', `$ ${fmt(ccl.hoy, 2)}`, ccl.hist.map((x) => ({ time: x.time, close: x.valor })), ccl.hoy, vCCL * 100, { invertido: true }),
         rpUlt ? await filaSerie('', 'Riesgo país', `${fmt(rpUlt.valor, 0)} pb`, rp, rpUlt.valor, rpPrev ? rpUlt.valor - rpPrev.valor : null, { invertido: true, puntos: true }) : null,
