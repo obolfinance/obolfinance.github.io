@@ -1,14 +1,31 @@
 {
-  "generated_at": "2026-12-21T22:02:34.049147+00:00",
+  "generated_at": "2026-12-22T12:02:34.507081+00:00",
   "items": [
     {
-      "id": "capital-one-cars-com-acquisition",
-      "type": "empresa",
-      "title": "Capital One compra Cars.com por casi mil millones de dólares",
-      "summary": "Capital One anunció la adquisición de Cars.com por aproximadamente 993 millones de dólares, con el objetivo de expandir su negocio de financiamiento automotriz más allá de sus herramientas actuales Auto Navigator y Dealer Navigator.",
-      "detail": "Una adquisición de este tamaño muestra cómo los bancos y financieras buscan integrar verticalmente sus servicios: Capital One no solo quiere prestar plata para autos, sino también controlar el canal donde la gente los busca y compara. Para quien aprende finanzas, es un ejemplo clásico de expansión estratégica mediante M&A (fusiones y adquisiciones), donde una empresa paga una prima para ganar acceso a clientes y datos de otra industria.",
+      "id": "china-bonds-stagnation-2026",
+      "type": "economia",
+      "title": "Los rendimientos de los bonos chinos cayeron a mínimos históricos y encienden alarmas de estancamiento",
+      "summary": "Las familias chinas ahorran en vez de gastar y las empresas no quieren pedir préstamos, así que el dinero sobrante fluye hacia los bonos del gobierno, hundiendo sus rendimientos a niveles récord. Muchos comparan la situación con la \"década perdida\" de Japón.",
+      "detail": "Cuando los rendimientos de los bonos caen tanto, es señal de que hay poca demanda de crédito y baja expectativa de crecimiento e inflación. Esto es exactamente lo que le pasó a Japón en los 90: una trampa de liquidez donde bajar las tasas no reactiva la economía. Para quien aprende finanzas, es un ejemplo claro de cómo los rendimientos de los bonos funcionan como termómetro de la salud económica de un país.",
       "tags": [
-        "fusiones",
+        "bonos",
+        "China",
+        "estancamiento"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "published_at": "2026-12-22T02:48:32Z",
+      "fecha_evento": "2026-12-22",
+      "tickers": []
+    },
+    {
+      "id": "capital-one-cars-993m-2026",
+      "type": "empresa",
+      "title": "Capital One compra Cars.com por casi 1.000 millones de dólares",
+      "summary": "Capital One anunció la adquisición de Cars.com por unos 993 millones de dólares para expandir su negocio de financiamiento automotor más allá de sus herramientas actuales.",
+      "detail": "Una adquisición de este tamaño muestra cómo los bancos buscan crecer comprando plataformas digitales en lugar de solo ofrecer productos financieros tradicionales. Integrar un marketplace de autos a un banco permite cruzar datos de compradores con ofertas de crédito, lo que puede aumentar ingresos y reducir el riesgo crediticio. Es un ejemplo de expansión vertical: controlar más pasos del proceso de venta y financiamiento.",
+      "tags": [
+        "adquisición",
         "fintech",
         "automotriz"
       ],
@@ -17,105 +34,80 @@
       "published_at": "2026-12-21T21:05:55Z",
       "fecha_evento": "2026-12-21",
       "tickers": [
-        "COF",
-        "CARS"
+        "COF"
       ]
     },
     {
-      "id": "anthropic-nasdaq100-caida",
+      "id": "nvidia-asml-match-act-2026",
       "type": "mercado",
-      "title": "Anthropic perdió su lugar por encima de los 2 billones de dólares de valuación al día siguiente de alcanzarlo",
-      "summary": "Las acciones de Anthropic cayeron el mismo día en que fue incorporada al Nasdaq-100, borrando la valuación de más de 2 billones de dólares que había alcanzado apenas una sesión antes.",
-      "detail": "La incorporación a un índice importante como el Nasdaq-100 suele generar expectativas de suba porque los fondos indexados están obligados a comprar las acciones incluidas. Sin embargo, cuando esa expectativa ya estaba descontada en el precio, la noticia 'oficial' no alcanzó para sostener la valuación. Este fenómeno —comprar el rumor y vender el hecho— es una dinámica clave que cualquier inversor debería entender.",
+      "title": "Las acciones de Nvidia y ASML caen tras la aprobación de nuevas restricciones de exportación en EE.UU.",
+      "summary": "El Congreso de EE.UU. aprobó la ley Match Act, que impone nuevas restricciones a la exportación de semiconductores, y las acciones de Nvidia y ASML bajaron en el premercado. Los analistas creen que China podría esperar antes de tomar represalias.",
+      "detail": "Las restricciones de exportación de chips son una herramienta clave en la guerra tecnológica entre EE.UU. y China: limitan qué tecnología pueden comprar los rivales, pero también afectan los ingresos de las empresas que los fabrican. Cuando el mercado anticipa que una empresa va a vender menos, sus acciones bajan. Este tipo de noticias geopolíticas mueven cotizaciones de forma inmediata y son un ejemplo de riesgo regulatorio que todo inversor debe entender.",
       "tags": [
-        "IA",
-        "valuación",
-        "Nasdaq"
+        "semiconductores",
+        "geopolítica",
+        "exportaciones"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "published_at": "2026-12-21T21:47:00Z",
-      "fecha_evento": "2026-12-21",
+      "source_url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T10:57:00Z",
+      "fecha_evento": "2026-12-22",
       "tickers": [
-        "ANTH"
+        "NVDA",
+        "ASML"
       ]
     },
     {
-      "id": "ast-spacemobile-att-verizon-tmobile",
-      "type": "empresa",
-      "title": "AT&T, Verizon y T-Mobile se unen a AST SpaceMobile en un joint venture satelital",
-      "summary": "Las tres principales telefónicas de Estados Unidos formaron una empresa conjunta con AST SpaceMobile, que compite directamente con SpaceX en el mercado de conectividad satelital.",
-      "detail": "Un joint venture entre gigantes de las telecomunicaciones y una empresa de satélites es una señal de que el mercado de conectividad espacial está madurando: las grandes ya no quieren quedarse afuera. Para quien aprende finanzas, es un ejemplo de cómo la competencia entre tecnologías disruptivas (SpaceX vs. AST) atrae capital institucional y cambia la dinámica de sectores establecidos como las telecom.",
-      "tags": [
-        "satélites",
-        "telecomunicaciones",
-        "joint venture"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "published_at": "2026-12-21T21:32:00Z",
-      "fecha_evento": "2026-12-21",
-      "tickers": [
-        "ASTS",
-        "T",
-        "VZ",
-        "TMUS"
-      ]
-    },
-    {
-      "id": "alphabet-gemini-agent-lanzamiento",
-      "type": "empresa",
-      "title": "Google lanzó Gemini Agent y nuevos modelos de IA, y sus acciones rebotaron",
-      "summary": "El lanzamiento acelerado de nuevos productos de inteligencia artificial por parte de Alphabet, incluyendo Gemini Agent, le dio un impulso a sus acciones después de un 2026 flojo para la compañía.",
-      "detail": "Alphabet venía siendo percibida como rezagada en la carrera de IA frente a competidores como OpenAI y Anthropic. Este tipo de lanzamientos muestra cómo los anuncios de producto pueden mover el precio de una acción: el mercado ajusta sus expectativas sobre los ingresos futuros de la empresa. Es un buen caso para entender la relación entre innovación, narrativa de mercado y valuación bursátil.",
-      "tags": [
-        "IA",
-        "tecnología",
-        "acciones"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "published_at": "2026-12-21T21:30:00Z",
-      "fecha_evento": "2026-12-21",
-      "tickers": [
-        "GOOGL"
-      ]
-    },
-    {
-      "id": "dunesday-record-taquilla",
+      "id": "sp500-8500-tom-lee-2026",
       "type": "mercado",
-      "title": "El fin de semana de \"Dune 3\" y \"Avengers\" rompió récords de taquilla en EE.UU.",
-      "summary": "El estreno simultáneo de \"Avengers: Doomsday\" de Disney/Marvel y \"Dune: Parte Tres\" de Warner Bros. llevó la recaudación del fin de semana a un estimado récord de 460,2 millones de dólares.",
-      "detail": "Los récords de taquilla son relevantes para inversores en entretenimiento porque impactan directamente en los ingresos de empresas como Disney y Warner Bros. Discovery. Sin embargo, el artículo señala que los resultados no cumplieron las expectativas de los analistas, lo que ilustra un concepto clave: no es suficiente con que algo sea bueno, tiene que ser mejor de lo que el mercado ya anticipaba.",
+      "title": "Tom Lee pronostica que el S&P 500 podría llegar a 8.500 puntos en mayo",
+      "summary": "El analista Tom Lee argumenta que, basándose en patrones históricos, el S&P 500 tiene chances de alcanzar los 8.500 puntos hacia mayo de 2027, aunque advierte que no hay que intentar hacer timing del mercado.",
+      "detail": "Los pronósticos de analistas conocidos mueven la atención del mercado, pero la advertencia de no hacer timing es igual de importante que el número: históricamente, los inversores que intentan entrar y salir del mercado en el momento justo suelen obtener peores resultados que quienes se quedan. Este artículo es útil para entender la diferencia entre análisis técnico/histórico y la realidad de invertir con disciplina de largo plazo.",
       "tags": [
-        "entretenimiento",
-        "taquilla",
-        "acciones"
+        "S&P 500",
+        "pronóstico",
+        "mercado"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-      "published_at": "2026-12-20T18:18:29Z",
-      "fecha_evento": "2026-12-20",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T11:57:00Z",
+      "fecha_evento": "2026-12-22",
       "tickers": [
-        "DIS",
-        "WBD"
+        "SPX"
       ]
     },
     {
-      "id": "epstein-files-impacto-acciones",
+      "id": "citi-stocks-earnings-2026",
       "type": "mercado",
-      "title": "Nuevos archivos de Epstein podrían salir en días y generar caídas en bolsa",
-      "summary": "Investigadores encontraron que la publicación de documentos del caso Epstein en enero generó bajas en las acciones de empresas vinculadas, y advierten que una nueva tanda de archivos podría repetir ese efecto.",
-      "detail": "Este caso muestra cómo factores no económicos —como escándalos legales o de reputación— pueden afectar los precios de acciones de empresas o sectores vinculados a las personas mencionadas. Para alguien que aprende finanzas, es un ejemplo de riesgo reputacional y cómo el mercado descuenta información negativa incluso antes de que se confirme.",
+      "title": "Citi dice que las acciones tienen margen, pero les falta el catalizador clave",
+      "summary": "Según Citi, las revisiones de ganancias corporativas se frenaron bastante en el último trimestre de 2026, lo que quitó impulso a las bolsas. Los buenos resultados del cuarto trimestre que lleguen en enero podrían volver a empujar las cotizaciones.",
+      "detail": "Las revisiones de ganancias son un indicador adelantado del mercado: cuando los analistas suben sus estimaciones, las acciones suelen subir porque se esperan mejores resultados. Cuando esas revisiones se estancan, el mercado pierde combustible aunque no caiga. Entender este mecanismo ayuda a ver por qué las bolsas no siempre suben aunque la economía esté bien.",
       "tags": [
-        "riesgo",
-        "mercado",
-        "reputación"
+        "acciones",
+        "ganancias",
+        "Wall Street"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
-      "published_at": "2026-12-21T18:16:00Z",
-      "fecha_evento": "2026-12-21",
+      "source_url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T10:13:00Z",
+      "fecha_evento": "2026-12-22",
+      "tickers": []
+    },
+    {
+      "id": "goldman-economia-predicciones-2026",
+      "type": "economia",
+      "title": "Goldman Sachs acertó bastante en sus pronósticos económicos, salvo en lo que más te afecta al bolsillo",
+      "summary": "El equipo de economistas de Goldman Sachs tuvo un buen año prediciendo tendencias macroeconómicas en 2026, pero falló en el pronóstico más relevante para el bolsillo de las personas.",
+      "detail": "El seguimiento de los pronósticos de los grandes bancos de inversión es una práctica habitual en finanzas: sirve para ver qué tan confiables son sus modelos. Que hasta los mejores equipos fallen en variables clave como inflación o tasas refuerza la idea de que ningún pronóstico es certero y que la humildad frente a la incertidumbre es fundamental para invertir bien.",
+      "tags": [
+        "Goldman Sachs",
+        "macroeconomía",
+        "pronóstico"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T10:18:00Z",
+      "fecha_evento": "2026-12-22",
       "tickers": []
     }
   ],
@@ -124,31 +116,31 @@
       "label": "DÓLAR OFICIAL",
       "valor": "$1.655",
       "valor_num": 1655.0,
-      "delta_pct": 0.3
+      "delta_pct": 0.0
     },
     {
       "label": "DÓLAR BLUE",
       "valor": "$1.705",
       "valor_num": 1705.0,
-      "delta_pct": 0.89
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.673",
       "valor_num": 1672.6,
-      "delta_pct": 0.68
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.762",
       "valor_num": 1762.4,
-      "delta_pct": 0.81
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 44.876",
-      "valor_num": 44876.0,
-      "delta_pct": -3.32
+      "valor": "US$ 45.269",
+      "valor_num": 45269.0,
+      "delta_pct": 0.34
     },
     {
       "label": "S&P 500",
@@ -158,9 +150,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.636",
-      "valor_num": 3635.8,
-      "delta_pct": -0.08
+      "valor": "US$ 3.603",
+      "valor_num": 3602.9,
+      "delta_pct": -3.53
     }
   ]
 }
