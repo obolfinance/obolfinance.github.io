@@ -1,15 +1,49 @@
 {
-  "generated_at": "2026-12-23T12:02:35.713148+00:00",
+  "generated_at": "2026-12-23T22:02:33.471019+00:00",
   "items": [
     {
-      "id": "japan-banks-india-bet",
-      "type": "mercado",
-      "title": "Los megabancos japoneses apuestan miles de millones al boom crediticio de India",
-      "summary": "Los grandes bancos japoneses están invirtiendo miles de millones de dólares en India, mientras los bancos occidentales miran con más cautela ese mercado en expansión.",
-      "detail": "India está viviendo un crecimiento acelerado del crédito, lo que atrae capital extranjero en busca de rendimientos mayores que los disponibles en mercados maduros. Que los bancos japoneses lideren esta apuesta —y no los occidentales— muestra cómo el capital fluye hacia donde hay mayor potencial de crecimiento. Para quien aprende finanzas, esto ilustra el concepto de diversificación geográfica y por qué los inversores institucionales buscan mercados emergentes cuando los desarrollados ofrecen poco retorno.",
+      "id": "pce-inflation-noviembre-2026",
+      "type": "economia",
+      "title": "La inflación en EE.UU. se aceleró a su nivel más alto en tres años",
+      "summary": "El índice PCE de noviembre, que es el indicador de inflación preferido de la Reserva Federal, mostró una suba interanual del 3,7%, superando las expectativas de los economistas que esperaban que se mantuviera plana mes a mes.",
+      "detail": "El PCE (Personal Consumption Expenditures) es el termómetro de inflación que más mira la Fed para decidir si sube o baja las tasas de interés. Cuando este dato sube más de lo esperado, aumentan las chances de que la Fed mantenga o incluso suba las tasas, lo que encarece el crédito en todo el mundo y suele fortalecer al dólar frente a otras monedas, incluyendo el peso. Para alguien aprendiendo finanzas, entender este indicador es clave para anticipar movimientos en mercados globales.",
       "tags": [
-        "mercados emergentes",
-        "banca",
+        "inflación",
+        "Fed",
+        "tasas"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "published_at": "2026-12-23T15:16:06Z",
+      "fecha_evento": "2026-12-23",
+      "tickers": []
+    },
+    {
+      "id": "china-bonos-estancamiento-2026",
+      "type": "economia",
+      "title": "Los bonos chinos tocan mínimos históricos y generan temores de estancamiento al estilo Japón",
+      "summary": "Los rendimientos de los bonos del gobierno chino cayeron a niveles récord porque los hogares prefieren ahorrar en vez de gastar y las empresas no quieren endeudarse, lo que hace que el dinero sobrante fluya hacia la deuda pública.",
+      "detail": "Cuando los rendimientos de los bonos caen tanto, es una señal de que la economía tiene poca demanda interna y que los inversores no encuentran mejores opciones donde poner su plata. Esto recuerda a lo que vivió Japón durante décadas: bajo crecimiento, baja inflación y tasas casi en cero. Para Argentina, una China debilitada puede significar menor demanda de materias primas como la soja, lo que impacta directamente en las exportaciones y en el ingreso de dólares al país.",
+      "tags": [
+        "China",
+        "bonos",
+        "estancamiento"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "published_at": "2026-12-22T02:48:32Z",
+      "fecha_evento": "2026-12-22",
+      "tickers": []
+    },
+    {
+      "id": "japon-bancos-india-2026",
+      "type": "empresa",
+      "title": "Los grandes bancos japoneses apuestan miles de millones al boom crediticio de la India",
+      "summary": "Los gigantes bancarios de Japón están invirtiendo miles de millones de dólares en la India aprovechando su fuerte crecimiento, mientras que los bancos occidentales se muestran más cautelosos ante esa expansión.",
+      "detail": "Cuando los bancos más grandes del mundo mueven capital hacia una economía emergente, es porque ven oportunidades de crecimiento que no encuentran en sus mercados de origen, donde las tasas son bajas y la economía crece poco. Este tipo de flujo de capitales hacia mercados emergentes es un fenómeno relevante para entender cómo se mueve la inversión global y por qué algunos países crecen más rápido que otros. También sirve para comparar: Argentina también es un mercado emergente, y entender qué atrae o ahuyenta inversión extranjera es fundamental para el aprendizaje financiero.",
+      "tags": [
+        "India",
+        "bancos",
         "inversión"
       ],
       "source_name": "CNBC",
@@ -19,31 +53,14 @@
       "tickers": []
     },
     {
-      "id": "china-bond-yields-stagnation",
-      "type": "economia",
-      "title": "Los rendimientos de bonos chinos en mínimos históricos reavivan el fantasma del estancamiento japonés",
-      "summary": "Las tasas de los bonos del gobierno chino cayeron a mínimos históricos porque las familias prefieren ahorrar antes que gastar y las empresas no quieren endeudarse, recordando la \"década perdida\" de Japón.",
-      "detail": "Cuando la economía pierde dinamismo, el dinero busca refugio en bonos del gobierno, lo que baja sus rendimientos. Esto es exactamente lo que vivió Japón durante décadas: deflación, ahorro excesivo y nula inversión privada. Para quien aprende finanzas, el caso chino es un ejemplo en tiempo real de cómo las expectativas económicas negativas se reflejan primero en el mercado de bonos, antes que en otros activos.",
-      "tags": [
-        "bonos",
-        "China",
-        "deflación"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "published_at": "2026-12-22T02:48:32Z",
-      "fecha_evento": "2026-12-22",
-      "tickers": []
-    },
-    {
-      "id": "capital-one-cars-acquisition",
+      "id": "capital-one-carscom-2026",
       "type": "empresa",
-      "title": "Capital One compra Cars.com por casi 1.000 millones de dólares",
-      "summary": "Capital One anunció la adquisición de Cars.com por alrededor de 993 millones de dólares para expandir su negocio de financiación de autos.",
-      "detail": "Las adquisiciones son una forma en que las empresas financieras crecen más rápido que de forma orgánica: en lugar de construir desde cero, compran una plataforma ya establecida. Capital One, conocida por sus tarjetas de crédito, busca fortalecer su presencia en el financiamiento automotriz comprando un marketplace de autos. Esto muestra cómo los bancos diversifican sus ingresos expandiéndose a nuevos segmentos mediante M&A (fusiones y adquisiciones).",
+      "title": "Capital One compra Cars.com por casi mil millones de dólares",
+      "summary": "Capital One anunció la adquisición de Cars.com por aproximadamente 993 millones de dólares, con el objetivo de ampliar su negocio de financiamiento automotor más allá de sus herramientas digitales actuales.",
+      "detail": "Las adquisiciones de este tipo muestran cómo los bancos y financieras buscan expandirse comprando plataformas digitales para capturar más clientes y datos. Capital One, originalmente conocido como emisor de tarjetas de crédito, viene diversificando su negocio hacia el crédito automotor. Para quien aprende finanzas, es un buen ejemplo de cómo las empresas financieras crecen mediante fusiones y adquisiciones (M&A) en lugar de solo crecer orgánicamente.",
       "tags": [
         "adquisición",
-        "finanzas",
+        "fintech",
         "autos"
       ],
       "source_name": "CNBC",
@@ -51,60 +68,48 @@
       "published_at": "2026-12-21T21:05:55Z",
       "fecha_evento": "2026-12-21",
       "tickers": [
-        "COF",
-        "CARS"
+        "COF"
       ]
     },
     {
-      "id": "pjm-power-grid-ai-demand",
-      "type": "economia",
-      "title": "La mayor red eléctrica de EE.UU. no puede seguirle el ritmo a la demanda de la IA",
-      "summary": "PJM Interconnection, el operador de red eléctrica más grande de EE.UU., no alcanzó su objetivo de capacidad para 2029-2030 por 16,3 gigawatts, porque la demanda energética de la inteligencia artificial crece el doble de rápido que la nueva oferta.",
-      "detail": "La explosión del consumo eléctrico de los centros de datos de IA está creando un cuello de botella estructural en la infraestructura energética. Esto tiene consecuencias financieras concretas: las empresas de energía, infraestructura y construcción de redes pueden beneficiarse, mientras que las tech que dependen de energía barata enfrentan mayores costos. Para quien aprende finanzas, es un ejemplo de cómo una tendencia tecnológica (la IA) genera efectos en cadena en sectores aparentemente no relacionados.",
+      "id": "jj-ramantamig-mieloma-2026",
+      "type": "empresa",
+      "title": "Johnson & Johnson lidera la carrera con un nuevo fármaco experimental contra el cáncer de sangre",
+      "summary": "J&J está desarrollando ramantamig, el primer anticuerpo triespecífico que entra en fase avanzada de desarrollo clínico para tratar el mieloma múltiple, un tipo común de cáncer de sangre.",
+      "detail": "Los avances en medicamentos oncológicos de alto potencial suelen tener un impacto significativo en el precio de las acciones de las farmacéuticas involucradas, especialmente cuando se trata de tratamientos para enfermedades con alta demanda y pocas alternativas. Para alguien que aprende a invertir, es importante entender que las empresas farmacéuticas son muy sensibles a los resultados de ensayos clínicos: una buena noticia puede disparar la acción, y una mala puede hundirla.",
       "tags": [
-        "energía",
-        "inteligencia artificial",
-        "infraestructura"
+        "farmacéutica",
+        "salud",
+        "acciones"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-      "published_at": "2026-12-23T11:52:00Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "published_at": "2026-12-23T13:51:38Z",
       "fecha_evento": "2026-12-23",
-      "tickers": []
+      "tickers": [
+        "JNJ"
+      ]
     },
     {
-      "id": "goldman-fed-sp500-stat",
+      "id": "meta-citi-top-picks-2027",
       "type": "mercado",
-      "title": "Goldman Sachs revela un dato impactante: sin los días de la Fed, el S&P 500 estaría 55% más bajo",
-      "summary": "Según Goldman Sachs, si se eliminaran los retornos de los días en que la Reserva Federal anuncia su decisión de tasas y el día previo, el S&P 500 cotizaría en 3.290 puntos, un 55% por debajo de los niveles actuales.",
-      "detail": "Este dato muestra de forma contundente cuánto peso tienen las decisiones de política monetaria sobre los mercados de acciones. Los inversores anticipan y reaccionan masivamente a los anuncios de tasas de la Fed porque afectan el costo del dinero, la valuación de empresas y el apetito por el riesgo. Para quien aprende finanzas, es una lección clave: entender qué mueve los mercados no es solo mirar empresas, sino comprender el rol central de los bancos centrales.",
+      "title": "Citi elige a Meta como su principal apuesta tecnológica para 2027",
+      "summary": "El banco Citi publicó su lista de acciones tecnológicas favoritas para 2027, encabezada por Meta, junto con otras empresas menos conocidas como Carvana y Airbnb.",
+      "detail": "Cuando bancos de inversión como Citi publican sus listas de 'top picks', están comunicando a sus clientes dónde creen que hay más potencial de retorno. Estas recomendaciones pueden mover el precio de las acciones mencionadas y sirven como referencia para inversores individuales. Para quien está aprendiendo, es una buena oportunidad para analizar por qué un analista elegiría ciertas empresas y qué criterios usa: crecimiento, valuación, posición competitiva, entre otros.",
       "tags": [
-        "Fed",
-        "S&P 500",
-        "tasas"
+        "acciones",
+        "tecnología",
+        "recomendaciones"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-      "published_at": "2026-12-23T11:16:00Z",
+      "source_url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194",
+      "published_at": "2026-12-23T19:51:00Z",
       "fecha_evento": "2026-12-23",
-      "tickers": []
-    },
-    {
-      "id": "softbank-openai-200b-bet",
-      "type": "discurso",
-      "title": "SoftBank apuesta 200.000 millones a OpenAI: Masayoshi Son dice que la IA generará el 40% del PBI mundial en 2040",
-      "summary": "Masayoshi Son, CEO de SoftBank, pronosticó que la inteligencia artificial más la robótica física serán responsables del 40% del PBI mundial para 2040 y generarán unos 25 billones de dólares en ganancias, justificando su apuesta de 200.000 millones en OpenAI.",
-      "detail": "Cuando un inversor de peso como Masayoshi Son hace declaraciones de este tipo, el mercado las toma como señal sobre hacia dónde irá el capital en los próximos años. SoftBank ya apostó fuerte en la burbuja punto com y en WeWork con resultados negativos, por eso el artículo menciona ese antecedente. Para quien aprende finanzas, este caso ilustra la tensión entre narrativas de alto potencial y el riesgo de valuaciones infladas en sectores de moda.",
-      "tags": [
-        "inteligencia artificial",
-        "inversión",
-        "SoftBank"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-      "published_at": "2026-12-23T10:58:00Z",
-      "fecha_evento": "2026-12-23",
-      "tickers": []
+      "tickers": [
+        "META",
+        "CVNA",
+        "ABNB"
+      ]
     }
   ],
   "ticker": [
@@ -122,33 +127,33 @@
     },
     {
       "label": "MEP",
-      "valor": "$1.674",
-      "valor_num": 1673.7,
-      "delta_pct": 0.0
+      "valor": "$1.663",
+      "valor_num": 1663.1,
+      "delta_pct": -0.63
     },
     {
       "label": "CCL",
-      "valor": "$1.758",
-      "valor_num": 1757.6,
-      "delta_pct": 0.0
+      "valor": "$1.751",
+      "valor_num": 1751.3,
+      "delta_pct": -0.36
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.186",
-      "valor_num": 47186.0,
-      "delta_pct": 4.22
+      "valor": "US$ 46.907",
+      "valor_num": 46907.0,
+      "delta_pct": -2.19
     },
     {
       "label": "S&P 500",
-      "valor": "7.318",
-      "valor_num": 7318.07,
-      "delta_pct": 6.16
+      "valor": "7.378",
+      "valor_num": 7378.44,
+      "delta_pct": 5.8
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.618",
-      "valor_num": 3617.6,
-      "delta_pct": -1.64
+      "valor": "US$ 3.640",
+      "valor_num": 3640.0,
+      "delta_pct": -1.03
     }
   ]
 }
