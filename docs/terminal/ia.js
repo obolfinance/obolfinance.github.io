@@ -95,12 +95,12 @@ const ObolIA = (() => {
     } catch (_) { /* tramo corto */ }
     const cot = e.tipo !== 'ratio' ? App.cotizacion(e.tipo, e.sym) : null;
     const out = {
-      instrumento: App.nombreSym(e.tipo, e.sym), ticker: e.sym, tipo: App.NOMBRE_TIPO[e.tipo],
+      instrumento: App.nombreSym(e.tipo, e.sym), empresa: empresaDe(e.tipo, e.sym), ticker: e.sym, tipo: App.NOMBRE_TIPO[e.tipo],
       intervalo: e.intervalo, moneda: nombreMoneda(), escala_log: !!e.log, tipo_grafico: e.tipoGrafico,
       velas_totales: v.length, velas_visibles: vis.length, visible_desde: iso(vis[0].time), ultima_vela: iso(u.time),
       ultimo: { apertura: sig(u.open), maximo: sig(u.high), minimo: sig(u.low), cierre: sig(u.close), volumen: Math.round(u.volume || 0) },
       variacion_ultima_vela_pct: n > 0 ? pc(u.close / v[n - 1].close - 1) : null,
-      variacion_dia_panel_pct: cot && cot.var != null ? red(cot.var) : null,
+      hoy: cot && cot.precio > 0 ? { precio: sig(cot.precio), variacion_dia_pct: red(cot.var), nota: 'última cotización del panel, en la moneda en que opera el papel; la última vela del gráfico puede ser del día hábil anterior' } : null,
       rendimiento_pct: { '1_mes': retDias(30), '3_meses': retDias(91), '1_anio': retDias(365), tramo_visible: pc(u.close / vis[0].close - 1) },
       maximo_12m: sig(Math.max(...anio.map((x) => x.high))), minimo_12m: sig(Math.min(...anio.map((x) => x.low))),
       volatilidad_anualizada_pct: pc(vol, 1),
@@ -119,32 +119,112 @@ const ObolIA = (() => {
     return out;
   }
 
+  // Nombres que son del panel Mundo: el ticker solo no alcanza, porque CL
+  // tambien es el CEDEAR de Colgate-Palmolive.
+  const ALIAS_MUNDO = {
+    oro: 'GOLD', plata: 'SILVER', platino: 'PLATINUM', paladio: 'PALLADIUM', cobre: 'COPPER', petroleo: 'CL', crudo: 'CL', wti: 'CL', 'petroleo wti': 'CL',
+    brent: 'BRENTOIL', 'petroleo brent': 'BRENTOIL', 'gas natural': 'NATGAS', gas: 'NATGAS', gasoil: 'HO', sp500: 'SP500', 's&p 500': 'SP500', 's&p500': 'SP500', 's&p': 'SP500',
+    nasdaq: 'XYZ100', 'nasdaq 100': 'XYZ100', nikkei: 'JP225', kospi: 'KR200', nifty: 'NIFTY', euro: 'EUR', libra: 'GBP', yen: 'JPY',
+  };
   const ALIAS = {
-    oro: 'GOLD', plata: 'SILVER', platino: 'PLATINUM', cobre: 'COPPER', petroleo: 'CL', wti: 'CL', brent: 'BRENTOIL',
-    'gas natural': 'NATGAS', gas: 'NATGAS', sp500: 'SP500', 's&p 500': 'SP500', 's&p500': 'SP500', 's&p': 'SP500',
-    nasdaq: 'XYZ100', 'nasdaq 100': 'XYZ100', nikkei: 'JP225', euro: 'EUR', libra: 'GBP', yen: 'JPY',
     'mercado libre': 'MELI', mercadolibre: 'MELI', 'banco macro': 'BMA', macro: 'BMA', 'banco frances': 'BBAR', bbva: 'BBAR',
     'grupo galicia': 'GGAL', 'pampa energia': 'PAMP', 'transportadora gas del sur': 'TGSU2', tgs: 'TGSU2', 'central puerto': 'CEPU',
     telecom: 'TECO2', 'loma negra': 'LOMA', 'cablevision': 'CVH', 'edenor': 'EDN', vista: 'VIST', 'ethereum': 'ETH', 'bitcoin': 'BTC',
+    'coca cola': 'KO', coca: 'KO', disney: 'DISN', soja: 'SOYB', maiz: 'CORN', trigo: 'WEAT', santander: 'SAN', microstrategy: 'MSTR', strategy: 'MSTR', google: 'GOOGL', alphabet: 'GOOGL', facebook: 'META', jpmorgan: 'JPM', 'jp morgan': 'JPM',
+    'berkshire hathaway': 'BRKB', berkshire: 'BRKB', mcdonalds: 'MCD', "mcdonald's": 'MCD', exxon: 'XOM', walmart: 'WMT', galicia: 'GGAL',
   };
+  // CEDEARs y ETFs que no estan en clasificacion.js ni en el S&P 500. Los que no
+  // estan aca aparecen sin nombre: mejor eso que uno inventado.
+  const NOMBRES_CEDEAR = {
+    AAL: 'American Airlines', AAP: 'Advance Auto Parts', ABEV: 'Ambev', ACWI: 'ETF acciones de todo el mundo (iShares MSCI ACWI)', AEM: 'Agnico Eagle Mines', ALAB: 'Astera Labs',
+    AMX: 'América Móvil', ANF: 'Abercrombie & Fitch', ARKK: 'ETF ARK Innovation', ARM: 'Arm Holdings', ASTS: 'AST SpaceMobile', B: 'Barrick Mining', BAK: 'Braskem', BAYN: 'Bayer',
+    BB: 'BlackBerry', BBV: 'BBVA (España)', BCS: 'Barclays', BHP: 'BHP Group', BIOX: 'Bioceres', BP: 'BP', CAAP: 'Corporación América Airports', CAR: 'Avis Budget', CCJ: 'Cameco',
+    CDE: 'Coeur Mining', CIBR: 'ETF ciberseguridad (First Trust)', CLS: 'Celestica', COPX: 'ETF mineras de cobre (Global X)', CORN: 'ETF maíz (Teucrium Corn)', CRWV: 'CoreWeave',
+    CX: 'Cemex', DEO: 'Diageo', DIA: 'ETF Dow Jones (SPDR)', DISN: 'Walt Disney', DOCU: 'DocuSign', E: 'Eni', EEM: 'ETF mercados emergentes (iShares)',
+    EFA: 'ETF países desarrollados sin EE.UU. (iShares)', EQNR: 'Equinor', ERIC: 'Ericsson', ETHA: 'ETF Ethereum (iShares)', ETSY: 'Etsy', EWJ: 'ETF Japón (iShares)',
+    EWY: 'ETF Corea del Sur (iShares)', EWZ: 'ETF Brasil (iShares)', FMX: 'FEMSA', FXI: 'ETF China grandes empresas (iShares)', GDX: 'ETF mineras de oro (VanEck)', GFI: 'Gold Fields',
+    GLD: 'ETF oro (SPDR)', GPRK: 'GeoPark', GSK: 'GSK', GT: 'Goodyear', HDB: 'HDFC Bank', HIMS: 'Hims & Hers', HL: 'Hecla Mining', HMC: 'Honda', HMY: 'Harmony Gold', HOG: 'Harley-Davidson',
+    HSBC: 'HSBC', HUT: 'Hut 8', IBB: 'ETF biotecnología (iShares)', IBIT: 'ETF Bitcoin (iShares)', IBN: 'ICICI Bank', ICLN: 'ETF energía limpia (iShares)',
+    IEMG: 'ETF emergentes amplio (iShares)', IEUR: 'ETF Europa (iShares)', IJH: 'ETF empresas medianas de EE.UU. (iShares)', ILF: 'ETF Latinoamérica 40 (iShares)',
+    INDA: 'ETF India (iShares)', INFY: 'Infosys', ING: 'ING Groep', IREN: 'IREN', ITA: 'ETF defensa y aeroespacial (iShares)', IVE: 'ETF S&P 500 Value (iShares)',
+    IVV: 'ETF S&P 500 (iShares)', IVW: 'ETF S&P 500 Growth (iShares)', IWM: 'ETF Russell 2000 (iShares)', JMIA: 'Jumia', JOYY: 'JOYY', KB: 'KB Financial', KEP: 'Korea Electric Power',
+    KGC: 'Kinross Gold', KOFM: 'Coca-Cola FEMSA', LAC: 'Lithium Americas', LAR: 'Lithium Argentina', LND: 'BrasilAgro', LYG: 'Lloyds', MFG: 'Mizuho', MP: 'MP Materials',
+    MSTR: 'Strategy (ex MicroStrategy)', MUFG: 'Mitsubishi UFJ', MUX: 'McEwen', NBIS: 'Nebius', NG: 'NovaGold', NGG: 'National Grid', NIO: 'NIO', NMR: 'Nomura', NOKA: 'Nokia',
+    NTES: 'NetEase', NVS: 'Novartis', NXE: 'NexGen Energy', OKLO: 'Oklo', ONDS: 'Ondas', PAAS: 'Pan American Silver', PAC: 'Grupo Aeroportuario del Pacífico', PAGS: 'PagSeguro',
+    PATH: 'UiPath', PBI: 'Pitney Bowes', PETR3: 'Petrobras ordinaria (Brasil)', PHG: 'Philips', PINS: 'Pinterest', PKS: 'POSCO', PSQ: 'ETF inverso del Nasdaq 100 (ProShares)',
+    QLD: 'ETF Nasdaq 100 x2 (ProShares)', QQQ: 'ETF Nasdaq 100 (Invesco)', RACE: 'Ferrari', RBLX: 'Roblox', REMX: 'ETF tierras raras (VanEck)', RGTI: 'Rigetti Computing', RIO: 'Rio Tinto',
+    RIOT: 'Riot Platforms', RKLB: 'Rocket Lab', RSP: 'ETF S&P 500 ponderado igual (Invesco)', SAN: 'Banco Santander', SATL: 'Satellogic', SBS: 'Sabesp', SCCO: 'Southern Copper',
+    SH: 'ETF inverso del S&P 500 (ProShares)', SHEL: 'Shell', SID: 'Siderúrgica Nacional (Brasil)', SLV: 'ETF plata (iShares)', SMH: 'ETF semiconductores (VanEck)', SNAP: 'Snap',
+    SNOW: 'Snowflake', SONY: 'Sony', SOYB: 'ETF soja (Teucrium Soybean)', SPCE: 'Virgin Galactic', SPXL: 'ETF S&P 500 x3 (Direxion)', SPY: 'ETF S&P 500 (SPDR)',
+    SSO: 'ETF S&P 500 x2 (ProShares)', STLA: 'Stellantis', STNE: 'StoneCo', SUZ: 'Suzano', TCOM: 'Trip.com', TEAM: 'Atlassian', TEM: 'Tempus AI', TEN: 'Tenaris', TIMB: 'TIM Brasil',
+    TLN: 'Talen Energy', TM: 'Toyota', TQQQ: 'ETF Nasdaq 100 x3 (ProShares)', TRIP: 'TripAdvisor', TTE: 'TotalEnergies', TV: 'Grupo Televisa', TXR: 'Ternium', UGP: 'Ultrapar',
+    UL: 'Unilever', UPST: 'Upstart', URA: 'ETF uranio (Global X)', USO: 'ETF petróleo (United States Oil Fund)', VALE3: 'Vale (Brasil)',
+    VEA: 'ETF países desarrollados sin EE.UU. (Vanguard)', VIG: 'ETF dividendos crecientes (Vanguard)', VIV: 'Telefônica Brasil', VOD: 'Vodafone', WEAT: 'ETF trigo (Teucrium Wheat)',
+    XLB: 'ETF materiales (SPDR)', XLC: 'ETF comunicaciones (SPDR)', XLE: 'ETF energía (SPDR)', XLF: 'ETF financieras (SPDR)', XLI: 'ETF industriales (SPDR)', XLK: 'ETF tecnología (SPDR)',
+    XLP: 'ETF consumo básico (SPDR)', XLRE: 'ETF inmobiliario (SPDR)', XLU: 'ETF servicios públicos (SPDR)', XLV: 'ETF salud (SPDR)', XLY: 'ETF consumo discrecional (SPDR)',
+    XME: 'ETF metales y minería (SPDR)', XP: 'XP Inc.', XPEV: 'XPeng', YELP: 'Yelp', ZM: 'Zoom',
+  };
+  // ---- nombre de la empresa y busqueda por nombre ----
+  const nombresUS = new Map((typeof SP500 !== 'undefined' ? SP500.empresas : []).map((x) => [x[0], x[1]]));
+  function empresaDe(tipo, sym) {
+    if (tipo === 'stocks') { const k = CLASIF_AR[sym] || CLASIF_AR[sym.replace(/[DC]$/, '')]; return k ? k[2] : null; }
+    if (tipo === 'cedears' || tipo === 'eeuu') {
+      for (const s of tipo === 'cedears' ? [sym, sym.replace(/[DC]$/, '')] : [sym]) {
+        if (nombresUS.has(s)) return nombresUS.get(s);
+        if (typeof CLASIF_CEDEAR !== 'undefined' && CLASIF_CEDEAR[s]) return CLASIF_CEDEAR[s][2];
+        if (NOMBRES_CEDEAR[s]) return NOMBRES_CEDEAR[s];
+      }
+    }
+    return null;
+  }
+  const hay = (tipo, sym) => (App.estado.paneles[tipo] || []).some((f) => f.sym === sym);
+  function porNombre(nq) {
+    if (nq.length < 4) return null;
+    const empieza = (n) => { const x = normal(n).replace(/[.,'()-]/g, ' ').replace(/\s+/g, ' ').trim(); return x === nq || x.startsWith(nq + ' '); };
+    const q2 = nq.replace(/[.,'()-]/g, ' ').replace(/\s+/g, ' ').trim();
+    nq = q2;
+    for (const [s, k] of Object.entries(CLASIF_AR)) if (empieza(k[2]) && hay('stocks', s)) return { tipo: 'stocks', sym: s };
+    if (typeof CLASIF_CEDEAR !== 'undefined') for (const [s, k] of Object.entries(CLASIF_CEDEAR)) if (empieza(k[2]) && hay('cedears', s)) return { tipo: 'cedears', sym: s };
+    for (const [s, n] of Object.entries(NOMBRES_CEDEAR)) if (empieza(n) && hay('cedears', s)) return { tipo: 'cedears', sym: s };
+    for (const [s, n] of nombresUS) if (empieza(n)) for (const t of ['cedears', 'eeuu']) if (hay(t, s)) return { tipo: t, sym: s };
+    return null;
+  }
+  // Un solo camino para cargar y cotizar: nombre conocido, ticker exacto y, si
+  // no, nombre de empresa. No prueba palabra por palabra: "inexistente XYZ"
+  // no tiene que abrir XYZ.
+  function resolver(texto) {
+    const q = String(texto || '').trim().slice(0, 40), nq = normal(q);
+    if (!nq) return null;
+    if (ALIAS_MUNDO[nq] && hay('mundo', ALIAS_MUNDO[nq])) return { tipo: 'mundo', sym: ALIAS_MUNDO[nq] };
+    for (const c of [ALIAS[nq], q, q.replace(/\s+/g, '')]) { const e = c && App.buscarSimbolo(c, { amplia: true }); if (e) return e; }
+    return porNombre(nq);
+  }
+  function noEncontrado(q) {
+    if (/dolar|mep|ccl|blue/.test(normal(q))) return `"${q}" no es un instrumento con gráfico. La cotización del dólar sale de mercado_argentino (dolares) y su historia está en la vista Dólar implícito.`;
+    const faltan = ['stocks', 'cedears', 'bonds', 'mundo'].filter((t) => !(App.estado.paneles[t] || []).length);
+    if (faltan.length) return `No puedo confirmar si "${q}" está: no llegaron los precios de ${faltan.map((t) => ({ stocks: 'acciones', cedears: 'CEDEARs', bonds: 'bonos', mundo: 'mercados del mundo' }[t])).join(', ')}. Puede ser la conexión; hay que probar de nuevo en un rato.`;
+    const n = normal(q);
+    const parecidos = n.length < 3 ? [] : [...Object.entries(CLASIF_AR).map(([s, k]) => [s, k[2]]), ...Object.entries(NOMBRES_CEDEAR), ...nombresUS]
+      .filter(([, nom]) => normal(nom).includes(n.split(' ')[0])).slice(0, 5).map(([s, nom]) => `${s} (${nom})`);
+    return `No encontré "${q}" en los paneles de la terminal.${parecidos.length ? ` ¿Será alguno de estos? ${parecidos.join(', ')}.` : ''} Hace falta el ticker exacto (GGAL, AL30D, AAPL, BTC...).`;
+  }
   async function cargarInstrumento({ busqueda, intervalo }) {
     const q = String(busqueda || '').trim().slice(0, 40);
     if (!q) return { error: 'Falta qué instrumento cargar.' };
-    const nq = normal(q);
-    const cands = [ALIAS[nq], q.replace(/\s+/g, ''), ...q.split(/\s+/)].filter(Boolean);
-    let enc = null;
-    for (const c of cands) { enc = App.buscarSimbolo(c, { amplia: true }); if (enc) break; }
-    if (!enc) return { error: `No encontré "${q}" en los paneles de la terminal. Probá con el ticker exacto (GGAL, AL30D, AAPL, BTC, GOLD...).` };
+    const enc = resolver(q);
+    if (!enc) return { error: noEncontrado(q) };
     const iv = enc.tipo === 'cripto'
       ? ({ d: '1d', w: '1w', '1d': '1d', '1w': '1w', '15m': '15m', '1h': '1h', '4h': '4h' }[intervalo] || '1d')
       : ({ w: 'w', '1w': 'w' }[intervalo] || 'd');
     cerrarMercado();
     await App.cargar(enc.tipo, enc.sym, iv);
     await dosCuadros();
-    const v = App.estado.velas;
+    const v = App.estado.velas, cot = App.cotizacion(enc.tipo, enc.sym);
+    if (!v.length) return { error: `${enc.sym} está en los paneles pero no me llegó su histórico para el gráfico.`, cotizacion_de_hoy: cot ? sig(cot.precio) : null };
     return {
-      ok: true, instrumento: App.nombreSym(enc.tipo, enc.sym), ticker: enc.sym, tipo: App.NOMBRE_TIPO[enc.tipo], intervalo: iv,
-      moneda: nombreMoneda(), velas: v.length, ultimo_cierre: v.length ? sig(v[v.length - 1].close) : null, fecha: v.length ? iso(v[v.length - 1].time) : null,
+      ok: true, instrumento: App.nombreSym(enc.tipo, enc.sym), empresa: empresaDe(enc.tipo, enc.sym), ticker: enc.sym, tipo: App.NOMBRE_TIPO[enc.tipo], intervalo: iv,
+      moneda: nombreMoneda(), velas: v.length, ultima_vela: { fecha: iso(v[v.length - 1].time), cierre: sig(v[v.length - 1].close) },
+      hoy: cot && cot.precio > 0 ? { precio: sig(cot.precio), variacion_dia_pct: red(cot.var) } : null,
       ...(intervalo && !['d', '1d'].includes(intervalo) && iv !== intervalo ? { nota: `El intervalo ${intervalo} no está disponible para este instrumento; quedó ${iv}.` } : {}),
     };
   }
@@ -200,13 +280,18 @@ const ObolIA = (() => {
     } else if (ANALISIS[tipo]) html = ANALISIS[tipo]();
     else return { error: `Análisis desconocido: ${tipo}` };
     if (tipo === 'resumen') A.decir(html); // el medidor se ve mejor que contado
-    return { dibujado_en_el_grafico: tipo !== 'resumen', resultado: aTexto(html) };
+    const texto = aTexto(html);
+    const nada = /^No (encontré|veo|hay)\s/.test(texto) && !/tracé|dibujé|marqué/i.test(texto.slice(0, 160));
+    return { encontrado: !nada, dibujado_en_el_grafico: tipo !== 'resumen' && !nada, resultado: texto };
   }
 
   function metricas(res, comision) {
     const m = res.m;
     return {
-      periodo_desde: iso(res.desde), comision_por_operacion_pct: pc(comision), posicion_abierta_al_final: !!res.abierta,
+      periodo_desde: iso(res.desde), periodo_hasta: iso(App.estado.velas[App.estado.velas.length - 1].time),
+      velas_probadas: App.estado.velas.filter((x) => x.time >= res.desde).length,
+      ...(m.cerradas < 10 ? { ojo: `sólo ${m.cerradas} operaciones cerradas: muy pocas para sacar conclusiones; un período más largo ayuda` } : {}),
+      comision_por_operacion_pct: pc(comision), posicion_abierta_al_final: !!res.abierta,
       resultado_pct: pc(m.retorno), resultado_anual_pct: pc(m.anual),
       comprar_y_mantener_pct: pc(m.bh), comprar_y_mantener_anual_pct: pc(m.bhAnual),
       operaciones: m.operaciones, cerradas: m.cerradas, aciertos_pct: pc(m.aciertos, 1),
@@ -351,20 +436,28 @@ const ObolIA = (() => {
       return a ? { ticker: b.ticker + 'D', ley: b.ley, tir: a.tir, vence: a.vence } : null;
     }).filter(Boolean).sort((x, y) => x.vence.localeCompare(y.vence));
     const extra = { pesos: curva.a, bonosUSD: ['NY', 'local'].map((l) => bonos.find((b) => b.ley === l)).filter(Boolean) };
-    const todas = Ahorro.opciones(datos, { monto, dias, moneda }, extra);
+    // el plazo fijo tradicional no se hace a menos de 30 dias
+    const todas = Ahorro.opciones(datos, { monto, dias, moneda }, extra).filter((o) => o.tipo !== 'pf' || dias >= 30);
+    // lo mejor de cada tipo: si no, los plazos fijos llenan la lista y no se puede comparar
+    const TOPE = { pf: 5, fci: 4, app: 4 };
+    const cuenta = {}, elegidas = [];
+    for (const o of todas) { cuenta[o.tipo] = (cuenta[o.tipo] || 0) + 1; if (cuenta[o.tipo] <= (TOPE[o.tipo] || 6)) elegidas.push(o); }
+    const NOMBRE_T = { pf: 'plazo fijo', fci: 'FCI', app: 'billetera/app', lecap: 'LECAP', bono: 'bono soberano' };
     const be = curva.a.breakeven.length ? curva.a.breakeven.reduce((x, y) => (Math.abs(y.dias - dias) < Math.abs(x.dias - dias) ? y : x)) : null;
     const inflPeriodo = moneda === 'ARS' && be ? (1 + be.mensual) ** (dias / 30) - 1 : null;
     return {
       monto, moneda, dias,
       inflacion_que_descuenta_el_mercado_en_el_periodo_pct: pc(inflPeriodo),
-      opciones: todas.slice(0, 14).map((o) => ({
-        tipo: { pf: 'plazo fijo', fci: 'FCI', app: 'billetera/app', lecap: 'LECAP', bono: 'bono soberano' }[o.tipo] || o.tipo,
+      cuantas_hay_de_cada_tipo: Object.fromEntries(Object.entries(cuenta).map(([k, n]) => [NOMBRE_T[k] || k, n])),
+      opciones: elegidas.map((o) => ({
+        tipo: NOMBRE_T[o.tipo] || o.tipo,
         nombre: o.nombre, detalle: o.detalle || null, tasa_pct: pc(o.tasa), tasa_tipo: o.tasaTipo,
         rendimiento_en_el_periodo_pct: pc(o.r), ganancia: red(o.ganancia, 0),
         ...(inflPeriodo != null ? { rendimiento_real_pct: pc((1 + o.r) / (1 + inflPeriodo) - 1) } : {}),
         liquidez: o.liquidez, riesgo: o.riesgo, ...(o.sospechosa ? { ojo: 'tasa muy por encima del resto: mirar bien el riesgo' } : {}),
       })),
-      nota: 'Tasas de FCI y billeteras son el último dato anualizado y cambian todos los días. No incluye impuestos ni comisiones.',
+      nota: 'Va lo mejor de cada tipo, ordenado por rendimiento en el período. TNA y TEA no se comparan entre sí: compará rendimiento_en_el_periodo. Tasas de FCI y billeteras son el último dato anualizado y cambian todos los días. No incluye impuestos ni comisiones.'
+        + (dias < 30 && moneda === 'ARS' ? ' No hay plazos fijos en la lista porque el mínimo del tradicional es de 30 días.' : ''),
     };
   }
 
@@ -411,7 +504,7 @@ const ObolIA = (() => {
       }
       case 'tasa_plazo_fijo': {
         const t = await Datos.tasaPesos();
-        return { tna_promedio_30_dias_pct: red(t.valor), fecha: t.fecha, fuente: 'BCRA (vía ArgentinaDatos)' };
+        return { tna_promedio_30_dias_pct: pc(t.valor), equivale_a_tem_pct: pc(t.valor * 30 / 365), fecha: t.fecha, fuente: 'BCRA (vía ArgentinaDatos)' };
       }
       case 'bonos_soberanos': return { liquidacion: RentaFija.liquidacion(), bonos: bonosSoberanos(), nota: 'TIR efectiva anual a precio MEP (especie D) y cable (C). MEP implícito = precio en pesos ÷ precio D.' };
       case 'bono': return bono(p);
@@ -429,21 +522,34 @@ const ObolIA = (() => {
 
   function cotizaciones({ simbolos, panel, orden = 'suben', cantidad = 10 }) {
     const out = {};
-    const fila = (tipo, f) => ({ simbolo: f.sym, nombre: App.nombreSym(tipo, f.sym), precio: sig(f.precio), var_dia_pct: red(f.var), monto_operado: f.monto ? Math.round(f.monto) : null });
+    const fila = (tipo, f) => ({ simbolo: f.sym, nombre: empresaDe(tipo, f.sym) || App.nombreSym(tipo, f.sym), precio: sig(f.precio), var_dia_pct: red(f.var), monto_operado: f.monto ? Math.round(f.monto) : null });
     if (Array.isArray(simbolos) && simbolos.length) {
       out.precios = simbolos.slice(0, 20).map((s) => {
         const q = String(s).trim();
-        const enc = App.buscarSimbolo(ALIAS[normal(q)] || q.replace(/\s+/g, ''), { amplia: true });
-        if (!enc) return { simbolo: q, error: 'no encontrado' };
+        const enc = resolver(q);
+        if (!enc) return { simbolo: q, error: noEncontrado(q) };
         const c = App.cotizacion(enc.tipo, enc.sym);
         return c ? { ...fila(enc.tipo, { ...c, sym: enc.sym }), tipo: App.NOMBRE_TIPO[enc.tipo] } : { simbolo: enc.sym, error: 'sin cotización ahora' };
       });
     }
     if (panel) {
-      const l = (App.estado.paneles[panel] || []).filter((f) => f.precio > 0);
+      const todos = (App.estado.paneles[panel] || []).filter((f) => f.precio > 0);
+      // En BYMA muchos papeles casi no operan y muestran saltos falsos (+386% sin
+      // una sola operacion), y cada uno esta repetido en dolares (D y C). Para el
+      // ranking quedan los que operaron de verdad, una sola vez.
+      const byma = ['stocks', 'cedears', 'bonds', 'letras', 'ons'].includes(panel);
+      const syms = new Set(todos.map((f) => f.sym));
+      // en ONs la especie en pesos termina en O y las de dolares cambian esa letra por D o C
+      const duplicado = (s) => /[DC]$/.test(s) && (syms.has(s.slice(0, -1)) || (panel === 'ons' && syms.has(s.slice(0, -1) + 'O')));
+      const conMonto = byma ? todos.filter((f) => f.monto > 0 && !duplicado(f.sym)) : todos;
+      const montos = conMonto.map((f) => f.monto || 0).sort((a, b) => a - b);
+      const piso = byma && orden !== 'monto' && montos.length > 40 ? montos[Math.floor(montos.length / 2)] : 0;
+      const l = conMonto.filter((f) => (f.monto || 0) >= piso);
+      if (byma && !l.length) return { error: 'Todavía no hay operaciones hoy en ese panel (antes de la apertura, feriado o fin de semana).' };
       const ord = { suben: (a, b) => (b.var ?? -1e9) - (a.var ?? -1e9), bajan: (a, b) => (a.var ?? 1e9) - (b.var ?? 1e9), monto: (a, b) => (b.monto || 0) - (a.monto || 0) }[orden] || ((a, b) => b.var - a.var);
       const n = Math.max(1, Math.min(25, cantidad | 0 || 10));
-      out.panel = panel; out.orden = orden; out.total_en_panel = l.length;
+      out.panel = panel; out.orden = orden; out.papeles_considerados = l.length;
+      if (piso) out.criterio = 'sólo papeles que operaron hoy por encima de la mediana del panel, sin repetir las especies en dólares';
       out.ranking = [...l].sort(ord).slice(0, n).map((f) => fila(panel, f));
     }
     if (!out.precios && !out.ranking) return { error: 'Pasá simbolos o panel.' };
@@ -492,6 +598,18 @@ const ObolIA = (() => {
       case 'abrir_vista': return 'Preparo un acceso directo';
       default: return nombre;
     }
+  }
+
+  // Los precios de todos los paneles llegan juntos, unos segundos despues de
+  // abrir la pagina. Sin esperarlos, un papel que existe parece no existir.
+  async function preciosListos(maximo = 20000) {
+    const hasta = Date.now() + maximo;
+    while (App.estado.sinPaneles === undefined && Date.now() < hasta) await new Promise((r) => setTimeout(r, 200));
+  }
+  const USA_PRECIOS = new Set(['ver_grafico', 'cargar_instrumento', 'cotizaciones', 'mercado_argentino']);
+  for (const n of USA_PRECIOS) {
+    const f = HERRAMIENTAS[n];
+    HERRAMIENTAS[n] = async (i) => { await preciosListos(); return f(i); };
   }
 
   async function ejecutar(uso) {
@@ -557,20 +675,44 @@ const ObolIA = (() => {
   }
 
   // ---------------- conversacion ----------------
+  // Lo que se guarda en el historial tiene que ser valido para el proximo
+  // pedido: si la respuesta se corto (o fue un rechazo), un pedido de
+  // herramienta sin resultado o un mensaje vacio dejaban la charla trabada.
+  function guardable(r) {
+    if (r.stop_reason === 'tool_use') return r.content;
+    const c = r.content.filter((b) => b.type !== 'tool_use');
+    if (!c.some((b) => b.type === 'text' && b.text.trim())) return [{ type: 'text', text: r.stop_reason === 'refusal' ? '(No respondí ese pedido.)' : '(La respuesta se cortó antes de terminar.)' }];
+    return c;
+  }
+
+  // Se recorta solo al empezar una pregunta y de a mucho (a la mitad del
+  // tope): cada recorte obliga a releer la charla entera a precio completo.
+  // Se corta siempre en una pregunta del usuario, para no separar un pedido de
+  // herramienta de su resultado, y se sacan los razonamientos guardados, que
+  // solo valen dentro de la charla completa.
+  const esPregunta = (m) => m.role === 'user' && m.content.some((b) => b.type === 'text');
   function recortar() {
-    // se corta siempre en un mensaje del usuario escrito a mano, para no
-    // separar un pedido de herramienta de su resultado
-    while (hist.length > 70 || JSON.stringify(hist).length > 350000) {
-      const i = hist.findIndex((m, k) => k > 0 && m.role === 'user' && typeof m.content === 'string');
+    const largo = () => JSON.stringify(hist).length;
+    if (hist.length <= 50 && largo() <= 200000) return;
+    while (hist.length > 25 || largo() > 100000) {
+      const i = hist.findIndex((m, k) => k > 0 && esPregunta(m));
       if (i <= 0) break;
       hist = hist.slice(i);
     }
+    hist = hist.map((m) => (m.role === 'assistant' ? { ...m, content: m.content.filter((b) => !/thinking/.test(b.type)) } : m)).filter((m) => m.content.length);
+  }
+  // La fecha, el nivel y lo que hay en pantalla van pegados a cada pregunta y
+  // quedan fijos en el historial.
+  function preguntaConContexto(texto) {
+    const e = App.estado;
+    const grafico = e.velas.length ? `${App.nombreSym(e.tipo, e.sym)} (${App.NOMBRE_TIPO[e.tipo]}), intervalo ${e.intervalo}, en ${nombreMoneda()}` : 'ningún instrumento cargado';
+    return { role: 'user', content: [
+      { type: 'text', text: `<contexto>Hoy es ${hoyISO()}. Nivel del usuario: ${nivel}. Gráfico abierto: ${grafico}.</contexto>` },
+      { type: 'text', text: texto },
+    ] };
   }
 
   async function llamar() {
-    recortar();
-    const e = App.estado;
-    const contexto = e.velas.length ? `${App.nombreSym(e.tipo, e.sym)} (${App.NOMBRE_TIPO[e.tipo]}), intervalo ${e.intervalo}, en ${nombreMoneda()}` : 'ningún instrumento cargado';
     const headers = { 'Content-Type': 'application/json' };
     if (WEB) {
       const tok = window.ObolCuenta ? await window.ObolCuenta.token() : null;
@@ -584,7 +726,7 @@ const ObolIA = (() => {
     try {
       const r = await fetch(RUTA, {
         method: 'POST', signal: ctl.signal, headers,
-        body: JSON.stringify({ messages: hist, nivel, hoy: hoyISO(), contexto }),
+        body: JSON.stringify({ version: 2, messages: hist }),
       });
       const d = await r.json().catch(() => ({}));
       if (r.status === 401) throw conCodigo('sin_sesion', 'la sesión venció');
@@ -626,8 +768,9 @@ const ObolIA = (() => {
     if (!texto || ocupado) return;
     ocupado = true; bloquear(true); acciones = [];
     A.decir(`<p>${escH(texto)}</p>`, 'yo');
+    recortar();
     const inicio = hist.length;
-    hist.push({ role: 'user', content: texto });
+    hist.push(preguntaConContexto(texto));
     let pasos = null;
     const pensando = elemento('msj-pensando', 'Obol está pensando<i></i><i></i><i></i>');
     const mover = () => $('chat').appendChild(pensando);
@@ -635,7 +778,7 @@ const ObolIA = (() => {
       let terminado = false;
       for (let vuelta = 0; vuelta < MAX_VUELTAS && !terminado; vuelta++) {
         const r = await llamar();
-        hist.push({ role: 'assistant', content: r.content });
+        hist.push({ role: 'assistant', content: guardable(r) });
         const usos = r.content.filter((b) => b.type === 'tool_use');
         const dicho = r.content.filter((b) => b.type === 'text').map((b) => b.text).join('\n\n').trim();
         if (r.stop_reason === 'tool_use' && usos.length) {
@@ -688,7 +831,7 @@ const ObolIA = (() => {
           + '<p class="nota">Mientras tanto te responde el asistente básico:</p>');
       } else if (e.codigo === 'limite') {
         quedan = 0; estado(true);
-        A.decir('<p>Llegaste a las 20 preguntas de hoy. Mañana se renuevan.</p><p class="nota">Mientras tanto te responde el asistente básico:</p>');
+        A.decir(`<p>${/preguntas/.test(e.message) ? 'Llegaste a las 20 preguntas de hoy.' : 'Llegaste al límite de uso de la IA por hoy.'} Mañana se renueva.</p><p class="nota">Mientras tanto te responde el asistente básico:</p>`);
       } else {
         estado(false, e.message);
         A.decir(`<p class="nota">No pude hablar con la IA de Obol (${escH(e.message)}). Te respondo con el asistente básico:</p>`);

@@ -126,9 +126,9 @@ const App = (() => {
   // serie invisible con todas las fechas para que los indices coincidan.
   const panes = new Map(); // uid -> { el, chart, series, base, niveles }
   let sincronizando = false;
-  function sincronizarDesde(origen) {
+  function sincronizarDesde(origen, listo = () => true) {
     origen.timeScale().subscribeVisibleLogicalRangeChange((r) => {
-      if (sincronizando || !r) return;
+      if (sincronizando || !r || !listo()) return;
       sincronizando = true;
       for (const c of [grafico, ...[...panes.values()].map((p) => p.chart)]) if (c !== origen) c.timeScale().setVisibleLogicalRange(r);
       sincronizando = false;
@@ -150,7 +150,17 @@ const App = (() => {
     const base = chart.addLineSeries({ color: 'rgba(0,0,0,0)', lastValueVisible: false, priceLineVisible: false, crosshairMarkerVisible: false });
     const pane = { el, chart, series: [], base, extras: [] };
     panes.set(uid, pane);
-    sincronizarDesde(chart);
+    // Al cargarle datos, un panel nuevo avisa su rango por defecto (las ultimas
+    // velas) y arrastraba al grafico: se perdia el rango elegido y el backtest
+    // siguiente corria sobre otro periodo. Recien manda cuando ya copio el del grafico.
+    let listo = false;
+    sincronizarDesde(chart, () => listo);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (panes.get(uid) !== pane) return;
+      const r = grafico.timeScale().getVisibleLogicalRange();
+      if (r) chart.timeScale().setVisibleLogicalRange(r);
+      requestAnimationFrame(() => { listo = true; });
+    }));
     return pane;
   }
   function quitarPane(uid) {
