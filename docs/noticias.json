@@ -1,16 +1,33 @@
 {
-  "generated_at": "2026-12-22T22:02:39.163286+00:00",
+  "generated_at": "2026-12-23T12:02:35.713148+00:00",
   "items": [
     {
-      "id": "china-bonds-stagnation-2026-12-22",
-      "type": "economia",
-      "title": "Los rendimientos de los bonos chinos caen a mínimos históricos y encienden alarmas de estancamiento",
-      "summary": "Las familias chinas prefieren ahorrar antes que gastar y las empresas no quieren endeudarse, así que el dinero sobrante se vuelca masivamente a bonos del gobierno, empujando sus rendimientos a mínimos históricos. Muchos analistas comparan la situación con el estancamiento que vivió Japón durante décadas.",
-      "detail": "Cuando los rendimientos de los bonos caen tanto, es señal de que hay mucha demanda de activos 'seguros' y poca confianza en la economía real. Esto puede volverse un círculo vicioso: si todos ahorran y nadie invierte ni consume, la economía se frena aún más. El caso de Japón es el ejemplo clásico de cómo una economía grande puede quedar atrapada en deflación y bajo crecimiento por años. Para Argentina, entender estas dinámicas globales importa porque una China estancada consume menos materias primas, lo que afecta directamente las exportaciones argentinas.",
+      "id": "japan-banks-india-bet",
+      "type": "mercado",
+      "title": "Los megabancos japoneses apuestan miles de millones al boom crediticio de India",
+      "summary": "Los grandes bancos japoneses están invirtiendo miles de millones de dólares en India, mientras los bancos occidentales miran con más cautela ese mercado en expansión.",
+      "detail": "India está viviendo un crecimiento acelerado del crédito, lo que atrae capital extranjero en busca de rendimientos mayores que los disponibles en mercados maduros. Que los bancos japoneses lideren esta apuesta —y no los occidentales— muestra cómo el capital fluye hacia donde hay mayor potencial de crecimiento. Para quien aprende finanzas, esto ilustra el concepto de diversificación geográfica y por qué los inversores institucionales buscan mercados emergentes cuando los desarrollados ofrecen poco retorno.",
       "tags": [
-        "China",
+        "mercados emergentes",
+        "banca",
+        "inversión"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "published_at": "2026-12-23T05:07:39Z",
+      "fecha_evento": "2026-12-23",
+      "tickers": []
+    },
+    {
+      "id": "china-bond-yields-stagnation",
+      "type": "economia",
+      "title": "Los rendimientos de bonos chinos en mínimos históricos reavivan el fantasma del estancamiento japonés",
+      "summary": "Las tasas de los bonos del gobierno chino cayeron a mínimos históricos porque las familias prefieren ahorrar antes que gastar y las empresas no quieren endeudarse, recordando la \"década perdida\" de Japón.",
+      "detail": "Cuando la economía pierde dinamismo, el dinero busca refugio en bonos del gobierno, lo que baja sus rendimientos. Esto es exactamente lo que vivió Japón durante décadas: deflación, ahorro excesivo y nula inversión privada. Para quien aprende finanzas, el caso chino es un ejemplo en tiempo real de cómo las expectativas económicas negativas se reflejan primero en el mercado de bonos, antes que en otros activos.",
+      "tags": [
         "bonos",
-        "estancamiento"
+        "China",
+        "deflación"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
@@ -19,14 +36,14 @@
       "tickers": []
     },
     {
-      "id": "capital-one-cars-dot-com-2026-12-21",
+      "id": "capital-one-cars-acquisition",
       "type": "empresa",
-      "title": "Capital One compra Cars.com por casi mil millones de dólares",
-      "summary": "Capital One anunció la adquisición de Cars.com por aproximadamente 993 millones de dólares, con el objetivo de ampliar su negocio de financiamiento automotriz más allá de sus herramientas digitales actuales.",
-      "detail": "Las adquisiciones de esta magnitud muestran cómo los bancos buscan expandirse hacia negocios tecnológicos relacionados con sus sectores clave. Al comprar una plataforma de compraventa de autos, Capital One integra verticalmente el proceso: desde que el usuario busca un vehículo hasta que lo financia. Esto es relevante para aprender finanzas porque ilustra cómo las empresas usan el capital para crecer inorgánicamente, es decir, comprando en lugar de construir desde cero.",
+      "title": "Capital One compra Cars.com por casi 1.000 millones de dólares",
+      "summary": "Capital One anunció la adquisición de Cars.com por alrededor de 993 millones de dólares para expandir su negocio de financiación de autos.",
+      "detail": "Las adquisiciones son una forma en que las empresas financieras crecen más rápido que de forma orgánica: en lugar de construir desde cero, compran una plataforma ya establecida. Capital One, conocida por sus tarjetas de crédito, busca fortalecer su presencia en el financiamiento automotriz comprando un marketplace de autos. Esto muestra cómo los bancos diversifican sus ingresos expandiéndose a nuevos segmentos mediante M&A (fusiones y adquisiciones).",
       "tags": [
         "adquisición",
-        "fintech",
+        "finanzas",
         "autos"
       ],
       "source_name": "CNBC",
@@ -39,77 +56,54 @@
       ]
     },
     {
-      "id": "comcast-versant-blavatnik-2026-12-22",
-      "type": "empresa",
-      "title": "Brian Roberts vende parte de Versant al multimillonario Len Blavatnik",
-      "summary": "Len Blavatnik, a través de su firma AI Media Investments, adquirió una participación en Versant que le dará el 33,3% del poder de voto en la compañía de medios. Roberts, co-CEO de Comcast, es quien le vende esa porción.",
-      "detail": "Cuando un inversor de peso como Blavatnik entra con un tercio del poder de voto en una empresa, puede influir fuertemente en las decisiones estratégicas aunque no sea el dueño mayoritario. Este tipo de movimientos en el mundo de los medios y el entretenimiento muestran cómo el capital se reorganiza en torno a nuevas apuestas, en este caso con foco en inteligencia artificial. Es un ejemplo útil de cómo funciona la estructura de votación en las sociedades y por qué no siempre quien pone más plata es quien manda.",
+      "id": "pjm-power-grid-ai-demand",
+      "type": "economia",
+      "title": "La mayor red eléctrica de EE.UU. no puede seguirle el ritmo a la demanda de la IA",
+      "summary": "PJM Interconnection, el operador de red eléctrica más grande de EE.UU., no alcanzó su objetivo de capacidad para 2029-2030 por 16,3 gigawatts, porque la demanda energética de la inteligencia artificial crece el doble de rápido que la nueva oferta.",
+      "detail": "La explosión del consumo eléctrico de los centros de datos de IA está creando un cuello de botella estructural en la infraestructura energética. Esto tiene consecuencias financieras concretas: las empresas de energía, infraestructura y construcción de redes pueden beneficiarse, mientras que las tech que dependen de energía barata enfrentan mayores costos. Para quien aprende finanzas, es un ejemplo de cómo una tendencia tecnológica (la IA) genera efectos en cadena en sectores aparentemente no relacionados.",
       "tags": [
-        "medios",
+        "energía",
+        "inteligencia artificial",
+        "infraestructura"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+      "published_at": "2026-12-23T11:52:00Z",
+      "fecha_evento": "2026-12-23",
+      "tickers": []
+    },
+    {
+      "id": "goldman-fed-sp500-stat",
+      "type": "mercado",
+      "title": "Goldman Sachs revela un dato impactante: sin los días de la Fed, el S&P 500 estaría 55% más bajo",
+      "summary": "Según Goldman Sachs, si se eliminaran los retornos de los días en que la Reserva Federal anuncia su decisión de tasas y el día previo, el S&P 500 cotizaría en 3.290 puntos, un 55% por debajo de los niveles actuales.",
+      "detail": "Este dato muestra de forma contundente cuánto peso tienen las decisiones de política monetaria sobre los mercados de acciones. Los inversores anticipan y reaccionan masivamente a los anuncios de tasas de la Fed porque afectan el costo del dinero, la valuación de empresas y el apetito por el riesgo. Para quien aprende finanzas, es una lección clave: entender qué mueve los mercados no es solo mirar empresas, sino comprender el rol central de los bancos centrales.",
+      "tags": [
+        "Fed",
+        "S&P 500",
+        "tasas"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+      "published_at": "2026-12-23T11:16:00Z",
+      "fecha_evento": "2026-12-23",
+      "tickers": []
+    },
+    {
+      "id": "softbank-openai-200b-bet",
+      "type": "discurso",
+      "title": "SoftBank apuesta 200.000 millones a OpenAI: Masayoshi Son dice que la IA generará el 40% del PBI mundial en 2040",
+      "summary": "Masayoshi Son, CEO de SoftBank, pronosticó que la inteligencia artificial más la robótica física serán responsables del 40% del PBI mundial para 2040 y generarán unos 25 billones de dólares en ganancias, justificando su apuesta de 200.000 millones en OpenAI.",
+      "detail": "Cuando un inversor de peso como Masayoshi Son hace declaraciones de este tipo, el mercado las toma como señal sobre hacia dónde irá el capital en los próximos años. SoftBank ya apostó fuerte en la burbuja punto com y en WeWork con resultados negativos, por eso el artículo menciona ese antecedente. Para quien aprende finanzas, este caso ilustra la tensión entre narrativas de alto potencial y el riesgo de valuaciones infladas en sectores de moda.",
+      "tags": [
+        "inteligencia artificial",
         "inversión",
-        "IA"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-      "published_at": "2026-12-22T21:19:22Z",
-      "fecha_evento": "2026-12-22",
-      "tickers": [
-        "CMCSA"
-      ]
-    },
-    {
-      "id": "nvidia-succession-huang-2026-12-22",
-      "type": "empresa",
-      "title": "Nvidia empieza a planificar la sucesión de Jensen Huang",
-      "summary": "Nvidia está 'poniendo a prueba' su plan de sucesión y armando un 'equipo interino de operaciones' en caso de que Huang no pueda seguir al frente, según declaraciones del propio CEO en su primera aparición pública en podcast desde que estalló su escándalo.",
-      "detail": "La planificación de la sucesión es un tema crítico en empresas que dependen mucho de un líder carismático o técnico clave. Cuando el mercado percibe que una compañía está demasiado concentrada en una sola persona, eso se convierte en un riesgo para los inversores. Que Nvidia lo haga público sugiere que quiere transmitir estabilidad institucional, algo especialmente importante dado el peso que tiene la empresa en los índices bursátiles globales y en el ecosistema de inteligencia artificial.",
-      "tags": [
-        "Nvidia",
-        "liderazgo",
-        "IA"
+        "SoftBank"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-      "published_at": "2026-12-22T21:18:00Z",
-      "fecha_evento": "2026-12-22",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "moderna-cancer-vaccine-sp500-2026-12-22",
-      "type": "empresa",
-      "title": "Moderna lidera el S&P 500 este año de cara a la decisión regulatoria sobre su vacuna contra el cáncer",
-      "summary": "Moderna es la acción de mejor desempeño en el S&P 500 en lo que va del año, impulsada por las expectativas sobre su vacuna personalizada contra el cáncer. Se espera que los reguladores estadounidenses decidan sobre su aprobación antes de junio del año próximo.",
-      "detail": "El precio de una acción farmacéutica suele anticipar eventos regulatorios: cuando el mercado cree que una aprobación es probable, el precio sube antes de que se confirme. Esto se llama 'pricing in' o descuento de expectativas. Si la FDA aprueba la vacuna, podría consolidar la suba; si la rechaza, el precio podría caer abruptamente. Es un ejemplo claro de cómo el riesgo regulatorio afecta las valuaciones en el sector salud.",
-      "tags": [
-        "farma",
-        "vacuna",
-        "S&P500"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "published_at": "2026-12-22T20:19:00Z",
-      "fecha_evento": "2026-12-22",
-      "tickers": [
-        "MRNA"
-      ]
-    },
-    {
-      "id": "spacex-holy-grail-2026-12-22",
-      "type": "empresa",
-      "title": "SpaceX logra su 'santo grial' en cohetes y Wall Street presta atención",
-      "summary": "SpaceX alcanzó un hito técnico clave en su programa de lanzamientos que, según analistas, habilita una cadencia de misiones mucho más frecuente. Aunque la valuación de la empresa hoy está más impulsada por su negocio de IA, el avance en rocketería no es menor.",
-      "detail": "SpaceX no cotiza en bolsa, pero su valuación privada influye en el mercado porque muchos fondos institucionales tienen exposición a ella y porque marca el ritmo competitivo del sector espacial. Cuando una empresa no listada logra avances así, suele anticipar una posible salida a bolsa o nuevas rondas de inversión a precios más altos. Para quien aprende finanzas, es un buen caso para entender cómo se valúan empresas privadas de alto crecimiento y cómo los hitos tecnológicos mueven expectativas.",
-      "tags": [
-        "SpaceX",
-        "espacio",
-        "valuación"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-      "published_at": "2026-12-22T21:00:00Z",
-      "fecha_evento": "2026-12-22",
+      "source_url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+      "published_at": "2026-12-23T10:58:00Z",
+      "fecha_evento": "2026-12-23",
       "tickers": []
     }
   ],
@@ -130,19 +124,19 @@
       "label": "MEP",
       "valor": "$1.674",
       "valor_num": 1673.7,
-      "delta_pct": 0.07
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.758",
       "valor_num": 1757.6,
-      "delta_pct": -0.27
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 47.945",
-      "valor_num": 47945.0,
-      "delta_pct": 6.8
+      "valor": "US$ 47.186",
+      "valor_num": 47186.0,
+      "delta_pct": 4.22
     },
     {
       "label": "S&P 500",
@@ -152,9 +146,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.615",
-      "valor_num": 3615.2,
-      "delta_pct": -3.2
+      "valor": "US$ 3.618",
+      "valor_num": 3617.6,
+      "delta_pct": -1.64
     }
   ]
 }
