@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T22:02:33.471019+00:00",
+  "generated_at": "2026-12-24T12:02:43.456708+00:00",
   "items": [
     {
-      "id": "pce-inflation-noviembre-2026",
+      "id": "pce-inflation-noviembre",
       "type": "economia",
-      "title": "La inflación en EE.UU. se aceleró a su nivel más alto en tres años",
-      "summary": "El índice PCE de noviembre, que es el indicador de inflación preferido de la Reserva Federal, mostró una suba interanual del 3,7%, superando las expectativas de los economistas que esperaban que se mantuviera plana mes a mes.",
-      "detail": "El PCE (Personal Consumption Expenditures) es el termómetro de inflación que más mira la Fed para decidir si sube o baja las tasas de interés. Cuando este dato sube más de lo esperado, aumentan las chances de que la Fed mantenga o incluso suba las tasas, lo que encarece el crédito en todo el mundo y suele fortalecer al dólar frente a otras monedas, incluyendo el peso. Para alguien aprendiendo finanzas, entender este indicador es clave para anticipar movimientos en mercados globales.",
+      "title": "La inflación en EE.UU. subió más de lo esperado en noviembre",
+      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación núcleo aceleró a un máximo de tres años en noviembre, con una suba del 3,7% interanual, por encima de lo que esperaban los economistas.",
+      "detail": "El PCE (gasto en consumo personal) es el termómetro de inflación que más mira la Fed para decidir si sube o baja tasas. Cuando este número sorprende al alza, el mercado suele interpretar que la Fed va a mantener las tasas altas por más tiempo, lo que encarece el crédito y puede presionar a la baja las bolsas y los bonos. Para alguien aprendiendo finanzas, este dato es clave porque conecta directamente la economía real con las decisiones del banco central más influyente del mundo.",
       "tags": [
         "inflación",
         "Fed",
@@ -19,15 +19,32 @@
       "tickers": []
     },
     {
-      "id": "china-bonos-estancamiento-2026",
+      "id": "china-eeuu-tregua-comercial",
       "type": "economia",
-      "title": "Los bonos chinos tocan mínimos históricos y generan temores de estancamiento al estilo Japón",
-      "summary": "Los rendimientos de los bonos del gobierno chino cayeron a niveles récord porque los hogares prefieren ahorrar en vez de gastar y las empresas no quieren endeudarse, lo que hace que el dinero sobrante fluya hacia la deuda pública.",
-      "detail": "Cuando los rendimientos de los bonos caen tanto, es una señal de que la economía tiene poca demanda interna y que los inversores no encuentran mejores opciones donde poner su plata. Esto recuerda a lo que vivió Japón durante décadas: bajo crecimiento, baja inflación y tasas casi en cero. Para Argentina, una China debilitada puede significar menor demanda de materias primas como la soja, lo que impacta directamente en las exportaciones y en el ingreso de dólares al país.",
+      "title": "EE.UU. y China extendieron la tregua comercial seis meses, pero la tensión escala por los chips",
+      "summary": "Estados Unidos y China renovaron por seis meses su pausa en la guerra comercial, pero China amenaza con restringir sus exportaciones de tierras raras como respuesta a las nuevas limitaciones estadounidenses a la exportación de chips.",
+      "detail": "Las tierras raras son minerales esenciales para fabricar semiconductores, autos eléctricos y tecnología militar. Si China limita su venta, los precios de estos insumos suben globalmente y se encarece la producción tecnológica. Este tipo de disputa comercial muestra cómo la geopolítica impacta directamente en las cadenas de suministro y en los precios de sectores enteros de la economía mundial.",
       "tags": [
-        "China",
+        "guerra comercial",
+        "chips",
+        "tierras raras"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "published_at": "2026-12-24T08:03:00Z",
+      "fecha_evento": "2026-12-24",
+      "tickers": []
+    },
+    {
+      "id": "china-bonos-rendimiento-minimo",
+      "type": "mercado",
+      "title": "Los rendimientos de los bonos chinos cayeron a mínimos históricos y preocupa una estancación al estilo japonés",
+      "summary": "En China, los hogares prefieren ahorrar en vez de gastar y las empresas no quieren endeudarse, lo que lleva a que el dinero sobrante se vuelque masivamente a bonos del gobierno y empuje sus rendimientos a pisos históricos.",
+      "detail": "Cuando los rendimientos de los bonos caen tanto, es una señal de que la economía tiene poca demanda interna y deflación latente. Japón vivió algo parecido durante décadas con crecimiento casi nulo. Para un inversor, rendimientos muy bajos en bonos de un país grande como China impactan en los flujos globales de capital y pueden afectar desde el precio de materias primas hasta las monedas emergentes.",
+      "tags": [
         "bonos",
-        "estancamiento"
+        "deflación",
+        "China"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
@@ -36,11 +53,67 @@
       "tickers": []
     },
     {
-      "id": "japon-bancos-india-2026",
+      "id": "sam-altman-ia-regulacion-federal",
+      "type": "discurso",
+      "title": "Sam Altman advirtió que la IA ya supera a las personas y propuso crear un organismo federal que la regule",
+      "summary": "El CEO de OpenAI alertó que la inteligencia artificial está volviéndose más inteligente que los humanos y pidió al nuevo Congreso que cree una agencia federal con poder para limitar cuán avanzada puede volverse la IA.",
+      "detail": "La regulación de la IA es uno de los temas que más va a mover mercados en los próximos años: afecta a gigantes tecnológicos, startups y fondos de inversión en todo el mundo. Que el propio líder de OpenAI pida límites muestra cuánto creció la presión política sobre el sector. Para quien aprende finanzas, entender cómo la regulación puede frenar o acelerar industrias enteras es clave para evaluar riesgos en sus inversiones.",
+      "tags": [
+        "inteligencia artificial",
+        "regulación",
+        "tecnología"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "published_at": "2026-12-24T02:52:00Z",
+      "fecha_evento": "2026-12-24",
+      "tickers": []
+    },
+    {
+      "id": "capital-one-compra-carscom",
       "type": "empresa",
-      "title": "Los grandes bancos japoneses apuestan miles de millones al boom crediticio de la India",
-      "summary": "Los gigantes bancarios de Japón están invirtiendo miles de millones de dólares en la India aprovechando su fuerte crecimiento, mientras que los bancos occidentales se muestran más cautelosos ante esa expansión.",
-      "detail": "Cuando los bancos más grandes del mundo mueven capital hacia una economía emergente, es porque ven oportunidades de crecimiento que no encuentran en sus mercados de origen, donde las tasas son bajas y la economía crece poco. Este tipo de flujo de capitales hacia mercados emergentes es un fenómeno relevante para entender cómo se mueve la inversión global y por qué algunos países crecen más rápido que otros. También sirve para comparar: Argentina también es un mercado emergente, y entender qué atrae o ahuyenta inversión extranjera es fundamental para el aprendizaje financiero.",
+      "title": "Capital One compra Cars.com por casi mil millones de dólares",
+      "summary": "Capital One anunció la adquisición de Cars.com por aproximadamente 993 millones de dólares, con el objetivo de expandir su negocio de financiamiento automotor más allá de sus plataformas actuales.",
+      "detail": "Esta compra muestra cómo los bancos y financieras buscan crecer comprando plataformas digitales para capturar más clientes en sectores específicos, en este caso el mercado de autos. Las adquisiciones de este tamaño suelen impactar en las acciones de ambas empresas: la comprada tiende a subir (porque se paga una prima) y la compradora a veces baja si el mercado duda del precio pagado. Es un buen ejemplo para entender cómo funciona el proceso de M&A (fusiones y adquisiciones).",
+      "tags": [
+        "adquisición",
+        "finanzas",
+        "automotor"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "published_at": "2026-12-21T21:05:55Z",
+      "fecha_evento": "2026-12-21",
+      "tickers": [
+        "COF"
+      ]
+    },
+    {
+      "id": "imperial-brands-altria-oferta",
+      "type": "empresa",
+      "title": "Imperial Brands estaría dispuesta a recomendar la oferta de compra de Altria y Japan Tobacco",
+      "summary": "La tabacalera dueña de la marca Davidoff dijo que estaría inclinada a recomendar a sus accionistas aceptar la quinta oferta de adquisición presentada por Altria —dueña de Marlboro— y Japan Tobacco.",
+      "detail": "Cuando una empresa dice que recomendaría una oferta de compra, es una señal fuerte de que la operación probablemente se concrete. Las acciones de la empresa adquirida suelen subir hacia el precio ofrecido. Este caso también ilustra la consolidación del sector tabacalero global, donde las grandes compañías buscan ganar escala ante la caída del consumo de cigarrillos tradicionales.",
+      "tags": [
+        "fusiones",
+        "tabacalera",
+        "acciones"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+      "published_at": "2026-12-24T11:42:00Z",
+      "fecha_evento": "2026-12-24",
+      "tickers": [
+        "MO",
+        "IMBBY"
+      ]
+    },
+    {
+      "id": "bancos-japoneses-india",
+      "type": "economia",
+      "title": "Los grandes bancos japoneses apuestan miles de millones a la expansión crediticia de India",
+      "summary": "Los mayores bancos de Japón están realizando inversiones multimillonarias en India, buscando capturar parte del crecimiento del crédito en ese mercado mientras los bancos occidentales avanzan con más cautela.",
+      "detail": "India es hoy una de las economías de mayor crecimiento del mundo y su mercado crediticio está en plena expansión. Los bancos japoneses, que operan en un mercado doméstico con tasas muy bajas y poco crecimiento, buscan rentabilidad en el exterior. Para aprender finanzas, este movimiento muestra cómo el diferencial de crecimiento entre países genera flujos de capital internacionales y oportunidades de inversión.",
       "tags": [
         "India",
         "bancos",
@@ -53,62 +126,23 @@
       "tickers": []
     },
     {
-      "id": "capital-one-carscom-2026",
-      "type": "empresa",
-      "title": "Capital One compra Cars.com por casi mil millones de dólares",
-      "summary": "Capital One anunció la adquisición de Cars.com por aproximadamente 993 millones de dólares, con el objetivo de ampliar su negocio de financiamiento automotor más allá de sus herramientas digitales actuales.",
-      "detail": "Las adquisiciones de este tipo muestran cómo los bancos y financieras buscan expandirse comprando plataformas digitales para capturar más clientes y datos. Capital One, originalmente conocido como emisor de tarjetas de crédito, viene diversificando su negocio hacia el crédito automotor. Para quien aprende finanzas, es un buen ejemplo de cómo las empresas financieras crecen mediante fusiones y adquisiciones (M&A) en lugar de solo crecer orgánicamente.",
-      "tags": [
-        "adquisición",
-        "fintech",
-        "autos"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "published_at": "2026-12-21T21:05:55Z",
-      "fecha_evento": "2026-12-21",
-      "tickers": [
-        "COF"
-      ]
-    },
-    {
-      "id": "jj-ramantamig-mieloma-2026",
-      "type": "empresa",
-      "title": "Johnson & Johnson lidera la carrera con un nuevo fármaco experimental contra el cáncer de sangre",
-      "summary": "J&J está desarrollando ramantamig, el primer anticuerpo triespecífico que entra en fase avanzada de desarrollo clínico para tratar el mieloma múltiple, un tipo común de cáncer de sangre.",
-      "detail": "Los avances en medicamentos oncológicos de alto potencial suelen tener un impacto significativo en el precio de las acciones de las farmacéuticas involucradas, especialmente cuando se trata de tratamientos para enfermedades con alta demanda y pocas alternativas. Para alguien que aprende a invertir, es importante entender que las empresas farmacéuticas son muy sensibles a los resultados de ensayos clínicos: una buena noticia puede disparar la acción, y una mala puede hundirla.",
-      "tags": [
-        "farmacéutica",
-        "salud",
-        "acciones"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "published_at": "2026-12-23T13:51:38Z",
-      "fecha_evento": "2026-12-23",
-      "tickers": [
-        "JNJ"
-      ]
-    },
-    {
-      "id": "meta-citi-top-picks-2027",
+      "id": "oro-plata-setup-alcista",
       "type": "mercado",
-      "title": "Citi elige a Meta como su principal apuesta tecnológica para 2027",
-      "summary": "El banco Citi publicó su lista de acciones tecnológicas favoritas para 2027, encabezada por Meta, junto con otras empresas menos conocidas como Carvana y Airbnb.",
-      "detail": "Cuando bancos de inversión como Citi publican sus listas de 'top picks', están comunicando a sus clientes dónde creen que hay más potencial de retorno. Estas recomendaciones pueden mover el precio de las acciones mencionadas y sirven como referencia para inversores individuales. Para quien está aprendiendo, es una buena oportunidad para analizar por qué un analista elegiría ciertas empresas y qué criterios usa: crecimiento, valuación, posición competitiva, entre otros.",
+      "title": "El oro y la plata muestran una configuración alcista que solo ocurrió dos veces en 27 años",
+      "summary": "Un análisis de mercado señala que el oro y la plata presentan una señal técnica muy poco frecuente, y que si la Fed adopta una postura más flexible antes de lo que el mercado espera, podría disparar una suba en los metales preciosos.",
+      "detail": "Cuando la Fed baja tasas o señala que va a hacerlo, el dólar tiende a debilitarse y los activos que no pagan intereses como el oro se vuelven más atractivos. Los metales preciosos también funcionan como refugio en momentos de incertidumbre económica. Para alguien aprendiendo finanzas, entender la relación entre tasas de interés, dólar y precio del oro es fundamental para diversificar una cartera.",
       "tags": [
-        "acciones",
-        "tecnología",
-        "recomendaciones"
+        "oro",
+        "plata",
+        "Fed"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194",
-      "published_at": "2026-12-23T19:51:00Z",
-      "fecha_evento": "2026-12-23",
+      "source_url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+      "published_at": "2026-12-24T10:37:00Z",
+      "fecha_evento": "2026-12-24",
       "tickers": [
-        "META",
-        "CVNA",
-        "ABNB"
+        "GLD",
+        "SLV"
       ]
     }
   ],
@@ -129,19 +163,19 @@
       "label": "MEP",
       "valor": "$1.663",
       "valor_num": 1663.1,
-      "delta_pct": -0.63
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.751",
       "valor_num": 1751.3,
-      "delta_pct": -0.36
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 46.907",
-      "valor_num": 46907.0,
-      "delta_pct": -2.19
+      "valor": "US$ 48.229",
+      "valor_num": 48229.0,
+      "delta_pct": 2.25
     },
     {
       "label": "S&P 500",
@@ -151,9 +185,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.640",
-      "valor_num": 3640.0,
-      "delta_pct": -1.03
+      "valor": "US$ 3.659",
+      "valor_num": 3659.3,
+      "delta_pct": -0.51
     }
   ]
 }
