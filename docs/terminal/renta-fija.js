@@ -117,7 +117,47 @@ const RentaFija = (() => {
     };
   }
 
-  return { BONOS, SERIES, flujos, analizar, liquidacion };
+  // AL30, AL30D, GD35C... -> numero de serie (null si no es un soberano del canje)
+  function serieDe(sym) {
+    const b = BONOS.find((x) => x.ticker === String(sym).replace(/[DC]$/, ''));
+    return b ? b.serie : null;
+  }
+
+  // Serie "con pagos": cada vez que el bono paga, el precio baja por lo que
+  // pago, y eso no es una perdida. Se corrigen hacia atras los precios
+  // anteriores a cada corte, como el ajuste por dividendos de las acciones: el
+  // ultimo precio queda igual y la variacion entre dos fechas es el rendimiento
+  // total reinvirtiendo los pagos.
+  // El corte es la ultima rueda antes de la fecha de pago (la anterior cuando
+  // se liquidaba a 48 horas, hasta el 24/05/2024); verificado contra las caidas
+  // de AL29D, AL30D, GD30D y GD35D en cada pago de 2024 a 2026.
+  // `cambio(time)`: cuantos pesos vale un dolar, si la serie esta en pesos.
+  function ajustar(v, sym, cambio = () => 1) {
+    const serie = serieDe(sym);
+    if (serie == null || v.length < 3) return v;
+    const out = v.map((x) => ({ ...x }));
+    const seg = (s) => Date.parse(s + 'T00:00:00Z') / 1000;
+    for (const f of flujos(serie)) {
+      const pago = seg(f.fecha);
+      let i = v.findIndex((x) => x.time >= pago);
+      if (i < 0) {
+        // el pago es posterior a la ultima vela: solo cuenta si ya se corto
+        const d = new Date(v[v.length - 1].time * 1000);
+        do d.setUTCDate(d.getUTCDate() + 1); while ([0, 6].includes(d.getUTCDay()));
+        if (d.getTime() / 1000 < pago) break;
+        i = v.length;
+      }
+      const corte = i - (f.fecha < '2024-05-27' ? 2 : 1);
+      if (corte < 1) continue;
+      const previo = v[corte - 1];
+      const k = 1 - f.total * cambio(previo.time) / previo.close;
+      if (!(k > 0.3 && k < 1)) continue;
+      for (let j = 0; j < corte; j++) { const x = out[j]; x.open *= k; x.high *= k; x.low *= k; x.close *= k; }
+    }
+    return out;
+  }
+
+  return { BONOS, SERIES, flujos, analizar, liquidacion, serieDe, ajustar };
 })();
 
 if (typeof module !== 'undefined') module.exports = RentaFija;

@@ -78,6 +78,7 @@
       Math.min(n.precio, f.niveles[i + 1].precio) <= f.ultimo && f.ultimo <= Math.max(n.precio, f.niveles[i + 1].precio));
     const tramo = f.subida ? 'suba' : 'baja';
     let txt = `<p>Tomé el último gran tramo de <b>${tramo}</b>: de ${precio(f.subida ? f.bajo : f.alto)} (${fechaCorta(f.desde)}) a ${precio(f.subida ? f.alto : f.bajo)} (${fechaCorta(f.hasta)}), y marqué los retrocesos.</p>`;
+    txt += `<div class="datos">${f.niveles.map((n) => `<span>${fmt(n.ratio * 100, 1)}%</span><span>${precio(n.precio)}</span>`).join('')}</div>`;
     if (entre >= 0) {
       const a = f.niveles[entre], b = f.niveles[entre + 1];
       txt += `<p>El precio está entre el ${fmt(a.ratio * 100, 1)}% (${precio(a.precio)}) y el ${fmt(b.ratio * 100, 1)}% (${precio(b.precio)}).</p>`;
@@ -440,7 +441,7 @@
       if (g) return `<p>${g[1]}</p>`;
     }
     if (/ayuda|que (podes|sabes|haces)/.test(t)) return AYUDA;
-    if (/limpi|borra|saca(r|lo)? todo|reset/.test(t)) { dibujo.limpiar(); partes.push('<p>Listo, limpié los dibujos del gráfico.</p>'); hizoAlgo = true; }
+    if (/limpi|borra|saca(r|lo)? todo|reset/.test(t)) { dibujo.limpiar(true); partes.push('<p>Listo, limpié los dibujos del gráfico.</p>'); hizoAlgo = true; }
 
     // instrumento. Hay tickers que son palabras comunes o siglas de la propia
     // terminal (DE, A, CCL, SAR...): esas no cuentan como pedido de cambiar

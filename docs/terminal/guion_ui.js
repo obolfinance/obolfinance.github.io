@@ -193,7 +193,7 @@ nivel(0)
     const e = comp.meta.estrategia;
     const r = G.ejecutar(comp, v, inst ? inst.p : {});
     const comision = App.comision();
-    const res = Estrategias.correr(v, { entrada: [{ serie: r.entrada }], salida: r.salida ? [{ serie: r.salida }] : [], stop: e.stop, tp: e.objetivo },
+    const res = Estrategias.correr(v, { entrada: [{ serie: r.entrada }], salida: r.salida ? [{ serie: r.salida }] : [], stop: Guion.valorDe(e.stop, inst?.p), tp: Guion.valorDe(e.objetivo, inst?.p) },
       { comision, desde: App.visibles()[0].time, porAnio: App.porAnio() });
     App.mostrarCurva(res, comp.meta.titulo);
     $('gs-res').innerHTML = '<h3 class="gs-sub">Prueba como estrategia (período visible)</h3>' + Lab.resumenHTML(res, comision);

@@ -192,6 +192,7 @@
         <button id="b-log" title="Escala logarítmica">Log</button>
         <button id="b-ars" class="activo" title="Precio en pesos">ARS</button>
         <button id="b-usd" title="Precio en dólares CCL">USD CCL</button>
+        <button id="b-aj" hidden title="Suma los cupones y amortizaciones que pagó el bono: sin esto, cada pago parece una caída">Con pagos</button>
       </div>
     </div>
   </section>
@@ -243,6 +244,7 @@
         </div>
         <div class="lab-riesgo">
           <label class="campo"><span>Stop loss %</span><input id="lab-stop" type="number" min="0" step="0.5" placeholder="sin stop"></label>
+          <label class="campo" title="Sube con el máximo que va haciendo el precio desde la compra"><span>Stop móvil %</span><input id="lab-movil" type="number" min="0" step="0.5" placeholder="sin móvil"></label>
           <label class="campo"><span>Take profit %</span><input id="lab-tp" type="number" min="0" step="0.5" placeholder="sin objetivo"></label>
           <label class="campo"><span>Comisión %</span><input id="lab-com" type="number" min="0" step="0.05"></label>
         </div>
@@ -392,8 +394,8 @@
 <script src="guion.js"></script>
 <script src="patrones.js"></script>
 <script src="estrategias.js"></script>
-<script src="app.js"></script>
 <script src="renta-fija.js"></script>
+<script src="app.js"></script>
 <script src="pesos.js"></script>
 <script src="ahorro.js"></script>
 <script src="agenda_fija.js"></script>

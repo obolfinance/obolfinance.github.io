@@ -1498,6 +1498,13 @@ const Mercado = (() => {
     });
     pintarAlertas();
   }
+  function crearAlerta(tipo, sym, cond, valor) {
+    if (!CONDICIONES[cond] || !(valor > 0)) return null;
+    const a = { id: Date.now() + alertas.length, tipo, sym, cond, valor, activa: true, creada: Date.now() };
+    alertas.push(a); guardarAlertas(); pintarAlertas();
+    if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission();
+    return textoAlerta(a);
+  }
   const textoAlerta = (a) => `${CONDICIONES[a.cond]} ${/Dia$/.test(a.cond) ? fmt(a.valor, 2) + '%' : fmt(a.valor, decimales(a.valor))}`;
   function pintarAlertas() {
     const t = $('al-lista');
@@ -1680,5 +1687,5 @@ const Mercado = (() => {
     mapa: vistaMapa, screener: vistaScreener, dolar: vistaDolar, bonos: vistaBonos, pesos: vistaPesos, ahorro: vistaAhorro, agenda: vistaAgenda, opciones: vistaOpciones,
     multi: vistaMulti, correlacion: vistaCorrelacion, estacionalidad: vistaEstacionalidad, alertas: vistaAlertas,
   };
-  return { abrir, cerrar, PESTANAS, alertas: () => alertas, treemap, colorVar };
+  return { abrir, cerrar, PESTANAS, alertas: () => alertas, crearAlerta, treemap, colorVar };
 })();

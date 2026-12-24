@@ -70,7 +70,33 @@ const ObolIA = (() => {
   }
 
   // ---------------- herramientas ----------------
-  function verGrafico({ velas = 0 } = {}) {
+  // Lo que hay que saber de ESTE grafico antes de leerlo. Va calculado para que
+  // no dependa de que el modelo se acuerde.
+  const sinVolumen = () => !App.visibles().some((x) => x.volume > 0);
+  function saltosRaros(v, desde = 0) {
+    const out = [];
+    for (let i = 1; i < v.length; i++) if (v[i].time >= desde) { const r = v[i].close / v[i - 1].close - 1; if (r < -0.35 || r > 0.55) out.push(`${iso(v[i].time)} (${red(r * 100, 0)}%)`); }
+    return out;
+  }
+  function avisosDelGrafico() {
+    const e = App.estado, v = e.velas, l = [];
+    if (e.soloCierre) l.push('Sólo hay precios de cierre: no sirven velas japonesas, gaps, estocástico ni volumen, y el ATR mide sólo cambios entre cierres.');
+    else if (e.tipo !== 'ratio' && sinVolumen()) l.push('No hay datos de volumen: no uses indicadores ni condiciones de volumen.');
+    if (App.esSoberano(e.tipo, e.sym)) l.push(App.conAjuste() ? 'Serie CON PAGOS: los precios viejos están corregidos por los cupones y amortizaciones cobrados, la variación es rendimiento total. El último precio es el de mercado.'
+      : 'Precio SIN corregir por pagos: cada 9/1 y 9/7 el precio cae por lo que pagó el bono y no es una pérdida. Para tendencia, medias, niveles y rendimientos conviene pasar a con pagos (configurar_grafico con_pagos).');
+    else if (['bonds', 'ons'].includes(e.tipo)) l.push('Si este papel pagó cupones o amortizó, el precio bajó por eso: la serie no está corregida y el rendimiento real puede ser mayor.');
+    if (e.tipo === 'letras') l.push('Es una letra: el precio sube casi solo hasta el vencimiento porque acumula interés. La tendencia no es una señal; lo que importa es la tasa (curva_pesos).');
+    if (e.tipo === 'ratio') l.push('Es un cociente entre dos precios: sin volumen, máximos y mínimos aproximados. No se compra directo: subir significa que el primero le gana al segundo.');
+    if (e.tipo === 'mundo') l.push('Es un contrato perpetuo que sigue al activo (Hyperliquid), con historia corta y precio parecido pero no igual al oficial.');
+    if (App.esIntradiario()) l.push('Velas intradiarias: los niveles valen para horas o días, no para meses. Para la tendencia de fondo hay que mirar el diario.');
+    if (v.length < 220) l.push(`Hay sólo ${v.length} velas de historia: la media de 200 y los backtests largos no se pueden calcular bien.`);
+    if (e.moneda === 'ARS' && ['stocks', 'cedears', 'indices'].includes(e.tipo) && !App.enDolares(e.tipo, e.sym) && v.length && v[v.length - 1].time - App.visibles()[0].time > 300 * 86400) l.push('Más de 10 meses en pesos: la inflación infla la suba. Para saber si ganó de verdad hay que verlo en dólares CCL.');
+    const s = e.tipo === 'cripto' ? [] : saltosRaros(v, v.length ? App.visibles()[0].time : 0);
+    if (s.length) l.push(`Saltos muy grandes en un día: ${s.slice(0, 4).join(', ')}. Puede ser un error del dato o un split sin corregir: revisar antes de confiar en un backtest.`);
+    return l;
+  }
+
+  async function verGrafico({ velas = 0 } = {}) {
     const e = App.estado, v = e.velas;
     if (!v.length) return sinVelas();
     const n = v.length - 1, u = v[n], c = I.cierres(v), vis = App.visibles();
@@ -114,6 +140,16 @@ const ObolIA = (() => {
       indicadores_activos: e.ind.map((i) => ({ id: i.id, nombre: Indicadores.porId[i.id]?.nombre || i.id, parametros: i.p })),
       comparando_con: e.comparar.map((x) => x.sym),
     };
+    if (App.esSoberano(e.tipo, e.sym) && !App.conAjuste()) {
+      const w = await App.velasDe(e.tipo, e.sym, { usd: e.moneda === 'USD' }).catch(() => []), z = w[w.length - 1];
+      const r = (dias) => { let i = w.length - 1; while (i > 0 && w[i].time > z.time - dias * 86400) i--; return w[i].time <= z.time - dias * 86400 ? pc(z.close / w[i].close - 1) : null; };
+      if (z) out.rendimiento_con_pagos_pct = { '1_mes': r(30), '3_meses': r(91), '1_anio': r(365) };
+    }
+    const mios = App.dibujo.objetos.filter((o) => o.mio).slice(-10);
+    if (mios.length) out.dibujos_del_usuario = mios.map((o) => ({ tipo: { nivel: 'horizontal', linea: 'línea', rect: 'rectángulo' }[o.tipo] || o.tipo, ...(o.precio ? { precio: sig(o.precio) } : {}), ...(o.titulo ? { nombre: o.titulo } : {}), ...(o.texto ? { texto: o.texto } : {}), ...(o.puntos ? { puntos: o.puntos.map((q) => ({ fecha: iso(q.time), precio: sig(q.value) })) } : {}) }));
+    if (App.dibujo.leyenda.length) out.dibujado_ahora = App.dibujo.leyenda.map((x) => x.texto).slice(0, 12);
+    const avisos = avisosDelGrafico();
+    if (avisos.length) out.avisos = avisos;
     const k = Math.max(0, Math.min(120, velas | 0));
     if (k) out.velas = v.slice(-k).map((x) => ({ f: iso(x.time), o: sig(x.open), h: sig(x.high), l: sig(x.low), c: sig(x.close), v: Math.round(x.volume || 0) }));
     return out;
@@ -229,8 +265,15 @@ const ObolIA = (() => {
     };
   }
 
-  async function configurarGrafico({ moneda, escala_log, tipo, rango_dias }) {
-    const hecho = [];
+  async function configurarGrafico({ moneda, escala_log, tipo, rango_dias, intervalo, con_pagos }) {
+    const hecho = [], e = App.estado;
+    if (con_pagos != null) precioCrudo = con_pagos ? null : e.sym;
+    if (con_pagos != null) hecho.push(await App.setAjuste(con_pagos) === false ? 'la serie con pagos es sólo para los bonos soberanos en dólares (AL, AE y GD)' : con_pagos ? 'serie con los pagos incluidos' : 'precio de mercado sin corregir');
+    if (intervalo) {
+      const cri = e.tipo === 'cripto', iv = cri ? ({ d: '1d', w: '1w' }[intervalo] || intervalo) : ({ '1d': 'd', '1w': 'w' }[intervalo] || intervalo);
+      if (!cri && !['d', 'w'].includes(iv)) hecho.push('este instrumento sólo tiene velas diarias y semanales');
+      else { await App.cargar(e.tipo, e.sym, iv); hecho.push(`velas ${{ d: 'diarias', '1d': 'diarias', w: 'semanales', '1w': 'semanales' }[iv] || 'de ' + iv}`); }
+    }
     if (moneda) {
       const ok = await App.setMoneda(moneda);
       hecho.push(ok === false ? 'este instrumento ya cotiza en dólares, no se puede pasar a CCL' : `moneda: ${moneda === 'USD' ? 'dólares CCL' : 'pesos'}`);
@@ -243,24 +286,36 @@ const ObolIA = (() => {
     return { ok: true, hecho, velas_visibles: vis.length, visible_desde: vis.length ? iso(vis[0].time) : null };
   }
 
+  // Activos de un indicador, con sus parametros: el modelo tiene que saber cual es cual.
+  const activosDe = (id) => App.estado.ind.filter((i) => !id || i.id === id).map((i) => ({ id: i.id, parametros: i.p }));
   function indicador({ accion, id, parametros }) {
     const def = Indicadores.porId[id];
     if (!def) return { error: `No existe el indicador "${id}". Ids válidos: ${Indicadores.CAT.map((d) => d.id).join(', ')}` };
-    const p = {};
-    for (const [k, val] of Object.entries(parametros || {})) if ((def.params || []).some((x) => x.k === k)) p[k] = val;
-    if (accion === 'quitar') {
-      const inst = p.n != null ? App.estado.ind.find((i) => i.id === id && i.p.n === p.n) : null;
-      if (!App.tieneIndicador(id)) return { ok: true, nota: `${def.nombre} no estaba activo.` };
-      App.quitarIndicador(inst ? inst.uid : id);
-      return { ok: true, quitado: def.nombre };
+    const p = {}, ignorados = [];
+    for (const [k, val] of Object.entries(parametros || {})) {
+      const x = (def.params || []).find((z) => z.k === k);
+      if (!x) { ignorados.push(k); continue; }
+      if (x.opciones) { if (!x.opciones.includes(val)) return { error: `${k} tiene que ser una de: ${x.opciones.join(', ')}` }; p[k] = val; continue; }
+      const num = Number(val);
+      if (!(num > 0) || num > 1000) return { error: `${k} tiene que ser un número entre 0 y 1000.` };
+      p[k] = Number.isInteger(x.def) && k !== 'mult' && k !== 'pct' ? Math.max(1, Math.round(num)) : num;
     }
-    if (!Object.keys(p).length && App.tieneIndicador(id)) return { ok: true, nota: `${def.nombre} ya estaba activo.` };
+    const posibles = (def.params || []).map((x) => ({ k: x.k, nombre: x.nombre, por_defecto: x.def, ...(x.opciones ? { opciones: x.opciones } : {}) }));
+    if (ignorados.length) return { error: `${def.nombre} no tiene el parámetro ${ignorados.join(', ')}.`, parametros_posibles: posibles };
+    const coincide = (i, q) => i.id === id && Object.keys(q).every((k) => i.p[k] === q[k]);
+    if (accion === 'quitar') {
+      const l = App.estado.ind.filter((i) => coincide(i, p));
+      if (!l.length) return { ok: true, nota: `No había ningún ${def.nombre}${Object.keys(p).length ? ' con esos parámetros' : ''} activo.`, activos: activosDe() };
+      // varias medias y no dijo cual: adivinar borraria una que puso el usuario
+      if (l.length > 1 && !Object.keys(p).length) return { error: `Hay ${l.length} ${def.nombre} activos: decí cuál con parametros.`, activos: activosDe(id) };
+      l.forEach((i) => App.quitarIndicador(i.uid));
+      return { ok: true, quitado: def.nombre, activos: activosDe() };
+    }
+    const todos = { ...Indicadores.paramsPorDefecto(id), ...p };
+    if (App.estado.ind.some((i) => coincide(i, todos))) return { ok: true, nota: `${def.nombre} ya estaba activo con esos parámetros.`, activos: activosDe() };
+    if (def.cat === 'Volumen' && sinVolumen()) return { error: `Este gráfico no tiene datos de volumen: ${def.nombre} no serviría.` };
     App.agregarIndicador(id, p);
-    return {
-      ok: true, agregado: def.nombre, donde: def.lugar === 'panel' ? 'panel abajo del gráfico' : 'sobre el gráfico',
-      parametros: { ...Indicadores.paramsPorDefecto(id), ...p },
-      parametros_posibles: (def.params || []).map((x) => ({ k: x.k, nombre: x.nombre, por_defecto: x.def, ...(x.opciones ? { opciones: x.opciones } : {}) })),
-    };
+    return { ok: true, agregado: def.nombre, donde: def.lugar === 'panel' ? 'panel abajo del gráfico' : 'sobre el gráfico', parametros: todos, parametros_posibles: posibles, activos: activosDe() };
   }
 
   const ANALISIS = {
@@ -271,8 +326,15 @@ const ObolIA = (() => {
   };
   async function analisisTecnico({ tipo, rapida, lenta }) {
     cerrarMercado();
-    if (tipo === 'limpiar') { App.dibujo.limpiar(); return { ok: true, hecho: 'Limpié los dibujos del gráfico.' }; }
+    if (tipo === 'limpiar' || tipo === 'limpiar_todo') {
+      Lab.soltar(); App.dibujo.limpiar(tipo === 'limpiar_todo');
+      const q = App.dibujo.objetos.length;
+      return { ok: true, hecho: 'Limpié los dibujos del gráfico.', ...(q ? { quedaron: `${q} dibujo(s) que hizo el usuario a mano` } : {}) };
+    }
     if (!App.estado.velas.length) return sinVelas();
+    if (App.estado.soloCierre && ['velas', 'gaps', 'perfil'].includes(tipo)) return { encontrado: false, dibujado_en_el_grafico: false, resultado: 'No se puede en este gráfico: de este papel sólo hay precios de cierre, sin apertura, máximo, mínimo ni volumen.' };
+    if (tipo === 'perfil' && sinVolumen()) return { encontrado: false, dibujado_en_el_grafico: false, resultado: 'No se puede: este gráfico no tiene datos de volumen.' };
+    const nota = tipo === 'velas' || tipo === 'gaps' ? null : await pasarAPagos(true);
     let html;
     if (tipo === 'cruces') {
       const r = Math.min(rapida || 50, lenta || 200), l = Math.max(rapida || 50, lenta || 200);
@@ -282,56 +344,372 @@ const ObolIA = (() => {
     if (tipo === 'resumen') A.decir(html); // el medidor se ve mejor que contado
     const texto = aTexto(html);
     const nada = /^No (encontré|veo|hay)\s/.test(texto) && !/tracé|dibujé|marqué/i.test(texto.slice(0, 160));
-    return { encontrado: !nada, dibujado_en_el_grafico: tipo !== 'resumen' && !nada, resultado: texto };
+    const vis = App.visibles();
+    return { encontrado: !nada, dibujado_en_el_grafico: tipo !== 'resumen' && !nada, tramo: `${iso(vis[0].time)} a ${iso(vis[vis.length - 1].time)}`, ...(nota ? { cambio_en_el_grafico: nota } : {}), resultado: texto };
   }
 
   function metricas(res, comision) {
-    const m = res.m;
+    const m = res.m, ojo = [];
+    if (m.operaciones === 0) ojo.push('la regla no generó ninguna operación en el período');
+    else if (m.cerradas < 10) ojo.push(`sólo ${m.cerradas} operaciones cerradas: muy pocas para sacar conclusiones; un período más largo ayuda`);
+    if (m.cerradas > 1 && m.retorno > 0 && m.sinMejor < m.retorno * 0.5) ojo.push(`depende de una sola operación: sin la mejor, el resultado baja de ${pc(m.retorno)}% a ${pc(m.sinMejor)}%`);
+    const s = App.estado.tipo === 'cripto' ? [] : saltosRaros(App.estado.velas, res.desde);
+    if (s.length) ojo.push(`hay saltos raros de precio en el período (${s.slice(0, 3).join(', ')}): el resultado puede estar mal`);
     return {
       periodo_desde: iso(res.desde), periodo_hasta: iso(App.estado.velas[App.estado.velas.length - 1].time),
       velas_probadas: App.estado.velas.filter((x) => x.time >= res.desde).length,
-      ...(m.cerradas < 10 ? { ojo: `sólo ${m.cerradas} operaciones cerradas: muy pocas para sacar conclusiones; un período más largo ayuda` } : {}),
-      comision_por_operacion_pct: pc(comision), posicion_abierta_al_final: !!res.abierta,
-      resultado_pct: pc(m.retorno), resultado_anual_pct: pc(m.anual),
-      comprar_y_mantener_pct: pc(m.bh), comprar_y_mantener_anual_pct: pc(m.bhAnual),
+      ...(ojo.length ? { ojo } : {}),
+      comision_por_operacion_pct: pc(comision),
+      resultado_pct: pc(m.retorno), resultado_anual_pct: pc(m.anual), resultado_sin_la_mejor_operacion_pct: pc(m.sinMejor),
+      maxima_caida_pct: pc(m.caida), sharpe: red(m.sharpe),
+      comprar_y_mantener: { resultado_pct: pc(m.bh), anual_pct: pc(m.bhAnual), maxima_caida_pct: pc(m.bhCaida), sharpe: red(m.bhSharpe) },
       operaciones: m.operaciones, cerradas: m.cerradas, aciertos_pct: pc(m.aciertos, 1),
       ganancia_promedio_pct: pc(m.ganPromedio), perdida_promedio_pct: pc(m.perdPromedio),
       factor_beneficio: m.factor === Infinity ? 'infinito (sin operaciones perdedoras)' : red(m.factor),
-      esperanza_por_operacion_pct: pc(m.esperanza), maxima_caida_pct: pc(m.caida), exposicion_pct: pc(m.exposicion, 1),
-      sharpe: red(m.sharpe), mejor_operacion_pct: pc(m.mejor), peor_operacion_pct: pc(m.peorOp),
-      duracion_promedio_velas: red(m.duracion, 1),
-      ultimas_operaciones: res.ops.slice(-6).map((o) => ({ entrada: iso(o.desde), salida: iso(o.hasta), resultado_pct: pc(o.ret), motivo: { stop: 'stop', tp: 'objetivo', senal: 'señal' }[o.motivo] || o.motivo })),
+      esperanza_por_operacion_pct: pc(m.esperanza), exposicion_pct: pc(m.exposicion, 1),
+      mejor_operacion_pct: pc(m.mejor), peor_operacion_pct: pc(m.peorOp), duracion_promedio_velas: red(m.duracion, 1),
+      por_anio_pct: (res.anios || []).slice(-10).map((a) => ({ anio: a.anio, estrategia: pc(a.estrategia, 1), mantener: pc(a.mantener, 1) })),
+      posicion_abierta: res.posicion ? { desde: iso(res.posicion.desde), entrada: sig(res.posicion.entrada), va_pct: pc(res.posicion.ret), stop_hoy: sig(res.posicion.stop), objetivo: sig(res.posicion.objetivo) } : null,
+      ultimas_operaciones: res.ops.slice(-6).map((o) => ({ entrada: iso(o.desde), salida: iso(o.hasta), resultado_pct: pc(o.ret), motivo: Lab.MOTIVO[o.motivo] || o.motivo })),
     };
   }
 
-  function probarEstrategia({ preset, stop, objetivo, medias, rsi }) {
+  // De lo que pide el modelo a una estrategia del motor. La usan la prueba en el
+  // grafico y la comparacion entre papeles, asi las reglas son las mismas.
+  const RANGO_P = { n: [2, 400], a: [2, 400], b: [2, 400], m: [0.5, 10], x: [-100, 1000] };
+  function reglas(l, lado) {
+    return l.slice(0, 5).map((r) => {
+      const def = Estrategias.condPorId[r && r.condicion];
+      if (!def) throw new Error(`Condición desconocida en ${lado}: "${r && r.condicion}". Opciones: ${Estrategias.CONDICIONES.map((d) => d.id).join(', ')}`);
+      const p2 = {};
+      for (const k of Object.keys(def.params)) {
+        if (r[k] == null) continue;
+        if (k === 'tipo') { p2.tipo = r.tipo === 'EMA' ? 'EMA' : 'SMA'; continue; }
+        const x = Number(r[k]), [lo, hi] = RANGO_P[k];
+        if (!(x >= lo && x <= hi)) throw new Error(`${k} de ${def.id} tiene que estar entre ${lo} y ${hi}.`);
+        p2[k] = k === 'x' || k === 'm' ? x : Math.round(x);
+      }
+      return Estrategias.cond(def.id, p2);
+    });
+  }
+  function armarEstrategia({ preset, compra, venta, stop, stop_movil, objetivo, medias, rsi }) {
+    let e, nombre, tocada = false;
+    if (Array.isArray(compra) && compra.length) {
+      e = { entrada: reglas(compra, 'compra'), salida: reglas(Array.isArray(venta) ? venta : [], 'venta') };
+      nombre = 'Estrategia propia'; tocada = true;
+    } else {
+      const pr = Estrategias.PRESETS.find((x) => x.id === preset);
+      if (!pr) throw new Error(`Falta un preset (${Estrategias.PRESETS.map((x) => x.id).join(', ')}) o la lista "compra" con condiciones.`);
+      const copia = (l) => l.map((x) => ({ id: x.id, p: { ...x.p } }));
+      e = { entrada: copia(pr.entrada), salida: copia(pr.salida), stop: pr.stop };
+      nombre = pr.nombre;
+      if (Array.isArray(medias) && medias.length === 2) {
+        const [a, b] = [Math.min(...medias), Math.max(...medias)].map((x) => Math.max(2, Math.min(400, Math.round(x))));
+        for (const x of [...e.entrada, ...e.salida]) if (x.p.a != null) { x.p.a = a; x.p.b = b; tocada = true; }
+        if (!tocada) throw new Error(`El preset ${preset} no usa dos medias.`);
+        nombre = /\d+\/\d+/.test(nombre) ? nombre.replace(/\d+\/\d+/, `${a}/${b}`) : `${nombre} (${a}/${b})`;
+      }
+      if (Array.isArray(rsi) && rsi.length === 2) {
+        let hay2 = false;
+        for (const x of e.entrada) if (x.id.startsWith('rsi')) { x.p.x = rsi[0]; hay2 = true; }
+        for (const x of e.salida) if (x.id.startsWith('rsi')) { x.p.x = rsi[1]; hay2 = true; }
+        if (!hay2) throw new Error(`El preset ${preset} no usa RSI.`);
+        tocada = true; nombre += ` (RSI ${rsi.join('/')})`;
+      }
+    }
+    const pct0 = (x, lo, hi, que) => { if (x == null) return undefined; if (!(x >= lo && x <= hi)) throw new Error(`${que} tiene que estar entre ${lo} y ${hi} (es un porcentaje).`); return x; };
+    e.stop = pct0(stop, 0.5, 50, 'stop') ?? e.stop ?? null;
+    e.movil = pct0(stop_movil, 0.5, 50, 'stop_movil') ?? null;
+    e.tp = pct0(objetivo, 0.5, 500, 'objetivo') ?? null;
+    if (!e.salida.length && !e.stop && !e.movil && !e.tp) throw new Error('Falta cómo salir: agregá condiciones de venta, un stop o un objetivo.');
+    return { e, nombre, tocada };
+  }
+  const enPalabras = (e) => ({
+    compra: e.entrada.map(Estrategias.textoCond).join(' y '), venta: e.salida.map(Estrategias.textoCond).join(' o ') || '(sólo por stop u objetivo)',
+    stop_pct: e.stop ?? null, stop_movil_pct: e.movil ?? null, objetivo_pct: e.tp ?? null,
+  });
+  // En un soberano sin corregir, cada pago parece una caida: dispara stops y
+  // cruces que no existieron.
+  let precioCrudo = null; // bono que se pidio ver sin corregir: los analisis lo respetan
+  async function pasarAPagos(respetar = false) {
+    if (respetar && precioCrudo === App.estado.sym) return null;
+    if (!App.esSoberano(App.estado.tipo, App.estado.sym) || App.conAjuste()) return null;
+    await App.setAjuste(true); await dosCuadros();
+    return 'Pasé el gráfico a la serie con pagos: sin eso, cada cupón y amortización del bono parece una caída. Las medias, el RSI y los niveles leídos antes de este cambio ya no valen: hay que volver a mirar el gráfico.';
+  }
+
+  async function probarEstrategia(pedido) {
     if (!App.estado.velas.length) return sinVelas();
-    if (!Estrategias.PRESETS.some((p) => p.id === preset)) return { error: `Preset desconocido. Opciones: ${Estrategias.PRESETS.map((p) => p.id).join(', ')}` };
+    let a;
+    try { a = armarEstrategia(pedido); } catch (err) { return { error: err.message }; }
     cerrarMercado();
-    Lab.cargarPreset(preset);
-    const e = Lab.estrategia;
-    if (Array.isArray(medias) && medias.length === 2) {
-      const [a, b] = [Math.min(...medias), Math.max(...medias)].map((x) => Math.max(2, Math.min(400, Math.round(x))));
-      for (const c of [...e.entrada, ...e.salida]) if (c.p.a != null) { c.p.a = a; c.p.b = b; }
+    const nota = await pasarAPagos();
+    if (a.tocada || pedido.preset == null) Lab.usar(a.e);
+    else {
+      Lab.cargarPreset(pedido.preset);
+      $('lab-stop').value = a.e.stop ?? ''; $('lab-tp').value = a.e.tp ?? ''; $('lab-movil').value = a.e.movil ?? '';
     }
-    if (Array.isArray(rsi) && rsi.length === 2) {
-      for (const c of e.entrada) if (c.id.startsWith('rsi')) c.p.x = rsi[0];
-      for (const c of e.salida) if (c.id.startsWith('rsi')) c.p.x = rsi[1];
-    }
-    $('lab-stop').value = stop ?? e.stop ?? '';
-    $('lab-tp').value = objetivo ?? e.tp ?? '';
-    if (medias || rsi) $('lab-preset').value = 'propia';
     const r = Lab.probar();
     if (!r) return sinVelas();
+    const e = Lab.estrategia, hoy = r.res.hoy;
+    const usaVol = [...e.entrada, ...e.salida].some((x) => x.id === 'vol_alto') && sinVolumen();
     return {
-      instrumento: App.nombreSym(App.estado.tipo, App.estado.sym), estrategia: r.nombre,
-      reglas: {
-        compra: e.entrada.map(Estrategias.textoCond).join(' y '), venta: e.salida.map(Estrategias.textoCond).join(' o '),
-        stop_pct: e.stop ?? null, objetivo_pct: e.tp ?? null,
-      },
+      instrumento: App.nombreSym(App.estado.tipo, App.estado.sym), moneda: nombreMoneda(), estrategia: a.nombre, reglas: enPalabras(e),
+      ...(usaVol ? { ojo_volumen: 'Este gráfico no tiene volumen: la condición de volumen nunca se cumple.' } : {}),
       ...metricas(r.res, r.comision),
-      nota: 'Dibujé compras y ventas en el gráfico y la curva de capital abajo. El detalle está en la pestaña Estrategias.',
+      en_la_ultima_vela: {
+        fecha: iso(App.estado.velas[App.estado.velas.length - 1].time),
+        condiciones_de_compra: e.entrada.map((x, i) => ({ que: Estrategias.textoCond(x), se_cumple: hoy.entrada[i] })),
+        condiciones_de_venta: e.salida.map((x, i) => ({ que: Estrategias.textoCond(x), se_cumple: hoy.salida[i] })),
+      },
+      ...(nota ? { cambio_en_el_grafico: nota } : {}),
+      dibujado: 'Compras, ventas, una línea por operación (verde ganó, roja perdió), los indicadores que usa la regla y la curva de capital abajo contra comprar y mantener. El detalle quedó en la pestaña Estrategias.',
     };
+  }
+
+  // Varias estrategias en varios papeles, sin tocar el grafico.
+  async function compararEstrategias({ instrumentos, estrategias, anios, moneda, validar }) {
+    if (!Array.isArray(estrategias) || !estrategias.length) return { error: 'Falta la lista de estrategias.' };
+    const E = App.estado, err = [];
+    let papeles;
+    if (Array.isArray(instrumentos) && instrumentos.length) {
+      papeles = instrumentos.slice(0, 8).map((q) => { const x = resolver(q); if (!x) err.push(noEncontrado(q)); return x; }).filter(Boolean);
+    } else if (E.velas.length) papeles = [{ tipo: E.tipo, sym: E.sym }];
+    if (!papeles || !papeles.length) return { error: err[0] || 'Falta al menos un instrumento.' };
+    let armadas;
+    try { armadas = estrategias.slice(0, 6).map((x, i) => { const a = armarEstrategia(x); return { ...a, nombre: `${String.fromCharCode(65 + i)}. ${a.nombre}${x.stop ? ` · stop ${x.stop}%` : ''}${x.stop_movil ? ` · móvil ${x.stop_movil}%` : ''}${x.objetivo ? ` · objetivo ${x.objetivo}%` : ''}` }; }); } catch (e2) { return { error: e2.message }; }
+    const usd = moneda === 'USD' || (moneda == null && E.moneda === 'USD');
+    const plazo = Math.max(0.5, Math.min(20, anios || 5));
+    const columnas = ['instrumento', 'estrategia', 'tramo', 'desde', 'resultado_pct', 'anual_pct', 'max_caida_pct', 'sharpe', 'mantener_pct', 'mantener_anual_pct', 'mantener_caida_pct', 'mantener_sharpe', 'operaciones_cerradas', 'aciertos_pct', 'factor', 'sin_mejor_op_pct'];
+    const filas = [], res = armadas.map(() => []);
+    const series = await Promise.all(papeles.map((x) => App.velasDe(x.tipo, x.sym, { usd }).catch(() => [])));
+    papeles.forEach((x, i) => {
+      const v = series[i], nombre = App.nombreSym(x.tipo, x.sym);
+      if (v.length < 60) { err.push(`${nombre}: no hay historia suficiente (${v.length} velas).`); return; }
+      const s = x.tipo === 'cripto' ? [] : saltosRaros(v, v[v.length - 1].time - plazo * 365.25 * 86400);
+      if (s.length) err.push(`${nombre}: saltos raros de precio (${s.slice(0, 3).join(', ')}), tomar con cuidado.`);
+      const op = { comision: x.tipo === 'cripto' ? 0.001 : 0.005, porAnio: x.tipo === 'cripto' ? 365 : 252 };
+      const desde = Math.max(v[0].time, v[v.length - 1].time - plazo * 365.25 * 86400);
+      const i0 = v.findIndex((z) => z.time >= desde), corte = i0 + Math.round((v.length - i0) * 0.7);
+      const tramos = validar && v.length - i0 >= 250 ? [['primer 70%', v.slice(0, corte), desde], ['último 30%', v, v[corte].time]] : [['todo', v, desde]];
+      if (validar && tramos.length === 1) err.push(`${nombre}: muy poca historia para partirla en dos.`);
+      armadas.forEach((a, k) => tramos.forEach(([tramo, w, d]) => {
+        const r = Estrategias.correr(w, a.e, { ...op, desde: d }), m = r.m;
+        filas.push([nombre, a.nombre[0], tramo, iso(r.desde), pc(m.retorno, 1), pc(m.anual, 1), pc(m.caida, 1), red(m.sharpe), pc(m.bh, 1), pc(m.bhAnual, 1), pc(m.bhCaida, 1), red(m.bhSharpe), m.cerradas, pc(m.aciertos, 0), m.factor === Infinity ? 'inf' : red(m.factor), pc(m.sinMejor, 1)]);
+        if (tramo !== 'primer 70%') res[k].push(m);
+      }));
+    });
+    if (!filas.length) return { error: err.join(' ') };
+    const mediana = (l) => { const o = l.filter((z) => z != null).sort((a, b) => a - b); return o.length ? o[o.length >> 1] : null; };
+    return {
+      moneda: usd ? 'dólares CCL (los papeles que ya operan en dólares o cripto quedan en la suya)' : 'la moneda en que opera cada papel (pesos en los locales)',
+      comision: '0,5% por operación (0,1% en cripto)', estrategias: armadas.map((a) => ({ nombre: a.nombre, ...enPalabras(a.e) })), columnas, filas,
+      resumen: armadas.map((a, k) => ({
+        estrategia: a.nombre, papeles: res[k].length, le_gano_a_mantener_en: res[k].filter((m) => m.retorno > m.bh).length, cayo_menos_que_mantener_en: res[k].filter((m) => m.caida > m.bhCaida).length,
+        anual_mediana_pct: pc(mediana(res[k].map((m) => m.anual)), 1), mantener_anual_mediana_pct: pc(mediana(res[k].map((m) => m.bhAnual)), 1), sharpe_mediana: red(mediana(res[k].map((m) => m.sharpe))), operaciones_en_total: res[k].reduce((s, m) => s + m.cerradas, 0),
+        ...(res[k].reduce((s, m) => s + m.cerradas, 0) < 30 ? { ojo: 'menos de 30 operaciones sumando todos los papeles: no alcanza para concluir' } : {}),
+      })),
+      ...(validar ? { como_leer: 'El último 30% es historia que no se usó para elegir: si una estrategia anda bien en el primer tramo y mal en el último, no es confiable. El resumen usa el último tramo.' } : {}),
+      ...(err.length ? { avisos: err } : {}),
+      nota: 'No se dibujó nada. Para ver una en el gráfico hay que probarla sobre ese papel. Probar muchas y quedarse con la mejor es la forma más común de engañarse.',
+    };
+  }
+
+  // ---------------- planes y dibujos ----------------
+  const decimal = (x) => sig(x);
+  function resumenPlan(p) {
+    return {
+      plan: p.tipo, nombre: p.nombre, se_puede_armar: p.sirve,
+      ...(p.sirve ? {
+        estado: p.estado, entrada: decimal(p.entrada), stop: decimal(p.stop), objetivo: decimal(p.objetivo),
+        ...(p.zona ? { zona_de_compra: p.zona.map(decimal) } : {}),
+        entrada_vs_ultimo_pct: pc(p.distancia, 1), riesgo_pct: pc(p.riesgo, 1), ganancia_al_objetivo_pct: pc(p.beneficio, 1), riesgo_beneficio: p.rr != null ? `1:${red(p.rr, 1)}` : 'sin objetivo fijo',
+        ...(p.rr != null ? { aciertos_para_empatar_pct: Math.ceil(100 / (1 + p.rr)) } : {}),
+      } : { porque: p.porque }),
+      condiciones: p.condiciones.map((x) => ({ que: x.que, se_cumple: x.cumple, ...(x.valor != null ? { valor_hoy: red(x.valor, 2) } : {}) })),
+    };
+  }
+  async function planEnGrafico({ tipo, media, capital, riesgo_pct }) {
+    if (!App.estado.velas.length) return sinVelas();
+    if (App.estado.velas.length < 40) return { error: 'Hacen falta al menos 40 velas de historia.' };
+    if (App.estado.tipo === 'letras') return { error: 'En una letra no tiene sentido un plan de entrada y stop: el precio sube por el interés que acumula. Lo que se compara es la tasa.' };
+    cerrarMercado();
+    const nota = await pasarAPagos();
+    const v = App.estado.velas, vis = App.visibles();
+    const opc = { media: Math.max(5, Math.min(250, Math.round(media || 50))) };
+    const base = { instrumento: App.nombreSym(App.estado.tipo, App.estado.sym), moneda: nombreMoneda(), ultimo: sig(v[v.length - 1].close), fecha_ultima_vela: iso(v[v.length - 1].time), tramo_analizado: `${iso(vis[0].time)} a ${iso(v[v.length - 1].time)}`, atr14: sig(ultimoValor(I.atr(v, 14))), ...(nota ? { cambio_en_el_grafico: nota } : {}) };
+    if (tipo === 'todos') return { ...base, planes: Object.keys(Estrategias.PLANES).map((k) => resumenPlan(Estrategias.plan(k, v, vis, opc))), dibujado: 'Nada todavía: elegí uno y pedilo por su tipo para dibujarlo.' };
+    const p = Estrategias.plan(tipo, v, vis, opc);
+    if (!p) return { error: `Plan desconocido. Opciones: ${Object.keys(Estrategias.PLANES).join(', ')} o todos.` };
+    if (!p.sirve) return { ...base, ...resumenPlan(p), dibujado: 'Nada: el plan no se puede armar en este gráfico.' };
+    const C = App.COLORES, d = App.dibujo, ult = v[v.length - 1], caja = p.objetivo != null;
+    Lab.soltar(); d.limpiar();
+    const margen = App.verFuturo(), paso = v[v.length - 1].time - v[v.length - 2].time, fin = ult.time + Math.round(margen * 0.92) * paso;
+    p.trazos.forEach((x, i) => {
+      const def = Indicadores.porId[x.id], q = { ...Indicadores.paramsPorDefecto(x.id), ...x.p };
+      if (App.estado.ind.some((z) => z.id === x.id && Object.keys(q).every((k) => z.p[k] === q[k]))) return;
+      const color = [C.aviso, C.ma50][i] || C.acento;
+      d.agregar({ tipo: 'ind', id: x.id, p: q, color: x.id === 'sma' ? color : null }); d.nota(color, def.corto(q));
+    });
+    if (p.niveles) p.niveles.forEach((x) => { if (x.ratio > 0 && x.ratio < 1) d.nivel(x.precio, C.acento, `${red(x.ratio * 100, 1)}%`.replace('.', ',')); });
+    if (p.zona) d.agregar({ tipo: 'rect', puntos: [{ time: vis[Math.max(0, vis.length - Math.round(vis.length * 0.35))].time, value: p.zona[0] }, { time: fin, value: p.zona[1] }], color: C.sube, texto: 'Zona de compra' });
+    d.nivel(p.entrada, C.aviso, 'Entrada', false);
+    d.nivel(p.stop, C.baja, caja ? '' : 'Stop'); // con caja, el cartel ya lo dice
+    if (caja) { d.nivel(p.objetivo, C.sube, ''); d.agregar({ tipo: 'posicion', plan: true, puntos: [{ time: ult.time, value: p.entrada }, { time: fin, value: p.stop }], objetivo: p.objetivo, rr: p.rr }); }
+    d.nota(C.aviso, `Plan: ${p.nombre}`);
+    const ojo = [];
+    if (p.rr != null && p.rr < 1.5) ojo.push(`la relación riesgo/beneficio es baja (1:${red(p.rr, 1)}): para no perder plata tendría que acertar más de ${Math.ceil(100 / (1 + p.rr))} de cada 100 veces, sin contar comisiones`);
+    const costo = App.comision() * 2;
+    if (p.riesgo < costo * 2) ojo.push(`el stop queda a ${pc(p.riesgo, 1)}% y comprar y vender ya cuesta cerca de ${pc(costo, 1)}% en comisiones`);
+    if (Math.abs(p.distancia) > 0.15) ojo.push(`la entrada está a ${pc(p.distancia, 1)}% del precio actual: es un plan para esperar, no para hoy`);
+    if (p.condiciones.some((x) => x.cumple === false)) ojo.push('hay condiciones que hoy no se cumplen');
+    // cuanto comprar para que tocar el stop cueste lo que el usuario acepta perder
+    let tamano;
+    if (capital > 0) {
+      const f = Math.max(0.1, Math.min(10, riesgo_pct || 1)) / 100, cada = ['bonds', 'letras', 'ons'].includes(App.estado.tipo) ? 100 : 1;
+      const unidad = App.estado.tipo === 'cripto' ? 1e6 : 1;
+      let u = (capital * f) / ((p.entrada - p.stop) / cada);
+      const topado = u * p.entrada / cada > capital;
+      if (topado) u = capital / (p.entrada / cada);
+      u = Math.floor(u * unidad) / unidad;
+      tamano = { capital, riesgo_aceptado_pct: red(f * 100, 2), cantidad: u, unidad: cada === 100 ? 'nominales' : 'unidades', monto_a_comprar: red(u * p.entrada / cada, 0), perdida_si_toca_el_stop: red(u * (p.entrada - p.stop) / cada, 0), ...(topado ? { nota: 'Limitado por el capital: no alcanza para arriesgar ese porcentaje.' } : {}), aclaracion: 'Capital en la misma moneda que el gráfico. No incluye comisiones ni saltos de precio que pasen de largo el stop.' };
+    }
+    return { ...base, ...resumenPlan(p), regla: p.regla, ...(ojo.length ? { ojo } : {}), ...(tamano ? { tamano_de_la_posicion: tamano } : {}), dibujado: `Línea amarilla de entrada, roja de stop${p.objetivo != null ? ', verde de objetivo y la caja de riesgo/beneficio a la derecha de la última vela' : ''}${p.zona ? ', y la zona de compra en verde' : ''}.` };
+  }
+
+  // Dibujos con precios y fechas concretos. Se controla que existan en el
+  // grafico, y cuando se marca una vela el precio lo pone la terminal.
+  const COLOR_D = { verde: '#2bc48a', rojo: '#f0566c', amarillo: '#f2b544', violeta: '#8b8ef8', celeste: '#4fc3f7' };
+  function dibujar({ limpiar, objetos }) {
+    const v = App.estado.velas;
+    if (!v.length) return sinVelas();
+    if (!Array.isArray(objetos) || !objetos.length) return { error: 'Falta la lista de objetos.' };
+    if (objetos.length > 15) return { error: 'Son demasiados objetos: como mucho 15, para que el gráfico se entienda.' };
+    const vis = App.visibles(), lo = Math.min(...vis.map((x) => x.low)), hi = Math.max(...vis.map((x) => x.high)), ult = v[v.length - 1];
+    const vela = (f) => {
+      const s = Date.parse(String(f).slice(0, 10) + 'T00:00:00Z') / 1000;
+      if (!isFinite(s)) throw new Error(`Fecha inválida: "${f}" (va como 2026-05-31).`);
+      if (s < v[0].time - 4 * 86400 || s > ult.time + 4 * 86400) throw new Error(`${f} está fuera del gráfico (${iso(v[0].time)} a ${iso(ult.time)}).`);
+      return v.reduce((m, x) => (Math.abs(x.time - s) < Math.abs(m.time - s) ? x : m), v[0]);
+    };
+    const px = (x, que) => {
+      const n = Number(x);
+      if (!(n > 0)) throw new Error(`Falta ${que}.`);
+      if (n < lo * 0.5 || n > hi * 2) throw new Error(`${que} ${n} está muy lejos de lo que se ve (${sig(lo)} a ${sig(hi)}, en ${nombreMoneda()}). ¿Será otra moneda?`);
+      return n;
+    };
+    const punto = (q, que) => {
+      const x = vela(q.fecha);
+      return { time: x.time, value: q.precio != null ? px(q.precio, 'precio de ' + que) : { maximo: x.high, minimo: x.low, cierre: x.close, apertura: x.open }[q.ancla || 'cierre'] };
+    };
+    const vs = (x) => pc(x / ult.close - 1, 1);
+    const plan = [], hecho = []; // primero se valida todo: o se dibuja entero o nada
+    try {
+      objetos.forEach((o, i) => {
+        const color = COLOR_D[o.color], texto = o.texto ? String(o.texto).replace(/[<>&"]/g, '').slice(0, 60) : '', D = App.dibujo;
+        if (o.tipo === 'nivel') {
+          const y = px(o.precio, 'precio');
+          plan.push(() => D.nivel(y, color || COLOR_D.amarillo, texto, !!o.punteada)); hecho.push({ tipo: 'nivel', precio: sig(y), vs_ultimo_pct: vs(y) });
+        } else if (o.tipo === 'linea') {
+          let [a, b] = [punto(o.desde || {}, 'desde'), punto(o.hasta || {}, 'hasta')];
+          if (a.time === b.time) throw new Error('La línea necesita dos fechas distintas.');
+          if (a.time > b.time) [a, b] = [b, a];
+          const ia2 = v.findIndex((x) => x.time === a.time), ib = v.findIndex((x) => x.time === b.time), pend = (b.value - a.value) / (ib - ia2), hoy = b.value + pend * (v.length - 1 - ib);
+          const pts = [a, b];
+          if (o.extender && ib < v.length - 1 && hoy > 0) pts.push({ time: ult.time, value: hoy });
+          const corte = [];
+          for (let k = ia2 + 1; k < v.length; k++) { const y = a.value + pend * (k - ia2); if ((v[k - 1].close - (y - pend)) * (v[k].close - y) < 0) corte.push(iso(v[k].time)); }
+          plan.push(() => { D.linea(pts, color || COLOR_D.amarillo, { ancho: 2, punteada: !!o.punteada }); if (texto) D.nota(color || COLOR_D.amarillo, texto); });
+          hecho.push({ tipo: 'linea', desde: { fecha: iso(a.time), precio: sig(a.value) }, hasta: { fecha: iso(b.time), precio: sig(b.value) }, valor_hoy: hoy > 0 ? sig(hoy) : null, el_cierre_la_cruzo: corte.slice(-5) });
+        } else if (o.tipo === 'zona') {
+          const p1 = px(o.precio, 'precio'), p2 = px(o.precio2, 'precio2');
+          const a = o.desde && o.desde.fecha ? vela(o.desde.fecha).time : vis[0].time;
+          let b = o.hasta && o.hasta.fecha ? vela(o.hasta.fecha).time : null;
+          if (b === a) throw new Error('La zona necesita dos fechas distintas.');
+          plan.push(() => { if (b == null) b = ult.time + Math.round(App.verFuturo() * 0.9) * (ult.time - v[v.length - 2].time); D.agregar({ tipo: 'rect', puntos: [{ time: a, value: Math.min(p1, p2) }, { time: b, value: Math.max(p1, p2) }], color: color || COLOR_D.violeta, texto }); });
+          hecho.push({ tipo: 'zona', entre: [sig(Math.min(p1, p2)), sig(Math.max(p1, p2))], precio_adentro: ult.close >= Math.min(p1, p2) && ult.close <= Math.max(p1, p2) });
+        } else if (o.tipo === 'marca') {
+          const x = vela(o.fecha), abajo = o.ancla === 'minimo';
+          plan.push(() => D.agregarMarcas([{ time: x.time, position: abajo ? 'belowBar' : 'aboveBar', color: color || COLOR_D.amarillo, shape: abajo ? 'arrowUp' : 'arrowDown', text: texto }]));
+          hecho.push({ tipo: 'marca', fecha: iso(x.time), maximo: sig(x.high), minimo: sig(x.low), cierre: sig(x.close) });
+        } else if (o.tipo === 'texto') {
+          const q = punto(o, 'texto');
+          if (!texto) throw new Error('Falta el texto.');
+          plan.push(() => D.agregar({ tipo: 'texto', puntos: [q], texto })); hecho.push({ tipo: 'texto', fecha: iso(q.time), precio: sig(q.value) });
+        } else if (o.tipo === 'posicion') {
+          const x = o.fecha ? vela(o.fecha) : ult, ent = o.precio != null ? px(o.precio, 'entrada') : x.close, st = px(o.stop, 'stop'), ob = px(o.objetivo, 'objetivo');
+          if ((st < ent) !== (ob > ent)) throw new Error('El stop y el objetivo tienen que quedar uno a cada lado de la entrada.');
+          const esPlan = x.time === ult.time, larga = st < ent;
+          let toco = null;
+          for (const z of v) if (z.time > x.time) { const s1 = larga ? z.low <= st : z.high >= st, o1 = larga ? z.high >= ob : z.low <= ob; if (s1 || o1) { toco = { que: s1 ? 'stop' : 'objetivo', fecha: iso(z.time) }; break; } }
+          plan.push(() => {
+            const paso = ult.time - v[v.length - 2].time;
+            const fin = esPlan ? ult.time + Math.round(App.verFuturo() * 0.92) * paso : toco ? vela(toco.fecha).time : ult.time;
+            D.agregar({ tipo: 'posicion', plan: esPlan, puntos: [{ time: x.time, value: ent }, { time: fin, value: st }], objetivo: ob, rr: 2 });
+          });
+          hecho.push({ tipo: 'posicion', lado: larga ? 'compra' : 'venta en corto', entrada: sig(ent), stop: sig(st), objetivo: sig(ob), riesgo_pct: pc(Math.abs(st / ent - 1), 1), ganancia_pct: pc(Math.abs(ob / ent - 1), 1), riesgo_beneficio: `1:${red(Math.abs(ob - ent) / Math.abs(ent - st), 1)}`, que_paso_despues: esPlan ? 'es la última vela, todavía no pasó nada' : toco ? `tocó primero el ${toco.que} el ${toco.fecha}` : 'no tocó ninguno todavía' });
+        } else throw new Error(`Tipo desconocido en el objeto ${i + 1}: ${o.tipo}.`);
+      });
+    } catch (err) { return { error: err.message + ' No dibujé nada.' }; }
+    cerrarMercado();
+    if (limpiar) { Lab.soltar(); App.dibujo.limpiar(); }
+    plan.forEach((f) => f());
+    return { ok: true, ultimo_cierre: sig(ult.close), dibujado: hecho };
+  }
+
+  // ---------------- comparar instrumentos ----------------
+  async function compararInstrumentos({ accion, instrumentos }) {
+    const E = App.estado;
+    if (accion === 'quitar') { const n = E.comparar.length; while (E.comparar.length) App.quitarComparacion(0); return { ok: true, quitadas: n }; }
+    const l = [], mal = [];
+    for (const q of (instrumentos || []).slice(0, 5)) { const x = resolver(q); if (x) l.push(x); else mal.push(noEncontrado(q)); }
+    if (accion === 'ratio') {
+      if (l.length === 1 && E.tipo !== 'ratio') l.unshift({ tipo: E.tipo, sym: E.sym });
+      if (l.length !== 2) return { error: mal[0] || 'El ratio va entre dos instrumentos.' };
+      cerrarMercado();
+      await App.cargar('ratio', App.symRatio(l[0], l[1])); await dosCuadros();
+      const v = E.velas;
+      if (!v.length) return { error: 'No hay fechas en común entre los dos.' };
+      const vis = App.visibles(), cs = vis.map((x) => x.close), u = v[v.length - 1], m = cs.reduce((s, x) => s + x, 0) / cs.length;
+      const de = Math.sqrt(cs.reduce((s, x) => s + (x - m) ** 2, 0) / cs.length);
+      return { ok: true, ratio: App.nombreSym('ratio', E.sym), hoy: sig(u.close), fecha: iso(u.time), en_lo_visible: { desde: iso(vis[0].time), promedio: sig(m), minimo: sig(Math.min(...cs)), maximo: sig(Math.max(...cs)), desvios_contra_el_promedio: red((u.close - m) / de), variacion_pct: pc(u.close / vis[0].close - 1) }, nota: 'Sube cuando el primero le gana al segundo.' };
+    }
+    if (!E.velas.length) return sinVelas();
+    if (!l.length) return { error: mal[0] || 'Falta con qué comparar.' };
+    cerrarMercado();
+    Lab.soltar(); App.dibujo.limpiar(); // las lineas de una prueba no dejan leer la comparacion
+    for (const x of l.slice(0, 4)) await App.agregarComparacion(x.tipo, x.sym);
+    await dosCuadros();
+    // correlacion de las variaciones diarias en lo visible, en las fechas en comun
+    const vis = App.visibles(), t0 = vis[0].time, t1 = vis[vis.length - 1].time;
+    const corr = (d) => {
+      // cada fuente pone su hora: en velas diarias se compara el dia
+      const dia = (t) => (App.esIntradiario() ? t : Math.floor(t / 86400));
+      const m = new Map(d.map((x) => [dia(x.time), x.close])), pares = vis.filter((x) => m.has(dia(x.time))).map((x) => [x.close, m.get(dia(x.time))]);
+      const r = pares.slice(1).map((x, i) => [Math.log(x[0] / pares[i][0]), Math.log(x[1] / pares[i][1])]);
+      if (r.length < 20) return null;
+      const [ma, mb] = [0, 1].map((k) => r.reduce((s, x) => s + x[k], 0) / r.length);
+      const sab = r.reduce((s, x) => s + (x[0] - ma) * (x[1] - mb), 0), sa = r.reduce((s, x) => s + (x[0] - ma) ** 2, 0), sb = r.reduce((s, x) => s + (x[1] - mb) ** 2, 0);
+      return sa && sb ? sab / Math.sqrt(sa * sb) : null;
+    };
+    return {
+      ok: true, desde: iso(t0), hasta: iso(t1), moneda: nombreMoneda(),
+      rendimiento_pct: [{ instrumento: App.nombreSym(E.tipo, E.sym), pct: red(E.rendVisible) }, ...E.comparar.map((x) => ({ instrumento: App.nombreSym(x.tipo, x.sym), pct: x.error ? null : red(x.rend), correlacion_diaria: x.error ? null : red(corr(x.datos || [])), ...(x.error ? { error: 'sin histórico' } : {}) }))],
+      ...(mal.length ? { avisos: mal } : {}), nota: 'Todos arrancan del mismo punto en la primera vela visible. Si cambia el rango, cambian los números.',
+    };
+  }
+
+  function crearAlerta({ instrumento, condicion, valor }) {
+    const x = instrumento ? resolver(instrumento) : App.estado.tipo === 'ratio' ? null : { tipo: App.estado.tipo, sym: App.estado.sym };
+    if (!x) return { error: instrumento ? noEncontrado(instrumento) : 'Decí para qué instrumento.' };
+    const cond = { precio_sube_a: 'mayor', precio_baja_a: 'menor', sube_en_el_dia_pct: 'subeDia', baja_en_el_dia_pct: 'bajaDia' }[condicion];
+    const q = App.cotizacion(x.tipo, x.sym);
+    if (!cond || !(valor > 0)) return { error: 'Falta la condición o un valor mayor que cero.' };
+    if (!q || !(q.precio > 0)) return { error: `No tengo la cotización de ${x.sym} ahora: no puedo vigilarla.` };
+    const mon = App.enDolares(x.tipo, x.sym) ? 'dólares' : x.tipo === 'cripto' ? 'USDT' : x.tipo === 'indices' ? 'puntos' : 'pesos';
+    if ((cond === 'mayor' && q.precio >= valor) || (cond === 'menor' && q.precio <= valor)) return { error: `Esa alerta ya se cumple: hoy está en ${sig(q.precio)} ${mon}.` };
+    if (/mayor|menor/.test(cond) && (valor > q.precio * 5 || valor < q.precio / 5)) return { error: `${valor} está muy lejos del precio de hoy (${sig(q.precio)} ${mon}). Las alertas usan la moneda en que opera el papel, no dólares CCL.` };
+    return { ok: true, alerta: `${App.nombreSym(x.tipo, x.sym)}: ${Mercado.crearAlerta(x.tipo, x.sym, cond, valor)}`, precio_de_hoy: sig(q.precio), moneda: mon, aclaracion: 'Avisa con cartel y sonido sólo mientras la terminal esté abierta. Se ven y se borran en Mercado, pestaña Alertas.' };
   }
 
   function aplicarScript({ codigo }) {
@@ -352,6 +730,7 @@ const ObolIA = (() => {
     // si reescribe un script de esta misma charla (mismo titulo), lo pisa en vez de duplicarlo
     const previo = scriptsCharla.get(comp.meta.titulo);
     GuionUI.abrir(codigo, previo && Guion.leerTodos().some((s) => s.id === previo) ? previo : null);
+    if (comp.meta.estrategia.entrada != null) { Lab.soltar(); App.dibujo.limpiar(); }
     if (!GuionUI.aplicar()) return { error: 'No se pudo aplicar el script.' };
     scriptsCharla.set(comp.meta.titulo, GuionUI.actual);
     const m = comp.meta;
@@ -568,7 +947,8 @@ const ObolIA = (() => {
 
   const HERRAMIENTAS = {
     ver_grafico: verGrafico, cargar_instrumento: cargarInstrumento, configurar_grafico: configurarGrafico, indicador,
-    analisis_tecnico: analisisTecnico, probar_estrategia: probarEstrategia, aplicar_script: aplicarScript,
+    analisis_tecnico: analisisTecnico, plan_en_grafico: planEnGrafico, dibujar, comparar_instrumentos: compararInstrumentos, crear_alerta: crearAlerta,
+    probar_estrategia: probarEstrategia, comparar_estrategias: compararEstrategias, aplicar_script: aplicarScript,
     mercado_argentino: mercadoArgentino, cotizaciones, abrir_vista: abrirVista,
   };
 
@@ -591,7 +971,12 @@ const ObolIA = (() => {
       case 'configurar_grafico': return 'Ajusto el gráfico';
       case 'indicador': return `${i.accion === 'quitar' ? 'Saco' : 'Agrego'} ${Indicadores.porId[i.id]?.nombre || i.id}`;
       case 'analisis_tecnico': return ETQ_ANALISIS[i.tipo] || 'Analizo el gráfico';
-      case 'probar_estrategia': return `Pruebo la estrategia ${(Estrategias.PRESETS.find((p) => p.id === i.preset) || {}).nombre || i.preset}`;
+      case 'probar_estrategia': return `Pruebo la estrategia ${(Estrategias.PRESETS.find((p) => p.id === i.preset) || {}).nombre || 'a medida'}`;
+      case 'comparar_estrategias': return 'Comparo estrategias';
+      case 'plan_en_grafico': return i.tipo === 'todos' ? 'Busco qué planes se pueden armar' : `Marco el plan: ${(Estrategias.PLANES[i.tipo] || '').toLowerCase()}`;
+      case 'dibujar': return 'Dibujo en el gráfico';
+      case 'comparar_instrumentos': return i.accion === 'ratio' ? 'Armo el ratio' : i.accion === 'quitar' ? 'Saco la comparación' : 'Comparo en el gráfico';
+      case 'crear_alerta': return 'Creo la alerta';
       case 'aplicar_script': return 'Escribo y aplico un Obol Script';
       case 'mercado_argentino': return `Leo ${ETQ_DATO[i.dato] || 'datos de mercado'}`;
       case 'cotizaciones': return 'Busco cotizaciones';
@@ -606,7 +991,7 @@ const ObolIA = (() => {
     const hasta = Date.now() + maximo;
     while (App.estado.sinPaneles === undefined && Date.now() < hasta) await new Promise((r) => setTimeout(r, 200));
   }
-  const USA_PRECIOS = new Set(['ver_grafico', 'cargar_instrumento', 'cotizaciones', 'mercado_argentino']);
+  const USA_PRECIOS = new Set(['ver_grafico', 'cargar_instrumento', 'cotizaciones', 'mercado_argentino', 'comparar_instrumentos', 'comparar_estrategias', 'crear_alerta', 'plan_en_grafico', 'probar_estrategia']);
   for (const n of USA_PRECIOS) {
     const f = HERRAMIENTAS[n];
     HERRAMIENTAS[n] = async (i) => { await preciosListos(); return f(i); };
@@ -657,6 +1042,14 @@ const ObolIA = (() => {
       }
       if (/^\s*#{1,4}\s+/.test(l)) { cerrarPar(); out.push(`<h4>${enLinea(l.replace(/^\s*#{1,4}\s+/, ''))}</h4>`); continue; }
       if (/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(l)) { cerrarPar(); out.push('<hr>'); continue; }
+      if (/^\s*>\s?/.test(l)) {
+        cerrarPar();
+        const cita = [];
+        for (; i < L.length && /^\s*>\s?/.test(L[i]); i++) cita.push(L[i].replace(/^\s*>\s?/, ''));
+        i--;
+        out.push(`<blockquote>${cita.filter((c) => c.trim()).map(enLinea).join('<br>')}</blockquote>`);
+        continue;
+      }
       const ul = /^\s*[-*•]\s+/, ol = /^\s*\d+[.)]\s+/;
       if (ul.test(l) || ol.test(l)) {
         cerrarPar();

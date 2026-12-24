@@ -28,14 +28,14 @@ const App = (() => {
   const guardado = leer('obol-terminal', {});
   const guardar = () => escribir('obol-terminal', {
     ind: estado.ind.map(({ id, p }) => ({ id, p })), tipoGrafico: estado.tipoGrafico, log: estado.log,
-    rango: estado.rango, moneda: estado.moneda, comparar: estado.comparar.map(({ tipo, sym }) => ({ tipo, sym })),
+    rango: estado.rango, moneda: estado.moneda, ajustar: estado.ajustar, comparar: estado.comparar.map(({ tipo, sym }) => ({ tipo, sym })),
     favs: estado.favs, ultimo: { tipo: estado.tipo, sym: estado.sym, intervalo: estado.intervalo },
   });
 
   const estado = {
     tipo: 'stocks', sym: 'GGAL', intervalo: 'd',
     crudas: [], velas: [], paneles: {}, rango: guardado.rango ?? 365,
-    tipoGrafico: guardado.tipoGrafico || 'velas', moneda: guardado.moneda || 'ARS', log: !!guardado.log,
+    tipoGrafico: guardado.tipoGrafico || 'velas', moneda: guardado.moneda || 'ARS', log: !!guardado.log, ajustar: !!guardado.ajustar,
     ind: [], herramienta: null, comparar: [], replay: null,
     favs: Array.isArray(guardado.favs) ? guardado.favs : [
       { tipo: 'indices', sym: 'M' }, { tipo: 'stocks', sym: 'GGAL' }, { tipo: 'stocks', sym: 'YPFD' },
@@ -232,7 +232,7 @@ const App = (() => {
       pane.series = res.series.map((s) => crearSerie(pane.chart, s));
       if (def.niveles && pane.series[0]) {
         const ref = pane.series.find((s) => s.seriesType() === 'Line') || pane.series[0];
-        def.niveles.forEach((n) => ref.createPriceLine({ price: n, color: COLORES.linea, lineStyle: LC.LineStyle.Dashed, lineWidth: 1, axisLabelVisible: false }));
+        def.niveles.forEach((n) => ref.createPriceLine({ price: Guion.valorDe(n, inst.p), color: COLORES.linea, lineStyle: LC.LineStyle.Dashed, lineWidth: 1, axisLabelVisible: false }));
       }
       const r = grafico.timeScale().getVisibleLogicalRange();
       if (r) pane.chart.timeScale().setVisibleLogicalRange(r);
@@ -250,6 +250,13 @@ const App = (() => {
     })));
   }
 
+  // La nube de Ichimoku agrega 26 velas a futuro y corria el tramo visible: el
+  // analisis siguiente se hacia sobre otro periodo.
+  function conservarRango(id, hacer) {
+    const ts = grafico.timeScale(), r = id === 'ichimoku' ? ts.getVisibleLogicalRange() : null;
+    hacer();
+    if (r) ts.setVisibleLogicalRange(r);
+  }
   function agregarIndicador(id, p = {}) {
     const def = Indicadores.porId[id];
     if (!def) return null;
@@ -257,14 +264,14 @@ const App = (() => {
     const usados = estado.ind.filter((i) => Indicadores.porId[i.id].lugar === 'grafico').length;
     const inst = { uid: ++uidInd, id, p: { ...Indicadores.paramsPorDefecto(id), ...p }, color: PALETA[usados % PALETA.length] };
     estado.ind.push(inst);
-    pintarIndicador(inst);
+    conservarRango(id, () => pintarIndicador(inst));
     pintarLeyenda(); pintarModalInd(); guardar();
     return inst.uid;
   }
   function quitarIndicador(uidOId) {
     const lista = typeof uidOId === 'number' ? estado.ind.filter((i) => i.uid === uidOId) : estado.ind.filter((i) => i.id === uidOId);
     for (const inst of lista) {
-      (seriesOverlay.get(inst.uid) || []).forEach((s) => grafico.removeSeries(s));
+      conservarRango(inst.id, () => (seriesOverlay.get(inst.uid) || []).forEach((s) => grafico.removeSeries(s)));
       seriesOverlay.delete(inst.uid);
       if (marcasInd.delete(inst.uid)) aplicarMarcas();
       quitarPane(inst.uid);
@@ -422,7 +429,7 @@ const App = (() => {
   const capaMed = $('medicion');
   // Los dibujos se guardan por instrumento y moneda (los precios cambian si se
   // pasa a dolares) y vuelven a aparecer al abrirlo de nuevo.
-  const claveDibujos = () => `${estado.tipo}:${estado.sym}:${estado.moneda}`;
+  const claveDibujos = () => `${estado.tipo}:${estado.sym}:${estado.moneda}${conAjuste() ? ':pagos' : ''}`;
   const dibujosGuardados = leer('obol-dibujos', {});
   const guardarDibujos = () => {
     if (estado.replay) return; // en replay se practica: no pisa lo guardado
@@ -431,9 +438,10 @@ const App = (() => {
     else delete dibujosGuardados[k];
     escribir('obol-dibujos', dibujosGuardados);
   };
+  let aMano = false; // true mientras el usuario dibuja con las herramientas
   const dibujo = {
     objetos: [], leyenda: [], vivos: { series: [], precios: [], panes: [] },
-    agregar(o) { this.objetos.push(o); this.pintar(); guardarDibujos(); },
+    agregar(o) { if (aMano) o.mio = true; this.objetos.push(o); this.pintar(); guardarDibujos(); },
     // al cambiar de instrumento: se sacan del grafico sin borrar lo guardado
     reiniciar() { this.objetos = []; this.leyenda = []; this.pintar(); pintarLeyenda(); borrarMedicion(); },
     restaurar() {
@@ -452,7 +460,17 @@ const App = (() => {
     nivel(precio, color, titulo, punteada = true) { this.agregar({ tipo: 'nivel', precio, color, titulo, punteada }); },
     agregarMarcas(lista) { this.agregar({ tipo: 'marcas', lista }); },
     nota(color, texto) { this.leyenda.push({ color, texto }); pintarLeyenda(); guardarDibujos(); },
-    limpiar() { this.reiniciar(); guardarDibujos(); },
+    // Los analisis, estrategias y planes se pisan entre si, pero lo que el
+    // usuario dibujo a mano queda. todo = true borra tambien eso.
+    limpiar(todo = false) {
+      const mios = todo ? [] : this.objetos.filter((o) => o.mio), ts = grafico.timeScale();
+      // un indicador con velas a futuro (Ichimoku) corre la vista al irse
+      const r = this.objetos.some((o) => o.tipo === 'ind') ? ts.getVisibleLogicalRange() : null;
+      this.reiniciar();
+      if (mios.length) { this.objetos = mios; this.pintar(); }
+      if (r) ts.setVisibleLogicalRange(r);
+      guardarDibujos();
+    },
     pintar() {
       const vivos = this.vivos;
       vivos.series.forEach(({ chart, s }) => { try { chart.removeSeries(s); } catch (_) { /* panel ya cerrado */ } });
@@ -473,6 +491,13 @@ const App = (() => {
           vivos.series.push({ chart, s });
         } else if (o.tipo === 'nivel') {
           vivos.precios.push(principal.createPriceLine({ price: o.precio, color: o.color, lineWidth: 1.5, title: o.titulo || '', axisLabelVisible: true, lineStyle: o.punteada ? LC.LineStyle.Dashed : LC.LineStyle.Solid }));
+        } else if (o.tipo === 'ind') {
+          // indicador dibujado por una estrategia o un plan: se calcula de nuevo
+          // en cada pintada y se va con los demas dibujos
+          const def = Indicadores.porId[o.id];
+          if (!def || !estado.velas.length) continue;
+          const r = def.calc(estado.velas, { ...Indicadores.paramsPorDefecto(o.id), ...o.p }, { ...ctxInd(), color: o.color });
+          (o.solo != null ? [r.series[o.solo]] : r.series).filter(Boolean).forEach((x) => vivos.series.push({ chart: grafico, s: crearSerie(grafico, o.color ? { ...x, color: o.color } : x) }));
         } else if (o.tipo === 'marcas') marcas.push(...o.lista);
       }
       marcasDibujo = marcas;
@@ -496,7 +521,7 @@ const App = (() => {
     texto: 'Texto: hacé clic donde lo querés poner.',
   };
   function elegirHerramienta(h) {
-    if (h === 'borrar') { dibujo.limpiar(); h = null; }
+    if (h === 'borrar') { dibujo.limpiar(true); h = null; }
     estado.herramienta = estado.herramienta === h ? null : h;
     primerPunto = null;
     if (estado.herramienta === 'medir') borrarMedicion(); // que la tarjeta vieja no tape donde se empieza
@@ -547,6 +572,8 @@ const App = (() => {
     const pts = primerPunto;
     primerPunto = null;
     let [a, b] = pts;
+    aMano = true;
+    try {
     if (h === 'horizontal') dibujo.nivel(a.value, COLORES.aviso, '', false);
     else if (h === 'linea') {
       if (a.time > b.time) [a, b] = [b, a];
@@ -561,13 +588,14 @@ const App = (() => {
     } else if (h === 'posicion') {
       if (a.value !== b.value) dibujo.agregar({ tipo: 'posicion', puntos: [a, b], rr: 2 });
     } else if (h === 'texto') { pedirTexto(a, param.point); return; }
+    } finally { aMano = false; }
     elegirHerramienta(null);
   });
 
   // ---- Trazos libres: rectangulo, canal paralelo, texto y posicion ----
   // Se pintan en un canvas propio encima del grafico, convirtiendo
   // tiempo/precio a pixeles cada vez que cambia la vista.
-  const FORMAS = new Set(['rect', 'canal', 'texto', 'posicion']);
+  const FORMAS = new Set(['rect', 'canal', 'texto', 'posicion', 'ops']);
   const capaTrazos = $('trazos');
   grafico.subscribeCrosshairMove((param) => {
     const antes = cursorTrazo;
@@ -591,7 +619,7 @@ const App = (() => {
   function resultadoPosicion(o) {
     const [a, b] = o.puntos;
     const larga = b.value < a.value, riesgo = Math.abs(a.value - b.value);
-    const objetivo = larga ? a.value + o.rr * riesgo : a.value - o.rr * riesgo;
+    const objetivo = o.objetivo ?? (larga ? a.value + o.rr * riesgo : a.value - o.rr * riesgo);
     let toco = null, cuando = null;
     for (const x of estado.velas) {
       if (x.time <= a.time) continue;
@@ -633,16 +661,28 @@ const App = (() => {
     };
     for (const o of lista) {
       g.globalAlpha = o.previa ? 0.6 : 1;
+      if (o.tipo === 'ops') {
+        // una linea por operacion: verde si gano, roja si perdio, punteada si sigue abierta
+        for (const op of o.lista) {
+          const x1 = xDe(op.a), x2 = xDe(op.b), y1 = yDe(op.pa), y2 = yDe(op.pb);
+          if ([x1, x2, y1, y2].some((z) => z == null) || x2 < 0 || x1 > ancho) continue;
+          g.strokeStyle = g.fillStyle = op.pb >= op.pa ? COLORES.sube : COLORES.baja;
+          g.lineWidth = 2; g.setLineDash(op.abierta ? [5, 4] : []);
+          g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); g.setLineDash([]);
+          g.globalAlpha = 0.07; g.fillRect(x1, 0, x2 - x1, caja.height); g.globalAlpha = 1;
+        }
+        continue;
+      }
       const P = o.puntos.map((p) => ({ x: xDe(p.time), y: yDe(p.value) }));
       if (P.some((p) => p.x == null || p.y == null)) continue;
       if (o.tipo === 'rect') {
         const [a, b] = P;
-        g.fillStyle = 'rgba(139,142,248,.12)'; g.strokeStyle = COLORES.acento; g.lineWidth = 1.5;
+        g.fillStyle = o.color ? o.color + '1f' : 'rgba(139,142,248,.12)'; g.strokeStyle = o.color || COLORES.acento; g.lineWidth = 1.5;
         g.fillRect(Math.min(a.x, b.x), Math.min(a.y, b.y), Math.abs(b.x - a.x), Math.abs(b.y - a.y));
         g.strokeRect(Math.min(a.x, b.x), Math.min(a.y, b.y), Math.abs(b.x - a.x), Math.abs(b.y - a.y));
         const [pa, pb] = o.puntos;
         const velas = Math.round(Math.abs(indiceDe(pb.time) - indiceDe(pa.time)));
-        etiqueta(`${pct((pb.value / pa.value - 1) * 100)} · ${velas} velas`, Math.min(a.x, b.x), Math.min(a.y, b.y) - 12, 'rgba(91,95,240,.9)');
+        etiqueta(o.texto || `${pct((pb.value / pa.value - 1) * 100)} · ${velas} velas`, Math.min(a.x, b.x), Math.min(a.y, b.y) - 12, 'rgba(91,95,240,.9)');
       } else if (o.tipo === 'canal') {
         const [a, b, c] = P;
         // desplazamiento vertical del borde paralelo, medido en el tiempo del tercer punto
@@ -678,8 +718,8 @@ const App = (() => {
         etiqueta(res.larga ? tObj : tStop, a.x + 4, arriba + 12, res.larga ? 'rgba(43,196,138,.9)' : 'rgba(240,86,108,.9)');
         etiqueta(res.larga ? tStop : tObj, a.x + 4, abajo - 12, res.larga ? 'rgba(240,86,108,.9)' : 'rgba(43,196,138,.9)');
         if (!o.previa) {
-          const final = res.toco === 'objetivo' ? `Tocó el objetivo el ${fechaCorta(res.cuando)}` : res.toco === 'stop' ? `Tocó el stop el ${fechaCorta(res.cuando)}` : 'Sigue abierta';
-          etiqueta(`${res.larga ? 'Compra' : 'Venta en corto'} · riesgo/beneficio 1:${fmt(o.rr, 1)} · ${final}`, a.x + 4, res.larga ? abajo + 14 : arriba - 14, 'rgba(19,21,48,.92)', res.toco === 'objetivo' ? COLORES.sube : res.toco === 'stop' ? COLORES.baja : COLORES.texto);
+          const final = res.toco === 'objetivo' ? `Tocó el objetivo el ${fechaCorta(res.cuando)}` : res.toco === 'stop' ? `Tocó el stop el ${fechaCorta(res.cuando)}` : o.plan ? 'plan, todavía sin activar' : 'Sigue abierta';
+          etiqueta(`${res.larga ? 'Compra' : 'Venta en corto'} · riesgo/beneficio 1:${fmt(o.objetivo != null ? Math.abs(o.objetivo - pa.value) / Math.abs(pa.value - pb.value) : o.rr, 1)} · ${final}`, a.x + 4, res.larga ? abajo + 14 : arriba - 14, 'rgba(19,21,48,.92)', res.toco === 'objetivo' ? COLORES.sube : res.toco === 'stop' ? COLORES.baja : COLORES.texto);
         }
       }
     }
@@ -700,7 +740,7 @@ const App = (() => {
       if (listo) return; listo = true;
       const t = ent.value.trim();
       ent.remove();
-      if (ok && t) dibujo.agregar({ tipo: 'texto', puntos: [punto], texto: t });
+      if (ok && t) dibujo.agregar({ tipo: 'texto', puntos: [punto], texto: t, mio: true });
       elegirHerramienta(null);
     };
     ent.addEventListener('keydown', (e) => { e.stopPropagation(); if (e.key === 'Enter') cerrar(true); if (e.key === 'Escape') cerrar(false); });
@@ -909,6 +949,44 @@ const App = (() => {
     else ts.setVisibleRange({ from: fin - dias * 86400, to: fin });
   }
 
+  // Hace lugar a la derecha de la ultima vela sin mover el comienzo de lo
+  // visible (de ahi sale el periodo de los analisis). Devuelve cuantas velas.
+  function verFuturo() {
+    const ts = grafico.timeScale(), r = ts.getVisibleLogicalRange(), n = estado.velas.length - 1;
+    if (!r) return 20;
+    const margen = Math.max(14, Math.round((n - r.from) * 0.22));
+    if (r.to < n + margen) ts.setVisibleLogicalRange({ from: r.from, to: n + margen });
+    return margen;
+  }
+
+  // ---------------- Bonos: precio con los pagos incluidos ----------------
+  const esSoberano = (tipo, sym) => tipo === 'bonds' && RentaFija.serieDe(sym) != null;
+  const conAjuste = () => estado.ajustar && esSoberano(estado.tipo, estado.sym);
+  // `v`: diaria y en la moneda en que opera la especie
+  async function conPagos(tipo, sym, v) {
+    if (!esSoberano(tipo, sym) || !v.length) return v;
+    let cambio = () => 1;
+    if (!/[DC]$/.test(sym)) {
+      const ccl = await Datos.cclHistorico();
+      cambio = (t) => { let lo = 0, hi = ccl.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (ccl[m].time <= t) lo = m; else hi = m - 1; } return ccl[lo].valor; };
+    }
+    return Object.assign(RentaFija.ajustar(v, sym, cambio), { fuente: v.fuente, soloCierre: v.soloCierre });
+  }
+  async function setAjuste(on) {
+    if (!esSoberano(estado.tipo, estado.sym)) return false;
+    estado.ajustar = !!on;
+    await cargar(estado.tipo, estado.sym, estado.intervalo);
+    return true;
+  }
+  $('b-aj').addEventListener('click', () => setAjuste(!estado.ajustar));
+  // velas diarias de cualquier instrumento, para comparar sin tocar el grafico
+  async function velasDe(tipo, sym, { usd = false, pagos = true } = {}) {
+    let v = tipo === 'ratio' ? await historicoRatio(sym) : await Datos.historico(tipo, sym, tipo === 'cripto' ? '1d' : null);
+    if (pagos) v = await conPagos(tipo, sym, v);
+    if (usd && !['cripto', 'ratio'].includes(tipo) && !enDolares(tipo, sym)) v = await aDolares(v);
+    return v;
+  }
+
   // ---------------- Moneda (pesos o dolares CCL) ----------------
   async function convertir(v) {
     if (estado.moneda !== 'USD' || estado.tipo === 'cripto' || estado.tipo === 'ratio' || usdNativo()) return v;
@@ -978,6 +1056,7 @@ const App = (() => {
   const COLORES_COMP = ['#f472b6', '#67e8f9', '#a3e635', '#fb923c'];
   async function serieComparable(c) {
     let v = c.tipo === 'ratio' ? await historicoRatio(c.sym) : await Datos.historico(c.tipo, c.sym, c.tipo === 'cripto' ? '1d' : null);
+    if (estado.ajustar) v = await conPagos(c.tipo, c.sym, v);
     if (estado.moneda === 'USD' && !['cripto', 'ratio', 'eeuu'].includes(c.tipo) && !enDolares(c.tipo, c.sym)) v = await aDolares(v);
     return v;
   }
@@ -994,7 +1073,7 @@ const App = (() => {
   }
   function quitarComparacion(i) {
     const [c] = estado.comparar.splice(i, 1);
-    if (c && c.serie) grafico.removeSeries(c.serie);
+    if (c && c.serie) { grafico.removeSeries(c.serie); seriesComparadas.delete(c.serie); }
     guardar(); pintarLeyenda();
   }
   async function pintarComparaciones(recargar = false) {
@@ -1210,6 +1289,8 @@ const App = (() => {
     $('b-usd').classList.toggle('activo', estado.moneda === 'USD');
     $('b-usd').disabled = fijo;
     $('b-ars').disabled = fijo;
+    $('b-aj').hidden = !esSoberano(tipo, sym);
+    $('b-aj').classList.toggle('activo', conAjuste());
     if (velaVivo) { velaVivo.cerrar(); velaVivo = null; }
     if (estado.replay) salirReplay(false);
     dibujo.reiniciar();
@@ -1224,7 +1305,7 @@ const App = (() => {
         ? '<span class="vivo">En vivo</span> · Binance'
         : `${NOMBRE_TIPO[tipo]} · ${f}${tipo === 'indices' ? '' : ' · con demora'} · ${esSemanal() ? 'semanal' : 'diario'}${extra}`
           + (estado.moneda === 'USD' && !fijo ? ' · <b class="usd">en dólares CCL</b>' : '')
-          + (enDolares(tipo, sym) ? ' · en dólares' : '');
+          + (enDolares(tipo, sym) ? ' · en dólares' : '') + (conAjuste() ? ' · <b class="usd">con pagos</b>' : '');
     };
     fuente(tipo === 'indices' ? 'BYMA' : 'data912');
     const cartel = document.createElement('div');
@@ -1238,6 +1319,7 @@ const App = (() => {
         if (esSemanal()) v = Object.assign(semanal(v), { fuente: v.fuente, soloCierre: v.soloCierre });
       } else {
         v = await Datos.historicoAR(tipo, sym);
+        if (conAjuste()) v = await conPagos(tipo, sym, v);
         if (esSemanal()) v = semanal(v);
       }
       if (id !== cargaActual) return;
@@ -1554,10 +1636,11 @@ const App = (() => {
   })();
 
   return {
+    get grafico() { return grafico; },
     estado, dibujo, visibles, cargar, agregarIndicador, quitarIndicador, tieneIndicador, buscarSimbolo, pintarIndicadores, pintarModalInd,
-    setMoneda, setLog, setTipoGrafico, setRango, mostrarCurva, porAnio, comision, moneda, perfil: () => perfilInfo,
+    setMoneda, setLog, setTipoGrafico, setRango, mostrarCurva, quitarCurva: () => quitarPane('curva'), porAnio, comision, moneda, perfil: () => perfilInfo,
     fmt, pct, fechaCorta, decimales, nombreSym, COLORES, NOMBRE_TIPO, esIntradiario, claseVar,
     agregarComparacion, quitarComparacion, empezarReplay, salirReplay, pasoReplay, cotizacion, patasRatio, symRatio,
-    enDolares, aDolares, historicoRatio, leer, escribir, avisoBreve, cierreViejo, alternarFav, esFav,
+    enDolares, aDolares, historicoRatio, esSoberano, conAjuste, setAjuste, velasDe, verFuturo, leer, escribir, avisoBreve, cierreViejo, alternarFav, esFav,
   };
 })();

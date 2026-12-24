@@ -548,6 +548,23 @@ const Guion = (() => {
         default:
       }
     };
+    // un numero fijo, o un input(...) numerico (directo o guardado en una variable):
+    // asi nivel(sobreventa) y stop(riesgo) siguen al parametro que toca el usuario
+    const inputsDeVar = new Map();
+    const asignaciones = new Map();
+    const contar = (lista) => lista.forEach((s) => {
+      if (s.t === 'asig') asignaciones.set(s.nombre, (asignaciones.get(s.nombre) || 0) + 1);
+      if (s.t === 'if') { contar(s.entonces); if (s.sino) contar(s.sino); }
+    });
+    contar(prog);
+    prog.forEach((s) => { if (s.t === 'asig' && s.expr && s.expr.t === 'call' && nombreFn(s.expr.nombre) === 'input' && asignaciones.get(s.nombre) === 1) inputsDeVar.set(s.nombre, s.expr); });
+    function numeroOInput(x) {
+      const v = literal(x);
+      if (typeof v === 'number') return v;
+      const nodo = x && x.t === 'id' ? inputsDeVar.get(x.nombre) : x;
+      const p = nodo && meta.inputPorNodo[nodo.id];
+      return p && p.tipo === 'num' ? { k: p.k, def: p.def } : undefined;
+    }
     function registrarSalida(n) {
       const f = n.f;
       if (!SALIDAS.has(f)) return;
@@ -590,16 +607,16 @@ const Guion = (() => {
         });
         if (!a.series) falla(`${n.nombre} necesita la condición.`, n);
       } else if (f === 'hline') {
-        const v = literal(a.price);
-        if (typeof v !== 'number') falla('hline necesita un número fijo (por ejemplo hline(70)).', n);
+        const v = numeroOInput(a.price);
+        if (v === undefined) falla('nivel necesita un número fijo, por ejemplo nivel(70), o un input. Para una línea que cambia vela a vela usá plot.', n);
         meta.niveles.push(v);
       } else if (f === 'entrada' || f === 'salida') {
         if (meta.estrategia[f] != null) falla(`Ya hay un "${f}" en el script: combiná las condiciones con "and" / "or".`, n);
         if (!a.condition) falla(`${f} necesita una condición.`, n);
         meta.estrategia[f] = n.id;
       } else if (f === 'stop' || f === 'objetivo') {
-        const v = literal(a.percent);
-        if (!(typeof v === 'number' && v > 0 && v < 100)) falla(`${f} va con un porcentaje fijo entre 0 y 100, por ejemplo ${f}(8).`, n);
+        const v = numeroOInput(a.percent), num0 = typeof v === 'object' ? v.def : v;
+        if (!(typeof num0 === 'number' && num0 > 0 && num0 < 100)) falla(`${f} va con un porcentaje fijo entre 0 y 100, por ejemplo ${f}(8).`, n);
         meta.estrategia[f] = v;
       }
     }
@@ -775,6 +792,9 @@ const Guion = (() => {
   const idCat = (s) => 'g_' + s.id;
   const PALETA = ['#f2b544', '#4fc3f7', '#e879f9', '#fb923c', '#67e8f9', '#f472b6', '#a3e635', '#c4b5fd'];
 
+  // valor de un nivel o un stop: el numero, o el parametro como lo dejo el usuario
+  const valorDe = (x, p) => (x && typeof x === 'object' ? Number(p?.[x.k] ?? x.def) : x);
+
   // arma la definicion de catalogo de un script compilado
   function definicion(s, comp) {
     const m = comp.meta;
@@ -794,6 +814,11 @@ const Guion = (() => {
           if (pl.estilo === 'histograma') return { tipo: 'histograma', datos: datos.map((d) => ({ ...d, color: d.color || color })) };
           return { tipo: 'linea', datos, color, titulo: pl.titulo, ancho: pl.ancho, puntos: pl.estilo === 'puntos', escalon: pl.estilo === 'escalon' };
         });
+        // en un script sobre el precio no hay panel propio: los niveles van como lineas
+        if (m.superpuesto && v.length > 1) for (const nv of m.niveles) {
+          const y = valorDe(nv, p);
+          series.push({ tipo: 'linea', datos: [{ time: v[0].time, value: y }, { time: v[v.length - 1].time, value: y }], color: '#8f93bd', ancho: 1, punteada: true });
+        }
         const marcas = [...r.marcas];
         if (r.entrada || r.salida) {
           const est = estrategia(comp, v, p, r);
@@ -808,7 +833,7 @@ const Guion = (() => {
     if (comp.meta.estrategia.entrada == null || typeof Estrategias === 'undefined') return null;
     r ||= ejecutar(comp, v, p);
     const e = comp.meta.estrategia;
-    return Estrategias.correr(v, { entrada: [{ serie: r.entrada }], salida: r.salida ? [{ serie: r.salida }] : [], stop: e.stop, tp: e.objetivo },
+    return Estrategias.correr(v, { entrada: [{ serie: r.entrada }], salida: r.salida ? [{ serie: r.salida }] : [], stop: valorDe(e.stop, p), tp: valorDe(e.objetivo, p) },
       { comision: typeof App !== 'undefined' ? App.comision() : 0.005, desde: v[0]?.time ?? 0, porAnio: typeof App !== 'undefined' ? App.porAnio() : 252 });
   }
 
@@ -832,5 +857,5 @@ const Guion = (() => {
   // restaure los indicadores activos
   leerTodos().forEach(registrar);
 
-  return { compilar, ejecutar, estrategia, registrar, desregistrar, leerTodos, guardarTodos, idCat, ErrorGuion, CLAVE };
+  return { valorDe, compilar, ejecutar, estrategia, registrar, desregistrar, leerTodos, guardarTodos, idCat, ErrorGuion, CLAVE };
 })();
