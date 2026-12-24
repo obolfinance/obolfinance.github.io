@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T12:02:43.456708+00:00",
+  "generated_at": "2026-12-24T22:02:25.352108+00:00",
   "items": [
     {
-      "id": "pce-inflation-noviembre",
+      "id": "pce-inflation-noviembre-2026",
       "type": "economia",
-      "title": "La inflación en EE.UU. subió más de lo esperado en noviembre",
-      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación núcleo aceleró a un máximo de tres años en noviembre, con una suba del 3,7% interanual, por encima de lo que esperaban los economistas.",
-      "detail": "El PCE (gasto en consumo personal) es el termómetro de inflación que más mira la Fed para decidir si sube o baja tasas. Cuando este número sorprende al alza, el mercado suele interpretar que la Fed va a mantener las tasas altas por más tiempo, lo que encarece el crédito y puede presionar a la baja las bolsas y los bonos. Para alguien aprendiendo finanzas, este dato es clave porque conecta directamente la economía real con las decisiones del banco central más influyente del mundo.",
+      "title": "La inflación en EE.UU. llegó a su nivel más alto en tres años",
+      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación núcleo se aceleró hasta su mayor nivel en tres años en noviembre, superando las expectativas de los economistas consultados por Dow Jones.",
+      "detail": "La Fed sigue de cerca el índice PCE (gastos de consumo personal) para tomar decisiones sobre tasas de interés. Cuando la inflación sube más de lo esperado, aumentan las chances de que la Fed mantenga o suba las tasas, lo que encarece el crédito en todo el mundo y suele fortalecer al dólar frente a otras monedas, incluyendo el peso argentino.",
       "tags": [
         "inflación",
         "Fed",
@@ -19,32 +19,15 @@
       "tickers": []
     },
     {
-      "id": "china-eeuu-tregua-comercial",
+      "id": "china-bonos-minimos-historicos-2026",
       "type": "economia",
-      "title": "EE.UU. y China extendieron la tregua comercial seis meses, pero la tensión escala por los chips",
-      "summary": "Estados Unidos y China renovaron por seis meses su pausa en la guerra comercial, pero China amenaza con restringir sus exportaciones de tierras raras como respuesta a las nuevas limitaciones estadounidenses a la exportación de chips.",
-      "detail": "Las tierras raras son minerales esenciales para fabricar semiconductores, autos eléctricos y tecnología militar. Si China limita su venta, los precios de estos insumos suben globalmente y se encarece la producción tecnológica. Este tipo de disputa comercial muestra cómo la geopolítica impacta directamente en las cadenas de suministro y en los precios de sectores enteros de la economía mundial.",
+      "title": "China: las tasas de sus bonos caen a mínimos históricos y crece el miedo a un estancamiento",
+      "summary": "Con familias que prefieren ahorrar en vez de gastar y empresas que no quieren pedir crédito, los inversores en China están volcando su dinero a bonos del gobierno, llevando los rendimientos a pisos históricos.",
+      "detail": "Cuando los rendimientos de los bonos caen tanto, es señal de que hay exceso de liquidez pero poca inversión productiva, un fenómeno que vivió Japón durante décadas de estancamiento económico. Para quien aprende finanzas, esto muestra cómo las decisiones de ahorro e inversión a gran escala afectan los precios de los activos y pueden anticipar problemas económicos profundos.",
       "tags": [
-        "guerra comercial",
-        "chips",
-        "tierras raras"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "published_at": "2026-12-24T08:03:00Z",
-      "fecha_evento": "2026-12-24",
-      "tickers": []
-    },
-    {
-      "id": "china-bonos-rendimiento-minimo",
-      "type": "mercado",
-      "title": "Los rendimientos de los bonos chinos cayeron a mínimos históricos y preocupa una estancación al estilo japonés",
-      "summary": "En China, los hogares prefieren ahorrar en vez de gastar y las empresas no quieren endeudarse, lo que lleva a que el dinero sobrante se vuelque masivamente a bonos del gobierno y empuje sus rendimientos a pisos históricos.",
-      "detail": "Cuando los rendimientos de los bonos caen tanto, es una señal de que la economía tiene poca demanda interna y deflación latente. Japón vivió algo parecido durante décadas con crecimiento casi nulo. Para un inversor, rendimientos muy bajos en bonos de un país grande como China impactan en los flujos globales de capital y pueden afectar desde el precio de materias primas hasta las monedas emergentes.",
-      "tags": [
+        "China",
         "bonos",
-        "deflación",
-        "China"
+        "estancamiento"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
@@ -53,67 +36,11 @@
       "tickers": []
     },
     {
-      "id": "sam-altman-ia-regulacion-federal",
-      "type": "discurso",
-      "title": "Sam Altman advirtió que la IA ya supera a las personas y propuso crear un organismo federal que la regule",
-      "summary": "El CEO de OpenAI alertó que la inteligencia artificial está volviéndose más inteligente que los humanos y pidió al nuevo Congreso que cree una agencia federal con poder para limitar cuán avanzada puede volverse la IA.",
-      "detail": "La regulación de la IA es uno de los temas que más va a mover mercados en los próximos años: afecta a gigantes tecnológicos, startups y fondos de inversión en todo el mundo. Que el propio líder de OpenAI pida límites muestra cuánto creció la presión política sobre el sector. Para quien aprende finanzas, entender cómo la regulación puede frenar o acelerar industrias enteras es clave para evaluar riesgos en sus inversiones.",
-      "tags": [
-        "inteligencia artificial",
-        "regulación",
-        "tecnología"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-      "published_at": "2026-12-24T02:52:00Z",
-      "fecha_evento": "2026-12-24",
-      "tickers": []
-    },
-    {
-      "id": "capital-one-compra-carscom",
-      "type": "empresa",
-      "title": "Capital One compra Cars.com por casi mil millones de dólares",
-      "summary": "Capital One anunció la adquisición de Cars.com por aproximadamente 993 millones de dólares, con el objetivo de expandir su negocio de financiamiento automotor más allá de sus plataformas actuales.",
-      "detail": "Esta compra muestra cómo los bancos y financieras buscan crecer comprando plataformas digitales para capturar más clientes en sectores específicos, en este caso el mercado de autos. Las adquisiciones de este tamaño suelen impactar en las acciones de ambas empresas: la comprada tiende a subir (porque se paga una prima) y la compradora a veces baja si el mercado duda del precio pagado. Es un buen ejemplo para entender cómo funciona el proceso de M&A (fusiones y adquisiciones).",
-      "tags": [
-        "adquisición",
-        "finanzas",
-        "automotor"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "published_at": "2026-12-21T21:05:55Z",
-      "fecha_evento": "2026-12-21",
-      "tickers": [
-        "COF"
-      ]
-    },
-    {
-      "id": "imperial-brands-altria-oferta",
-      "type": "empresa",
-      "title": "Imperial Brands estaría dispuesta a recomendar la oferta de compra de Altria y Japan Tobacco",
-      "summary": "La tabacalera dueña de la marca Davidoff dijo que estaría inclinada a recomendar a sus accionistas aceptar la quinta oferta de adquisición presentada por Altria —dueña de Marlboro— y Japan Tobacco.",
-      "detail": "Cuando una empresa dice que recomendaría una oferta de compra, es una señal fuerte de que la operación probablemente se concrete. Las acciones de la empresa adquirida suelen subir hacia el precio ofrecido. Este caso también ilustra la consolidación del sector tabacalero global, donde las grandes compañías buscan ganar escala ante la caída del consumo de cigarrillos tradicionales.",
-      "tags": [
-        "fusiones",
-        "tabacalera",
-        "acciones"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
-      "published_at": "2026-12-24T11:42:00Z",
-      "fecha_evento": "2026-12-24",
-      "tickers": [
-        "MO",
-        "IMBBY"
-      ]
-    },
-    {
-      "id": "bancos-japoneses-india",
+      "id": "japon-megabancos-india-2026",
       "type": "economia",
-      "title": "Los grandes bancos japoneses apuestan miles de millones a la expansión crediticia de India",
-      "summary": "Los mayores bancos de Japón están realizando inversiones multimillonarias en India, buscando capturar parte del crecimiento del crédito en ese mercado mientras los bancos occidentales avanzan con más cautela.",
-      "detail": "India es hoy una de las economías de mayor crecimiento del mundo y su mercado crediticio está en plena expansión. Los bancos japoneses, que operan en un mercado doméstico con tasas muy bajas y poco crecimiento, buscan rentabilidad en el exterior. Para aprender finanzas, este movimiento muestra cómo el diferencial de crecimiento entre países genera flujos de capital internacionales y oportunidades de inversión.",
+      "title": "Los grandes bancos japoneses apuestan miles de millones al boom crediticio de India",
+      "summary": "Los principales bancos de Japón están realizando apuestas millonarias en India, buscando capturar el crecimiento de su mercado de crédito mientras los bancos occidentales miran con más cautela.",
+      "detail": "Cuando economías grandes como India crecen rápido, los bancos internacionales compiten por financiar ese crecimiento, ya que los créditos en mercados emergentes ofrecen mayores retornos. Esto ilustra cómo el capital fluye globalmente hacia donde hay más oportunidades, un concepto clave en finanzas internacionales.",
       "tags": [
         "India",
         "bancos",
@@ -126,23 +53,56 @@
       "tickers": []
     },
     {
-      "id": "oro-plata-setup-alcista",
-      "type": "mercado",
-      "title": "El oro y la plata muestran una configuración alcista que solo ocurrió dos veces en 27 años",
-      "summary": "Un análisis de mercado señala que el oro y la plata presentan una señal técnica muy poco frecuente, y que si la Fed adopta una postura más flexible antes de lo que el mercado espera, podría disparar una suba en los metales preciosos.",
-      "detail": "Cuando la Fed baja tasas o señala que va a hacerlo, el dólar tiende a debilitarse y los activos que no pagan intereses como el oro se vuelven más atractivos. Los metales preciosos también funcionan como refugio en momentos de incertidumbre económica. Para alguien aprendiendo finanzas, entender la relación entre tasas de interés, dólar y precio del oro es fundamental para diversificar una cartera.",
+      "id": "corea-sur-ai-boom-2026",
+      "type": "economia",
+      "title": "Cómo la inteligencia artificial transformó Corea del Sur en 2026",
+      "summary": "El boom de la IA en Corea del Sur subió los salarios en el sector de chips, disparó la demanda de carreras en semiconductores y metió la tecnología hasta en la cultura pop y los servicios públicos.",
+      "detail": "Corea del Sur es uno de los principales productores mundiales de semiconductores, piezas clave para la infraestructura de IA. Este artículo muestra cómo una tendencia tecnológica global puede transformar el mercado laboral, la educación y la bolsa de un país entero, algo útil para entender cómo los ciclos tecnológicos mueven economías.",
       "tags": [
-        "oro",
-        "plata",
-        "Fed"
+        "inteligencia artificial",
+        "semiconductores",
+        "Corea"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "published_at": "2026-12-24T06:41:17Z",
+      "fecha_evento": "2026-12-24",
+      "tickers": []
+    },
+    {
+      "id": "spacex-ai-buildout-acciones-2026",
+      "type": "empresa",
+      "title": "SpaceX sería el mayor contribuyente a la infraestructura de IA, según analistas",
+      "summary": "Analistas de Jefferies señalan que el fuerte gasto de SpaceX es clave para reactivar las acciones del sector energético vinculado a la inteligencia artificial.",
+      "detail": "La construcción de la infraestructura de IA —data centers, satélites, redes— requiere enormes cantidades de energía y equipamiento. Cuando una empresa del tamaño de SpaceX aumenta su inversión, arrastra consigo a proveedores de energía y tecnología, generando oportunidades en acciones del sector. Esto ejemplifica cómo el gasto de una sola empresa puede impactar a toda una cadena de valor bursátil.",
+      "tags": [
+        "SpaceX",
+        "inteligencia artificial",
+        "energía"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-      "published_at": "2026-12-24T10:37:00Z",
+      "source_url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+      "published_at": "2026-12-24T19:08:00Z",
       "fecha_evento": "2026-12-24",
+      "tickers": []
+    },
+    {
+      "id": "jj-ramantamig-mieloma-2026",
+      "type": "empresa",
+      "title": "Johnson & Johnson lidera la carrera con un fármaco experimental para un cáncer de sangre",
+      "summary": "El laboratorio J&J avanza con ramantamig, el primer anticuerpo triespecífico en llegar a fase de desarrollo avanzada para tratar el mieloma múltiple, un cáncer de sangre frecuente.",
+      "detail": "Para inversores y estudiantes de finanzas, los avances en fases tardías de ensayos clínicos son eventos clave que pueden mover fuertemente el precio de las acciones de un laboratorio. Si un medicamento obtiene aprobación, puede representar miles de millones en ventas futuras, lo que justifica seguir de cerca el pipeline de empresas farmacéuticas grandes como J&J.",
+      "tags": [
+        "farmacéutica",
+        "J&J",
+        "innovación"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "published_at": "2026-12-23T13:51:38Z",
+      "fecha_evento": "2026-12-23",
       "tickers": [
-        "GLD",
-        "SLV"
+        "JNJ"
       ]
     }
   ],
@@ -161,9 +121,9 @@
     },
     {
       "label": "MEP",
-      "valor": "$1.663",
-      "valor_num": 1663.1,
-      "delta_pct": 0.0
+      "valor": "$1.929",
+      "valor_num": 1928.8,
+      "delta_pct": 15.98
     },
     {
       "label": "CCL",
@@ -173,21 +133,21 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.229",
-      "valor_num": 48229.0,
-      "delta_pct": 2.25
+      "valor": "US$ 48.564",
+      "valor_num": 48564.0,
+      "delta_pct": 3.38
     },
     {
       "label": "S&P 500",
-      "valor": "7.378",
-      "valor_num": 7378.44,
-      "delta_pct": 5.8
+      "valor": "7.431",
+      "valor_num": 7430.93,
+      "delta_pct": 3.26
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.659",
-      "valor_num": 3659.3,
-      "delta_pct": -0.51
+      "valor": "US$ 3.647",
+      "valor_num": 3646.7,
+      "delta_pct": 0.3
     }
   ]
 }
