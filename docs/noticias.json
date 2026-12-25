@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T12:02:57.190493+00:00",
+  "generated_at": "2026-12-25T22:02:23.626424+00:00",
   "items": [
     {
       "id": "pce-inflation-noviembre-2026",
       "type": "economia",
       "title": "La inflación en EE.UU. llegó a su nivel más alto en tres años",
-      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación núcleo se aceleró en noviembre hasta su mayor nivel en tres años, superando las expectativas de los economistas.",
-      "detail": "La Fed sigue de cerca el índice PCE (gastos de consumo personal) para decidir si sube o baja las tasas de interés. Cuando este indicador sube más de lo esperado, la Fed tiene menos margen para recortar tasas, lo que puede impactar negativamente en los mercados y encarecer el crédito en todo el mundo, incluyendo el contexto financiero argentino.",
+      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación central se aceleró en noviembre hasta un máximo de tres años. Los economistas esperaban que el índice PCE subiera un 3,7% interanual.",
+      "detail": "El PCE (gasto en consumo personal) es el termómetro de inflación que más mira la Fed para decidir si sube o baja las tasas de interés. Si la inflación sigue subiendo, la Fed tiene menos margen para recortar tasas, lo que encarece el crédito en todo el mundo y suele presionar a las monedas emergentes como el peso argentino. Para alguien que aprende finanzas, entender este dato es clave porque las decisiones de la Fed impactan directamente en el dólar y en los mercados globales.",
       "tags": [
         "inflación",
         "Fed",
@@ -21,26 +21,26 @@
     {
       "id": "japon-bancos-india-2026",
       "type": "mercado",
-      "title": "Los megabancos japoneses apuestan miles de millones en India",
-      "summary": "Los grandes bancos de Japón están invirtiendo miles de millones de dólares en el boom crediticio de India, mientras los bancos occidentales miran el mercado con más cautela.",
-      "detail": "Cuando economías grandes como la japonesa dirigen capital hacia mercados emergentes como India, es una señal de dónde están las oportunidades de crecimiento a nivel global. Para alguien que aprende finanzas, esto ilustra cómo los inversores institucionales asignan capital buscando mayores retornos donde la economía crece más rápido.",
+      "title": "Los megabancos japoneses apuestan miles de millones al boom crediticio de India",
+      "summary": "Los grandes bancos de Japón están invirtiendo miles de millones de dólares en India, aprovechando su fuerte crecimiento económico mientras los bancos occidentales avanzan con más cautela en ese mercado.",
+      "detail": "Cuando los bancos de economías desarrolladas apuestan fuerte a un mercado emergente, están señalando que esperan alto crecimiento y retornos atractivos allí. India viene siendo una de las economías de mayor crecimiento del mundo, lo que atrae capital externo. Este tipo de movimientos muestra cómo el dinero global fluye hacia donde hay más oportunidades, un concepto central en finanzas internacionales y útil para entender por qué algunos mercados emergentes se aprecian frente a otros.",
       "tags": [
-        "bancos",
         "India",
+        "bancos",
         "inversión"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "published_at": "2026-12-23T05:07:39Z",
       "fecha_evento": "2026-12-23",
-      "tickers": []
+      "tickers[]": []
     },
     {
       "id": "jj-ramantamig-mieloma-2026",
       "type": "empresa",
-      "title": "J&J lidera la carrera con un nuevo fármaco experimental contra el cáncer de sangre",
-      "summary": "Johnson & Johnson avanza con ramantamig, el primer medicamento trispecífico en llegar a fase avanzada de desarrollo para el mieloma múltiple, un tipo común de cáncer de sangre.",
-      "detail": "El desarrollo de nuevos fármacos es un motor clave del valor de las empresas farmacéuticas. Cuando un medicamento llega a la última etapa de ensayos clínicos, el mercado lo suele interpretar como una señal positiva para la acción de la empresa, ya que aumenta la probabilidad de aprobación y futuros ingresos.",
+      "title": "J&J lidera la carrera con un fármaco experimental contra el cáncer de sangre",
+      "summary": "Johnson & Johnson avanza con ramantamig, el primer medicamento trispecífico en llegar a la fase avanzada de desarrollo clínico para el mieloma múltiple, un cáncer de sangre frecuente.",
+      "detail": "Los ensayos en fase tardía son el último escalón antes de que un medicamento pueda ser aprobado y comercializado, lo que representa un potencial salto enorme en ingresos para la empresa. Para inversores, el pipeline de nuevos fármacos es uno de los factores más importantes al valuar empresas farmacéuticas. Seguir estos avances permite entender cómo las apuestas de innovación impactan en el precio de las acciones de grandes compañías como J&J.",
       "tags": [
         "farmacéutica",
         "J&J",
@@ -55,49 +55,13 @@
       ]
     },
     {
-      "id": "comcast-versant-blavatnik-2026",
-      "type": "empresa",
-      "title": "Brian Roberts vende su participación en Versant al inversor Len Blavatnik",
-      "summary": "El co-CEO de Comcast, Brian Roberts, acordó vender su parte en Versant —la nueva empresa de medios escindida de Comcast— al inversor Len Blavatnik, cuyo vehículo de inversión en IA tendrá el 33,3% del poder de voto.",
-      "detail": "Las operaciones de compraventa de participaciones en grandes empresas de medios muestran cómo los activos se redistribuyen entre inversores poderosos. Para quien aprende finanzas, es un ejemplo concreto de cómo funciona la estructura de control accionario y el peso del derecho a voto más allá de la simple tenencia de acciones.",
-      "tags": [
-        "medios",
-        "acciones",
-        "inversión"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-      "published_at": "2026-12-22T21:19:22Z",
-      "fecha_evento": "2026-12-22",
-      "tickers": [
-        "CMCSA"
-      ]
-    },
-    {
-      "id": "spacex-ai-energia-2026",
-      "type": "mercado",
-      "title": "SpaceX podría ser el mayor impulsor de la infraestructura de IA, según analistas",
-      "summary": "Analistas de Jefferies señalan que el gran gasto de SpaceX es clave para reactivar el sector energético vinculado a la inteligencia artificial, e identifican acciones que podrían beneficiarse.",
-      "detail": "La expansión de la IA requiere enormes cantidades de energía e infraestructura. Cuando una empresa tan grande como SpaceX aumenta su inversión, arrastra consigo a proveedores de energía, semiconductores y construcción, lo que genera oportunidades de inversión en sectores aparentemente distantes de la tecnología.",
-      "tags": [
-        "IA",
-        "energía",
-        "SpaceX"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16",
-      "published_at": "2026-12-24T19:08:00Z",
-      "fecha_evento": "2026-12-24",
-      "tickers": []
-    },
-    {
       "id": "corea-sur-ai-boom-2026",
       "type": "economia",
       "title": "El boom de la IA transformó la economía y la cultura de Corea del Sur en 2026",
-      "summary": "El auge de la inteligencia artificial en Corea del Sur reconfiguró los salarios en la industria de chips, disparó la demanda de carreras en semiconductores y llevó la IA a los servicios públicos y la cultura pop.",
-      "detail": "Corea del Sur es uno de los principales productores mundiales de semiconductores, piezas clave para el desarrollo de la IA. Ver cómo esta industria impacta en empleo, educación y cultura ayuda a entender cómo los ciclos tecnológicos transforman economías enteras, algo relevante para analizar tendencias de largo plazo en mercados globales.",
+      "summary": "El auge de la inteligencia artificial en Corea del Sur impactó en los salarios del sector de chips, disparó la demanda de carreras en semiconductores e integró la IA en servicios públicos y la industria del entretenimiento.",
+      "detail": "Corea del Sur es uno de los principales productores mundiales de semiconductores, piezas clave para la IA. Cuando un sector tecnológico crece así, arrastra empleo, salarios y formación académica, y además mueve el índice bursátil local (KOSPI). Para quien aprende finanzas, este caso muestra cómo una tendencia tecnológica puede transformar toda una economía y generar oportunidades de inversión en cadenas de valor globales.",
       "tags": [
-        "IA",
+        "inteligencia artificial",
         "semiconductores",
         "Corea"
       ],
@@ -105,6 +69,23 @@
       "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "published_at": "2026-12-24T06:41:17Z",
       "fecha_evento": "2026-12-24",
+      "tickers": []
+    },
+    {
+      "id": "mercados-cerrados-navidad-2026",
+      "type": "mercado",
+      "title": "Los mercados financieros de EE.UU. cerraron por Navidad",
+      "summary": "El 25 de diciembre los mercados bursátiles, bancos y el servicio postal de Estados Unidos permanecen cerrados por el feriado de Navidad.",
+      "detail": "Los días feriados en los mercados de EE.UU. afectan la liquidez global: hay menos operaciones, los precios pueden moverse de manera más brusca al reabrirse y los inversores suelen ajustar posiciones antes del cierre. Saber cuándo cierran los mercados principales es un dato práctico básico para cualquiera que opere o siga inversiones internacionales.",
+      "tags": [
+        "mercados",
+        "feriado",
+        "EE.UU."
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "published_at": "2026-12-24T21:00:00Z",
+      "fecha_evento": "2026-12-25",
       "tickers": []
     }
   ],
@@ -135,9 +116,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 50.324",
-      "valor_num": 50324.0,
-      "delta_pct": 4.36
+      "valor": "US$ 49.778",
+      "valor_num": 49778.0,
+      "delta_pct": 2.49
     },
     {
       "label": "S&P 500",
