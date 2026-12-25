@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T22:02:25.352108+00:00",
+  "generated_at": "2026-12-25T12:02:57.190493+00:00",
   "items": [
     {
       "id": "pce-inflation-noviembre-2026",
       "type": "economia",
       "title": "La inflación en EE.UU. llegó a su nivel más alto en tres años",
-      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación núcleo se aceleró hasta su mayor nivel en tres años en noviembre, superando las expectativas de los economistas consultados por Dow Jones.",
-      "detail": "La Fed sigue de cerca el índice PCE (gastos de consumo personal) para tomar decisiones sobre tasas de interés. Cuando la inflación sube más de lo esperado, aumentan las chances de que la Fed mantenga o suba las tasas, lo que encarece el crédito en todo el mundo y suele fortalecer al dólar frente a otras monedas, incluyendo el peso argentino.",
+      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación núcleo se aceleró en noviembre hasta su mayor nivel en tres años, superando las expectativas de los economistas.",
+      "detail": "La Fed sigue de cerca el índice PCE (gastos de consumo personal) para decidir si sube o baja las tasas de interés. Cuando este indicador sube más de lo esperado, la Fed tiene menos margen para recortar tasas, lo que puede impactar negativamente en los mercados y encarecer el crédito en todo el mundo, incluyendo el contexto financiero argentino.",
       "tags": [
         "inflación",
         "Fed",
@@ -19,31 +19,14 @@
       "tickers": []
     },
     {
-      "id": "china-bonos-minimos-historicos-2026",
-      "type": "economia",
-      "title": "China: las tasas de sus bonos caen a mínimos históricos y crece el miedo a un estancamiento",
-      "summary": "Con familias que prefieren ahorrar en vez de gastar y empresas que no quieren pedir crédito, los inversores en China están volcando su dinero a bonos del gobierno, llevando los rendimientos a pisos históricos.",
-      "detail": "Cuando los rendimientos de los bonos caen tanto, es señal de que hay exceso de liquidez pero poca inversión productiva, un fenómeno que vivió Japón durante décadas de estancamiento económico. Para quien aprende finanzas, esto muestra cómo las decisiones de ahorro e inversión a gran escala afectan los precios de los activos y pueden anticipar problemas económicos profundos.",
+      "id": "japon-bancos-india-2026",
+      "type": "mercado",
+      "title": "Los megabancos japoneses apuestan miles de millones en India",
+      "summary": "Los grandes bancos de Japón están invirtiendo miles de millones de dólares en el boom crediticio de India, mientras los bancos occidentales miran el mercado con más cautela.",
+      "detail": "Cuando economías grandes como la japonesa dirigen capital hacia mercados emergentes como India, es una señal de dónde están las oportunidades de crecimiento a nivel global. Para alguien que aprende finanzas, esto ilustra cómo los inversores institucionales asignan capital buscando mayores retornos donde la economía crece más rápido.",
       "tags": [
-        "China",
-        "bonos",
-        "estancamiento"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "published_at": "2026-12-22T02:48:32Z",
-      "fecha_evento": "2026-12-22",
-      "tickers": []
-    },
-    {
-      "id": "japon-megabancos-india-2026",
-      "type": "economia",
-      "title": "Los grandes bancos japoneses apuestan miles de millones al boom crediticio de India",
-      "summary": "Los principales bancos de Japón están realizando apuestas millonarias en India, buscando capturar el crecimiento de su mercado de crédito mientras los bancos occidentales miran con más cautela.",
-      "detail": "Cuando economías grandes como India crecen rápido, los bancos internacionales compiten por financiar ese crecimiento, ya que los créditos en mercados emergentes ofrecen mayores retornos. Esto ilustra cómo el capital fluye globalmente hacia donde hay más oportunidades, un concepto clave en finanzas internacionales.",
-      "tags": [
-        "India",
         "bancos",
+        "India",
         "inversión"
       ],
       "source_name": "CNBC",
@@ -53,45 +36,11 @@
       "tickers": []
     },
     {
-      "id": "corea-sur-ai-boom-2026",
-      "type": "economia",
-      "title": "Cómo la inteligencia artificial transformó Corea del Sur en 2026",
-      "summary": "El boom de la IA en Corea del Sur subió los salarios en el sector de chips, disparó la demanda de carreras en semiconductores y metió la tecnología hasta en la cultura pop y los servicios públicos.",
-      "detail": "Corea del Sur es uno de los principales productores mundiales de semiconductores, piezas clave para la infraestructura de IA. Este artículo muestra cómo una tendencia tecnológica global puede transformar el mercado laboral, la educación y la bolsa de un país entero, algo útil para entender cómo los ciclos tecnológicos mueven economías.",
-      "tags": [
-        "inteligencia artificial",
-        "semiconductores",
-        "Corea"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "published_at": "2026-12-24T06:41:17Z",
-      "fecha_evento": "2026-12-24",
-      "tickers": []
-    },
-    {
-      "id": "spacex-ai-buildout-acciones-2026",
-      "type": "empresa",
-      "title": "SpaceX sería el mayor contribuyente a la infraestructura de IA, según analistas",
-      "summary": "Analistas de Jefferies señalan que el fuerte gasto de SpaceX es clave para reactivar las acciones del sector energético vinculado a la inteligencia artificial.",
-      "detail": "La construcción de la infraestructura de IA —data centers, satélites, redes— requiere enormes cantidades de energía y equipamiento. Cuando una empresa del tamaño de SpaceX aumenta su inversión, arrastra consigo a proveedores de energía y tecnología, generando oportunidades en acciones del sector. Esto ejemplifica cómo el gasto de una sola empresa puede impactar a toda una cadena de valor bursátil.",
-      "tags": [
-        "SpaceX",
-        "inteligencia artificial",
-        "energía"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "published_at": "2026-12-24T19:08:00Z",
-      "fecha_evento": "2026-12-24",
-      "tickers": []
-    },
-    {
       "id": "jj-ramantamig-mieloma-2026",
       "type": "empresa",
-      "title": "Johnson & Johnson lidera la carrera con un fármaco experimental para un cáncer de sangre",
-      "summary": "El laboratorio J&J avanza con ramantamig, el primer anticuerpo triespecífico en llegar a fase de desarrollo avanzada para tratar el mieloma múltiple, un cáncer de sangre frecuente.",
-      "detail": "Para inversores y estudiantes de finanzas, los avances en fases tardías de ensayos clínicos son eventos clave que pueden mover fuertemente el precio de las acciones de un laboratorio. Si un medicamento obtiene aprobación, puede representar miles de millones en ventas futuras, lo que justifica seguir de cerca el pipeline de empresas farmacéuticas grandes como J&J.",
+      "title": "J&J lidera la carrera con un nuevo fármaco experimental contra el cáncer de sangre",
+      "summary": "Johnson & Johnson avanza con ramantamig, el primer medicamento trispecífico en llegar a fase avanzada de desarrollo para el mieloma múltiple, un tipo común de cáncer de sangre.",
+      "detail": "El desarrollo de nuevos fármacos es un motor clave del valor de las empresas farmacéuticas. Cuando un medicamento llega a la última etapa de ensayos clínicos, el mercado lo suele interpretar como una señal positiva para la acción de la empresa, ya que aumenta la probabilidad de aprobación y futuros ingresos.",
       "tags": [
         "farmacéutica",
         "J&J",
@@ -104,6 +53,59 @@
       "tickers": [
         "JNJ"
       ]
+    },
+    {
+      "id": "comcast-versant-blavatnik-2026",
+      "type": "empresa",
+      "title": "Brian Roberts vende su participación en Versant al inversor Len Blavatnik",
+      "summary": "El co-CEO de Comcast, Brian Roberts, acordó vender su parte en Versant —la nueva empresa de medios escindida de Comcast— al inversor Len Blavatnik, cuyo vehículo de inversión en IA tendrá el 33,3% del poder de voto.",
+      "detail": "Las operaciones de compraventa de participaciones en grandes empresas de medios muestran cómo los activos se redistribuyen entre inversores poderosos. Para quien aprende finanzas, es un ejemplo concreto de cómo funciona la estructura de control accionario y el peso del derecho a voto más allá de la simple tenencia de acciones.",
+      "tags": [
+        "medios",
+        "acciones",
+        "inversión"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "published_at": "2026-12-22T21:19:22Z",
+      "fecha_evento": "2026-12-22",
+      "tickers": [
+        "CMCSA"
+      ]
+    },
+    {
+      "id": "spacex-ai-energia-2026",
+      "type": "mercado",
+      "title": "SpaceX podría ser el mayor impulsor de la infraestructura de IA, según analistas",
+      "summary": "Analistas de Jefferies señalan que el gran gasto de SpaceX es clave para reactivar el sector energético vinculado a la inteligencia artificial, e identifican acciones que podrían beneficiarse.",
+      "detail": "La expansión de la IA requiere enormes cantidades de energía e infraestructura. Cuando una empresa tan grande como SpaceX aumenta su inversión, arrastra consigo a proveedores de energía, semiconductores y construcción, lo que genera oportunidades de inversión en sectores aparentemente distantes de la tecnología.",
+      "tags": [
+        "IA",
+        "energía",
+        "SpaceX"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16",
+      "published_at": "2026-12-24T19:08:00Z",
+      "fecha_evento": "2026-12-24",
+      "tickers": []
+    },
+    {
+      "id": "corea-sur-ai-boom-2026",
+      "type": "economia",
+      "title": "El boom de la IA transformó la economía y la cultura de Corea del Sur en 2026",
+      "summary": "El auge de la inteligencia artificial en Corea del Sur reconfiguró los salarios en la industria de chips, disparó la demanda de carreras en semiconductores y llevó la IA a los servicios públicos y la cultura pop.",
+      "detail": "Corea del Sur es uno de los principales productores mundiales de semiconductores, piezas clave para el desarrollo de la IA. Ver cómo esta industria impacta en empleo, educación y cultura ayuda a entender cómo los ciclos tecnológicos transforman economías enteras, algo relevante para analizar tendencias de largo plazo en mercados globales.",
+      "tags": [
+        "IA",
+        "semiconductores",
+        "Corea"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "published_at": "2026-12-24T06:41:17Z",
+      "fecha_evento": "2026-12-24",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -123,7 +125,7 @@
       "label": "MEP",
       "valor": "$1.929",
       "valor_num": 1928.8,
-      "delta_pct": 15.98
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
@@ -133,9 +135,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.564",
-      "valor_num": 48564.0,
-      "delta_pct": 3.38
+      "valor": "US$ 50.324",
+      "valor_num": 50324.0,
+      "delta_pct": 4.36
     },
     {
       "label": "S&P 500",
