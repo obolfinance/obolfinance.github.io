@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "sesgo-supervivencia-casos-de-exito",
+      "titulo": "El sesgo de supervivencia: por qué solo escuchás a los que ganaron",
+      "bajada": "Los casos de éxito que te llegan son una muestra tramposa. Te cuento cómo funciona el sesgo de supervivencia y por qué te hace tomar peores decisiones con tu plata.",
+      "categoria": "Mitos",
+      "mundo": "mitos",
+      "fecha": "2026-12-25"
+    },
+    {
       "slug": "tasa-real-positiva-que-significa",
       "titulo": "Plazo fijo al 24% con inflación al 1,5%: el mecanismo de la tasa real",
       "bajada": "La tasa nominal no te dice nada sola. Te mostramos cómo compararla con la inflación y por qué el resultado cambió tanto en poco tiempo.",
