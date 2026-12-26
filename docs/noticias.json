@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T22:02:23.626424+00:00",
+  "generated_at": "2026-12-26T12:02:22.076224+00:00",
   "items": [
     {
       "id": "pce-inflation-noviembre-2026",
       "type": "economia",
-      "title": "La inflación en EE.UU. llegó a su nivel más alto en tres años",
-      "summary": "El indicador de inflación preferido de la Reserva Federal mostró que la inflación central se aceleró en noviembre hasta un máximo de tres años. Los economistas esperaban que el índice PCE subiera un 3,7% interanual.",
-      "detail": "El PCE (gasto en consumo personal) es el termómetro de inflación que más mira la Fed para decidir si sube o baja las tasas de interés. Si la inflación sigue subiendo, la Fed tiene menos margen para recortar tasas, lo que encarece el crédito en todo el mundo y suele presionar a las monedas emergentes como el peso argentino. Para alguien que aprende finanzas, entender este dato es clave porque las decisiones de la Fed impactan directamente en el dólar y en los mercados globales.",
+      "title": "La inflación en EE.UU. subió más de lo esperado en noviembre",
+      "summary": "El indicador de inflación preferido de la Fed —el PCE— mostró que la inflación núcleo aceleró a un máximo de tres años en noviembre, subiendo 3,7% interanual, por encima de lo que esperaban los economistas.",
+      "detail": "El PCE (gasto en consumo personal) es el termómetro de inflación que más mira la Reserva Federal para decidir si sube o baja las tasas de interés. Cuando este dato sorprende al alza, el mercado suele interpretar que la Fed va a mantener las tasas altas por más tiempo, lo que encarece el crédito y puede presionar a la baja las bolsas y los bonos. Para alguien aprendiendo finanzas, este es un ejemplo clásico de cómo un dato económico mueve expectativas y precios en cadena.",
       "tags": [
         "inflación",
         "Fed",
@@ -19,32 +19,15 @@
       "tickers": []
     },
     {
-      "id": "japon-bancos-india-2026",
-      "type": "mercado",
-      "title": "Los megabancos japoneses apuestan miles de millones al boom crediticio de India",
-      "summary": "Los grandes bancos de Japón están invirtiendo miles de millones de dólares en India, aprovechando su fuerte crecimiento económico mientras los bancos occidentales avanzan con más cautela en ese mercado.",
-      "detail": "Cuando los bancos de economías desarrolladas apuestan fuerte a un mercado emergente, están señalando que esperan alto crecimiento y retornos atractivos allí. India viene siendo una de las economías de mayor crecimiento del mundo, lo que atrae capital externo. Este tipo de movimientos muestra cómo el dinero global fluye hacia donde hay más oportunidades, un concepto central en finanzas internacionales y útil para entender por qué algunos mercados emergentes se aprecian frente a otros.",
-      "tags": [
-        "India",
-        "bancos",
-        "inversión"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "published_at": "2026-12-23T05:07:39Z",
-      "fecha_evento": "2026-12-23",
-      "tickers[]": []
-    },
-    {
       "id": "jj-ramantamig-mieloma-2026",
       "type": "empresa",
-      "title": "J&J lidera la carrera con un fármaco experimental contra el cáncer de sangre",
-      "summary": "Johnson & Johnson avanza con ramantamig, el primer medicamento trispecífico en llegar a la fase avanzada de desarrollo clínico para el mieloma múltiple, un cáncer de sangre frecuente.",
-      "detail": "Los ensayos en fase tardía son el último escalón antes de que un medicamento pueda ser aprobado y comercializado, lo que representa un potencial salto enorme en ingresos para la empresa. Para inversores, el pipeline de nuevos fármacos es uno de los factores más importantes al valuar empresas farmacéuticas. Seguir estos avances permite entender cómo las apuestas de innovación impactan en el precio de las acciones de grandes compañías como J&J.",
+      "title": "Johnson & Johnson avanza con un fármaco experimental contra el cáncer de sangre",
+      "summary": "J&J lidera la carrera con ramantamig, el primer anticuerpo triespecífico en llegar a la fase avanzada de desarrollo clínico para el mieloma múltiple, un cáncer de sangre frecuente.",
+      "detail": "Cuando una empresa farmacéutica llega a la fase tardía de desarrollo clínico (fase 3), el mercado suele reaccionar porque aumenta la probabilidad de aprobación regulatoria y, con ella, una nueva fuente de ingresos. Para inversores, este tipo de noticias puede mover el precio de la acción significativamente. Además, muestra cómo la innovación biotecnológica es uno de los motores de crecimiento de las grandes compañías del sector salud.",
       "tags": [
-        "farmacéutica",
-        "J&J",
-        "innovación"
+        "pharma",
+        "biotecnología",
+        "J&J"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
@@ -55,37 +38,37 @@
       ]
     },
     {
-      "id": "corea-sur-ai-boom-2026",
+      "id": "ai-seguridad-bancaria-nsa-2026",
       "type": "economia",
-      "title": "El boom de la IA transformó la economía y la cultura de Corea del Sur en 2026",
-      "summary": "El auge de la inteligencia artificial en Corea del Sur impactó en los salarios del sector de chips, disparó la demanda de carreras en semiconductores e integró la IA en servicios públicos y la industria del entretenimiento.",
-      "detail": "Corea del Sur es uno de los principales productores mundiales de semiconductores, piezas clave para la IA. Cuando un sector tecnológico crece así, arrastra empleo, salarios y formación académica, y además mueve el índice bursátil local (KOSPI). Para quien aprende finanzas, este caso muestra cómo una tendencia tecnológica puede transformar toda una economía y generar oportunidades de inversión en cadenas de valor globales.",
+      "title": "La NSA advirtió que agentes de IA podrían superar las defensas de seguridad financiera actuales",
+      "summary": "La Agencia de Seguridad Nacional de EE.UU. alertó que la capacidad de la IA de mejorarse a sí misma podría dejar expuestas las defensas de seguridad actuales, incluyendo las del sistema financiero.",
+      "detail": "La ciberseguridad es un riesgo creciente para bancos, billeteras digitales y plataformas de inversión. Cuando una agencia de inteligencia como la NSA emite advertencias públicas, suele generar presión regulatoria sobre el sector financiero y tecnológico. Para quien aprende finanzas, es importante entender que el riesgo tecnológico ya es parte del análisis de cualquier empresa o servicio financiero.",
       "tags": [
-        "inteligencia artificial",
+        "ciberseguridad",
+        "IA",
+        "riesgo"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published_at": "2026-12-25T20:30:00Z",
+      "fecha_evento": "2026-12-25",
+      "tickers": []
+    },
+    {
+      "id": "south-korea-ai-boom-2026",
+      "type": "economia",
+      "title": "Corea del Sur vivió en 2026 un boom de IA que transformó su economía y mercado de trabajo",
+      "summary": "El auge de la inteligencia artificial en Corea del Sur impactó los salarios en el sector de semiconductores, disparó la demanda de carreras universitarias en chips y llevó la IA a los servicios públicos y la industria del entretenimiento.",
+      "detail": "Corea del Sur es una economía clave en la cadena global de semiconductores, insumo fundamental para la IA. Cuando un país experimenta un boom tecnológico de esta escala, se generan oportunidades de inversión en bolsa local (KOSPI) y en empresas globales del sector. Este caso muestra cómo las tendencias tecnológicas globales remodelan mercados laborales y financieros, algo relevante para entender hacia dónde van los flujos de capital en el mundo.",
+      "tags": [
+        "IA",
         "semiconductores",
-        "Corea"
+        "mercados"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "published_at": "2026-12-24T06:41:17Z",
       "fecha_evento": "2026-12-24",
-      "tickers": []
-    },
-    {
-      "id": "mercados-cerrados-navidad-2026",
-      "type": "mercado",
-      "title": "Los mercados financieros de EE.UU. cerraron por Navidad",
-      "summary": "El 25 de diciembre los mercados bursátiles, bancos y el servicio postal de Estados Unidos permanecen cerrados por el feriado de Navidad.",
-      "detail": "Los días feriados en los mercados de EE.UU. afectan la liquidez global: hay menos operaciones, los precios pueden moverse de manera más brusca al reabrirse y los inversores suelen ajustar posiciones antes del cierre. Saber cuándo cierran los mercados principales es un dato práctico básico para cualquiera que opere o siga inversiones internacionales.",
-      "tags": [
-        "mercados",
-        "feriado",
-        "EE.UU."
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "published_at": "2026-12-24T21:00:00Z",
-      "fecha_evento": "2026-12-25",
       "tickers": []
     }
   ],
@@ -116,9 +99,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 49.778",
-      "valor_num": 49778.0,
-      "delta_pct": 2.49
+      "valor": "US$ 49.247",
+      "valor_num": 49247.0,
+      "delta_pct": -2.14
     },
     {
       "label": "S&P 500",
