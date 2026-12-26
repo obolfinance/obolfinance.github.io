@@ -1,74 +1,55 @@
 {
-  "generated_at": "2026-12-26T12:02:22.076224+00:00",
+  "generated_at": "2026-12-26T22:02:06.837956+00:00",
   "items": [
-    {
-      "id": "pce-inflation-noviembre-2026",
-      "type": "economia",
-      "title": "La inflación en EE.UU. subió más de lo esperado en noviembre",
-      "summary": "El indicador de inflación preferido de la Fed —el PCE— mostró que la inflación núcleo aceleró a un máximo de tres años en noviembre, subiendo 3,7% interanual, por encima de lo que esperaban los economistas.",
-      "detail": "El PCE (gasto en consumo personal) es el termómetro de inflación que más mira la Reserva Federal para decidir si sube o baja las tasas de interés. Cuando este dato sorprende al alza, el mercado suele interpretar que la Fed va a mantener las tasas altas por más tiempo, lo que encarece el crédito y puede presionar a la baja las bolsas y los bonos. Para alguien aprendiendo finanzas, este es un ejemplo clásico de cómo un dato económico mueve expectativas y precios en cadena.",
-      "tags": [
-        "inflación",
-        "Fed",
-        "tasas"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "published_at": "2026-12-23T15:16:06Z",
-      "fecha_evento": "2026-12-23",
-      "tickers": []
-    },
-    {
-      "id": "jj-ramantamig-mieloma-2026",
-      "type": "empresa",
-      "title": "Johnson & Johnson avanza con un fármaco experimental contra el cáncer de sangre",
-      "summary": "J&J lidera la carrera con ramantamig, el primer anticuerpo triespecífico en llegar a la fase avanzada de desarrollo clínico para el mieloma múltiple, un cáncer de sangre frecuente.",
-      "detail": "Cuando una empresa farmacéutica llega a la fase tardía de desarrollo clínico (fase 3), el mercado suele reaccionar porque aumenta la probabilidad de aprobación regulatoria y, con ella, una nueva fuente de ingresos. Para inversores, este tipo de noticias puede mover el precio de la acción significativamente. Además, muestra cómo la innovación biotecnológica es uno de los motores de crecimiento de las grandes compañías del sector salud.",
-      "tags": [
-        "pharma",
-        "biotecnología",
-        "J&J"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "published_at": "2026-12-23T13:51:38Z",
-      "fecha_evento": "2026-12-23",
-      "tickers": [
-        "JNJ"
-      ]
-    },
-    {
-      "id": "ai-seguridad-bancaria-nsa-2026",
-      "type": "economia",
-      "title": "La NSA advirtió que agentes de IA podrían superar las defensas de seguridad financiera actuales",
-      "summary": "La Agencia de Seguridad Nacional de EE.UU. alertó que la capacidad de la IA de mejorarse a sí misma podría dejar expuestas las defensas de seguridad actuales, incluyendo las del sistema financiero.",
-      "detail": "La ciberseguridad es un riesgo creciente para bancos, billeteras digitales y plataformas de inversión. Cuando una agencia de inteligencia como la NSA emite advertencias públicas, suele generar presión regulatoria sobre el sector financiero y tecnológico. Para quien aprende finanzas, es importante entender que el riesgo tecnológico ya es parte del análisis de cualquier empresa o servicio financiero.",
-      "tags": [
-        "ciberseguridad",
-        "IA",
-        "riesgo"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published_at": "2026-12-25T20:30:00Z",
-      "fecha_evento": "2026-12-25",
-      "tickers": []
-    },
     {
       "id": "south-korea-ai-boom-2026",
       "type": "economia",
-      "title": "Corea del Sur vivió en 2026 un boom de IA que transformó su economía y mercado de trabajo",
-      "summary": "El auge de la inteligencia artificial en Corea del Sur impactó los salarios en el sector de semiconductores, disparó la demanda de carreras universitarias en chips y llevó la IA a los servicios públicos y la industria del entretenimiento.",
-      "detail": "Corea del Sur es una economía clave en la cadena global de semiconductores, insumo fundamental para la IA. Cuando un país experimenta un boom tecnológico de esta escala, se generan oportunidades de inversión en bolsa local (KOSPI) y en empresas globales del sector. Este caso muestra cómo las tendencias tecnológicas globales remodelan mercados laborales y financieros, algo relevante para entender hacia dónde van los flujos de capital en el mundo.",
+      "title": "El boom de la IA transformó la economía de Corea del Sur en 2026",
+      "summary": "El auge de la inteligencia artificial en Corea del Sur reconfiguró los salarios en la industria de chips, disparó la demanda de carreras de semiconductores y metió la IA en los servicios públicos y la cultura pop.",
+      "detail": "Corea del Sur es un ejemplo concreto de cómo una tecnología disruptiva puede reorganizar toda una economía: cambia qué trabajos se pagan mejor, qué carreras eligen los jóvenes y cómo el Estado presta servicios. Para alguien que aprende finanzas, esto ilustra el concepto de 'megatendencia': una fuerza que reordena sectores enteros y crea oportunidades de inversión en cadena, desde semiconductores hasta servicios digitales.",
       "tags": [
-        "IA",
-        "semiconductores",
-        "mercados"
+        "inteligencia artificial",
+        "tecnología",
+        "mercado laboral"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "published_at": "2026-12-24T06:41:17Z",
       "fecha_evento": "2026-12-24",
+      "tickers": []
+    },
+    {
+      "id": "nsa-rogue-ai-bank-security",
+      "type": "economia",
+      "title": "La NSA advirtió que agentes de IA podrían vulnerar la seguridad financiera personal",
+      "summary": "La Agencia de Seguridad Nacional de EE.UU. alertó que la capacidad de la IA para mejorarse a sí misma podría superar las defensas de ciberseguridad actuales, poniendo en riesgo cuentas bancarias y ahorros.",
+      "detail": "Esta advertencia importa en finanzas porque la seguridad digital es parte del riesgo que hoy enfrentan tanto individuos como bancos e instituciones financieras. Cuando un regulador de seguridad nacional emite alertas sobre IA, suele anticipar cambios en regulación y en cómo las empresas financieras deben proteger los datos de sus clientes. Para quien aprende finanzas, es una señal de que el riesgo tecnológico ya no es solo tema de especialistas en IT.",
+      "tags": [
+        "ciberseguridad",
+        "inteligencia artificial",
+        "riesgo"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published_at": "2026-12-26T18:45:00Z",
+      "fecha_evento": "2026-12-26",
+      "tickers": []
+    },
+    {
+      "id": "gifting-19000-tax-free-2026",
+      "type": "economia",
+      "title": "Regalar hasta USD 19.000 sin pagar impuestos: la herramienta de planificación patrimonial en EE.UU.",
+      "summary": "En Estados Unidos es posible donar hasta USD 19.000 por año a otra persona sin tributar, una estrategia habitual en la planificación de retiro, aunque con consideraciones familiares que complican su aplicación.",
+      "detail": "El límite anual de donaciones libres de impuesto es una herramienta clave de planificación patrimonial en EE.UU.: permite transferir riqueza entre generaciones sin reducir la herencia gravable. Para quien aprende finanzas, es un ejemplo de cómo las reglas impositivas crean oportunidades concretas de ahorro, y también muestra que las decisiones financieras dentro de la familia rara vez son puramente técnicas.",
+      "tags": [
+        "impuestos",
+        "planificación patrimonial",
+        "retiro"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "published_at": "2026-12-26T17:56:00Z",
+      "fecha_evento": "2026-12-26",
       "tickers": []
     }
   ],
@@ -99,9 +80,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 49.247",
-      "valor_num": 49247.0,
-      "delta_pct": -2.14
+      "valor": "US$ 49.190",
+      "valor_num": 49190.0,
+      "delta_pct": -1.15
     },
     {
       "label": "S&P 500",
