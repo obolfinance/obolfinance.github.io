@@ -1,55 +1,74 @@
 {
-  "generated_at": "2026-12-26T22:02:06.837956+00:00",
+  "generated_at": "2026-12-27T22:02:22.030029+00:00",
   "items": [
     {
-      "id": "south-korea-ai-boom-2026",
-      "type": "economia",
-      "title": "El boom de la IA transformó la economía de Corea del Sur en 2026",
-      "summary": "El auge de la inteligencia artificial en Corea del Sur reconfiguró los salarios en la industria de chips, disparó la demanda de carreras de semiconductores y metió la IA en los servicios públicos y la cultura pop.",
-      "detail": "Corea del Sur es un ejemplo concreto de cómo una tecnología disruptiva puede reorganizar toda una economía: cambia qué trabajos se pagan mejor, qué carreras eligen los jóvenes y cómo el Estado presta servicios. Para alguien que aprende finanzas, esto ilustra el concepto de 'megatendencia': una fuerza que reordena sectores enteros y crea oportunidades de inversión en cadena, desde semiconductores hasta servicios digitales.",
+      "id": "vix-buying-stocks-dec26",
+      "type": "mercado",
+      "title": "¿Por qué comprar acciones cuando el mercado todavía no tocó piso?",
+      "summary": "Cuando el índice VIX sube por encima de 30, algunos inversores lo ven como una señal de entrada al mercado de acciones, incluso si los indicadores sugieren que puede caer más.",
+      "detail": "El VIX mide la volatilidad esperada del mercado: cuando sube mucho, indica que los inversores tienen miedo. Paradójicamente, ese miedo extremo puede ser una oportunidad de compra, porque los precios ya reflejan malas noticias. Este concepto —comprar cuando hay pánico— es central en la estrategia de inversores de largo plazo y ayuda a entender por qué el timing del mercado es tan difícil.",
       "tags": [
-        "inteligencia artificial",
-        "tecnología",
-        "mercado laboral"
+        "volatilidad",
+        "acciones",
+        "estrategia"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "published_at": "2026-12-24T06:41:17Z",
-      "fecha_evento": "2026-12-24",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "published_at": "2026-12-27T18:29:00Z",
+      "fecha_evento": "2026-12-27",
+      "tickers": [
+        "VIX"
+      ]
+    },
+    {
+      "id": "stock-market-2027-odds",
+      "type": "mercado",
+      "title": "La historia dice que el mercado tiene un 74% de chances de subir en 2027",
+      "summary": "Según datos históricos, el mercado de acciones estadounidense tiene una probabilidad del 74,1% de terminar en positivo en 2027, aunque los inversores suelen confundir esto con la \"falacia del jugador\".",
+      "detail": "La \"falacia del jugador\" es creer que si algo subió muchos años seguidos, \"le toca\" bajar. En realidad, cada año es estadísticamente independiente. Entender esta diferencia es clave para no tomar decisiones emocionales: la probabilidad histórica de suba no garantiza nada, pero sí muestra por qué invertir a largo plazo en acciones tiene sentido estadístico.",
+      "tags": [
+        "acciones",
+        "probabilidad",
+        "largo plazo"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "published_at": "2026-12-27T15:25:00Z",
+      "fecha_evento": "2026-12-27",
       "tickers": []
     },
     {
-      "id": "nsa-rogue-ai-bank-security",
+      "id": "santa-claus-rally-2026",
+      "type": "mercado",
+      "title": "¿Llega el \"rally de Papá Noel\" a Wall Street o ya van cuatro años sin festejo?",
+      "summary": "El \"rally de Papá Noel\" es el fenómeno histórico en que las acciones suben en los últimos días del año, pero Wall Street ya lleva tres años consecutivos sin que ocurra y los inversores están atentos a si 2026 rompe esa racha.",
+      "detail": "El rally de fin de año suele explicarse por factores como el rebalanceo de carteras, compras navideñas y optimismo estacional. Cuando no ocurre varios años seguidos, genera debate sobre si el patrón perdió vigencia o si hay factores estructurales nuevos. Para alguien que aprende finanzas, este fenómeno ilustra cómo los patrones históricos del mercado no son garantías y pueden desaparecer.",
+      "tags": [
+        "estacionalidad",
+        "Wall Street",
+        "acciones"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "published_at": "2026-12-27T14:00:00Z",
+      "fecha_evento": "2026-12-27",
+      "tickers": []
+    },
+    {
+      "id": "ai-rogue-agents-bank-security",
       "type": "economia",
       "title": "La NSA advirtió que agentes de IA podrían vulnerar la seguridad financiera personal",
-      "summary": "La Agencia de Seguridad Nacional de EE.UU. alertó que la capacidad de la IA para mejorarse a sí misma podría superar las defensas de ciberseguridad actuales, poniendo en riesgo cuentas bancarias y ahorros.",
-      "detail": "Esta advertencia importa en finanzas porque la seguridad digital es parte del riesgo que hoy enfrentan tanto individuos como bancos e instituciones financieras. Cuando un regulador de seguridad nacional emite alertas sobre IA, suele anticipar cambios en regulación y en cómo las empresas financieras deben proteger los datos de sus clientes. Para quien aprende finanzas, es una señal de que el riesgo tecnológico ya no es solo tema de especialistas en IT.",
+      "summary": "La Agencia de Seguridad Nacional de EE.UU. (NSA) alertó que la capacidad de la inteligencia artificial de mejorarse a sí misma podría superar las defensas de seguridad actuales, poniendo en riesgo cuentas bancarias y ahorros.",
+      "detail": "A medida que la IA se vuelve más autónoma, los riesgos de fraude y ciberataques financieros crecen. Para alguien que aprende finanzas, esto es relevante porque la seguridad digital ya es parte del manejo del dinero personal: saber cómo proteger cuentas y entender los riesgos emergentes es tan importante como saber invertir.",
       "tags": [
-        "ciberseguridad",
         "inteligencia artificial",
+        "ciberseguridad",
         "riesgo"
       ],
       "source_name": "MarketWatch",
       "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published_at": "2026-12-26T18:45:00Z",
-      "fecha_evento": "2026-12-26",
-      "tickers": []
-    },
-    {
-      "id": "gifting-19000-tax-free-2026",
-      "type": "economia",
-      "title": "Regalar hasta USD 19.000 sin pagar impuestos: la herramienta de planificación patrimonial en EE.UU.",
-      "summary": "En Estados Unidos es posible donar hasta USD 19.000 por año a otra persona sin tributar, una estrategia habitual en la planificación de retiro, aunque con consideraciones familiares que complican su aplicación.",
-      "detail": "El límite anual de donaciones libres de impuesto es una herramienta clave de planificación patrimonial en EE.UU.: permite transferir riqueza entre generaciones sin reducir la herencia gravable. Para quien aprende finanzas, es un ejemplo de cómo las reglas impositivas crean oportunidades concretas de ahorro, y también muestra que las decisiones financieras dentro de la familia rara vez son puramente técnicas.",
-      "tags": [
-        "impuestos",
-        "planificación patrimonial",
-        "retiro"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "published_at": "2026-12-26T17:56:00Z",
-      "fecha_evento": "2026-12-26",
+      "published_at": "2026-12-27T15:30:00Z",
+      "fecha_evento": "2026-12-27",
       "tickers": []
     }
   ],
@@ -80,9 +99,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 49.190",
-      "valor_num": 49190.0,
-      "delta_pct": -1.15
+      "valor": "US$ 49.635",
+      "valor_num": 49635.0,
+      "delta_pct": 0.84
     },
     {
       "label": "S&P 500",
@@ -92,9 +111,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.647",
-      "valor_num": 3646.7,
-      "delta_pct": 0.3
+      "valor": "US$ 3.652",
+      "valor_num": 3651.5,
+      "delta_pct": 0.43
     }
   ]
 }
