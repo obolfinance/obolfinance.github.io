@@ -1,86 +1,92 @@
 {
-  "generated_at": "2026-12-28T12:02:15.068106+00:00",
+  "generated_at": "2026-12-28T22:02:36.794624+00:00",
   "items": [
     {
-      "id": "south-korea-ai-boom-2026",
-      "type": "economia",
-      "title": "El boom de IA transformó la economía de Corea del Sur en 2026",
-      "summary": "La explosión de la inteligencia artificial en Corea del Sur reconfiguró los salarios en la industria de chips, disparó la matrícula en carreras de semiconductores y metió a la IA en los servicios públicos y la cultura pop.",
-      "detail": "Corea del Sur es uno de los principales productores mundiales de semiconductores (Samsung, SK Hynix), por lo que lo que pase en su industria tecnológica afecta directamente a los mercados globales de chips. Cuando un país reorganiza su mercado laboral y educativo en torno a una tecnología, es señal de un cambio estructural en la economía, no solo una moda. Para alguien aprendiendo finanzas, este caso muestra cómo una innovación tecnológica puede mover cadenas de valor enteras y generar nuevas industrias.",
+      "id": "trump-fed-enemigo",
+      "type": "discurso",
+      "title": "Trump llama a la Fed el \"mayor enemigo\" de EE.UU., pero Wall Street no le presta atención",
+      "summary": "El presidente Donald Trump volvió a atacar a la Reserva Federal, llamándola el mayor peligro para la economía estadounidense, mientras que Wall Street ignora sus críticas y los demócratas prometen bloquear cualquier intento de interferir en el banco central.",
+      "detail": "La independencia del banco central es un principio clave en finanzas: se supone que las tasas de interés las fija un organismo técnico, no político, para evitar que se usen con fines electorales. Cuando un presidente presiona al banco central, los mercados lo observan de cerca porque genera incertidumbre sobre la política monetaria futura. El hecho de que Wall Street 'le haga el vacío' a Trump en este tema refleja que los inversores priorizan la credibilidad institucional por sobre el ruido político.",
       "tags": [
-        "inteligencia artificial",
-        "semiconductores",
-        "tecnología"
+        "Fed",
+        "tasas",
+        "política monetaria"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "published_at": "2026-12-28T20:59:00Z",
+      "fecha_evento": "2026-12-28",
+      "tickers": []
+    },
+    {
+      "id": "gas-natural-cuba-precios",
+      "type": "mercado",
+      "title": "El precio del gas natural cae por el clima suave, pero el conflicto en Cuba complica las exportaciones energéticas",
+      "summary": "Los precios del gas natural bajaron ante las perspectivas de un invierno templado, aunque la situación en Cuba genera riesgos para las exportaciones energéticas desde el Golfo de México, ya que casi toda la energía que sale de esa zona pasa por aguas cercanas a la isla.",
+      "detail": "El precio de las materias primas energéticas como el gas natural depende tanto del clima (que determina la demanda de calefacción) como de la logística de exportación. Si una ruta estratégica se ve interrumpida, el gas que no puede salir se acumula localmente, generando un exceso de oferta que presiona los precios a la baja. Este artículo es un buen ejemplo de cómo eventos geopolíticos inesperados pueden mover mercados de commodities en segundos.",
+      "tags": [
+        "gas natural",
+        "commodities",
+        "geopolítica"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "published_at": "2026-12-28T20:55:00Z",
+      "fecha_evento": "2026-12-28",
+      "tickers": []
+    },
+    {
+      "id": "controles-exportacion-chips-china",
+      "type": "mercado",
+      "title": "Nuevos controles de exportación de chips a China sacuden el mercado de tecnología e IA",
+      "summary": "Comentarios de Trump sobre una ley que restringe la exportación de chips de inteligencia artificial a China generaron caídas en acciones de empresas de óptica y subas en acciones de tierras raras, ante el temor a represalias chinas.",
+      "detail": "Las restricciones a la exportación de tecnología avanzada son una herramienta de política exterior que afecta directamente a empresas y mercados. China podría retaliar limitando el acceso a minerales críticos como las tierras raras, que son insumos esenciales para fabricar chips y otros componentes tecnológicos. Este tipo de noticias muestra cómo la tensión geopolítica entre EE.UU. y China impacta en sectores bursátiles concretos, un concepto clave para entender los mercados globales.",
+      "tags": [
+        "chips",
+        "China",
+        "exportaciones"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "published_at": "2026-12-28T18:13:00Z",
+      "fecha_evento": "2026-12-28",
+      "tickers": []
+    },
+    {
+      "id": "vuelos-cuba-faa",
+      "type": "economia",
+      "title": "La FAA prohibió vuelos comerciales estadounidenses sobre Cuba tras un ataque",
+      "summary": "La Administración Federal de Aviación de EE.UU. (FAA) vedó el espacio aéreo cubano para vuelos comerciales americanos luego de un ataque, forzando la redirección de rutas. American Airlines es la aerolínea de EE.UU. con más vuelos entre ambos países.",
+      "detail": "Las prohibiciones de espacio aéreo afectan directamente la operación y los costos de las aerolíneas, que deben usar rutas alternativas más largas y costosas en combustible. Para una empresa como American Airlines, que concentra la mayor parte de las rutas hacia Cuba, esto puede impactar sus ingresos y gastos operativos. Es un ejemplo claro de cómo un evento político o de seguridad se traduce rápidamente en consecuencias financieras para empresas concretas.",
+      "tags": [
+        "aerolíneas",
+        "geopolítica",
+        "Cuba"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "published_at": "2026-12-28T03:51:54Z",
-      "fecha_evento": "2026-12-24",
+      "source_url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "published_at": "2026-12-28T16:52:31Z",
+      "fecha_evento": "2026-12-28",
       "tickers": [
-        "005930.KS",
-        "000660.KS"
+        "AAL"
       ]
     },
     {
-      "id": "japan-megabanks-india-credit-boom",
-      "type": "mercado",
-      "title": "Los grandes bancos japoneses apuestan miles de millones en la India",
-      "summary": "Los gigantes bancarios de Japón están invirtiendo miles de millones de dólares en India, apostando al crecimiento de su mercado de crédito, mientras los bancos occidentales miran con más cautela.",
-      "detail": "Cuando bancos tan grandes como los japoneses mueven capital hacia una economía emergente como India, es una señal de que esperan retornos altos a largo plazo. India tiene una población enorme con acceso limitado al crédito formal, lo que representa un mercado en expansión. Esta dinámica enseña el concepto de 'flujo de capitales': el dinero va donde ve más oportunidades de crecimiento. Para un inversor que sigue mercados emergentes, este movimiento puede anticipar cambios en valuaciones y tasas en la región.",
+      "id": "bancos-japon-india",
+      "type": "economia",
+      "title": "Los grandes bancos japoneses apuestan miles de millones en el boom crediticio de India",
+      "summary": "Los principales bancos de Japón están realizando inversiones millonarias en India, apostando al crecimiento de su mercado crediticio, mientras los bancos occidentales avanzan con más cautela.",
+      "detail": "Cuando un país tiene una economía en expansión y una clase media creciente, el crédito (préstamos al consumo, hipotecas, préstamos a empresas) suele crecer fuertemente. Los bancos japoneses están detectando esa oportunidad en India antes que sus competidores occidentales. Para alguien aprendiendo finanzas, esto ilustra cómo los inversores institucionales buscan mercados emergentes con alto potencial de crecimiento para expandir sus negocios.",
       "tags": [
         "bancos",
         "India",
-        "mercados emergentes"
+        "inversión"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "published_at": "2026-12-28T02:01:54Z",
-      "fecha_evento": "2026-12-23",
-      "tickers": [
-        "8306.T",
-        "8316.T",
-        "8411.T"
-      ]
-    },
-    {
-      "id": "google-ai-comeback-2026",
-      "type": "empresa",
-      "title": "Google logró un sorprendente regreso en la carrera de la IA",
-      "summary": "Después de plazos incumplidos y una caída en las acciones de Alphabet, los modelos Gemini de Google volvieron a posicionarse como competidores serios en la industria de la inteligencia artificial.",
-      "detail": "La carrera por la IA es uno de los factores que más está moviendo las valuaciones de las grandes tecnológicas. Cuando una empresa como Alphabet pierde terreno frente a rivales como OpenAI o Meta, el mercado lo castiga con caídas en su acción; cuando recupera posición, el precio puede rebotar. Este caso ilustra cómo las expectativas sobre innovación futura pesan tanto como los resultados actuales al momento de valuar una acción. Es un buen ejemplo del concepto de 'prima de crecimiento' en el precio de las acciones tecnológicas.",
-      "tags": [
-        "tecnología",
-        "inteligencia artificial",
-        "acciones"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-      "published_at": "2026-12-28T12:00:00Z",
       "fecha_evento": "2026-12-28",
-      "tickers": [
-        "GOOGL",
-        "GOOG"
-      ]
-    },
-    {
-      "id": "vix-comprar-acciones-2026",
-      "type": "mercado",
-      "title": "Por qué algunos inversores compran acciones cuando el mercado todavía no tocó piso",
-      "summary": "Un análisis explica la estrategia de comprar acciones cuando el índice de volatilidad VIX supera 30, incluso cuando las señales del mercado sugieren que pueden caer más.",
-      "detail": "El VIX, conocido como el 'índice del miedo', mide cuánta volatilidad esperan los inversores en el S&P 500. Cuando sube por encima de 30, indica que hay mucho miedo en el mercado, lo que históricamente ha coincidido con momentos de precios bajos que luego se recuperaron. Esta estrategia, llamada 'comprar en la caída', tiene sus riesgos: el mercado puede seguir bajando antes de rebotar. Entender el VIX es clave para leer el humor del mercado global, algo que también afecta a los activos argentinos.",
-      "tags": [
-        "bolsa",
-        "volatilidad",
-        "estrategia"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "published_at": "2026-12-27T18:29:00Z",
-      "fecha_evento": "2026-12-27",
-      "tickers": [
-        "^VIX",
-        "SPY"
-      ]
+      "tickers": []
     }
   ],
   "ticker": [
@@ -92,39 +98,39 @@
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.705",
-      "valor_num": 1705.0,
-      "delta_pct": 0.0
+      "valor": "$1.720",
+      "valor_num": 1720.0,
+      "delta_pct": 0.88
     },
     {
       "label": "MEP",
-      "valor": "$1.665",
-      "valor_num": 1664.79,
-      "delta_pct": 0.0
+      "valor": "$1.652",
+      "valor_num": 1652.0,
+      "delta_pct": -0.77
     },
     {
       "label": "CCL",
-      "valor": "$1.751",
-      "valor_num": 1751.3,
-      "delta_pct": 0.0
+      "valor": "$1.744",
+      "valor_num": 1743.5,
+      "delta_pct": -0.45
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.113",
-      "valor_num": 48113.0,
-      "delta_pct": -3.76
+      "valor": "US$ 48.610",
+      "valor_num": 48610.0,
+      "delta_pct": -2.03
     },
     {
       "label": "S&P 500",
-      "valor": "7.431",
-      "valor_num": 7430.93,
-      "delta_pct": 3.26
+      "valor": "7.419",
+      "valor_num": 7418.97,
+      "delta_pct": 1.61
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.611",
-      "valor_num": 3610.9,
-      "delta_pct": 0.1
+      "valor": "US$ 3.607",
+      "valor_num": 3607.4,
+      "delta_pct": 0.0
     }
   ]
 }
