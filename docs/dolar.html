@@ -88,7 +88,9 @@
     height: 38px; padding: 0 20px; border-radius: 999px; color: rgba(255,255,255,.85);
     font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 14px; text-decoration: none;
   }
-  @media (max-width: 640px) {
+  .pill-nav .pill { white-space: nowrap; }
+  @media (max-width: 1260px) { .pill-nav .pill { padding: 0 10px; font-size: 13.5px; flex: none; } }
+  @media (max-width: 1080px) {
     /* En vez de esconder las pestañas, dejamos la nav con scroll horizontal
        para que las cuatro sigan alcanzables sin bajar hasta el footer. */
     .pill-nav {
@@ -132,6 +134,7 @@
   <div class="site-header-actions" style="display:flex;align-items:center;gap:14px;min-width:0;">
     <nav class="pill-nav" aria-label="Principal">
       <a href="./index.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Inicio</span><span class="pill-label-hover" aria-hidden="true">Inicio</span></span></a>
+      <a href="./ciudad/" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Ciudad Obol</span><span class="pill-label-hover" aria-hidden="true">Ciudad Obol</span></span></a>
       <a href="./aprende.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Qué enseña la app</span><span class="pill-label-hover" aria-hidden="true">Qué enseña la app</span></span></a>
       <a href="./dolar.html" class="pill nav-text-link is-active"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Dólar hoy</span><span class="pill-label-hover" aria-hidden="true">Dólar hoy</span></span></a>
       <a href="./noticias.html" class="pill nav-text-link"><span class="pill-circle" aria-hidden="true"></span><span class="pill-stack"><span class="pill-label">Noticias</span><span class="pill-label-hover" aria-hidden="true">Noticias</span></span></a>

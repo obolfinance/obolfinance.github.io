@@ -355,3 +355,14 @@ body.enbutaca #acto,body.enbutaca header,body.enbutaca #hud,body.enbutaca #abajo
 @media (min-width:861px) and (max-width:1100px){body[data-modo] #noche{display:none}#mochila [data-m=noche]{display:grid!important}}
 @media (min-width:861px) and (max-width:1000px){body[data-modo] #hud .largo,body[data-modo] #h-auto b,body[data-modo] #h-mochila b{display:none}}
 
+/* ---- Salir a la página de Obol ---- */
+#salir,.p-salir{display:flex;align-items:center;gap:7px;color:#fff;text-decoration:none;font-weight:800}:is(#salir,.p-salir) svg{width:21px;height:21px;flex:none}#salir:hover,.p-salir:hover{color:var(--oro)}#salir:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.p-salir{position:absolute;z-index:3;top:max(16px,var(--sup));right:max(16px,env(safe-area-inset-right,0px));min-height:44px;padding:8px 15px;border-radius:14px;background:rgba(20,28,51,.78)}
+@media (max-width:1300px){#salir{width:44px;padding:0;justify-content:center}#salir span{display:none}}
+@media (max-height:520px),(max-width:560px){body[data-modo] #arriba #salir{width:42px;padding:0}.p-salir{top:max(8px,var(--sup));right:max(8px,env(safe-area-inset-right,0px));min-height:42px;padding:6px 11px}}
+@media (max-height:520px){body[data-modo][data-modo] #abajo{right:calc(var(--d) + 155px)}}
+/* Parado no entra en la fila de arriba: va justo abajo, y el minimapa le deja el lugar */
+@media (max-width:560px) and (min-height:521px){body[data-modo] #arriba #salir{position:absolute;top:47px;right:0}body[data-modo][data-modo]:not(.manejando) #mini{top:calc(var(--f) + 50px)}.p-salir span{display:none}.p-salir{width:42px;padding:0;justify-content:center}
+  body[data-modo=caminar][data-modo]:not(.x):not(.manejando) #aviso{max-width:calc(100vw - 204px)!important}
+  body[data-modo]:has(:is(#acto,#pedido,#crono):not([hidden])) #salir,body[data-modo]:has(#apunte.ver) #salir{visibility:hidden}}
+
