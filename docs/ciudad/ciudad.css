@@ -261,7 +261,6 @@ body.enbutaca #acto,body.enbutaca header,body.enbutaca #hud,body.enbutaca #abajo
 
 
 /* El telón de Obol Run: queda puesto mientras carga la otra página */
-#telon-run{position:fixed;inset:0;z-index:999;display:grid;place-content:center;gap:10px;text-align:center;background:#0b1530;color:#fff;font-family:Obol,sans-serif}#telon-run b{font-size:clamp(40px,9vw,84px);line-height:1}#telon-run i{font-style:normal;font-size:18px;color:#ffcf5a}
 /* ---- Celular: una sola fila arriba y la ciudad libre ----
    Va al final de todo. El [data-modo][data-modo] repetido es a propósito: le gana a las reglas por modo de más arriba. */
 #entera{width:44px;padding:0;display:grid;place-items:center}#entera[hidden]{display:none}#entera svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}#entera .e-ch,#entera.llena .e-gr{display:none}#entera.llena .e-ch{display:block}
