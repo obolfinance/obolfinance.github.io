@@ -206,7 +206,51 @@
 
       ponerEstado('sesion');
       cargarUsoIA(sesion.access_token);
+      cargarMonedas(uid);
     });
+  }
+
+  // Monedas Obol: las de la app más las ganadas en Ciudad Obol. Si en este
+  // navegador quedaron monedas de la ciudad sin acreditar, se suman acá.
+  function cargarMonedas(de) {
+    var M = window.ObolMonedasCiudad;
+    if (!M) return;
+    M.saldo(C.cliente, de).then(function (s) {
+      if (!s || uid !== de) return;
+      pintarMonedas(s);
+      if (s.ciudad === null) return;
+      M.enviar(C.cliente).then(function (r) {
+        if (!r || !r.acreditadas || uid !== de) return;
+        var antes = s.saldo;
+        s.ciudad = r.total;
+        s.saldo = Math.max(0, s.app + s.ciudad - s.gastadas);
+        pintarMonedas(s, antes);
+        $('pf-mon-sumo').textContent = r.acreditadas === 1
+          ? 'Se sumó 1 moneda que ganaste en Ciudad Obol.'
+          : 'Se sumaron ' + nf.format(r.acreditadas) + ' monedas que ganaste en Ciudad Obol.';
+      });
+    });
+  }
+  function monedas(n) { return nf.format(n) + (n === 1 ? ' moneda' : ' monedas'); }
+  function pintarMonedas(s, desde) {
+    var n = $('pf-mon-n');
+    $('pf-monedas').hidden = false;
+    $('pf-mon-l').textContent = s.saldo === 1 ? 'moneda Obol' : 'monedas Obol';
+    var t = s.app || s.ciudad
+      ? 'Ganaste ' + monedas(s.app) + ' en la app' + (s.ciudad ? ' y ' + nf.format(s.ciudad) + ' en Ciudad Obol' : '') + '.'
+      : 'Todavía no ganaste monedas. Hacé una lección en la app o salí a pasear por la ciudad.';
+    if (s.gastadas) t += ' Gastaste ' + nf.format(s.gastadas) + ' en la tienda.';
+    $('pf-mon-det').textContent = t;
+    var quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (desde == null || quieto || desde === s.saldo) { n.textContent = nf.format(s.saldo); return; }
+    var t0 = performance.now(), dura = 900;
+    (function paso(t1) {
+      var k = Math.min(1, Math.max(0, (t1 - t0) / dura)), e = 1 - Math.pow(1 - k, 3);
+      n.textContent = nf.format(Math.round(desde + (s.saldo - desde) * e));
+      if (k < 1) requestAnimationFrame(paso);
+    })(t0);
+    var m = $('pf-monedas');
+    m.classList.remove('es-suma'); void m.offsetWidth; m.classList.add('es-suma');
   }
 
   function cargarUsoIA(token) {
@@ -265,6 +309,8 @@
       if (sesion.user.id !== uid) cargar(sesion);
     } else {
       uid = null; guardada = elegida = null;
+      $('pf-monedas').hidden = true;
+      $('pf-mon-sumo').textContent = '';
       $('pf-skin').src = './assets/skins/none_x_x_none.jpg';
       ponerEstado('anonimo');
     }

@@ -171,11 +171,23 @@
   </section>
 
   <section class="pf-datos pf-si-sesion" aria-label="Tu progreso">
+    <div class="pf-monedas" id="pf-monedas" hidden>
+      <svg class="pf-moneda" viewBox="0 0 100 112" aria-hidden="true"><circle cx="50" cy="61" r="49" fill="#8a5a08"/><circle cx="50" cy="50" r="49" fill="#ffcf5a"/><circle cx="50" cy="50" r="40" fill="#f2ae2e"/><path d="M50 10a40 40 0 0 1 38 28L22 79a40 40 0 0 1 28-69z" fill="#ffd97a"/><circle cx="50" cy="50" r="20" fill="none" stroke="#fff8e6" stroke-width="11"/><path d="M31 73L69 27" stroke="#1b3c8f" stroke-width="8" stroke-linecap="round"/></svg>
+      <div class="pf-mon-saldo">
+        <span class="pf-mon-n" id="pf-mon-n">0</span>
+        <span class="pf-mon-l" id="pf-mon-l">monedas Obol</span>
+      </div>
+      <div class="pf-mon-det">
+        <p id="pf-mon-det"></p>
+        <p class="pf-mon-sumo" id="pf-mon-sumo" role="status" aria-live="polite"></p>
+      </div>
+      <a class="pf-btn pf-mon-btn" href="./ciudad/">Ganar más en Ciudad Obol</a>
+    </div>
     <div class="pf-dato"><span class="pf-dato-n" id="pf-xp">0</span><span class="pf-dato-l">XP en total</span></div>
     <div class="pf-dato"><span class="pf-dato-n" id="pf-nivel">1</span><span class="pf-dato-l">Nivel</span></div>
     <div class="pf-dato"><span class="pf-dato-n" id="pf-racha">0</span><span class="pf-dato-l" id="pf-racha-l">días de racha</span></div>
     <div class="pf-dato"><span class="pf-dato-n" id="pf-semana">0</span><span class="pf-dato-l">XP esta semana</span></div>
-    <p class="pf-nota">El XP, la racha y la liga se ganan jugando en la app.</p>
+    <p class="pf-nota">El XP, la racha y la liga se ganan jugando en la app. Las monedas, en la app y en Ciudad Obol, y se gastan en la tienda de la app. Las de la ciudad aparecen ahí desde la versión 1.11.0.</p>
   </section>
 
   <div class="pf-cuerpo pf-si-sesion">
@@ -241,6 +253,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.2" integrity="sha384-B2duOBIryCXbX4eDE4BdJwtNkQMRQde3o6IsjfPW28E6aH1CYE96hHeZRG3zY56O" crossorigin="anonymous"></script>
 <script src="assets/js/cuenta.js"></script>
 <script src="assets/js/skins.js"></script>
+<script src="assets/js/monedas-ciudad.js"></script>
 <script src="assets/js/perfil.js"></script>
 </body>
 </html>
