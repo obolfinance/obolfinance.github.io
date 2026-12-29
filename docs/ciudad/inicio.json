@@ -1,0 +1,28 @@
+{
+ "name": "Ciudad Obol",
+ "short_name": "Ciudad Obol",
+ "description": "Recorré una ciudad en 3D y aprendé a manejar tu plata jugando.",
+ "lang": "es-AR",
+ "id": "/ciudad/",
+ "start_url": "/ciudad/",
+ "scope": "/ciudad/",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "background_color": "#141f42",
+ "theme_color": "#141f42",
+ "icons": [
+  {
+   "src": "inicio_192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "inicio_512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
