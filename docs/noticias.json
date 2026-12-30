@@ -1,35 +1,69 @@
 {
-  "generated_at": "2026-12-29T22:02:24.555260+00:00",
+  "generated_at": "2026-12-30T12:02:44.115009+00:00",
   "items": [
     {
-      "id": "death-cross-sp500-dow-dic2026",
-      "type": "mercado",
-      "title": "El Dow y el S&P 500 marcan su primera 'cruz de la muerte' desde abril de 2025",
-      "summary": "El Dow Jones y el S&P 500 formaron su primera 'death cross' desde abril de 2025, una señal técnica que ocurre cuando el promedio móvil de corto plazo cae por debajo del de largo plazo y que algunos analistas consideran una señal bajista.",
-      "detail": "La 'death cross' es un indicador técnico: cuando la media móvil de 50 días cruza por debajo de la de 200 días. Para quien aprende finanzas, es importante saber que este tipo de señales suelen ser rezagadas, es decir, confirman una caída que ya ocurrió más que predecir una nueva. Aun así, los analistas la siguen de cerca porque puede influir en el comportamiento de inversores que operan con análisis técnico.",
+      "id": "fed-dovish-pivot-2027",
+      "type": "discurso",
+      "title": "Estratega prevé que la Fed dejará de subir tasas antes de lo esperado",
+      "summary": "Tom Lee, estratega de mercados, pronosticó que la Reserva Federal de EE.UU. adoptará una postura neutral en 2027 y luego comenzará a bajar las tasas de interés, antes de lo que el mercado anticipa.",
+      "detail": "Cuando la Fed sube tasas, el crédito se encarece y los activos de riesgo (acciones, bonos emergentes) suelen caer. Si baja tasas antes de lo esperado, ocurre lo contrario: fluye más capital hacia mercados como el argentino. Este tipo de pronósticos mueve expectativas y puede anticipar movimientos en bonos y dólares a nivel global.",
       "tags": [
-        "mercado",
+        "Fed",
+        "tasas",
+        "política monetaria"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T11:47:00Z",
+      "fecha_evento": "2026-12-30",
+      "tickers": []
+    },
+    {
+      "id": "ai-ceos-congress-regulation",
+      "type": "economia",
+      "title": "Los CEO de IA deberán enfrentar al nuevo Congreso demócrata y posibles regulaciones",
+      "summary": "Los principales líderes de empresas de inteligencia artificial se preparan para comparecer ante el nuevo Congreso de mayoría demócrata, que podría impulsar nuevas reglas de seguridad para el sector.",
+      "detail": "La regulación de IA es un tema clave para entender el futuro de las grandes tecnológicas. Algunos expertos señalan que reglas más estrictas podrían beneficiar a las empresas grandes (Big Tech) porque elevan los costos de entrada para competidores más chicos. Para inversores, esto afecta las valuaciones del sector tecnológico a largo plazo.",
+      "tags": [
+        "inteligencia artificial",
+        "regulación",
+        "Big Tech"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T11:27:00Z",
+      "fecha_evento": "2026-12-30",
+      "tickers": []
+    },
+    {
+      "id": "death-cross-dow-sp500",
+      "type": "mercado",
+      "title": "El Dow y el S&P 500 marcan sus primeras 'cruces de la muerte' desde abril de 2025",
+      "summary": "El Dow Jones y el S&P 500 formaron una señal técnica llamada 'death cross' (cruz de la muerte), que ocurre cuando el promedio móvil de corto plazo cae por debajo del de largo plazo, algo que no pasaba desde abril de 2025.",
+      "detail": "La 'cruz de la muerte' es una señal del análisis técnico que suele interpretarse como una advertencia de tendencia bajista en los mercados. Sin embargo, los analistas advierten que es un indicador rezagado: muchas veces refleja caídas que ya ocurrieron más que predecir nuevas. Aun así, genera atención porque puede influir en el comportamiento de inversores que siguen estas señales.",
+      "tags": [
+        "bolsa",
         "análisis técnico",
-        "acciones"
+        "S&P 500"
       ],
       "source_name": "MarketWatch",
       "source_url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "published_at": "2026-12-29T21:12:00Z",
-      "fecha_evento": "2026-12-29",
+      "published_at": "2026-12-30T01:33:00Z",
+      "fecha_evento": "2026-12-30",
       "tickers": [
-        "DJI",
-        "SPX"
+        "^DJI",
+        "^GSPC"
       ]
     },
     {
-      "id": "us-gdp-no-growth-fin2026",
+      "id": "gdp-usa-cero-fin-2026",
       "type": "economia",
-      "title": "El PBI de EE.UU. podría mostrar crecimiento cero al cierre de 2026",
-      "summary": "Después de registrar el ritmo de crecimiento más rápido en tres años, la economía estadounidense podría terminar 2026 con crecimiento prácticamente nulo en sus últimos meses.",
-      "detail": "El PBI (Producto Bruto Interno) es el indicador más usado para medir el tamaño de una economía. Que EE.UU. pase de crecer a tope a estancarse en pocos meses muestra cuán volátil puede ser el ciclo económico. Para Argentina, esto importa porque una economía americana débil puede afectar el comercio global, el precio de las materias primas y el apetito de los inversores por activos emergentes.",
+      "title": "La economía de EE.UU. podría terminar 2026 sin crecimiento",
+      "summary": "Después de registrar el crecimiento más rápido en tres años, la economía estadounidense podría mostrar crecimiento nulo en el último tramo de 2026, según datos anticipados del PBI.",
+      "detail": "El PBI (o GDP) es el principal indicador del tamaño de una economía. Un trimestre sin crecimiento después de uno muy fuerte puede ser señal de desaceleración, lo que influye en las decisiones de la Fed sobre tasas y en el humor de los mercados globales. Para Argentina, lo que pasa con la economía de EE.UU. impacta en el precio de los commodities y en el flujo de capitales hacia emergentes.",
       "tags": [
         "PBI",
-        "economía EEUU",
+        "economía EE.UU.",
         "crecimiento"
       ],
       "source_name": "MarketWatch",
@@ -39,30 +73,11 @@
       "tickers": []
     },
     {
-      "id": "aptiv-sp500-smallcap-dic2026",
+      "id": "japan-megabanks-india",
       "type": "mercado",
-      "title": "Aptiv es removida del S&P 500 y pasa al índice de pequeñas empresas",
-      "summary": "La caída del precio de las acciones de Aptiv durante 2026 fue tan grande que la compañía fue expulsada del S&P 500 y reubicada en el S&P SmallCap 600, el índice de empresas más chicas.",
-      "detail": "Cuando una empresa cae del S&P 500, suele ocurrir una venta masiva adicional de sus acciones, porque los fondos que replican ese índice están obligados a deshacerse de ellas. Esto ilustra cómo los índices bursátiles no son solo rankings: tienen efectos concretos sobre los flujos de dinero. Para un inversor en formación, es un ejemplo claro de cómo la composición de un índice afecta el mercado.",
-      "tags": [
-        "acciones",
-        "índices",
-        "S&P 500"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-      "published_at": "2026-12-29T17:26:00Z",
-      "fecha_evento": "2026-12-29",
-      "tickers": [
-        "APTV"
-      ]
-    },
-    {
-      "id": "japan-megabanks-india-dic2026",
-      "type": "economia",
-      "title": "Los grandes bancos japoneses apuestan miles de millones al boom crediticio de India",
-      "summary": "Los principales bancos de Japón están realizando inversiones millonarias en India, apostando al crecimiento de su economía mientras los bancos occidentales miran el mercado con más cautela.",
-      "detail": "India es hoy una de las economías que más crece en el mundo, lo que la convierte en un destino atractivo para el capital extranjero. Que los megabancos japoneses apuesten fuerte ahí muestra cómo el dinero global fluye hacia donde hay crecimiento. Para quien aprende finanzas, esto es un ejemplo de cómo los bancos evalúan mercados emergentes y toman decisiones de expansión internacional.",
+      "title": "Los grandes bancos japoneses apuestan miles de millones a la expansión crediticia de India",
+      "summary": "Los principales bancos de Japón están realizando inversiones multimillonarias en India, apostando al crecimiento de su economía, mientras los bancos occidentales avanzan con más cautela en ese mercado.",
+      "detail": "India es una de las economías de mayor crecimiento del mundo, lo que la convierte en un destino atractivo para bancos que buscan expandir sus carteras de crédito. Cuando bancos grandes de economías desarrolladas invierten en mercados emergentes, es una señal de confianza en el crecimiento de esa región. Este tipo de movimientos también muestra cómo el capital fluye globalmente buscando mejores retornos.",
       "tags": [
         "bancos",
         "India",
@@ -77,13 +92,13 @@
     {
       "id": "starbucks-menu-2027",
       "type": "empresa",
-      "title": "Starbucks probará nuevos alimentos en 2027 en medio de su plan de recuperación",
-      "summary": "Starbucks anunció que en 2027 va a testear nuevos productos de comida, incluyendo bocados de inspiración italiana, panes y actualizaciones en sus sándwiches de desayuno, como parte de su estrategia de recuperación del negocio.",
-      "detail": "Cuando una empresa grande como Starbucks lanza cambios en su menú, no es solo una decisión gastronómica: es una señal de que busca atraer más clientes y mejorar sus ingresos. Para un inversor en formación, seguir este tipo de movimientos ayuda a entender cómo las compañías intentan revertir caídas en ventas y qué impacto pueden tener en sus resultados futuros.",
+      "title": "Starbucks planea probar nuevos alimentos en 2027 para impulsar su recuperación",
+      "summary": "Starbucks anunció que en 2027 va a testear nuevos productos de comida, incluyendo porciones inspiradas en pizza, productos de panadería y versiones actualizadas de sus sándwiches de desayuno, como parte de su estrategia de recuperación.",
+      "detail": "Starbucks viene atravesando un período de ajuste en su modelo de negocio. Ampliar el menú de alimentos es una estrategia para aumentar el ticket promedio por cliente y atraer más visitas. Para inversores, estos anuncios son señales sobre la dirección estratégica de la empresa y pueden influir en la cotización de la acción a mediano plazo.",
       "tags": [
-        "empresa",
+        "Starbucks",
         "consumo",
-        "estrategia"
+        "estrategia empresarial"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
@@ -111,19 +126,19 @@
       "label": "MEP",
       "valor": "$1.653",
       "valor_num": 1652.7,
-      "delta_pct": 0.04
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.741",
       "valor_num": 1741.1,
-      "delta_pct": -0.14
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.110",
-      "valor_num": 48110.0,
-      "delta_pct": -1.02
+      "valor": "US$ 48.598",
+      "valor_num": 48598.0,
+      "delta_pct": 0.8
     },
     {
       "label": "S&P 500",
@@ -133,9 +148,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.555",
-      "valor_num": 3555.2,
-      "delta_pct": -1.75
+      "valor": "US$ 3.548",
+      "valor_num": 3547.8,
+      "delta_pct": -1.96
     }
   ]
 }
