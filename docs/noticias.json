@@ -1,104 +1,108 @@
 {
-  "generated_at": "2026-12-30T12:02:44.115009+00:00",
+  "generated_at": "2026-12-30T22:02:47.481251+00:00",
   "items": [
     {
-      "id": "fed-dovish-pivot-2027",
+      "id": "fed-rates-inflation-2027",
       "type": "discurso",
-      "title": "Estratega prevé que la Fed dejará de subir tasas antes de lo esperado",
-      "summary": "Tom Lee, estratega de mercados, pronosticó que la Reserva Federal de EE.UU. adoptará una postura neutral en 2027 y luego comenzará a bajar las tasas de interés, antes de lo que el mercado anticipa.",
-      "detail": "Cuando la Fed sube tasas, el crédito se encarece y los activos de riesgo (acciones, bonos emergentes) suelen caer. Si baja tasas antes de lo esperado, ocurre lo contrario: fluye más capital hacia mercados como el argentino. Este tipo de pronósticos mueve expectativas y puede anticipar movimientos en bonos y dólares a nivel global.",
+      "title": "La Fed considera subir tasas más agresivamente tras estancamiento en la lucha contra la inflación",
+      "summary": "Funcionarios de la Reserva Federal señalaron que están dispuestos a subir las tasas de interés con más fuerza en 2027, luego de que la inflación dejó de bajar a principios de diciembre.",
+      "detail": "Cuando la inflación se estanca, los bancos centrales enfrentan el dilema de apretarle más a la economía para bajar los precios, aunque eso implique más costo para empresas y consumidores. Que la Fed muestre esta postura es una señal importante para los mercados: tasas más altas encarecen el crédito globalmente, afectan el precio de los bonos y suelen presionar a las bolsas. Para Argentina, donde el costo del financiamiento externo depende mucho de las tasas americanas, este tipo de decisiones tiene impacto directo.",
       "tags": [
         "Fed",
-        "tasas",
-        "política monetaria"
+        "tasas de interés",
+        "inflación"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-      "published_at": "2026-12-30T11:47:00Z",
+      "source_url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T19:42:00Z",
       "fecha_evento": "2026-12-30",
       "tickers": []
     },
     {
-      "id": "ai-ceos-congress-regulation",
-      "type": "economia",
-      "title": "Los CEO de IA deberán enfrentar al nuevo Congreso demócrata y posibles regulaciones",
-      "summary": "Los principales líderes de empresas de inteligencia artificial se preparan para comparecer ante el nuevo Congreso de mayoría demócrata, que podría impulsar nuevas reglas de seguridad para el sector.",
-      "detail": "La regulación de IA es un tema clave para entender el futuro de las grandes tecnológicas. Algunos expertos señalan que reglas más estrictas podrían beneficiar a las empresas grandes (Big Tech) porque elevan los costos de entrada para competidores más chicos. Para inversores, esto afecta las valuaciones del sector tecnológico a largo plazo.",
-      "tags": [
-        "inteligencia artificial",
-        "regulación",
-        "Big Tech"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-      "published_at": "2026-12-30T11:27:00Z",
-      "fecha_evento": "2026-12-30",
-      "tickers": []
-    },
-    {
-      "id": "death-cross-dow-sp500",
+      "id": "treasury-yield-5pct-2026",
       "type": "mercado",
-      "title": "El Dow y el S&P 500 marcan sus primeras 'cruces de la muerte' desde abril de 2025",
-      "summary": "El Dow Jones y el S&P 500 formaron una señal técnica llamada 'death cross' (cruz de la muerte), que ocurre cuando el promedio móvil de corto plazo cae por debajo del de largo plazo, algo que no pasaba desde abril de 2025.",
-      "detail": "La 'cruz de la muerte' es una señal del análisis técnico que suele interpretarse como una advertencia de tendencia bajista en los mercados. Sin embargo, los analistas advierten que es un indicador rezagado: muchas veces refleja caídas que ya ocurrieron más que predecir nuevas. Aun así, genera atención porque puede influir en el comportamiento de inversores que siguen estas señales.",
+      "title": "El bono del Tesoro a 10 años de EE.UU. terminaría el año por encima del 5% por primera vez desde 2001",
+      "summary": "El rendimiento del bono del Tesoro estadounidense a 10 años está en camino de cerrar 2026 sobre el 5%, un nivel que no se veía desde hace más de dos décadas, luego de semanas de suba sostenida.",
+      "detail": "El rendimiento de los bonos del Tesoro americano es el principal referente de tasa 'libre de riesgo' del mundo. Cuando sube, los inversores exigen más retorno por todo tipo de activos, lo que suele bajar el precio de las acciones y encarecer la deuda de países emergentes como Argentina. Que el rendimiento esté en máximos desde 2001 es una señal de que el mercado espera tasas altas por más tiempo, lo cual presiona los activos financieros a nivel global.",
       "tags": [
-        "bolsa",
-        "análisis técnico",
-        "S&P 500"
+        "bonos",
+        "tasas",
+        "mercado"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "published_at": "2026-12-30T01:33:00Z",
+      "source_url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T19:41:00Z",
       "fecha_evento": "2026-12-30",
       "tickers": [
-        "^DJI",
-        "^GSPC"
+        "TLT",
+        "TNX"
       ]
     },
     {
-      "id": "gdp-usa-cero-fin-2026",
-      "type": "economia",
-      "title": "La economía de EE.UU. podría terminar 2026 sin crecimiento",
-      "summary": "Después de registrar el crecimiento más rápido en tres años, la economía estadounidense podría mostrar crecimiento nulo en el último tramo de 2026, según datos anticipados del PBI.",
-      "detail": "El PBI (o GDP) es el principal indicador del tamaño de una economía. Un trimestre sin crecimiento después de uno muy fuerte puede ser señal de desaceleración, lo que influye en las decisiones de la Fed sobre tasas y en el humor de los mercados globales. Para Argentina, lo que pasa con la economía de EE.UU. impacta en el precio de los commodities y en el flujo de capitales hacia emergentes.",
+      "id": "vix-minimo-octubre-2026",
+      "type": "mercado",
+      "title": "El VIX está en su nivel más bajo desde octubre y podría anticipar turbulencias en los mercados",
+      "summary": "El índice del miedo de Wall Street bajó a su nivel mínimo desde octubre, lo que algunos analistas interpretan como señal de exceso de confianza justo antes de que lleguen datos económicos clave.",
+      "detail": "El VIX mide cuánta volatilidad esperan los inversores en el mercado americano. Cuando está muy bajo, suele indicar que todos están tranquilos y pocos se están cubriendo ante posibles caídas. Históricamente, esa calma excesiva puede preceder a correcciones bruscas, especialmente cuando se acercan publicaciones de datos económicos importantes. Para quien está aprendiendo finanzas, el VIX es una herramienta útil para leer el 'termómetro' del mercado.",
       "tags": [
-        "PBI",
-        "economía EE.UU.",
-        "crecimiento"
+        "VIX",
+        "volatilidad",
+        "bolsa"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-      "published_at": "2026-12-29T18:43:00Z",
-      "fecha_evento": "2026-12-29",
-      "tickers": []
+      "source_url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T19:01:00Z",
+      "fecha_evento": "2026-12-30",
+      "tickers": [
+        "VIX"
+      ]
     },
     {
-      "id": "japan-megabanks-india",
-      "type": "mercado",
-      "title": "Los grandes bancos japoneses apuestan miles de millones a la expansión crediticia de India",
-      "summary": "Los principales bancos de Japón están realizando inversiones multimillonarias en India, apostando al crecimiento de su economía, mientras los bancos occidentales avanzan con más cautela en ese mercado.",
-      "detail": "India es una de las economías de mayor crecimiento del mundo, lo que la convierte en un destino atractivo para bancos que buscan expandir sus carteras de crédito. Cuando bancos grandes de economías desarrolladas invierten en mercados emergentes, es una señal de confianza en el crecimiento de esa región. Este tipo de movimientos también muestra cómo el capital fluye globalmente buscando mejores retornos.",
+      "id": "palantir-pentagon-ai-2027",
+      "type": "empresa",
+      "title": "Palantir proyecta duplicar sus ingresos del Pentágono en 2027 gracias a su sistema de IA militar",
+      "summary": "Según un analista de William Blair, el sistema de IA militar de Palantir ya supera los 1.000 millones de dólares anualizados en ingresos y podría llegar a 2.000 millones en 2027.",
+      "detail": "Palantir es una empresa que desarrolla software de análisis de datos, muy usada por gobiernos y el ejército americano. Este anuncio muestra cómo la inteligencia artificial se está convirtiendo en un negocio estratégico para la defensa, y que empresas de tecnología pueden crecer fuertemente gracias a contratos gubernamentales. Para inversores que siguen el sector tech, es un indicador de hacia dónde fluye el gasto público en EE.UU.",
       "tags": [
-        "bancos",
-        "India",
-        "inversión"
+        "IA",
+        "defensa",
+        "tecnología"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T20:11:00Z",
+      "fecha_evento": "2026-12-30",
+      "tickers": [
+        "PLTR"
+      ]
+    },
+    {
+      "id": "quiebras-restaurantes-2026",
+      "type": "economia",
+      "title": "Las quiebras de restaurantes en EE.UU. alcanzaron un récord histórico en 2026",
+      "summary": "Según BankruptcyData, en 2026 hubo al menos 790 quiebras de restaurantes en Estados Unidos, la cifra más alta registrada hasta ahora.",
+      "detail": "El sector gastronómico es uno de los más sensibles a los cambios en el consumo, los costos y las tasas de interés. Un récord de quiebras indica que muchos negocios no pudieron absorber los mayores costos laborales, el encarecimiento del crédito y una posible moderación en el gasto de los consumidores. Este dato es un termómetro de la economía real americana y muestra las consecuencias concretas de un entorno de tasas altas.",
+      "tags": [
+        "quiebras",
+        "consumo",
+        "economía"
       ],
       "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "published_at": "2026-12-28T02:01:54Z",
-      "fecha_evento": "2026-12-28",
+      "source_url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "published_at": "2026-12-30T17:39:28Z",
+      "fecha_evento": "2026-12-30",
       "tickers": []
     },
     {
       "id": "starbucks-menu-2027",
       "type": "empresa",
-      "title": "Starbucks planea probar nuevos alimentos en 2027 para impulsar su recuperación",
-      "summary": "Starbucks anunció que en 2027 va a testear nuevos productos de comida, incluyendo porciones inspiradas en pizza, productos de panadería y versiones actualizadas de sus sándwiches de desayuno, como parte de su estrategia de recuperación.",
-      "detail": "Starbucks viene atravesando un período de ajuste en su modelo de negocio. Ampliar el menú de alimentos es una estrategia para aumentar el ticket promedio por cliente y atraer más visitas. Para inversores, estos anuncios son señales sobre la dirección estratégica de la empresa y pueden influir en la cotización de la acción a mediano plazo.",
+      "title": "Starbucks probará nuevos alimentos en 2027 como parte de su plan de recuperación",
+      "summary": "La cadena de cafeterías anunció que en 2027 va a testear nuevos productos de comida, incluyendo porciones estilo pizza, panificados y mejoras en sus sándwiches de desayuno.",
+      "detail": "Cuando una empresa grande como Starbucks lanza cambios en su menú, suele ser parte de una estrategia más amplia para recuperar ventas o atraer clientes. Para inversores, el seguimiento de estas iniciativas ayuda a evaluar si el plan de negocios de la empresa está funcionando. Es un buen ejemplo de cómo las decisiones operativas de una compañía pueden anticipar movimientos en sus resultados financieros futuros.",
       "tags": [
-        "Starbucks",
         "consumo",
-        "estrategia empresarial"
+        "estrategia",
+        "empresa"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
@@ -107,6 +111,23 @@
       "tickers": [
         "SBUX"
       ]
+    },
+    {
+      "id": "japon-bancos-india-2026",
+      "type": "economia",
+      "title": "Los grandes bancos japoneses apuestan miles de millones de dólares al boom crediticio de India",
+      "summary": "Los gigantes bancarios de Japón están invirtiendo fuertemente en India, mientras los bancos occidentales observan con cautela el crecimiento del mercado crediticio indio.",
+      "detail": "India es hoy una de las economías de más rápido crecimiento del mundo, lo que atrae capital externo en busca de mayor rentabilidad. Que los bancos japoneses apuesten fuerte en India muestra cómo el capital fluye hacia mercados emergentes cuando las tasas en los países desarrollados se vuelven más atractivas solo en el corto plazo. Para quien aprende finanzas, es un ejemplo de cómo las decisiones de inversión internacionales reflejan expectativas de crecimiento y búsqueda de rendimiento.",
+      "tags": [
+        "India",
+        "inversión",
+        "banca"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "published_at": "2026-12-28T02:01:54Z",
+      "fecha_evento": "2026-12-28",
+      "tickers": []
     }
   ],
   "ticker": [
@@ -118,39 +139,39 @@
     },
     {
       "label": "DÓLAR BLUE",
-      "valor": "$1.720",
-      "valor_num": 1720.0,
-      "delta_pct": 0.0
+      "valor": "$1.715",
+      "valor_num": 1715.0,
+      "delta_pct": -0.29
     },
     {
       "label": "MEP",
-      "valor": "$1.653",
-      "valor_num": 1652.7,
-      "delta_pct": 0.0
+      "valor": "$1.668",
+      "valor_num": 1667.5,
+      "delta_pct": 0.9
     },
     {
       "label": "CCL",
-      "valor": "$1.741",
-      "valor_num": 1741.1,
-      "delta_pct": 0.0
+      "valor": "$1.751",
+      "valor_num": 1750.6,
+      "delta_pct": 0.55
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.598",
-      "valor_num": 48598.0,
-      "delta_pct": 0.8
+      "valor": "US$ 48.822",
+      "valor_num": 48822.0,
+      "delta_pct": 1.51
     },
     {
       "label": "S&P 500",
-      "valor": "7.393",
-      "valor_num": 7393.4,
-      "delta_pct": 0.6
+      "valor": "7.331",
+      "valor_num": 7331.44,
+      "delta_pct": 0.18
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.548",
-      "valor_num": 3547.8,
-      "delta_pct": -1.96
+      "valor": "US$ 3.532",
+      "valor_num": 3532.4,
+      "delta_pct": -2.38
     }
   ]
 }
