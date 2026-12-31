@@ -1,132 +1,115 @@
 {
-  "generated_at": "2026-12-30T22:02:47.481251+00:00",
+  "generated_at": "2026-12-31T12:02:38.492180+00:00",
   "items": [
     {
-      "id": "fed-rates-inflation-2027",
-      "type": "discurso",
-      "title": "La Fed considera subir tasas más agresivamente tras estancamiento en la lucha contra la inflación",
-      "summary": "Funcionarios de la Reserva Federal señalaron que están dispuestos a subir las tasas de interés con más fuerza en 2027, luego de que la inflación dejó de bajar a principios de diciembre.",
-      "detail": "Cuando la inflación se estanca, los bancos centrales enfrentan el dilema de apretarle más a la economía para bajar los precios, aunque eso implique más costo para empresas y consumidores. Que la Fed muestre esta postura es una señal importante para los mercados: tasas más altas encarecen el crédito globalmente, afectan el precio de los bonos y suelen presionar a las bolsas. Para Argentina, donde el costo del financiamiento externo depende mucho de las tasas americanas, este tipo de decisiones tiene impacto directo.",
+      "id": "china-pmi-diciembre-2026",
+      "type": "economia",
+      "title": "La actividad fabril de China se contrae por tercer mes seguido",
+      "summary": "El PMI manufacturero de China volvió a caer en diciembre, acumulando tres meses consecutivos de contracción. En cambio, el PMI de servicios llegó a 50, recuperándose levemente respecto a noviembre (49.7).",
+      "detail": "El PMI (Índice de Gerentes de Compras) es un termómetro mensual de la economía: por encima de 50 indica expansión, por debajo contracción. Que la industria china lleve tres meses en contracción es una señal de debilidad en la mayor fábrica del mundo, lo que puede afectar los precios de materias primas que Argentina exporta, como la soja. El sector servicios rebotando justo a 50 muestra que la economía china no está cayendo en picada, pero tampoco crece con fuerza.",
       "tags": [
-        "Fed",
-        "tasas de interés",
-        "inflación"
+        "China",
+        "PMI",
+        "materias primas"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-      "published_at": "2026-12-30T19:42:00Z",
-      "fecha_evento": "2026-12-30",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "published_at": "2026-12-31T02:42:53Z",
+      "fecha_evento": "2026-12-31",
       "tickers": []
     },
     {
-      "id": "treasury-yield-5pct-2026",
+      "id": "cobre-aranceles-trump-2026",
       "type": "mercado",
-      "title": "El bono del Tesoro a 10 años de EE.UU. terminaría el año por encima del 5% por primera vez desde 2001",
-      "summary": "El rendimiento del bono del Tesoro estadounidense a 10 años está en camino de cerrar 2026 sobre el 5%, un nivel que no se veía desde hace más de dos décadas, luego de semanas de suba sostenida.",
-      "detail": "El rendimiento de los bonos del Tesoro americano es el principal referente de tasa 'libre de riesgo' del mundo. Cuando sube, los inversores exigen más retorno por todo tipo de activos, lo que suele bajar el precio de las acciones y encarecer la deuda de países emergentes como Argentina. Que el rendimiento esté en máximos desde 2001 es una señal de que el mercado espera tasas altas por más tiempo, lo cual presiona los activos financieros a nivel global.",
+      "title": "El precio del cobre se dispara por los nuevos aranceles de Trump",
+      "summary": "El cobre subió con fuerza tras el último anuncio arancelario de Trump, lo que benefició a las mineras del metal pero perjudicó a sectores que lo usan como insumo, como la construcción.",
+      "detail": "El cobre es un metal clave en la construcción, electrónica y energías renovables. Cuando los aranceles restringen su importación, la oferta local se reduce y el precio sube. Esto beneficia a quienes lo producen (mineras), pero perjudica a quienes lo consumen como insumo (constructoras, fabricantes). Este mecanismo ilustra cómo una política comercial crea ganadores y perdedores en el mercado de acciones al mismo tiempo.",
       "tags": [
-        "bonos",
-        "tasas",
-        "mercado"
+        "cobre",
+        "aranceles",
+        "materias primas"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-      "published_at": "2026-12-30T19:41:00Z",
-      "fecha_evento": "2026-12-30",
+      "source_url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+      "published_at": "2026-12-31T09:59:00Z",
+      "fecha_evento": "2026-12-31",
       "tickers": [
-        "TLT",
-        "TNX"
+        "SCCO",
+        "FCX"
       ]
     },
     {
-      "id": "vix-minimo-octubre-2026",
+      "id": "bitcoin-50000-criptografia-2026",
       "type": "mercado",
-      "title": "El VIX está en su nivel más bajo desde octubre y podría anticipar turbulencias en los mercados",
-      "summary": "El índice del miedo de Wall Street bajó a su nivel mínimo desde octubre, lo que algunos analistas interpretan como señal de exceso de confianza justo antes de que lleguen datos económicos clave.",
-      "detail": "El VIX mide cuánta volatilidad esperan los inversores en el mercado americano. Cuando está muy bajo, suele indicar que todos están tranquilos y pocos se están cubriendo ante posibles caídas. Históricamente, esa calma excesiva puede preceder a correcciones bruscas, especialmente cuando se acercan publicaciones de datos económicos importantes. Para quien está aprendiendo finanzas, el VIX es una herramienta útil para leer el 'termómetro' del mercado.",
+      "title": "Bitcoin supera los USD 50.000 en un rally de fin de año por avances en criptografía",
+      "summary": "Bitcoin rompió la barrera de los 50.000 dólares en el último día del año, impulsado por un acuerdo entre desarrolladores sobre cómo proteger su criptografía ante amenazas de computación cuántica.",
+      "detail": "La computación cuántica representa una amenaza potencial para los sistemas de encriptación que protegen a Bitcoin, porque podría romper los algoritmos actuales. Que los desarrolladores lleguen a un acuerdo sobre cómo enfrentar eso genera confianza en la red y puede impulsar la demanda. Este episodio muestra que el precio de los activos cripto no solo depende de la oferta y demanda, sino también de noticias técnicas y de gobernanza de la red.",
       "tags": [
-        "VIX",
-        "volatilidad",
-        "bolsa"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
-      "published_at": "2026-12-30T19:01:00Z",
-      "fecha_evento": "2026-12-30",
-      "tickers": [
-        "VIX"
-      ]
-    },
-    {
-      "id": "palantir-pentagon-ai-2027",
-      "type": "empresa",
-      "title": "Palantir proyecta duplicar sus ingresos del Pentágono en 2027 gracias a su sistema de IA militar",
-      "summary": "Según un analista de William Blair, el sistema de IA militar de Palantir ya supera los 1.000 millones de dólares anualizados en ingresos y podría llegar a 2.000 millones en 2027.",
-      "detail": "Palantir es una empresa que desarrolla software de análisis de datos, muy usada por gobiernos y el ejército americano. Este anuncio muestra cómo la inteligencia artificial se está convirtiendo en un negocio estratégico para la defensa, y que empresas de tecnología pueden crecer fuertemente gracias a contratos gubernamentales. Para inversores que siguen el sector tech, es un indicador de hacia dónde fluye el gasto público en EE.UU.",
-      "tags": [
-        "IA",
-        "defensa",
+        "Bitcoin",
+        "cripto",
         "tecnología"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
-      "published_at": "2026-12-30T20:11:00Z",
-      "fecha_evento": "2026-12-30",
+      "source_url": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
+      "published_at": "2026-12-31T11:28:00Z",
+      "fecha_evento": "2026-12-31",
       "tickers": [
-        "PLTR"
+        "BTC-USD"
       ]
     },
     {
-      "id": "quiebras-restaurantes-2026",
+      "id": "ciberseguridad-acciones-2027",
+      "type": "mercado",
+      "title": "Las acciones de ciberseguridad tuvieron un año récord y el 2027 pinta igual de fuerte",
+      "summary": "Acciones como Palo Alto, CrowdStrike y Okta acumularon ganancias de tres dígitos en 2026, impulsadas por una aceleración de ataques cibernéticos vinculados a la inteligencia artificial.",
+      "detail": "El sector de ciberseguridad se beneficia cada vez que aumentan las amenazas digitales, porque empresas y gobiernos aumentan su gasto en protección. La conexión con la IA es doble: por un lado, la IA permite ataques más sofisticados; por el otro, las mismas empresas de ciberseguridad usan IA para defenderse. Para un inversor en formación, este caso muestra cómo una tendencia tecnológica puede crear un sector entero de alto crecimiento.",
+      "tags": [
+        "ciberseguridad",
+        "acciones",
+        "inteligencia artificial"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+      "published_at": "2026-12-31T11:40:00Z",
+      "fecha_evento": "2026-12-31",
+      "tickers": [
+        "PANW",
+        "CRWD",
+        "OKTA"
+      ]
+    },
+    {
+      "id": "spacex-objetivo-1-trillion-2027",
+      "type": "empresa",
+      "title": "Wall Street dice que el objetivo de USD 1 billón en ingresos de SpaceX para 2027 no es tan descabellado",
+      "summary": "Analistas de Wall Street ven a SpaceX más como una empresa de infraestructura de IA que como una compañía de cohetes, lo que justificaría valuaciones muy elevadas para 2027.",
+      "detail": "Cuando el mercado reencuadra una empresa —de 'lanzadora de cohetes' a 'infraestructura de IA'— cambia radicalmente cómo se la valúa. Las empresas de infraestructura tecnológica suelen cotizar a múltiplos mucho más altos porque se espera que sus ingresos sean recurrentes y escalables. Este caso enseña cómo el relato (o 'narrative') que rodea a una empresa puede impactar tanto en su valuación como sus resultados concretos.",
+      "tags": [
+        "SpaceX",
+        "valuación",
+        "inteligencia artificial"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
+      "published_at": "2026-12-31T12:00:00Z",
+      "fecha_evento": "2026-12-31",
+      "tickers": []
+    },
+    {
+      "id": "quiebras-restaurantes-record-2026",
       "type": "economia",
-      "title": "Las quiebras de restaurantes en EE.UU. alcanzaron un récord histórico en 2026",
-      "summary": "Según BankruptcyData, en 2026 hubo al menos 790 quiebras de restaurantes en Estados Unidos, la cifra más alta registrada hasta ahora.",
-      "detail": "El sector gastronómico es uno de los más sensibles a los cambios en el consumo, los costos y las tasas de interés. Un récord de quiebras indica que muchos negocios no pudieron absorber los mayores costos laborales, el encarecimiento del crédito y una posible moderación en el gasto de los consumidores. Este dato es un termómetro de la economía real americana y muestra las consecuencias concretas de un entorno de tasas altas.",
+      "title": "Las quiebras de restaurantes en EE.UU. llegaron a un récord histórico en 2026",
+      "summary": "Al menos 790 restaurantes se declararon en quiebra durante 2026 en Estados Unidos, la cifra más alta registrada según BankruptcyData.",
+      "detail": "El sector gastronómico es uno de los más sensibles a la inflación y al consumo: cuando los costos suben (alimentos, alquileres, salarios) y los consumidores recortan gastos, los márgenes se comprimen y muchos negocios no sobreviven. Un récord de quiebras en este rubro puede ser una señal de que la presión económica sobre el consumidor americano sigue siendo alta, lo cual tiene implicancias para las perspectivas de la economía estadounidense en general.",
       "tags": [
         "quiebras",
         "consumo",
-        "economía"
+        "economía EE.UU."
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "published_at": "2026-12-30T17:39:28Z",
       "fecha_evento": "2026-12-30",
-      "tickers": []
-    },
-    {
-      "id": "starbucks-menu-2027",
-      "type": "empresa",
-      "title": "Starbucks probará nuevos alimentos en 2027 como parte de su plan de recuperación",
-      "summary": "La cadena de cafeterías anunció que en 2027 va a testear nuevos productos de comida, incluyendo porciones estilo pizza, panificados y mejoras en sus sándwiches de desayuno.",
-      "detail": "Cuando una empresa grande como Starbucks lanza cambios en su menú, suele ser parte de una estrategia más amplia para recuperar ventas o atraer clientes. Para inversores, el seguimiento de estas iniciativas ayuda a evaluar si el plan de negocios de la empresa está funcionando. Es un buen ejemplo de cómo las decisiones operativas de una compañía pueden anticipar movimientos en sus resultados financieros futuros.",
-      "tags": [
-        "consumo",
-        "estrategia",
-        "empresa"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-      "published_at": "2026-12-29T14:03:05Z",
-      "fecha_evento": "2026-12-29",
-      "tickers": [
-        "SBUX"
-      ]
-    },
-    {
-      "id": "japon-bancos-india-2026",
-      "type": "economia",
-      "title": "Los grandes bancos japoneses apuestan miles de millones de dólares al boom crediticio de India",
-      "summary": "Los gigantes bancarios de Japón están invirtiendo fuertemente en India, mientras los bancos occidentales observan con cautela el crecimiento del mercado crediticio indio.",
-      "detail": "India es hoy una de las economías de más rápido crecimiento del mundo, lo que atrae capital externo en busca de mayor rentabilidad. Que los bancos japoneses apuesten fuerte en India muestra cómo el capital fluye hacia mercados emergentes cuando las tasas en los países desarrollados se vuelven más atractivas solo en el corto plazo. Para quien aprende finanzas, es un ejemplo de cómo las decisiones de inversión internacionales reflejan expectativas de crecimiento y búsqueda de rendimiento.",
-      "tags": [
-        "India",
-        "inversión",
-        "banca"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "published_at": "2026-12-28T02:01:54Z",
-      "fecha_evento": "2026-12-28",
       "tickers": []
     }
   ],
@@ -141,25 +124,25 @@
       "label": "DÓLAR BLUE",
       "valor": "$1.715",
       "valor_num": 1715.0,
-      "delta_pct": -0.29
+      "delta_pct": 0.0
     },
     {
       "label": "MEP",
       "valor": "$1.668",
       "valor_num": 1667.5,
-      "delta_pct": 0.9
+      "delta_pct": 0.0
     },
     {
       "label": "CCL",
       "valor": "$1.751",
       "valor_num": 1750.6,
-      "delta_pct": 0.55
+      "delta_pct": 0.0
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 48.822",
-      "valor_num": 48822.0,
-      "delta_pct": 1.51
+      "valor": "US$ 50.958",
+      "valor_num": 50958.0,
+      "delta_pct": 4.84
     },
     {
       "label": "S&P 500",
@@ -169,9 +152,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.532",
-      "valor_num": 3532.4,
-      "delta_pct": -2.38
+      "valor": "US$ 3.564",
+      "valor_num": 3563.6,
+      "delta_pct": -1.1
     }
   ]
 }
