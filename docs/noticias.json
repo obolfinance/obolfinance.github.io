@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-31T12:02:38.492180+00:00",
+  "generated_at": "2026-12-31T22:02:29.372023+00:00",
   "items": [
     {
       "id": "china-pmi-diciembre-2026",
       "type": "economia",
-      "title": "La actividad fabril de China se contrae por tercer mes seguido",
-      "summary": "El PMI manufacturero de China volvió a caer en diciembre, acumulando tres meses consecutivos de contracción. En cambio, el PMI de servicios llegó a 50, recuperándose levemente respecto a noviembre (49.7).",
-      "detail": "El PMI (Índice de Gerentes de Compras) es un termómetro mensual de la economía: por encima de 50 indica expansión, por debajo contracción. Que la industria china lleve tres meses en contracción es una señal de debilidad en la mayor fábrica del mundo, lo que puede afectar los precios de materias primas que Argentina exporta, como la soja. El sector servicios rebotando justo a 50 muestra que la economía china no está cayendo en picada, pero tampoco crece con fuerza.",
+      "title": "La actividad fabril de China cayó por tercer mes seguido",
+      "summary": "El PMI manufacturero de China volvió a contraerse en diciembre, acumulando tres meses consecutivos en zona de caída. El PMI de servicios llegó a 50, apenas por encima de los 49,7 de noviembre, cortando dos meses de contracción en ese sector.",
+      "detail": "El PMI (Índice de Gerentes de Compras) es un termómetro clave de la economía: valores por debajo de 50 indican contracción. Que la fábrica del mundo lleve tres meses seguidos en rojo sugiere debilidad en la demanda global, lo que puede impactar en los precios de materias primas que exporta Argentina. Además, una China más lenta suele presionar a la baja los precios de commodities como la soja.",
       "tags": [
         "China",
         "PMI",
-        "materias primas"
+        "economía global"
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
@@ -19,79 +19,38 @@
       "tickers": []
     },
     {
-      "id": "cobre-aranceles-trump-2026",
+      "id": "nvidia-peor-anio-2026",
       "type": "mercado",
-      "title": "El precio del cobre se dispara por los nuevos aranceles de Trump",
-      "summary": "El cobre subió con fuerza tras el último anuncio arancelario de Trump, lo que benefició a las mineras del metal pero perjudicó a sectores que lo usan como insumo, como la construcción.",
-      "detail": "El cobre es un metal clave en la construcción, electrónica y energías renovables. Cuando los aranceles restringen su importación, la oferta local se reduce y el precio sube. Esto beneficia a quienes lo producen (mineras), pero perjudica a quienes lo consumen como insumo (constructoras, fabricantes). Este mecanismo ilustra cómo una política comercial crea ganadores y perdedores en el mercado de acciones al mismo tiempo.",
+      "title": "Nvidia tuvo su peor año en bolsa desde 2022, pero los analistas apuestan a una recuperación en 2027",
+      "summary": "Las acciones de Nvidia cerraron 2026 con su peor desempeño anual desde 2022, afectadas por competencia creciente y un escándalo de seguridad nacional. Los analistas igual siguen siendo optimistas de cara a 2027.",
+      "detail": "Nvidia es el fabricante de chips más importante para inteligencia artificial y su acción suele usarse como termómetro del sector tech. Cuando una empresa líder cae fuerte en un año pero los analistas mantienen perspectivas positivas, el mercado está descontando que los problemas son temporales. Para quien aprende finanzas, este caso ilustra cómo los escándalos y la competencia pueden pesar sobre una acción incluso cuando los fundamentos del negocio siguen siendo sólidos.",
       "tags": [
-        "cobre",
-        "aranceles",
-        "materias primas"
+        "Nvidia",
+        "tecnología",
+        "acciones"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
-      "published_at": "2026-12-31T09:59:00Z",
+      "source_url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "published_at": "2026-12-31T20:35:00Z",
       "fecha_evento": "2026-12-31",
       "tickers": [
-        "SCCO",
-        "FCX"
+        "NVDA"
       ]
     },
     {
-      "id": "bitcoin-50000-criptografia-2026",
+      "id": "bonos-warning-5-porciento-2027",
       "type": "mercado",
-      "title": "Bitcoin supera los USD 50.000 en un rally de fin de año por avances en criptografía",
-      "summary": "Bitcoin rompió la barrera de los 50.000 dólares en el último día del año, impulsado por un acuerdo entre desarrolladores sobre cómo proteger su criptografía ante amenazas de computación cuántica.",
-      "detail": "La computación cuántica representa una amenaza potencial para los sistemas de encriptación que protegen a Bitcoin, porque podría romper los algoritmos actuales. Que los desarrolladores lleguen a un acuerdo sobre cómo enfrentar eso genera confianza en la red y puede impulsar la demanda. Este episodio muestra que el precio de los activos cripto no solo depende de la oferta y demanda, sino también de noticias técnicas y de gobernanza de la red.",
+      "title": "El mercado de bonos manda una señal de alerta del 5% para las acciones y la economía en 2027",
+      "summary": "Economistas advierten que las tasas de los bonos rondando el 5% representan una señal de peligro para los mercados de acciones y para la economía global de cara a 2027. Según un economista, 'en algún momento algo va a ceder'.",
+      "detail": "Cuando las tasas de los bonos suben mucho, se vuelven una alternativa más atractiva que las acciones, lo que puede generar ventas en bolsa. Además, tasas altas encarecen el crédito para empresas y consumidores, frenando la economía. Este tipo de alertas del mercado de renta fija son importantes para entender cómo los bonos y las acciones se relacionan entre sí, un concepto central en finanzas.",
       "tags": [
-        "Bitcoin",
-        "cripto",
-        "tecnología"
+        "bonos",
+        "tasas",
+        "riesgo"
       ],
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
-      "published_at": "2026-12-31T11:28:00Z",
-      "fecha_evento": "2026-12-31",
-      "tickers": [
-        "BTC-USD"
-      ]
-    },
-    {
-      "id": "ciberseguridad-acciones-2027",
-      "type": "mercado",
-      "title": "Las acciones de ciberseguridad tuvieron un año récord y el 2027 pinta igual de fuerte",
-      "summary": "Acciones como Palo Alto, CrowdStrike y Okta acumularon ganancias de tres dígitos en 2026, impulsadas por una aceleración de ataques cibernéticos vinculados a la inteligencia artificial.",
-      "detail": "El sector de ciberseguridad se beneficia cada vez que aumentan las amenazas digitales, porque empresas y gobiernos aumentan su gasto en protección. La conexión con la IA es doble: por un lado, la IA permite ataques más sofisticados; por el otro, las mismas empresas de ciberseguridad usan IA para defenderse. Para un inversor en formación, este caso muestra cómo una tendencia tecnológica puede crear un sector entero de alto crecimiento.",
-      "tags": [
-        "ciberseguridad",
-        "acciones",
-        "inteligencia artificial"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "published_at": "2026-12-31T11:40:00Z",
-      "fecha_evento": "2026-12-31",
-      "tickers": [
-        "PANW",
-        "CRWD",
-        "OKTA"
-      ]
-    },
-    {
-      "id": "spacex-objetivo-1-trillion-2027",
-      "type": "empresa",
-      "title": "Wall Street dice que el objetivo de USD 1 billón en ingresos de SpaceX para 2027 no es tan descabellado",
-      "summary": "Analistas de Wall Street ven a SpaceX más como una empresa de infraestructura de IA que como una compañía de cohetes, lo que justificaría valuaciones muy elevadas para 2027.",
-      "detail": "Cuando el mercado reencuadra una empresa —de 'lanzadora de cohetes' a 'infraestructura de IA'— cambia radicalmente cómo se la valúa. Las empresas de infraestructura tecnológica suelen cotizar a múltiplos mucho más altos porque se espera que sus ingresos sean recurrentes y escalables. Este caso enseña cómo el relato (o 'narrative') que rodea a una empresa puede impactar tanto en su valuación como sus resultados concretos.",
-      "tags": [
-        "SpaceX",
-        "valuación",
-        "inteligencia artificial"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-      "published_at": "2026-12-31T12:00:00Z",
+      "source_url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "published_at": "2026-12-31T18:43:00Z",
       "fecha_evento": "2026-12-31",
       "tickers": []
     },
@@ -99,18 +58,54 @@
       "id": "quiebras-restaurantes-record-2026",
       "type": "economia",
       "title": "Las quiebras de restaurantes en EE.UU. llegaron a un récord histórico en 2026",
-      "summary": "Al menos 790 restaurantes se declararon en quiebra durante 2026 en Estados Unidos, la cifra más alta registrada según BankruptcyData.",
-      "detail": "El sector gastronómico es uno de los más sensibles a la inflación y al consumo: cuando los costos suben (alimentos, alquileres, salarios) y los consumidores recortan gastos, los márgenes se comprimen y muchos negocios no sobreviven. Un récord de quiebras en este rubro puede ser una señal de que la presión económica sobre el consumidor americano sigue siendo alta, lo cual tiene implicancias para las perspectivas de la economía estadounidense en general.",
+      "summary": "Al menos 790 restaurantes se declararon en quiebra en Estados Unidos durante 2026, la cifra más alta registrada según BankruptcyData.",
+      "detail": "El sector gastronómico es muy sensible al consumo y a los costos operativos como salarios e insumos. Un récord de quiebras indica que los consumidores están ajustando gastos o que los costos superaron los ingresos del sector. Este dato sirve como señal de estrés en la economía real de EE.UU., más allá de lo que muestran los índices bursátiles.",
       "tags": [
         "quiebras",
         "consumo",
-        "economía EE.UU."
+        "EE.UU."
       ],
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "published_at": "2026-12-30T17:39:28Z",
       "fecha_evento": "2026-12-30",
       "tickers": []
+    },
+    {
+      "id": "faa-acuerdo-ia-air-space-intelligence",
+      "type": "empresa",
+      "title": "La FAA de EE.UU. acordó una participación accionaria en una empresa de IA para aviación",
+      "summary": "La Administración Federal de Aviación de EE.UU. anunció un acuerdo con la firma Air Space Intelligence para mejorar el tráfico aéreo y modernizar la infraestructura usando inteligencia artificial. Es una participación de capital, no solo un contrato de servicios.",
+      "detail": "Que un organismo regulador del Estado tome una participación accionaria en una empresa privada de IA es poco usual y marca una tendencia de los gobiernos a involucrarse directamente en el sector tecnológico. Para quien aprende finanzas, este tipo de acuerdos muestra cómo la inversión pública puede impulsar valuaciones en startups de sectores estratégicos como la IA aplicada.",
+      "tags": [
+        "inteligencia artificial",
+        "aviación",
+        "gobierno"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "published_at": "2026-12-31T21:18:13Z",
+      "fecha_evento": "2026-12-31",
+      "tickers": []
+    },
+    {
+      "id": "starbucks-menu-2027",
+      "type": "empresa",
+      "title": "Starbucks probará nuevos alimentos en 2027 para impulsar su recuperación",
+      "summary": "Starbucks anunció que en 2027 va a testear nuevos productos de comida, incluyendo bocados inspirados en pizza, panes y sándwiches de desayuno actualizados, como parte de su estrategia de recuperación.",
+      "detail": "Cuando una empresa grande como Starbucks lanza cambios en su menú, suele ser una señal de que busca atraer más clientes y mejorar el ticket promedio por visita. Para inversores, estos movimientos estratégicos son indicadores de si la empresa está ejecutando bien su plan de negocios. El mercado suele mirar de cerca si las iniciativas de turnaround generan resultados concretos en ventas.",
+      "tags": [
+        "Starbucks",
+        "consumo",
+        "estrategia"
+      ],
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "published_at": "2026-12-29T14:03:05Z",
+      "fecha_evento": "2026-12-29",
+      "tickers": [
+        "SBUX"
+      ]
     }
   ],
   "ticker": [
@@ -140,21 +135,21 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 50.958",
-      "valor_num": 50958.0,
-      "delta_pct": 4.84
+      "valor": "US$ 49.373",
+      "valor_num": 49373.0,
+      "delta_pct": 1.15
     },
     {
       "label": "S&P 500",
-      "valor": "7.331",
-      "valor_num": 7331.44,
-      "delta_pct": 0.18
+      "valor": "7.266",
+      "valor_num": 7265.61,
+      "delta_pct": -1.53
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.564",
-      "valor_num": 3563.6,
-      "delta_pct": -1.1
+      "valor": "US$ 3.585",
+      "valor_num": 3584.8,
+      "delta_pct": -0.51
     }
   ]
 }
