@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "ley-de-gresham-moneda-mala-desplaza-buena",
+      "titulo": "La ley de Gresham: por qué gastás pesos y guardás dólares",
+      "bajada": "La moneda mala desplaza a la buena. Una regla del siglo XVI que explica por qué pagás el alquiler en pesos y guardás los dólares abajo del colchón.",
+      "categoria": "Historia",
+      "mundo": "historia",
+      "fecha": "2027-01-01"
+    },
+    {
       "slug": "sesgo-supervivencia-casos-de-exito",
       "titulo": "El sesgo de supervivencia: por qué solo escuchás a los que ganaron",
       "bajada": "Los casos de éxito que te llegan son una muestra tramposa. Te cuento cómo funciona el sesgo de supervivencia y por qué te hace tomar peores decisiones con tu plata.",
