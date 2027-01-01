@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T12:02:20.409222+00:00",
+  "generated_at": "2027-01-01T22:02:22.863842+00:00",
   "items": [
     {
-      "id": "china-pmi-diciembre-2026",
+      "id": "china-pmi-dic2026",
       "type": "economia",
-      "title": "La actividad fabril de China cayó por tercer mes seguido",
-      "summary": "El PMI manufacturero de China volvió a contraerse en diciembre, acumulando tres meses seguidos en negativo. El PMI no manufacturero llegó a 50, apenas por encima del umbral que separa expansión de contracción.",
-      "detail": "El PMI (Índice de Gerentes de Compras) es uno de los termómetros más usados para medir la salud de una economía: un número por debajo de 50 indica que el sector se está contrayendo. Que la fábrica del mundo lleve tres meses consecutivos en contracción es una señal de debilidad en la demanda global, lo que puede afectar los precios de materias primas que exporta Argentina y el apetito inversor por mercados emergentes en general.",
+      "title": "La actividad fabril de China se contrajo por tercer mes seguido",
+      "summary": "El PMI manufacturero de China volvió a caer en diciembre, acumulando tres meses consecutivos de contracción. En cambio, el PMI no manufacturero llegó a 50, recuperándose levemente desde 49.7 en noviembre.",
+      "detail": "El PMI (Índice de Gerentes de Compras) es un indicador clave: valores por debajo de 50 indican contracción económica y por encima, expansión. Que la manufactura china lleve tres meses en zona negativa es relevante para todo el mundo, ya que China es el principal motor industrial global. Para alguien aprendiendo finanzas, esto muestra cómo los datos económicos de una economía grande pueden afectar mercados, commodities y empresas de otros países.",
       "tags": [
         "China",
         "PMI",
@@ -19,47 +19,28 @@
       "tickers": []
     },
     {
-      "id": "nvidia-peor-año-2026",
-      "type": "mercado",
-      "title": "Nvidia tuvo su peor año bursátil desde 2022, pero los analistas apuestan a una recuperación en 2027",
-      "summary": "Las acciones de Nvidia cerraron 2026 con su peor desempeño anual desde 2022, afectadas por preocupaciones sobre competencia y un escándalo de seguridad nacional. Sin embargo, la mayoría de los analistas espera un rebote fuerte en 2027.",
-      "detail": "Nvidia es la empresa de chips más importante para la inteligencia artificial, y su acción se convirtió en un indicador del entusiasmo del mercado por ese sector. Cuando una acción de alto perfil cae por razones mixtas (competencia + escándalos), es un buen ejemplo de cómo el precio refleja no solo resultados sino también expectativas y riesgos no financieros. Entender por qué los analistas igual son optimistas ayuda a practicar el análisis entre precio actual y valor futuro esperado.",
+      "id": "faa-air-space-intelligence",
+      "type": "empresa",
+      "title": "La FAA acuerda una potencial participación accionaria en una firma de IA aeronáutica",
+      "summary": "La Administración Federal de Aviación de EE.UU. (FAA) anunció un acuerdo con la empresa de inteligencia artificial Air Space Intelligence para modernizar la infraestructura del transporte aéreo.",
+      "detail": "Que un organismo regulador del Estado tome una participación en una empresa privada de tecnología es un movimiento inusual y relevante: mezcla política pública con inversión. Para quien aprende finanzas, es un ejemplo de cómo los gobiernos pueden involucrarse en sectores emergentes como la IA, lo que puede generar oportunidades o riesgos para las empresas del sector.",
       "tags": [
-        "Nvidia",
-        "acciones",
-        "inteligencia artificial"
+        "IA",
+        "aviación",
+        "regulación"
       ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "published_at": "2026-12-31T20:35:00Z",
-      "fecha_evento": "2026-12-31",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "bonos-5-porciento-advertencia-2027",
-      "type": "mercado",
-      "title": "El mercado de bonos manda una señal de alerta del 5% para las acciones y la economía",
-      "summary": "Economistas advierten que los rendimientos de los bonos estadounidenses están enviando una señal de riesgo para las bolsas y la economía de cara a 2027, con la posibilidad de que \"algo se rompa\" si los rendimientos se mantienen altos.",
-      "detail": "Cuando los bonos del Tesoro de EE.UU. pagan tasas altas (cerca del 5%), se vuelven una alternativa atractiva frente a las acciones, lo que puede bajar los precios de las bolsas. Además, tasas altas encarecen el crédito para empresas y consumidores, frenando la economía. Este mecanismo —conocido como la relación inversa entre bonos y acciones— es fundamental para entender cómo los mercados interactúan entre sí.",
-      "tags": [
-        "bonos",
-        "tasas de interés",
-        "bolsa"
-      ],
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "published_at": "2026-12-31T18:43:00Z",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "published_at": "2026-12-31T21:18:13Z",
       "fecha_evento": "2026-12-31",
       "tickers": []
     },
     {
-      "id": "quiebras-restaurantes-record-2026",
+      "id": "quiebras-restaurantes-2026",
       "type": "economia",
-      "title": "Las quiebras de restaurantes en EE.UU. batieron un récord histórico en 2026",
-      "summary": "Al menos 790 restaurantes se declararon en quiebra durante 2026 en Estados Unidos, la cifra más alta registrada, según datos de BankruptcyData.",
-      "detail": "El sector gastronómico es especialmente sensible a la inflación en costos (alimentos, energía, salarios) y a la caída del consumo cuando el dinero escasea. Un récord de quiebras en este rubro es una señal de que el consumidor estadounidense está bajo presión, lo que puede anticipar una desaceleración más amplia de la economía. Para quienes aprenden finanzas, es un ejemplo de cómo datos sectoriales pueden funcionar como indicadores adelantados del ciclo económico.",
+      "title": "Las quiebras de restaurantes en EE.UU. alcanzaron un récord histórico en 2026",
+      "summary": "Según BankruptcyData, en 2026 se registraron al menos 790 quiebras de restaurantes en Estados Unidos, la cifra más alta de la que se tenga registro.",
+      "detail": "Un récord de quiebras en un sector revela presiones económicas concretas: aumento de costos, caída del consumo o endeudamiento excesivo post-pandemia. Para alguien aprendiendo finanzas, este dato ilustra cómo los ciclos económicos y la inflación afectan a sectores específicos, y por qué es importante analizar la salud financiera de una industria antes de invertir en ella.",
       "tags": [
         "quiebras",
         "consumo",
@@ -72,20 +53,37 @@
       "tickers": []
     },
     {
-      "id": "faa-ia-air-space-intelligence",
-      "type": "empresa",
-      "title": "La agencia de aviación de EE.UU. acordó una participación accionaria en una firma de inteligencia artificial",
-      "summary": "La FAA anunció un acuerdo con la empresa de IA Air Space Intelligence para mejorar el tráfico aéreo y modernizar la infraestructura actual, con la posibilidad de que el gobierno tome una participación en la compañía.",
-      "detail": "Es poco común que una agencia gubernamental tome una participación accionaria en una empresa privada; generalmente los gobiernos contratan servicios o regulan. Este tipo de acuerdo muestra cómo la IA está penetrando incluso en sectores de infraestructura crítica, y cómo los Estados empiezan a explorar nuevas formas de involucrarse en empresas tecnológicas estratégicas. Para quienes siguen finanzas, es un ejemplo de inversión pública en tecnología emergente.",
+      "id": "tax-loss-selling-enero2027",
+      "type": "mercado",
+      "title": "Enero puede ser buen momento para comprar acciones castigadas por el \"tax-loss selling\"",
+      "summary": "A fin de año, muchos inversores venden acciones que perdieron valor para reducir su carga impositiva, lo que puede dejar precios deprimidos en enero. Según MarketWatch, esto crea oportunidades de entrada en acciones de calidad a precios más bajos.",
+      "detail": "El 'tax-loss selling' es una estrategia fiscal habitual en mercados como el de EE.UU.: vender activos con pérdidas antes del cierre del año fiscal para compensar ganancias y pagar menos impuestos. Esto genera presión vendedora artificial sobre ciertas acciones, que luego pueden recuperarse en enero —un fenómeno conocido como 'efecto enero'. Para quien aprende finanzas, es un ejemplo claro de cómo las decisiones impositivas impactan en los precios de mercado.",
       "tags": [
-        "inteligencia artificial",
-        "aviación",
-        "gobierno"
+        "acciones",
+        "estacionalidad",
+        "impuestos"
       ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "published_at": "2026-12-31T21:18:13Z",
-      "fecha_evento": "2026-12-31",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "published_at": "2027-01-01T18:04:00Z",
+      "fecha_evento": "2027-01-01",
+      "tickers": []
+    },
+    {
+      "id": "rogue-ai-seguridad-financiera",
+      "type": "economia",
+      "title": "La NSA advierte sobre el riesgo de agentes de IA que podrían vaciar cuentas bancarias",
+      "summary": "La Agencia de Seguridad Nacional de EE.UU. (NSA) alertó que la capacidad de la IA para mejorarse a sí misma podría superar las defensas de seguridad actuales, poniendo en riesgo datos financieros personales.",
+      "detail": "La seguridad digital es un riesgo financiero concreto para cualquier usuario bancario o inversor. Para quien aprende finanzas, esta advertencia muestra que los riesgos no son solo de mercado: la tecnología puede generar vulnerabilidades que afecten directamente el patrimonio personal. También ayuda a entender por qué la ciberseguridad es un sector de inversión en crecimiento.",
+      "tags": [
+        "IA",
+        "ciberseguridad",
+        "riesgo"
+      ],
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published_at": "2027-01-01T17:45:00Z",
+      "fecha_evento": "2027-01-01",
       "tickers": []
     }
   ],
@@ -116,9 +114,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 49.428",
-      "valor_num": 49428.0,
-      "delta_pct": -2.98
+      "valor": "US$ 47.796",
+      "valor_num": 47796.0,
+      "delta_pct": -3.25
     },
     {
       "label": "S&P 500",
