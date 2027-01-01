@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T22:02:29.372023+00:00",
+  "generated_at": "2027-01-01T12:02:20.409222+00:00",
   "items": [
     {
       "id": "china-pmi-diciembre-2026",
       "type": "economia",
       "title": "La actividad fabril de China cayó por tercer mes seguido",
-      "summary": "El PMI manufacturero de China volvió a contraerse en diciembre, acumulando tres meses consecutivos en zona de caída. El PMI de servicios llegó a 50, apenas por encima de los 49,7 de noviembre, cortando dos meses de contracción en ese sector.",
-      "detail": "El PMI (Índice de Gerentes de Compras) es un termómetro clave de la economía: valores por debajo de 50 indican contracción. Que la fábrica del mundo lleve tres meses seguidos en rojo sugiere debilidad en la demanda global, lo que puede impactar en los precios de materias primas que exporta Argentina. Además, una China más lenta suele presionar a la baja los precios de commodities como la soja.",
+      "summary": "El PMI manufacturero de China volvió a contraerse en diciembre, acumulando tres meses seguidos en negativo. El PMI no manufacturero llegó a 50, apenas por encima del umbral que separa expansión de contracción.",
+      "detail": "El PMI (Índice de Gerentes de Compras) es uno de los termómetros más usados para medir la salud de una economía: un número por debajo de 50 indica que el sector se está contrayendo. Que la fábrica del mundo lleve tres meses consecutivos en contracción es una señal de debilidad en la demanda global, lo que puede afectar los precios de materias primas que exporta Argentina y el apetito inversor por mercados emergentes en general.",
       "tags": [
         "China",
         "PMI",
@@ -19,15 +19,15 @@
       "tickers": []
     },
     {
-      "id": "nvidia-peor-anio-2026",
+      "id": "nvidia-peor-año-2026",
       "type": "mercado",
-      "title": "Nvidia tuvo su peor año en bolsa desde 2022, pero los analistas apuestan a una recuperación en 2027",
-      "summary": "Las acciones de Nvidia cerraron 2026 con su peor desempeño anual desde 2022, afectadas por competencia creciente y un escándalo de seguridad nacional. Los analistas igual siguen siendo optimistas de cara a 2027.",
-      "detail": "Nvidia es el fabricante de chips más importante para inteligencia artificial y su acción suele usarse como termómetro del sector tech. Cuando una empresa líder cae fuerte en un año pero los analistas mantienen perspectivas positivas, el mercado está descontando que los problemas son temporales. Para quien aprende finanzas, este caso ilustra cómo los escándalos y la competencia pueden pesar sobre una acción incluso cuando los fundamentos del negocio siguen siendo sólidos.",
+      "title": "Nvidia tuvo su peor año bursátil desde 2022, pero los analistas apuestan a una recuperación en 2027",
+      "summary": "Las acciones de Nvidia cerraron 2026 con su peor desempeño anual desde 2022, afectadas por preocupaciones sobre competencia y un escándalo de seguridad nacional. Sin embargo, la mayoría de los analistas espera un rebote fuerte en 2027.",
+      "detail": "Nvidia es la empresa de chips más importante para la inteligencia artificial, y su acción se convirtió en un indicador del entusiasmo del mercado por ese sector. Cuando una acción de alto perfil cae por razones mixtas (competencia + escándalos), es un buen ejemplo de cómo el precio refleja no solo resultados sino también expectativas y riesgos no financieros. Entender por qué los analistas igual son optimistas ayuda a practicar el análisis entre precio actual y valor futuro esperado.",
       "tags": [
         "Nvidia",
-        "tecnología",
-        "acciones"
+        "acciones",
+        "inteligencia artificial"
       ],
       "source_name": "MarketWatch",
       "source_url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
@@ -38,15 +38,15 @@
       ]
     },
     {
-      "id": "bonos-warning-5-porciento-2027",
+      "id": "bonos-5-porciento-advertencia-2027",
       "type": "mercado",
-      "title": "El mercado de bonos manda una señal de alerta del 5% para las acciones y la economía en 2027",
-      "summary": "Economistas advierten que las tasas de los bonos rondando el 5% representan una señal de peligro para los mercados de acciones y para la economía global de cara a 2027. Según un economista, 'en algún momento algo va a ceder'.",
-      "detail": "Cuando las tasas de los bonos suben mucho, se vuelven una alternativa más atractiva que las acciones, lo que puede generar ventas en bolsa. Además, tasas altas encarecen el crédito para empresas y consumidores, frenando la economía. Este tipo de alertas del mercado de renta fija son importantes para entender cómo los bonos y las acciones se relacionan entre sí, un concepto central en finanzas.",
+      "title": "El mercado de bonos manda una señal de alerta del 5% para las acciones y la economía",
+      "summary": "Economistas advierten que los rendimientos de los bonos estadounidenses están enviando una señal de riesgo para las bolsas y la economía de cara a 2027, con la posibilidad de que \"algo se rompa\" si los rendimientos se mantienen altos.",
+      "detail": "Cuando los bonos del Tesoro de EE.UU. pagan tasas altas (cerca del 5%), se vuelven una alternativa atractiva frente a las acciones, lo que puede bajar los precios de las bolsas. Además, tasas altas encarecen el crédito para empresas y consumidores, frenando la economía. Este mecanismo —conocido como la relación inversa entre bonos y acciones— es fundamental para entender cómo los mercados interactúan entre sí.",
       "tags": [
         "bonos",
-        "tasas",
-        "riesgo"
+        "tasas de interés",
+        "bolsa"
       ],
       "source_name": "MarketWatch",
       "source_url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
@@ -57,9 +57,9 @@
     {
       "id": "quiebras-restaurantes-record-2026",
       "type": "economia",
-      "title": "Las quiebras de restaurantes en EE.UU. llegaron a un récord histórico en 2026",
-      "summary": "Al menos 790 restaurantes se declararon en quiebra en Estados Unidos durante 2026, la cifra más alta registrada según BankruptcyData.",
-      "detail": "El sector gastronómico es muy sensible al consumo y a los costos operativos como salarios e insumos. Un récord de quiebras indica que los consumidores están ajustando gastos o que los costos superaron los ingresos del sector. Este dato sirve como señal de estrés en la economía real de EE.UU., más allá de lo que muestran los índices bursátiles.",
+      "title": "Las quiebras de restaurantes en EE.UU. batieron un récord histórico en 2026",
+      "summary": "Al menos 790 restaurantes se declararon en quiebra durante 2026 en Estados Unidos, la cifra más alta registrada, según datos de BankruptcyData.",
+      "detail": "El sector gastronómico es especialmente sensible a la inflación en costos (alimentos, energía, salarios) y a la caída del consumo cuando el dinero escasea. Un récord de quiebras en este rubro es una señal de que el consumidor estadounidense está bajo presión, lo que puede anticipar una desaceleración más amplia de la economía. Para quienes aprenden finanzas, es un ejemplo de cómo datos sectoriales pueden funcionar como indicadores adelantados del ciclo económico.",
       "tags": [
         "quiebras",
         "consumo",
@@ -72,11 +72,11 @@
       "tickers": []
     },
     {
-      "id": "faa-acuerdo-ia-air-space-intelligence",
+      "id": "faa-ia-air-space-intelligence",
       "type": "empresa",
-      "title": "La FAA de EE.UU. acordó una participación accionaria en una empresa de IA para aviación",
-      "summary": "La Administración Federal de Aviación de EE.UU. anunció un acuerdo con la firma Air Space Intelligence para mejorar el tráfico aéreo y modernizar la infraestructura usando inteligencia artificial. Es una participación de capital, no solo un contrato de servicios.",
-      "detail": "Que un organismo regulador del Estado tome una participación accionaria en una empresa privada de IA es poco usual y marca una tendencia de los gobiernos a involucrarse directamente en el sector tecnológico. Para quien aprende finanzas, este tipo de acuerdos muestra cómo la inversión pública puede impulsar valuaciones en startups de sectores estratégicos como la IA aplicada.",
+      "title": "La agencia de aviación de EE.UU. acordó una participación accionaria en una firma de inteligencia artificial",
+      "summary": "La FAA anunció un acuerdo con la empresa de IA Air Space Intelligence para mejorar el tráfico aéreo y modernizar la infraestructura actual, con la posibilidad de que el gobierno tome una participación en la compañía.",
+      "detail": "Es poco común que una agencia gubernamental tome una participación accionaria en una empresa privada; generalmente los gobiernos contratan servicios o regulan. Este tipo de acuerdo muestra cómo la IA está penetrando incluso en sectores de infraestructura crítica, y cómo los Estados empiezan a explorar nuevas formas de involucrarse en empresas tecnológicas estratégicas. Para quienes siguen finanzas, es un ejemplo de inversión pública en tecnología emergente.",
       "tags": [
         "inteligencia artificial",
         "aviación",
@@ -87,25 +87,6 @@
       "published_at": "2026-12-31T21:18:13Z",
       "fecha_evento": "2026-12-31",
       "tickers": []
-    },
-    {
-      "id": "starbucks-menu-2027",
-      "type": "empresa",
-      "title": "Starbucks probará nuevos alimentos en 2027 para impulsar su recuperación",
-      "summary": "Starbucks anunció que en 2027 va a testear nuevos productos de comida, incluyendo bocados inspirados en pizza, panes y sándwiches de desayuno actualizados, como parte de su estrategia de recuperación.",
-      "detail": "Cuando una empresa grande como Starbucks lanza cambios en su menú, suele ser una señal de que busca atraer más clientes y mejorar el ticket promedio por visita. Para inversores, estos movimientos estratégicos son indicadores de si la empresa está ejecutando bien su plan de negocios. El mercado suele mirar de cerca si las iniciativas de turnaround generan resultados concretos en ventas.",
-      "tags": [
-        "Starbucks",
-        "consumo",
-        "estrategia"
-      ],
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-      "published_at": "2026-12-29T14:03:05Z",
-      "fecha_evento": "2026-12-29",
-      "tickers": [
-        "SBUX"
-      ]
     }
   ],
   "ticker": [
@@ -135,9 +116,9 @@
     },
     {
       "label": "BITCOIN",
-      "valor": "US$ 49.373",
-      "valor_num": 49373.0,
-      "delta_pct": 1.15
+      "valor": "US$ 49.428",
+      "valor_num": 49428.0,
+      "delta_pct": -2.98
     },
     {
       "label": "S&P 500",
@@ -147,9 +128,9 @@
     },
     {
       "label": "ORO (ONZA)",
-      "valor": "US$ 3.585",
-      "valor_num": 3584.8,
-      "delta_pct": -0.51
+      "valor": "US$ 3.589",
+      "valor_num": 3588.9,
+      "delta_pct": -0.39
     }
   ]
 }
